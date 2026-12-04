@@ -1,0 +1,287 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start"><a class="glw-home" routerLink="/dashboard" title="Zur Startseite" aria-label="Zur Startseite"><span class="glw-logo"></span></a></ion-buttons>
+    <ion-title>Kleineisen zusammenstellen</ion-title>
+    <ion-buttons slot="end">
+      <ion-button routerLink="/dashboard" fill="clear">
+        <ion-icon slot="start" name="grid-outline"></ion-icon>
+        <span class="toolbar-action-label">Zur Uebersicht</span>
+      </ion-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ke-content">
+  <div class="page-shell">
+    <section class="hero">
+      <p class="eyebrow">Spiel</p>
+      <h1>Kleineisen zusammenstellen</h1>
+      <p class="lede">
+        Welche Kleineisen gehören zu welchem Oberbau, und wie viele braucht eine Schwelle?
+        Stell die Teile selbst zusammen, schlag die Stückliste nach oder rechne den Bedarf für eine Baustelle.
+      </p>
+      <div class="modus-tabs">
+        <button type="button" [class.on]="modus === 'zusammenstellen'" (click)="setModus('zusammenstellen')">1 &middot; Zusammenstellen</button>
+        <button type="button" [class.on]="modus === 'stueckliste'" (click)="setModus('stueckliste')">2 &middot; Stückliste</button>
+        <button type="button" [class.on]="modus === 'bedarf'" (click)="setModus('bedarf')">3 &middot; Bedarf berechnen</button>
+        <button type="button" [class.on]="modus === 'bauteile'" (click)="setModus('bauteile')">4 &middot; Bauteile mit Bildern</button>
+      </div>
+    </section>
+
+    <!-- ============ Modus 1: Zusammenstellen ============ -->
+    <section *ngIf="modus === 'zusammenstellen'">
+      <div class="stat-row">
+        <div class="stat"><span>Komplett richtig</span><strong>{{ punkte.zusammenstellen.richtig }} / {{ punkte.zusammenstellen.versuche }}</strong></div>
+      </div>
+
+      <div class="panel auftrag">
+        <p class="panel-label">Auftrag</p>
+        <label class="set-wahl">
+          <span>Oberbau</span>
+          <select [(ngModel)]="setId" (ngModelChange)="neuesZusammenstellen()">
+            <optgroup *ngFor="let f of familien" [label]="f.name">
+              <option *ngFor="let s of f.sets" [value]="s.id">{{ s.titel }}</option>
+            </optgroup>
+          </select>
+        </label>
+        <ion-button size="small" fill="outline" class="zufall-btn" (click)="zufallsAuftrag()">
+          <ion-icon slot="start" name="shuffle-outline"></ion-icon>Zufälliger Oberbau
+        </ion-button>
+        <p class="auftrag-text">
+          Stell alle Kleineisen für <strong>eine Schwelle</strong> zusammen: Befestigung {{ aktivesSet.befestigung }},
+          Schiene {{ aktivesSet.schiene }}, {{ aktivesSet.schwelle }}. Denk dran: Eine Schwelle hat zwei Auflager.
+        </p>
+        <p class="hinweis-ungeprueft" *ngIf="!aktivesSet.ausVorlage">Mengen noch nicht fachlich geprüft</p>
+      </div>
+
+      <div class="werkbank">
+        <div class="panel">
+          <p class="panel-label">Teile-Regal &middot; antippen zum Nehmen</p>
+          <div class="regal-gruppe" *ngFor="let g of regal">
+            <p class="gruppe-name">{{ g.name }}</p>
+            <div class="chips">
+              <button *ngFor="let t of g.teile" type="button" class="chip"
+                      [class.gewaehlt]="istGewaehlt(t)" [disabled]="!!bewertung"
+                      (click)="teilUmschalten(t)" [title]="t.name">
+                {{ t.kurz }}
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <p class="panel-label">Deine Stückliste &middot; je Schwelle</p>
+          <p class="leer" *ngIf="auswahl.length === 0">Noch nichts gewählt. Nimm links die Teile aus dem Regal.</p>
+          <ul class="stueck-liste" *ngIf="auswahl.length > 0">
+            <li *ngFor="let a of auswahl"
+                [class.richtig]="bewertungVon(a.teil)?.status === 'richtig'"
+                [class.menge]="bewertungVon(a.teil)?.status === 'menge'"
+                [class.falsch]="bewertungVon(a.teil)?.status === 'falsch' || bewertungVon(a.teil)?.status === 'doppelt'">
+              <div class="teil-text">
+                <strong>{{ a.teil.kurz }}</strong>
+                <span>{{ a.teil.name }}</span>
+                <em *ngIf="bewertungVon(a.teil)?.status === 'menge'">Richtig wären {{ bewertungVon(a.teil)?.sollJeSchwelle }} Stück</em>
+                <em *ngIf="bewertungVon(a.teil)?.status === 'falsch'">Gehört nicht zu diesem Oberbau</em>
+                <em *ngIf="bewertungVon(a.teil)?.status === 'doppelt'">Alternative: nur eine davon wird gebraucht</em>
+              </div>
+              <div class="stepper">
+                <button type="button" (click)="menge(a, -1)" [disabled]="!!bewertung" aria-label="Weniger">&minus;</button>
+                <span>{{ a.jeSchwelle }}</span>
+                <button type="button" (click)="menge(a, 1)" [disabled]="!!bewertung" aria-label="Mehr">+</button>
+              </div>
+            </li>
+          </ul>
+
+          <div class="ergebnis" *ngIf="bewertung">
+            <p class="erfolg" *ngIf="allesRichtig">Komplett richtig! Die Schwelle ist vollständig bestückt.</p>
+            <p *ngIf="!allesRichtig">{{ anzahlRichtig }} von {{ aktivesSet.positionen.length }} Teilen mit richtiger Menge.</p>
+            <div *ngIf="fehlend.length > 0" class="fehlend">
+              <p>Es fehlen noch {{ fehlend.length }} Teile.</p>
+              <ul *ngIf="loesungSichtbar">
+                <li *ngFor="let p of fehlend">{{ positionName(p) }} &middot; {{ p.jeAuflager * 2 }} Stück</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="aktionen">
+            <ion-button size="small" *ngIf="!bewertung" [disabled]="auswahl.length === 0" (click)="pruefen()">Prüfen</ion-button>
+            <ion-button size="small" fill="outline" *ngIf="bewertung && !allesRichtig" (click)="nochmal()">Korrigieren</ion-button>
+            <ion-button size="small" fill="outline" *ngIf="bewertung && !allesRichtig && !loesungSichtbar" (click)="loesungSichtbar = true">Lösung zeigen</ion-button>
+            <ion-button size="small" *ngIf="allesRichtig" (click)="zufallsAuftrag()">Nächster Oberbau</ion-button>
+            <ion-button size="small" fill="clear" (click)="neuesZusammenstellen()">Neu anfangen</ion-button>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel loesung" *ngIf="loesungSichtbar || allesRichtig">
+        <p class="panel-label">Lösung &middot; {{ aktivesSet.titel }}</p>
+        <ng-container *ngTemplateOutlet="stueckTabelle; context: { set: aktivesSet, mitGesamt: false }"></ng-container>
+        <ul class="hinweise" *ngIf="aktivesSet.hinweise.length > 0">
+          <li *ngFor="let h of aktivesSet.hinweise">{{ h }}</li>
+        </ul>
+        <p class="quelle">Quelle: {{ aktivesSet.quelle }}</p>
+      </div>
+    </section>
+
+    <!-- ============ Modus 2: Stückliste ============ -->
+    <section *ngIf="modus === 'stueckliste'">
+      <div class="panel">
+        <div class="liste-kopf">
+          <label class="set-wahl">
+            <span>Oberbau</span>
+            <select [(ngModel)]="listeSetId">
+              <optgroup *ngFor="let f of familien" [label]="f.name">
+                <option *ngFor="let s of f.sets" [value]="s.id">{{ s.titel }}</option>
+              </optgroup>
+            </select>
+          </label>
+          <label class="set-wahl schmal">
+            <span>Anzahl Schwellen</span>
+            <input type="number" min="0" step="1" inputmode="numeric" [(ngModel)]="schwellenAnzahl" />
+          </label>
+        </div>
+        <dl class="set-daten">
+          <div><dt>Befestigung</dt><dd>{{ listeSet.befestigung }}</dd></div>
+          <div><dt>Schiene</dt><dd>{{ listeSet.schiene }}</dd></div>
+          <div><dt>Schwelle</dt><dd>{{ listeSet.schwelle }}</dd></div>
+          <div><dt>Quelle</dt><dd>{{ listeSet.quelle }}</dd></div>
+        </dl>
+        <p class="hinweis-ungeprueft" *ngIf="!listeSet.ausVorlage">Mengen noch nicht fachlich geprüft</p>
+        <ng-container *ngTemplateOutlet="stueckTabelle; context: { set: listeSet, mitGesamt: true }"></ng-container>
+        <ul class="hinweise" *ngIf="listeSet.hinweise.length > 0">
+          <li *ngFor="let h of listeSet.hinweise">{{ h }}</li>
+        </ul>
+      </div>
+
+      <div class="panel offen" *ngIf="listeSet.offen.length > 0">
+        <p class="panel-label">Noch offen</p>
+        <ul>
+          <li *ngFor="let f of listeSet.offen">{{ f }}</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ Modus 3: Bedarf berechnen ============ -->
+    <section *ngIf="modus === 'bedarf'">
+      <div class="stat-row">
+        <div class="stat"><span>Richtig</span><strong>{{ punkte.bedarf.richtig }} / {{ punkte.bedarf.versuche }}</strong></div>
+      </div>
+      <div class="panel">
+        <p class="panel-label">Aufgabe</p>
+        <p class="auftrag-text">
+          Auf der Baustelle werden <strong>{{ bedarfSchwellen }} Schwellen</strong> mit
+          <strong>{{ bedarfSet.titel }}</strong> eingebaut. Wie viele Teile musst du bestellen?
+        </p>
+        <div class="bedarf-formular">
+          <label *ngFor="let f of bedarfFragen" [class.richtig]="f.richtig === true" [class.falsch]="f.richtig === false">
+            <span>{{ positionName(f.position) }}</span>
+            <input type="number" min="0" step="1" inputmode="numeric" [(ngModel)]="f.eingabe" [disabled]="bedarfAusgewertet" />
+            <em *ngIf="bedarfAusgewertet">
+              {{ bedarfSchwellen }} Schwellen &times; 2 Auflager &times; {{ f.position.jeAuflager }} Stück = {{ bedarfSoll(f) }}
+            </em>
+          </label>
+        </div>
+        <div class="aktionen">
+          <ion-button size="small" *ngIf="!bedarfAusgewertet" [disabled]="!bedarfAllesAusgefuellt" (click)="bedarfPruefen()">Prüfen</ion-button>
+          <ion-button size="small" *ngIf="bedarfAusgewertet" (click)="neueBedarfsAufgabe()">Neue Aufgabe</ion-button>
+        </div>
+      </div>
+    </section>
+    <!-- ============ Modus 4: Bauteile mit Bildern ============ -->
+    <section *ngIf="modus === 'bauteile'">
+      <div class="panel">
+        <p class="panel-label">Alle Bauteile</p>
+        <p class="auftrag-text">
+          Hier siehst du, wie die Kleineisen aussehen. Grün markierte Bilder zeigen genau dieses Teil.
+          „Beispiel“ heißt: gleiche Bauart, der genaue Typ ist im Bild aber nicht zu erkennen.
+          Antippen vergrößert das Bild.
+        </p>
+        <p class="bild-stand">{{ mitGenauemBild }} von {{ anzahlTeile }} Teilen mit genauem Bild, {{ mitBild }} mit mindestens einem Beispielbild.</p>
+      </div>
+
+      <div class="panel" *ngFor="let g of galerie">
+        <p class="panel-label">{{ g.name }}</p>
+        <p class="gruppe-wofuer">{{ g.wofuer }}</p>
+        <div class="bauteil-raster">
+          <div class="bauteil-karte" *ngFor="let e of g.teile">
+            <button type="button" class="bauteil-bild" *ngIf="e.bilder.length" (click)="zeigeBilder(e.teil.name, e.bilder)" [attr.aria-label]="'Bilder zu ' + e.teil.name">
+              <img [src]="e.bilder[0].bild.url" [alt]="e.bilder[0].bild.titel" loading="lazy" />
+              <span class="bild-marke" [class.genau]="e.bilder[0].genau">{{ e.bilder[0].genau ? 'genau' : 'Beispiel' }}</span>
+              <span class="bild-anzahl" *ngIf="e.bilder.length > 1">{{ e.bilder.length }} Bilder</span>
+            </button>
+            <div class="bauteil-bild leer-bild" *ngIf="!e.bilder.length">noch kein Bild</div>
+            <strong>{{ e.teil.kurz }}</strong>
+            <span>{{ e.teil.name }}</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+</ion-content>
+
+<div class="zoom-overlay" *ngIf="zoom" (click)="zoom = null">
+  <div class="zoom-fenster" role="dialog" aria-modal="true" [attr.aria-label]="zoom.titel" (click)="$event.stopPropagation()">
+    <div class="zoom-kopf">
+      <strong>{{ zoom.titel }}</strong>
+      <button type="button" class="zoom-zu" (click)="zoom = null" aria-label="Schließen">&times;</button>
+    </div>
+    <img [src]="zoom.bilder[zoom.index].bild.url" [alt]="zoom.bilder[zoom.index].bild.titel" />
+    <p class="zoom-text">
+      <span class="bild-marke" [class.genau]="zoom.bilder[zoom.index].genau">{{ zoom.bilder[zoom.index].genau ? 'genau dieses Teil' : 'Beispiel' }}</span>
+      {{ zoom.bilder[zoom.index].bild.titel }}
+    </p>
+    <p class="zoom-credit">
+      Bild: <a *ngIf="zoom.bilder[zoom.index].bild.quelleUrl; else ohneLink" [href]="zoom.bilder[zoom.index].bild.quelleUrl" target="_blank" rel="noopener">{{ zoom.bilder[zoom.index].bild.credit }}</a>
+      <ng-template #ohneLink>{{ zoom.bilder[zoom.index].bild.credit }}</ng-template>
+    </p>
+    <div class="zoom-nav" *ngIf="zoom.bilder.length > 1">
+      <button type="button" (click)="zoomBlaettern(-1)" aria-label="Vorheriges Bild">&lsaquo;</button>
+      <span>{{ zoom.index + 1 }} / {{ zoom.bilder.length }}</span>
+      <button type="button" (click)="zoomBlaettern(1)" aria-label="Nächstes Bild">&rsaquo;</button>
+    </div>
+  </div>
+</div>
+
+<ng-template #stueckTabelle let-set="set" let-mitGesamt="mitGesamt">
+  <div class="tabelle-wrap">
+    <table class="stueck-tabelle">
+      <thead>
+        <tr>
+          <th>Bauteil</th>
+          <th class="zahl">je Auflager</th>
+          <th class="zahl">je Schwelle</th>
+          <th class="zahl" *ngIf="mitGesamt">gesamt</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let p of set.positionen">
+          <td>
+            <div class="zeile-mit-bild">
+              <ng-container *ngIf="positionBilder(p) as bilder">
+                <button type="button" class="mini-bild" *ngIf="bilder.length"
+                        (click)="zeigeBilder(positionName(p), bilder)" [attr.aria-label]="'Bild zu ' + positionName(p)">
+                  <img [src]="bilder[0].bild.url" alt="" loading="lazy" />
+                </button>
+              </ng-container>
+              <div>
+                <strong>{{ positionKurz(p) }}</strong> <span class="name">{{ positionName(p) }}</span>
+                <small>{{ positionWofuer(p) }}</small>
+              </div>
+            </div>
+          </td>
+          <td class="zahl">{{ p.jeAuflager }}</td>
+          <td class="zahl">{{ p.jeAuflager * 2 }}</td>
+          <td class="zahl" *ngIf="mitGesamt">{{ gesamt(p) ?? '–' }}</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td>Summe Teile</td>
+          <td class="zahl">{{ summeJeSchwelle(set) / 2 }}</td>
+          <td class="zahl">{{ summeJeSchwelle(set) }}</td>
+          <td class="zahl" *ngIf="mitGesamt">{{ summeGesamt(set) ?? '–' }}</td>
+        </tr>
+      </tfoot>
+    </table>
+  </div>
+</ng-template>

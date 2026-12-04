@@ -6,10 +6,10 @@
       "id": "tp-q1",
       "question": "Was zeigt ein Trassenplan?",
       "choices": [
-        "Den Verlauf und die Lage einer Bahnstrecke (Lageplan und Hoehenplan)",
-        "Nur die Standorte der Weichen",
-        "Nur die Schotterkoernung entlang der Strecke",
-        "Die Anzahl der Zugfahrten pro Tag"
+        "Verlauf der Strecke in Lage und Höhe",
+        "Nur den Höhenverlauf der Strecke",
+        "Den Gleisplan eines Bahnhofs ohne Maßstab",
+        "Die Signale und Fahrstraßen der Strecke"
       ],
       "correctIndex": 0,
       "explanation": "Der Trassenplan stellt den Streckenverlauf in Lage (Draufsicht) und Hoehe (Laengsschnitt) dar.",
@@ -21,12 +21,12 @@
       "id": "tp-q2",
       "question": "Was versteht man unter Kilometrierung?",
       "choices": [
-        "Die fortlaufende Streckenkennzeichnung in Kilometern zur genauen Ortsangabe",
-        "Die Messung der Spurweite alle 1000 Meter",
-        "Die Anzahl der Weichen pro Streckenkilometer",
-        "Die Hoechstgeschwindigkeit auf der Strecke"
+        "Messung der Spurweite alle 1000 Meter",
+        "Fortlaufende km-Angabe zur genauen Ortsangabe",
+        "Zählung der Weichen je Streckenkilometer",
+        "Abstand jedes Punkts zum nächsten Bahnhof"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Kilometrierung bezeichnet die durchgehende Streckenkennzeichnung, mit der jeder Punkt der Strecke eindeutig lokalisiert werden kann.",
       "source": "de.wikipedia.org – Streckenkilometrierung",
       "sourceUrl": "https://de.wikipedia.org/wiki/Streckenkilometrierung",
@@ -34,14 +34,14 @@
     },
     {
       "id": "tp-q3",
-      "question": "Was zeigt der Laengsschnitt (Hoehenplan) einer Trasse?",
+      "question": "Was zeigt der Längsschnitt (Höhenplan) einer Trasse?",
       "choices": [
-        "Den Hoehenverlauf und die Neigungsverhaeltnisse der Strecke",
-        "Die Position der Bahnhoefe im Grundriss",
-        "Die Farbe der Signalanlagen",
-        "Die Anzahl der Gleise nebeneinander"
+        "Verlauf der Strecke in der Draufsicht",
+        "Querschnitt durch Damm und Schotterbett",
+        "Höhenverlauf und Neigungen der Strecke",
+        "Lage der Signale und Weichen"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "Der Laengsschnitt stellt dar, wie sich die Hoehe der Trasse entlang der Strecke aendert, inklusive der Steigungen und Gefaelle.",
       "source": "de.wikipedia.org – Höhenplan",
       "sourceUrl": "https://de.wikipedia.org/wiki/H%C3%B6henplan",
@@ -49,14 +49,14 @@
     },
     {
       "id": "tp-q4",
-      "question": "Wozu dienen Kilometersteine bzw. Streckenkilometer-Angaben in der Praxis?",
+      "question": "Wozu dienen Kilometersteine bzw. km-Angaben in der Praxis?",
       "choices": [
-        "Zur eindeutigen Ortsbestimmung entlang der Bahnstrecke, z. B. fuer Bauarbeiten oder Stoerungen",
-        "Zur Anzeige der zulaessigen Zuglaenge",
-        "Zur Kennzeichnung des Schotterlieferanten",
-        "Zur Anzeige der Anzahl Weichen im Bahnhof"
+        "Zur Anzeige der zulässigen Zuglänge",
+        "Zur Anzeige der zulässigen Geschwindigkeit",
+        "Zur Angabe der Entfernung zum Zielbahnhof",
+        "Zur genauen Ortsangabe, z. B. bei Störungen"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "Streckenkilometer erlauben es, jeden Ort entlang der Strecke praezise anzugeben, etwa fuer Bauarbeiten, Instandhaltung oder im Stoerungsfall.",
       "source": "de.wikipedia.org – Streckenkilometrierung",
       "sourceUrl": "https://de.wikipedia.org/wiki/Streckenkilometrierung",
@@ -66,10 +66,10 @@
       "id": "tp-q5",
       "question": "Was wird im Lageplan einer Trasse dargestellt?",
       "choices": [
-        "Der Streckenverlauf in der Draufsicht, inklusive Kurven und Geraden",
-        "Nur die Hoehenlage der Schienenoberkante",
-        "Die Temperaturverteilung entlang der Schiene",
-        "Die Belastbarkeit der Schwellen"
+        "Der Streckenverlauf in der Draufsicht mit Bögen und Geraden",
+        "Die Höhenlage der Schienenoberkante entlang der Strecke",
+        "Der Querschnitt durch Gleis, Bettung und Unterbau",
+        "Die Gleise eines Bahnhofs ohne Maßstab als Schema"
       ],
       "correctIndex": 0,
       "explanation": "Der Lageplan zeigt die Strecke von oben, also den Verlauf von Geraden und Boegen (Kurven).",
@@ -79,14 +79,14 @@
     },
     {
       "id": "tp-q6",
-      "question": "Welche Bauwerke bzw. Elemente werden typischerweise in einem Trassenplan gekennzeichnet?",
+      "question": "Welche Anlagen werden in einem Trassenplan typischerweise gekennzeichnet?",
       "choices": [
-        "Bruecken, Tunnel, Bahnuebergaenge und Weichen",
-        "Nur die Farbe der Waggons",
-        "Nur die Namen der Lokfuehrer",
-        "Die Anzahl der Reisenden pro Zug"
+        "Kabel, Stromkreise und Relais",
+        "Brücken, Tunnel, Bahnübergänge und Weichen",
+        "Grundstücksgrenzen und Eigentümer",
+        "Zugnummern, Fahrzeiten und Halte"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "In Trassenplaenen werden wichtige Bauwerke und Anlagen wie Bruecken, Tunnel, Bahnuebergaenge und Weichen eingezeichnet.",
       "source": "Neben der übergeordneten Koordinierung zählt zur Planung der Verkehrsanlage die Trassie…",
       "sourceUrl": "https://www.bpr-consult.com/wp-content/uploads/2025/01/BroschuereEisenbahnverkehrsanlagen2025.pdf",
@@ -94,14 +94,14 @@
     },
     {
       "id": "tp-q7",
-      "question": "Warum ist die Laengsneigung einer Trasse fuer den Gleisbauer wichtig?",
+      "question": "Warum ist die Längsneigung einer Trasse für den Gleisbauer wichtig?",
       "choices": [
-        "Sie beeinflusst Entwaesserung, Bauausfuehrung und zulaessige Fahrgeschwindigkeit",
-        "Sie hat keinen Einfluss auf den Bau",
-        "Sie bestimmt nur die Farbe der Signale",
-        "Sie legt die Schwellenart fest"
+        "Sie legt die zulässige Spurweite fest",
+        "Sie bestimmt die Art der Schwellen",
+        "Sie beeinflusst Entwässerung, Bau und Fahrdynamik",
+        "Sie bestimmt die Höhe der Überhöhung"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "Die Neigung der Trasse wirkt sich auf Wasserabfluss, Bauablauf und die zulaessigen Geschwindigkeiten der Zuege aus.",
       "source": "Die Gradiente beschreibt im Straßen- und Eisenbahnbau den Höhenverlauf einer projektier…",
       "sourceUrl": "https://de.wikipedia.org/wiki/Gradiente",
@@ -109,15 +109,15 @@
     },
     {
       "id": "trassenplan-g1",
-      "question": "Welche DB Richtlinie regelt das Erstellen eines Trassenplans?",
+      "question": "Wofür stehen im Trassenplan die Abkürzungen BA und BE?",
       "choices": [
-        "DB Richtlinie 885.0502",
-        "DB Richtlinie 885.1102",
-        "DB Richtlinie 885.1204",
-        "Ril 883.0500"
+        "Bauabschnitt Anfang und Ende",
+        "Baustellenanfang und Baustellenende",
+        "Bahnachse und Bahnende",
+        "Bogenanfang und Bogenende"
       ],
-      "correctIndex": 1,
-      "explanation": "Mit Trassenplan erstellen Sie gemäß DB Richtlinie 885.1102 einen Trassenplan auf Basis der Trassierung im Grund- und Aufriss.",
+      "correctIndex": 3,
+      "explanation": "BA = Bogenanfang, BE = Bogenende (Kreisbogen). Übergangsbögen beginnen bei ÜA und enden bei ÜE.",
       "source": "AKG Software, Dokumentation Trassenplan-Funktion (eigene Zusammenfassung)",
       "sourceUrl": "https://www.akgsoftware.de/docs/de/infravision/b63/acad/webhelp/topics/bahn_r_verm_trassenplan.html",
       "difficulty": "mittel"
@@ -126,12 +126,12 @@
       "id": "trassenplan-g2",
       "question": "Auf welcher Grundlage wird ein Trassenplan erstellt?",
       "choices": [
-        "Nur auf Basis von digitalen Laserentwürfen",
-        "Auf Basis der Trassierung im Grund- und Aufriss sowie vorhandener Gleisvermarkungspunkte",
-        "Nur durch manuelle Vermessung am Standort",
-        "Nach eigenem Ermessen des Planers"
+        "Trassierung in Grund- und Aufriss plus Vermarkungspunkte",
+        "Nur eine Vermessung vor Ort ohne Planungsdaten",
+        "Der topologische Bahnhofsplan ohne Maßstab",
+        "Allein die Daten des Gleismessfahrzeugs"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanation": "Ein Trassenplan wird auf Basis der Trassierung im Grund- und Aufriss sowie vorhandener Gleisvermarkungspunkte erstellt.",
       "source": "Erstellen des Trassenplans gemäß DB Richtlinie RIL 885.1102 auf Basis der Trassierung i…",
       "sourceUrl": "https://www.akgsoftware.de/docs/de/infravision/b64/bcad/webhelp/topics/bahn_r_verm_trassenplan.html",
@@ -141,12 +141,12 @@
       "id": "trassenplan-g3",
       "question": "Was bedeutet der Begriff \"Grundriss\" im Zusammenhang mit einem Trassenplan?",
       "choices": [
-        "Der vertikale Schnitt entlang einer Trasse in Draufsicht",
-        "Die seitliche Ansicht des Bauwerks",
-        "Der Streckenverlauf in der Draufsicht mit Kurven und Geraden",
-        "Eine Liste aller verwendeten Symbole"
+        "Der Höhenverlauf entlang der Strecke",
+        "Der Streckenverlauf von oben (Draufsicht)",
+        "Der Schnitt quer zur Gleisachse",
+        "Die Ansicht eines Bauwerks von vorn"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "explanation": "Der Grundriss zeigt den Streckenverlauf in der Draufsicht, inklusive Kurven und Geraden.",
       "source": "Der Lageplan ist eine großmaßstäbliche Karte und zeigt die Trasse eines Verkehrswegs in…",
       "sourceUrl": "https://de.wikipedia.org/wiki/Lageplan_(Verkehrsweg)",
@@ -156,12 +156,12 @@
       "id": "trassenplan-g4",
       "question": "Was bedeutet der Begriff \"Aufriss\" im Zusammenhang mit einem Trassenplan?",
       "choices": [
-        "Der horizontale Schnitt einer Brücke",
-        "Der vertikale Schnitt entlang einer Trasse, auch als Höhenplan oder Längsschnitt bezeichnet",
-        "Eine Übersicht über alle Weichenpunkte",
-        "Eine Liste der verwendeten Materialien"
+        "Der Streckenverlauf von oben (Draufsicht)",
+        "Der Schnitt quer zur Gleisachse (Querprofil)",
+        "Der Höhenverlauf entlang der Strecke (Längsschnitt)",
+        "Die Übersicht aller Weichen (Spurplan)"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanation": "Der Aufriss ist ein vertikaler Schnitt entlang einer Trasse, als Höhenplan oder Längsschnitt bekannt.",
       "source": "Vertikaler Schnitt entlang einer Trasse (auch als Längsschnitt bezeichnet)",
       "sourceUrl": "https://de.wikipedia.org/wiki/H%C3%B6henplan",
@@ -172,11 +172,11 @@
       "question": "Welche zwei Elemente sind entscheidende Trassierungselemente einer Eisenbahnstrecke?",
       "choices": [
         "Spurweite und Schwellenabstand",
-        "Längsneigung und Bogenradius",
-        "Überhöhung und Pfeilhöhe",
-        "Gleisprofil und Schienenlänge"
+        "Schienenprofil und Schienenlänge",
+        "Bettungsdicke und Planumsneigung",
+        "Längsneigung und Bogenradius"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanation": "Längsneigung und Bogenradius sind die entscheidenden Trassierungselemente einer Eisenbahnstrecke bei Neubauten.",
       "source": "Springer Fachbuch, Kapitel Trassierungselemente (eigene Zusammenfassung)",
       "sourceUrl": "https://link.springer.com/content/pdf/10.1007/978-3-540-31707-4_1.pdf",
@@ -184,30 +184,30 @@
     },
     {
       "id": "trassenplan-g6",
-      "question": "Welche Angaben müssen in einem Absteckverzeichnis enthalten sein?",
+      "question": "Was steht in einer Absteckliste?",
       "choices": [
-        "Nur die Koordinaten der Gleisvermarkungspunkte",
-        "Die vollständige Trassierungsdokumentation mit allen wichtigen Festpunkten und Vermarkungen",
-        "Nur eine Liste aller verwendeten Symbole",
-        "Die Kostenplanung für das Bauvorhaben"
+        "Maße bzw. Koordinaten der abzusteckenden Punkte",
+        "Die Kosten je Meter Gleis",
+        "Die Prüfergebnisse der Schweißungen",
+        "Die Fahrzeiten der Züge im Abschnitt"
       ],
-      "correctIndex": 1,
-      "explanation": "Das Absteckverzeichnis enthält die Trassierungsdokumentation einschließlich der Gleisvermarkungspunkte.",
+      "correctIndex": 0,
+      "explanation": "Die Absteckliste enthält für die abzusteckenden Punkte der Gleisachse (Hauptpunkte wie BA, BE, ÜA, ÜE und Zwischenpunkte) die Maße bzw. Koordinaten, mit denen sie vor Ort abgesteckt werden.",
       "source": "geodigital, Fachartikel Abstecklisten/Gleisfestpunktverzeichnisse (eigene Zusammenfassung)",
       "sourceUrl": "https://www.geodigital.de/Attachment/download/Veroeffentlichungen/Geo_iA2-2012_Abstecklisten.pdf",
       "difficulty": "schwer"
     },
     {
       "id": "trassenplan-g7",
-      "question": "Wie werden digitale Trassierungsdokumentationen früher erzeugt?",
+      "question": "Wie sieht ein Übergangsbogen im Krümmungsband aus?",
       "choices": [
-        "Manuell mit viel Datenaufbereitung auf Papierunterlagen",
-        "Vollautomatisch durch CAD-Software in Sekundenbruchteilen",
-        "Nur durch Laserscanning von der Strecke",
-        "Mit GPS-Messungen an 10 Punkten pro Kilometern"
+        "Als waagerechte Linie",
+        "Als schräg ansteigende Linie",
+        "Als senkrechter Sprung",
+        "Als Linie auf der Null"
       ],
-      "correctIndex": 0,
-      "explanation": "Früher erforderten das Erzeugen digitaler Trassierungsdokumentationen mehrtägige und manuell sehr aufwendige Datenaufbereitungen.",
+      "correctIndex": 1,
+      "explanation": "Im Krümmungsband ist die Gerade eine Linie auf null, der Kreisbogen eine waagerechte Linie (gleiche Krümmung), der Übergangsbogen eine schräge Linie dazwischen (Krümmung ändert sich gleichmäßig).",
       "source": "geodigital, Fachartikel zur digitalen Trassierungsdokumentation (eigene Zusammenfassung)",
       "sourceUrl": "https://www.geodigital.de/Attachment/download/Veroeffentlichungen/Geo_iA2-2012_Abstecklisten.pdf",
       "difficulty": "mittel"
@@ -216,13 +216,13 @@
       "id": "trassenplan-g8",
       "question": "Welche Norm regelt die Blattgrößen und Zeichenflächen für Eisenbahnpläne?",
       "choices": [
-        "DIN 67030",
+        "DIN 824",
+        "DIN EN ISO 128",
         "DIN EN ISO 5457",
-        "VDI 2230",
-        "DB-Norm 100.234"
+        "DIN EN ISO 7200"
       ],
-      "correctIndex": 1,
-      "explanation": "Für die Blattgrößen und Zeichenflächen ist vorzugsweise nach DIN EN ISO 5457 zu wählen.",
+      "correctIndex": 2,
+      "explanation": "ISO 5457: Blattgrößen und Zeichenflächen. DIN 824: Faltung. ISO 128: Darstellung und Linien. ISO 7200: Schriftfeld.",
       "source": "DIN EN ISO 5457 regelt Blattgrößen und Zeichenflächen für technische Zeichnungen einsch…",
       "sourceUrl": "https://www.dinmedia.de/de/norm/din-en-iso-5457/278410251",
       "difficulty": "schwer"
@@ -231,12 +231,12 @@
       "id": "trassenplan-g9",
       "question": "Welche Norm regelt die Faltung von Plänen im Eisenbahnbereich?",
       "choices": [
-        "DIN 1343",
-        "DIN 824",
-        "ISO 128",
-        "EN 12354"
+        "DIN EN ISO 5457",
+        "DIN EN ISO 128",
+        "DIN EN ISO 7200",
+        "DIN 824"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanation": "Für die Faltung von Plänen gilt DIN 824.",
       "source": "DIN 824 regelt Faltung technischer Zeichnungen`",
       "sourceUrl": "https://de.wikipedia.org/wiki/DIN_824",
@@ -244,14 +244,14 @@
     },
     {
       "id": "trassenplan-g10",
-      "question": "Welchen Maßstab wird im allgemeinen für den bautechnischen Entwurf im Lageplan verwendet?",
+      "question": "Welcher Maßstab wird im Lageplan für den bautechnischen Entwurf meist verwendet?",
       "choices": [
-        "1:500",
-        "1:5000",
         "1:1000",
-        "1:2500"
+        "1:500",
+        "1:2500",
+        "1:5000"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "explanation": "Der bautechnische Entwurf wird im allgemeinen im Lageplan im Maßstab 1:1000 dargestellt.",
       "source": "§9 EBEV vorschreibt Maßstäbe 1:500 oder 1:1000 für Lagepläne`",
       "sourceUrl": "https://www.jusline.at/gesetz/ebev/paragraf/9",
@@ -261,10 +261,10 @@
       "id": "trassenplan-g11",
       "question": "Was bedeutet der Begriff \"Gleisvermarkungspunkt\"?",
       "choices": [
-        "Ein Punkt, an dem Gleisschienen verschweißt werden",
-        "Ein festgelegter Referenzpunkt entlang einer Bahnstrecke zur Identifikation und Absteckung",
-        "Die Markierung für den ersten Gleishalter",
-        "Ein Punkt mit erhöhtem Verschleiß der Schiene"
+        "Markierung, an der Schienen verschweißt werden",
+        "Fester Vermessungspunkt neben dem Gleis zum Abstecken",
+        "Kilometerstein mit Angabe der Kilometrierung",
+        "Farbmarkierung an einer schadhaften Schwelle"
       ],
       "correctIndex": 1,
       "explanation": "Gleisvermarkungspunkte sind festgelegte Referenzpunkte zur Identifikation und Absteckung entlang einer Bahnstrecke.",
@@ -276,12 +276,12 @@
       "id": "trassenplan-g12",
       "question": "Was wird im Höhenplan (Längsschnitt) neben dem Höhenverlauf dargestellt?",
       "choices": [
-        "Die Lage aller Weichen",
-        "Die Neigungsverhältnisse der Strecke und eventuelle Brücken oder Tunnel",
-        "Das Schienengefälle über die Zeit",
-        "Die Spurweite in verschiedenen Abschnitten"
+        "Die Lage aller Weichen in der Draufsicht",
+        "Die Bogenradien und Übergangsbögen",
+        "Neigungen der Strecke und Bauwerke wie Brücken",
+        "Die Querschnitte von Damm und Einschnitt"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanation": "Der Höhenplan zeigt den Höhenverlauf sowie Neigungsverhältnisse und Bauwerke wie Brücken oder Tunnel.",
       "source": "Höhenplan (Längsschnitt) zeigt vertikalen Schnitt, Längsneigung und Bauwerke`",
       "sourceUrl": "https://de.wikipedia.org/wiki/H%C3%B6henplan",
@@ -289,30 +289,30 @@
     },
     {
       "id": "trassenplan-g13",
-      "question": "Was ist ein \"Neigungsmastab\"?",
+      "question": "Wie wird die Längsneigung im Höhenplan angegeben?",
       "choices": [
-        "Ein Maßstab zur Darstellung von Längsneigungen und Steigungen",
-        "Ein Maßstab für die Spurweitenmessung",
-        "Ein Werkzeug zum Abstecken der Gleislage",
-        "Ein Maßstab für die Überhöhung in Kurven"
+        "In Prozent (%)",
+        "In Grad (°)",
+        "Als Verhältnis 1 : n",
+        "In Promille (‰)"
       ],
-      "correctIndex": 0,
-      "explanation": "Der Neigungsmastab dient zur Darstellung von Längsneigungen und Steigungen im Trassenplan.",
+      "correctIndex": 3,
+      "explanation": "Längsneigungen werden bei der Eisenbahn in Promille angegeben: 10 ‰ bedeuten 10 m Höhenunterschied auf 1000 m. Prozent ist im Straßenbau üblich, das Verhältnis 1 : n bei Überhöhungsrampen.",
       "source": "Neigungsmaßstab darstellt Längsneigungen in Promille als Maßstab für Steigungsdarstellung`",
       "sourceUrl": "https://de.wikipedia.org/wiki/Gradiente",
       "difficulty": "mittel"
     },
     {
       "id": "trassenplan-g14",
-      "question": "Was ist ein \"Profilmaßstab\"?",
+      "question": "Warum wird der Höhenplan meist überhöht gezeichnet (Höhen größer als Längen)?",
       "choices": [
-        "Ein Maßstab zur Darstellung von Höhenprofilen im Längsschnitt",
-        "Ein Maßstab für die Seitenansicht eines Bahnhofs",
-        "Ein Maßstab für die Trassierung in der Draufsicht",
-        "Ein Maßstab für die Überhöhungswerte"
+        "Damit kleine Höhenunterschiede sichtbar werden",
+        "Damit der Plan auf ein kleineres Blatt passt",
+        "Weil Höhen genauer gemessen werden als Längen",
+        "Damit die Überhöhung eingezeichnet werden kann"
       ],
       "correctIndex": 0,
-      "explanation": "Der Profilmaßstab dient zur Darstellung von Höhenprofilen im Längsschnitt des Trassenplans.",
+      "explanation": "Neigungen von wenigen Promille wären im gleichen Maßstab wie die Längen nicht zu erkennen. Deshalb werden die Höhen z. B. 10-fach größer dargestellt als die Längen.",
       "source": "nicht sicher ermittelt (Profilmaßstab wird in Erdbau-Kontext erwähnt, aber Definition f…",
       "sourceUrl": "https://link.springer.com/content/pdf/10.1007/978-3-662-24976-5_12.pdf",
       "difficulty": "schwer"
@@ -321,10 +321,10 @@
       "id": "trassenplan-g15",
       "question": "Welche Elemente werden typischerweise als Symbole im Trassenplan dargestellt?",
       "choices": [
-        "Nur Gleisschienen und Schwellen",
-        "Brücken, Tunnel, Bahnübergänge, Weichen, Signale und Fahrbahnmarkierungen",
-        "Nur die Lage der Bahnhöfe",
-        "Nur die Topografie des Geländes"
+        "Brücken, Tunnel, Grundstücksgrenzen und Eigentümer",
+        "Brücken, Tunnel, Bahnübergänge, Weichen und Signale",
+        "Weichen, Signale, Zugnummern und Fahrzeiten",
+        "Kabeltrassen, Stromkreise und Relais"
       ],
       "correctIndex": 1,
       "explanation": "Trassenpläne zeigen Bauwerke und Elemente wie Brücken, Tunnel, Bahnübergänge, Weichen und Signale.",
@@ -334,15 +334,15 @@
     },
     {
       "id": "trassenplan-g16",
-      "question": "Was ist der Zweck des Absteck- und Festpunktverzeichnisses?",
+      "question": "Wofür stehen im Trassenplan die Abkürzungen ÜA und ÜE?",
       "choices": [
-        "Zur Dokumentation der Baukosten",
-        "Zur Unterstützung bei der automatischen Erzeugung von Trassenplänen und Gleisvermarkungsplänen",
-        "Zur Berechnung der benötigten Materialien",
-        "Zur Planung der Baustellenlogistik"
+        "Überhöhungsanfang und -ende",
+        "Überleitstelle Anfang und Ende",
+        "Übergangsbogenanfang und -ende",
+        "Überwachungsabschnitt Anfang und Ende"
       ],
-      "correctIndex": 1,
-      "explanation": "Das Absteck- und Festpunktverzeichnis wird zur vollautomatischen Erzeugung von Trassenplänen verwendet.",
+      "correctIndex": 2,
+      "explanation": "ÜA = Übergangsbogenanfang, ÜE = Übergangsbogenende. Am ÜA beginnt die Krümmung zu wachsen, am ÜE ist die Krümmung des Kreisbogens erreicht. Die Überhöhungsrampe liegt meist im selben Bereich, hat aber kein eigenes Kürzel ÜA/ÜE.",
       "source": "Abstecklisten und Gleisfestpunktverzeichnisse generieren (Geodigital, 2012) || https://…",
       "sourceUrl": "https://www.geodigital.de/Attachment/download/Veroeffentlichungen/Geo_iA2-2012_Abstecklisten.pdf",
       "difficulty": "schwer"
@@ -350,76 +350,74 @@
     {
       "id": "trassenplan-n1",
       "difficulty": "schwer",
-      "question": "Welche Farbe kennzeichnet in den offiziellen Planfeststellungsunterlagen (Muster-Legendenheft des Eisenbahn-Bundesamts) durchgängig den vorhandenen Bestand einer Bahnanlage?",
+      "question": "Welche Farbe kennzeichnet in EBA-Planfeststellungsunterlagen den Bestand?",
       "choices": [
-        "Grau",
         "Rot",
         "Gelb",
-        "Blau"
+        "Blau",
+        "Grau"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "Im EBA-Legendenheft steht Grau für den Bestand, Rot für Neubau/Änderung und Gelb/Orange für den Rückbau – dieses Farbschema wiederholt sich einheitlich in Lageplan, Höhenplan und Querschnitt.",
       "source": "Eisenbahn-Bundesamt, Anhang III Muster-Legendenheft (eigene Zusammenfassung)",
-      "sourceUrl": "https://www.eba.bund.de/SharedDocs/Downloads/DE/PF/LFAntragsunterlagen/Anhang_III/51_III_Muster-Legendenheft.pdf?__blob=publicationFile&v=2",
-      "imageKey": "trassenplan-legende-bnr"
+      "sourceUrl": "https://www.eba.bund.de/SharedDocs/Downloads/DE/PF/LFAntragsunterlagen/Anhang_III/51_III_Muster-Legendenheft.pdf?__blob=publicationFile&v=2"
     },
     {
       "id": "trassenplan-n2",
       "difficulty": "schwer",
-      "question": "Welche Farbe kennzeichnet im EBA-Legendenheft geplanten Neubau bzw. eine Änderung an einer Bahnanlage?",
+      "question": "Welche Farbe kennzeichnet in EBA-Planfeststellungsunterlagen Neubau oder Änderung?",
       "choices": [
         "Rot",
         "Grau",
-        "Blau",
+        "Gelb",
         "Grün"
       ],
       "correctIndex": 0,
       "explanation": "Rot steht im offiziellen Farbschema für Neubau/Änderung, Grau für Bestand, Gelb/Orange für Rückbau.",
       "source": "Eisenbahn-Bundesamt, Anhang III Muster-Legendenheft (eigene Zusammenfassung)",
-      "sourceUrl": "https://www.eba.bund.de/SharedDocs/Downloads/DE/PF/LFAntragsunterlagen/Anhang_III/51_III_Muster-Legendenheft.pdf?__blob=publicationFile&v=2",
-      "imageKey": "trassenplan-legende-bnr"
+      "sourceUrl": "https://www.eba.bund.de/SharedDocs/Downloads/DE/PF/LFAntragsunterlagen/Anhang_III/51_III_Muster-Legendenheft.pdf?__blob=publicationFile&v=2"
     },
     {
       "id": "trassenplan-n3",
       "difficulty": "profi",
-      "question": "Welche der folgenden ist laut EBA-Muster-Legendenheft KEINE eigenständige Planart in Eisenbahn-Planfeststellungsunterlagen?",
+      "question": "Was ist ein Neigungswechsel (NW)?",
       "choices": [
-        "Grunderwerbsplan",
-        "Schleppkurvenplan",
-        "Bahnsteigneigungsplan",
-        "Kreuzungsplan"
+        "Punkt, an dem sich die Überhöhung ändert",
+        "Punkt, an dem sich die Längsneigung ändert",
+        "Punkt, an dem sich der Bogenradius ändert",
+        "Punkt, an dem sich die Spurweite ändert"
       ],
-      "correctIndex": 2,
-      "explanation": "Das EBA-Legendenheft listet u. a. Übersichtskarte, Lageplan, Grunderwerbsplan, Bauwerksplan, Höhenplan, Querschnitt, Kreuzungsplan, Schleppkurvenplan und Spurplanskizze – einen \"Bahnsteigneigungsplan\" gibt es dort nicht.",
+      "correctIndex": 1,
+      "explanation": "Am Neigungswechsel (NW) treffen zwei Abschnitte mit unterschiedlicher Längsneigung aufeinander. Dort wird im Höhenplan eine Ausrundung angeordnet, damit kein Knick entsteht.",
       "source": "Eisenbahn-Bundesamt, Anhang III Muster-Legendenheft (eigene Zusammenfassung)",
       "sourceUrl": "https://www.eba.bund.de/SharedDocs/Downloads/DE/PF/LFAntragsunterlagen/Anhang_III/51_III_Muster-Legendenheft.pdf?__blob=publicationFile&v=2"
     },
     {
       "id": "trassenplan-n4",
       "difficulty": "schwer",
-      "question": "Nach welcher DB-Richtlinie richten sich laut EBA-Legendenheft weitere Symbole und Darstellungsarten, die über das Legendenheft selbst hinausgehen?",
+      "question": "Wofür steht „SO“ bei Höhenangaben im Gleisbau?",
       "choices": [
-        "Richtlinie 885.01",
-        "Richtlinie 800.0110",
-        "EBO § 22",
-        "DIN 824"
+        "Schwellenoberkante",
+        "Schotteroberfläche",
+        "Schienenoberkante",
+        "Sohle Oberbau"
       ],
-      "correctIndex": 0,
-      "explanation": "Das Legendenheft verweist für zusätzliche Symbole auf die Richtlinie 885.01 „Vorhaltung technischer raumbezogener Bestandsdaten\".",
+      "correctIndex": 2,
+      "explanation": "SO = Schienenoberkante. Höhen im Gleis, z. B. die Gradiente oder das Höhenmaß am Gleisvermarkungspunkt, beziehen sich auf SO; im überhöhten Bogen auf die bogeninnere Schiene.",
       "source": "Eisenbahn-Bundesamt, Anhang III Muster-Legendenheft (eigene Zusammenfassung)",
       "sourceUrl": "https://www.eba.bund.de/SharedDocs/Downloads/DE/PF/LFAntragsunterlagen/Anhang_III/51_III_Muster-Legendenheft.pdf?__blob=publicationFile&v=2"
     },
     {
       "id": "trassenplan-n5",
       "difficulty": "profi",
-      "question": "Wie wird im Höhenplan der Übergang in einen Tiefpunkt der Gradiente (Wanne) am Beginn der Ausrundung bezeichnet?",
+      "question": "Was liegt im Höhenplan an einem Neigungswechsel?",
       "choices": [
-        "Ausrundungsbeginn Wanne",
-        "Gradientenhochpunkt",
-        "Übergangsbogen",
-        "Neigungsbrechpunkt"
+        "Ein Übergangsbogen",
+        "Eine Überhöhungsrampe",
+        "Eine Gleisverziehung",
+        "Eine Ausrundung"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "Das EBA-Legendenheft kennzeichnet im Höhenplan u. a. \"Ausrundungsbeginn Wanne\" (Beginn einer Ausrundung im Tiefpunkt) und \"Ausrundungsende Kuppe\" (Ende einer Ausrundung im Hochpunkt).",
       "source": "Eisenbahn-Bundesamt, Anhang III Muster-Legendenheft (eigene Zusammenfassung)",
       "sourceUrl": "https://www.eba.bund.de/SharedDocs/Downloads/DE/PF/LFAntragsunterlagen/Anhang_III/51_III_Muster-Legendenheft.pdf?__blob=publicationFile&v=2"
@@ -427,15 +425,15 @@
     {
       "id": "trassenplan-n6",
       "difficulty": "profi",
-      "question": "Welche Kennbuchstaben-Abkürzung bezeichnet im Höhenplan laut EBA-Legendenheft die Höhe des Tangentenschnittpunkts an einem Neigungsbrechpunkt?",
+      "question": "Was bedeutet die Angabe „r = 600“ an einem Bogen im Lageplan?",
       "choices": [
-        "hTS",
-        "km",
-        "T",
-        "f"
+        "Bogenradius 600 m",
+        "Rampenlänge 600 m",
+        "Ausrundungshalbmesser 600 m",
+        "Bogenlänge 600 m"
       ],
       "correctIndex": 0,
-      "explanation": "An jedem Neigungsbrechpunkt werden im Höhenplan u. a. km (Kilometer), hTS (Höhe Tangentenschnittpunkt), H (Ausrundungshalbmesser), T (Tangentenlänge) und f (Stichhöhe) angegeben.",
+      "explanation": "r steht im Lageplan für den Radius des Kreisbogens in Metern. Ausrundungshalbmesser im Höhenplan werden mit H bezeichnet, Längen mit l.",
       "source": "Eisenbahn-Bundesamt, Anhang III Muster-Legendenheft (eigene Zusammenfassung)",
       "sourceUrl": "https://www.eba.bund.de/SharedDocs/Downloads/DE/PF/LFAntragsunterlagen/Anhang_III/51_III_Muster-Legendenheft.pdf?__blob=publicationFile&v=2"
     },
@@ -444,12 +442,12 @@
       "difficulty": "mittel",
       "question": "In welche Richtung steigt die Kilometrierung auf einem Gleisplan üblicherweise, wenn er in Regelausrichtung gezeichnet ist?",
       "choices": [
-        "Von links nach rechts",
         "Von rechts nach links",
-        "Von oben nach unten",
-        "Es gibt keine feste Konvention"
+        "Von links nach rechts",
+        "Immer in Richtung Norden",
+        "Immer zum nächsten großen Bahnhof"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Laut TU-Dresden-Lehrunterlage zum Strecken- und Bahnhofsentwurf steigt die Kilometrierung auf dem Gleisplan grundsätzlich von links nach rechts; der Nordpfeil wird entsprechend ausgerichtet.",
       "source": "TU Dresden, Institut für Bahnsysteme und öffentlichen Verkehr, Beleg „Strecken- und Bahnhofsentwurf\" (eigene Zusammenfassung)",
       "sourceUrl": "https://tu-dresden.de/bu/verkehr/ibv/schienenfahrwege/ressourcen/dateien/download_gvb/belege/beleg-strecken--und-bahnhofsentwurf_ap.pdf?lang=de"
@@ -457,15 +455,15 @@
     {
       "id": "trassenplan-n8",
       "difficulty": "mittel",
-      "question": "Wie werden stillgelegte Gleisanlagen in einem Bahnhofslageplan nach TU-Dresden-Lehrunterlage typischerweise hervorgehoben?",
+      "question": "Wie liest man die Angabe „km 12,345“?",
       "choices": [
-        "Durch schräg nach links steigende Schraffur",
-        "Durch eine gestrichelte rote Linie",
-        "Durch Grauschattierung der Fläche",
-        "Durch ein Kreuz-Symbol an jedem Ende"
+        "12 km und 34,5 m ab Streckenanfang",
+        "12 km und 3,45 m ab Streckenanfang",
+        "12 km und 345 m ab Streckenanfang",
+        "1234,5 m ab Streckenanfang"
       ],
-      "correctIndex": 0,
-      "explanation": "Stillgelegte Gleisanlagen werden durch eine schräg nach links steigende Schraffur (Abstand 5 mm) hervorgehoben, die 1,5 mm über das Objekt hinausragt.",
+      "correctIndex": 2,
+      "explanation": "Die Stellen hinter dem Komma sind Meter: km 12,345 = 12 km + 345 m = 12.345 m ab dem Nullpunkt der Strecke.",
       "source": "TU Dresden, Institut für Bahnsysteme und öffentlichen Verkehr, Beleg „Strecken- und Bahnhofsentwurf\" (eigene Zusammenfassung)",
       "sourceUrl": "https://tu-dresden.de/bu/verkehr/ibv/schienenfahrwege/ressourcen/dateien/download_gvb/belege/beleg-strecken--und-bahnhofsentwurf_ap.pdf?lang=de"
     },
@@ -474,12 +472,12 @@
       "difficulty": "mittel",
       "question": "Was ist der wesentliche Unterschied zwischen einem topologischen und einem topografischen Bahnhofslageplan?",
       "choices": [
-        "Der topologische Lageplan ist ohne Maßstab, der topografische im Maßstab 1:1.000",
-        "Beide sind identisch, nur unterschiedlich benannt",
-        "Der topologische Lageplan zeigt nur Signale, der topografische nur Gleise",
-        "Der topografische Lageplan wird nie für Bahnhöfe verwendet"
+        "Topologisch maßstäblich, topografisch ohne Maßstab",
+        "Topologisch nur Signale, topografisch nur Gleise",
+        "Topologisch mit Höhen, topografisch ohne Höhen",
+        "Topologisch ohne Maßstab, topografisch maßstäblich"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "Der \"Topologische Bahnhofslageplan\" stellt Gleisanlagen, Weichen und Signalstandorte ohne Maßstab dar; der \"Topografische Lageplan\" (Bahnhofslageplan) tut dies maßstäblich im Maßstab 1:1.000 inklusive Krümmungs- und Neigungsverhältnissen.",
       "source": "TU Dresden, Institut für Bahnsysteme und öffentlichen Verkehr, Beleg „Strecken- und Bahnhofsentwurf\" (eigene Zusammenfassung)",
       "sourceUrl": "https://tu-dresden.de/bu/verkehr/ibv/schienenfahrwege/ressourcen/dateien/download_gvb/belege/beleg-strecken--und-bahnhofsentwurf_ap.pdf?lang=de"
@@ -487,15 +485,15 @@
     {
       "id": "trassenplan-n10",
       "difficulty": "schwer",
-      "question": "Welche Angabe erfolgt laut TU-Dresden-Lehrunterlage bei der Darstellung von Gleisbögen im Lageplan auf der Bogeninnenseite?",
+      "question": "Welche Krümmung hat eine Gerade im Krümmungsband?",
       "choices": [
-        "Die Halbmesserangabe (Radius)",
-        "Die Länge der Übergangsbögen",
-        "Die Überhöhung in mm",
-        "Die zulässige Geschwindigkeit"
+        "Krümmung null",
+        "Krümmung unendlich",
+        "Krümmung wie der vorherige Bogen",
+        "Krümmung wie der folgende Bogen"
       ],
       "correctIndex": 0,
-      "explanation": "Bei der Darstellung der Gleisbögen erfolgt die Halbmesserangabe auf der Bogeninnenseite.",
+      "explanation": "Die Krümmung ist k = 1/r. Eine Gerade hat einen unendlich großen Radius, also die Krümmung null. Im Krümmungsband liegt sie deshalb auf der Nulllinie.",
       "source": "TU Dresden, Institut für Bahnsysteme und öffentlichen Verkehr, Beleg „Strecken- und Bahnhofsentwurf\" (eigene Zusammenfassung)",
       "sourceUrl": "https://tu-dresden.de/bu/verkehr/ibv/schienenfahrwege/ressourcen/dateien/download_gvb/belege/beleg-strecken--und-bahnhofsentwurf_ap.pdf?lang=de"
     },
@@ -504,12 +502,12 @@
       "difficulty": "mittel",
       "question": "Wie wird eine Weichenbezeichnung wie \"EW 60 – 300 – 1:9\" in einem Bahnhofslageplan gelesen?",
       "choices": [
-        "Einfache Weiche, Schienenprofil 60, Bogenradius 300 m, Neigung 1:9",
-        "Einfache Weiche, 60 km/h, Baujahr 1300, Neigung 1:9",
-        "Doppelweiche mit 60 m Länge und 300 mm Spurweite",
-        "Einfache Weiche mit 9 Zungenschienen"
+        "Einfache Weiche, 60 km/h, Länge 300 m, Neigung 1:9",
+        "Einfache Weiche, Profil 60, Radius 300 m, Neigung 1:9",
+        "Einfache Weiche, Profil 60, Länge 300 m, Winkel 9°",
+        "Einfache Weiche, Profil 60, Radius 300 m, 9 Schwellen"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "\"EW\" steht für Einfache Weiche, gefolgt von Schienenprofil, Bogenradius und der Neigung – ein Beispiel dafür liefert die TU-Dresden-Lehrunterlage.",
       "source": "TU Dresden, Institut für Bahnsysteme und öffentlichen Verkehr, Beleg „Strecken- und Bahnhofsentwurf\" (eigene Zusammenfassung)",
       "sourceUrl": "https://tu-dresden.de/bu/verkehr/ibv/schienenfahrwege/ressourcen/dateien/download_gvb/belege/beleg-strecken--und-bahnhofsentwurf_ap.pdf?lang=de"
@@ -519,12 +517,12 @@
       "difficulty": "profi",
       "question": "Welcher Mindestradius gilt laut TU-Dresden-Lehrunterlage zum Lageplanentwurf für durchgehende Hauptgleise von Hauptbahnen bei Neubau (Sollwert)?",
       "choices": [
-        "300 m",
-        "150 m",
         "180 m",
+        "250 m",
+        "300 m",
         "500 m"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "Als Sollwert gilt r ≥ 300 m in den durchgehenden Hauptgleisen von Hauptbahnen bei Neubau (r ≥ 180 m bei Nebenbahnen, r ≥ 500 m bei Gleisen mit Bahnsteigen an der Bogeninnenseite, r ≥ 150 m in freizügig befahrbaren Gleisen).",
       "source": "TU Dresden, Institut für Bahnsysteme und öffentlichen Verkehr, Beleg „Strecken- und Bahnhofsentwurf\" (eigene Zusammenfassung)",
       "sourceUrl": "https://tu-dresden.de/bu/verkehr/ibv/schienenfahrwege/ressourcen/dateien/download_gvb/belege/beleg-strecken--und-bahnhofsentwurf_ap.pdf?lang=de"
@@ -534,12 +532,12 @@
       "difficulty": "profi",
       "question": "Ab welchem Mindestradius dürfen laut TU-Dresden-Lehrunterlage im Lageplanentwurf Bahnsteige an der Bogeninnenseite liegen (Sollwert)?",
       "choices": [
-        "500 m",
-        "150 m",
         "300 m",
-        "1000 m"
+        "750 m",
+        "1000 m",
+        "500 m"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "Für Gleise mit Bahnsteigen an der Bogeninnenseite gilt als Sollwert ein Mindestradius von r ≥ 500 m.",
       "source": "TU Dresden, Institut für Bahnsysteme und öffentlichen Verkehr, Beleg „Strecken- und Bahnhofsentwurf\" (eigene Zusammenfassung)",
       "sourceUrl": "https://tu-dresden.de/bu/verkehr/ibv/schienenfahrwege/ressourcen/dateien/download_gvb/belege/beleg-strecken--und-bahnhofsentwurf_ap.pdf?lang=de"
@@ -547,45 +545,45 @@
     {
       "id": "trassenplan-n14",
       "difficulty": "schwer",
-      "question": "Wie lang muss laut Leitfaden Trassierung (basierend auf DB-Ril 800.0110 und TSI Infrastruktur) ein gerades Trassierungselement bei 100 km/h mindestens sein?",
+      "question": "Was ist eine Zwischengerade in der Trassierung?",
       "choices": [
-        "15 m",
-        "10 m",
-        "22 m",
-        "5 m"
+        "Eine Gerade zwischen zwei Bögen",
+        "Eine Gerade entlang eines Bahnsteigs",
+        "Eine Gerade zwischen zwei Weichen",
+        "Ein gerades Stück im Übergangsbogen"
       ],
       "correctIndex": 0,
-      "explanation": "Bei Geschwindigkeiten über 70 bis 100 km/h gilt die Formel l = 0,15 · v; bei v = 100 km/h ergibt das eine Mindestlänge von 15 m.",
+      "explanation": "Eine Zwischengerade liegt zwischen zwei Bögen, z. B. zwischen Gegenbögen. Sie braucht eine Mindestlänge, damit Fahrzeuge zwischen den Bögen ruhig laufen.",
       "source": "Leitfaden Trassierung (Open Layout Tool, in Anlehnung an DB-Ril 800.0110 und TSI Infrastruktur, eigene Zusammenfassung)",
       "sourceUrl": "https://open-layout-tool.org/Leitfaden_Trassierung.pdf"
     },
     {
       "id": "trassenplan-n15",
       "difficulty": "profi",
-      "question": "Auf welche Fundstelle der TSI Infrastruktur verweist der Leitfaden Trassierung für die Mindestelementlängen im Gleisbau?",
+      "question": "Was sind Gegenbögen?",
       "choices": [
-        "Anlage I, Tabelle 43",
-        "Anlage III, Tabelle 12",
-        "Anlage I, Tabelle 7",
-        "Anhang B, Tabelle 2"
+        "Gleichgerichtete Bögen mit verschiedenem Radius",
+        "Aufeinanderfolgende Bögen mit entgegengesetzter Krümmung",
+        "Bögen in zwei parallelen Gleisen",
+        "Bögen mit Überhöhung zur Bogenaußenseite"
       ],
-      "correctIndex": 0,
-      "explanation": "Der Leitfaden verweist für weiterführende Informationen zu den Mindestelementlängen auf die TSI Infrastruktur, Anlage I, Tabelle 43.",
+      "correctIndex": 1,
+      "explanation": "Gegenbögen sind aufeinanderfolgende Bögen mit entgegengesetzter Krümmung (z. B. links, dann rechts). Zwischen ihnen liegt meist eine Zwischengerade. Gleichgerichtete Bögen mit verschiedenem Radius heißen Korbbogen.",
       "source": "Leitfaden Trassierung (Open Layout Tool, in Anlehnung an DB-Ril 800.0110 und TSI Infrastruktur, eigene Zusammenfassung)",
       "sourceUrl": "https://open-layout-tool.org/Leitfaden_Trassierung.pdf"
     },
     {
       "id": "trassenplan-n16",
       "difficulty": "mittel",
-      "question": "Welche Mindestlänge gilt laut Leitfaden Trassierung im Sonderfall 40 km/h bei gleichgerichteten Bögen?",
+      "question": "Was ist ein Korbbogen?",
       "choices": [
-        "4 m",
-        "12 m",
-        "22 m",
-        "0,4 m"
+        "Zwei Bögen mit entgegengesetzter Krümmung",
+        "Ein Bogen mit stetig veränderlichem Radius",
+        "Zwei gleichgerichtete Kreisbögen mit verschiedenem Radius",
+        "Ein Bogen mit Spurerweiterung in einer Weiche"
       ],
-      "correctIndex": 0,
-      "explanation": "Für den Sonderfall 40 km/h nennt der Leitfaden bei gleichgerichteten Bögen eine Mindestlänge von 4 m.",
+      "correctIndex": 2,
+      "explanation": "Ein Korbbogen besteht aus zwei gleichgerichteten Kreisbögen mit verschiedenen Radien, die direkt oder über einen Übergangsbogen aneinander anschließen. Entgegengesetzt gekrümmte Bögen heißen Gegenbögen.",
       "source": "Leitfaden Trassierung (Open Layout Tool, in Anlehnung an DB-Ril 800.0110 und TSI Infrastruktur, eigene Zusammenfassung)",
       "sourceUrl": "https://open-layout-tool.org/Leitfaden_Trassierung.pdf"
     },
@@ -594,26 +592,25 @@
       "difficulty": "mittel",
       "question": "Welche drei Kategorien nutzt das EBA-Legendenheft durchgängig, um den baulichen Zustand einer Anlage im Plan zu kennzeichnen?",
       "choices": [
-        "Bestand, Neubau/Änderung, Rückbau",
         "Alt, Neu, Geplant",
-        "Fertig, Im Bau, Storniert",
-        "Genehmigt, Beantragt, Abgelehnt"
+        "Fertig, Im Bau, Ausstehend",
+        "Genehmigt, Beantragt, Abgelehnt",
+        "Bestand, Neubau/Änderung, Rückbau"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "Lageplan, Höhenplan und Querschnitt unterscheiden im EBA-Legendenheft einheitlich zwischen Bestand (grau), Neubau/Änderung (rot) und Rückbau (gelb/orange).",
       "source": "Eisenbahn-Bundesamt, Anhang III Muster-Legendenheft (eigene Zusammenfassung)",
-      "sourceUrl": "https://www.eba.bund.de/SharedDocs/Downloads/DE/PF/LFAntragsunterlagen/Anhang_III/51_III_Muster-Legendenheft.pdf?__blob=publicationFile&v=2",
-      "imageKey": "trassenplan-legende-bnr"
+      "sourceUrl": "https://www.eba.bund.de/SharedDocs/Downloads/DE/PF/LFAntragsunterlagen/Anhang_III/51_III_Muster-Legendenheft.pdf?__blob=publicationFile&v=2"
     },
     {
       "id": "trassenplan-n18",
       "difficulty": "einfach",
-      "question": "Welche Planart aus den Planfeststellungsunterlagen behandelt speziell Kreuzungen der Bahnstrecke mit Straßen?",
+      "question": "Welche Planart behandelt speziell Kreuzungen der Bahn mit Straßen?",
       "choices": [
         "Kreuzungsplan Straßenplanung",
         "Grunderwerbsplan",
         "Höhenplan",
-        "Übersichtskarte"
+        "Bauwerksplan"
       ],
       "correctIndex": 0,
       "explanation": "Das EBA-Legendenheft führt neben dem allgemeinen Kreuzungsplan auch einen eigenen \"Kreuzungsplan Straßenplanung\" für Straßenkreuzungen.",
@@ -623,15 +620,15 @@
     {
       "id": "trassenplan-n19",
       "difficulty": "schwer",
-      "question": "In den veröffentlichten Lageplänen zur Schienenanbindung der Fehmarnbeltquerung wird nicht realisierte Planung aus einem früheren Verfahrensabschnitt in einer eigenen Farbe dargestellt. Welche?",
+      "question": "Welche Farbe kennzeichnet in EBA-Planfeststellungsunterlagen den Rückbau?",
       "choices": [
-        "Lila",
-        "Grün",
-        "Türkis",
-        "Braun"
+        "Rot",
+        "Gelb bzw. Orange",
+        "Grau",
+        "Blau"
       ],
-      "correctIndex": 0,
-      "explanation": "Neben Rot (Neubau) und Gelb (Rückbau) wird bei der Fehmarnbeltquerung-Schienenanbindung nicht realisierte Planung aus früheren Verfahrensabschnitten (PFA 5.2 / PFA 6) in Lila dargestellt.",
+      "correctIndex": 1,
+      "explanation": "Im Farbschema der EBA-Planunterlagen steht Gelb bzw. Orange für Rückbau, Rot für Neubau oder Änderung und Grau für Bestand.",
       "source": "Vorhabenträger Fehmarnbelt-Schienenanbindung, Präsentation zur Offenlage (eigene Zusammenfassung)",
       "sourceUrl": "https://www.anbindung-fbq.de/files/theme/mediathek/2025/250612_Praesentation_Offenlage_FSQ.pdf"
     },
@@ -640,12 +637,12 @@
       "difficulty": "mittel",
       "question": "Was enthält ein Bauwerksverzeichnis in Bahn-Planfeststellungsunterlagen?",
       "choices": [
-        "Ein tabellarisches Verzeichnis aller bestehenden und geplanten oder zu ändernden Anlagen",
-        "Nur die Kosten aller Brücken und Tunnel",
-        "Eine Liste aller beteiligten Baufirmen",
-        "Die Öffnungszeiten der Baustelle"
+        "Alle am Bau beteiligten Baufirmen mit Adresse",
+        "Die Kostenaufstellung aller Brücken und Tunnel",
+        "Alle bestehenden, geplanten und geänderten Anlagen",
+        "Alle betroffenen Grundstückseigentümer"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "Ein Bauwerksverzeichnis ist ein tabellarisches Verzeichnis von allen bestehenden und geplanten oder zu ändernden Anlagen (z. B. Brücken, Tunnel, Lärmschutzwände).",
       "source": "Vorhabenträger Fehmarnbelt-Schienenanbindung, Präsentation zur Offenlage (eigene Zusammenfassung)",
       "sourceUrl": "https://www.anbindung-fbq.de/files/theme/mediathek/2025/250612_Praesentation_Offenlage_FSQ.pdf"
@@ -653,15 +650,15 @@
     {
       "id": "trassenplan-n21",
       "difficulty": "mittel",
-      "question": "Wie heißt die Mittellinie, die bei zweigleisigen Bahnen in der Gleismitte und bei eingleisigen Bahnen zwischen den beiden Gleisen liegt?",
+      "question": "Wie heißt die Mittellinie, die bei eingleisigen Bahnen in Gleismitte und bei zweigleisigen zwischen den Gleisen liegt?",
       "choices": [
-        "Bahnachse (Trassenmittellinie)",
         "Gleisachse",
         "Fahrkante",
-        "Regelspur"
+        "Spurmitte",
+        "Bahnachse"
       ],
-      "correctIndex": 0,
-      "explanation": "Diese Mittellinie wird als Bahnachse (Trassenmittellinie) bezeichnet.",
+      "correctIndex": 3,
+      "explanation": "Die Bahnachse (Trassenmittellinie) liegt bei eingleisigen Strecken in der Gleismitte, bei zweigleisigen Strecken in der Mitte zwischen den beiden Gleisen.",
       "source": "TU Graz, Diplomarbeit „Trassierung in der Straßenbahn- und Eisenbahnplanung\" (Dario Bilic, 2024, eigene Zusammenfassung)",
       "sourceUrl": "https://repository.tugraz.at/publications/marc21/geceh-wtv43/files/75083.pdf?download=1"
     },

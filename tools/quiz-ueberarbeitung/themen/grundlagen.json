@@ -1,0 +1,114 @@
+{
+  "t1q1": {
+    "question": "Aus welchen drei Hauptteilen besteht der Eisenbahnfahrweg?",
+    "choices": ["Oberbau, Unterbau und Kunstbauwerke", "Schiene, Schwelle und Bettung", "Oberbau, Planum und Fahrleitung", "Gleis, Bettung und Schutzschicht"],
+    "grund": "Frage präzisiert („Fahrweg“ statt „Gleis“); „Schiene, Schwelle, Bettung“ (= nur Oberbau) als typische Verwechslung."
+  },
+  "t1q2": {
+    "choices": ["Schienen tragen, Spur halten und Lasten verteilen", "Schienen gegen Wandern sichern und Strom ableiten", "Bettung entwässern und das Gleis verdichten", "Überhöhung erzeugen und Fliehkraft aufnehmen"],
+    "grund": "Ablenker „Züge bremsen“ u. ä. waren zu leicht."
+  },
+  "t1q3": {
+    "choices": ["Erdplanum, Dämme und Einschnitte", "Schienen und Befestigungsmittel", "Schotterbett und Schwellen", "Weichen und Kreuzungen"],
+    "grund": "„Bodenrampe“ ist kein üblicher Begriff – ersetzt durch Dämme/Einschnitte; Ablenker aus dem Oberbau."
+  },
+  "t1q4": {
+    "choices": ["Lastverteilung, Entwässerung und elastische Lagerung", "Lastverteilung, Stromrückleitung und Schallschutz", "Schienenführung, Spurhaltung und Korrosionsschutz", "Frostschutz, Unkrautschutz und Wärmedämmung"],
+    "grund": "Ablenker „Züge beschleunigen“ ersetzt; alle drei Antworten nennen drei Aufgaben."
+  },
+  "t1q5": {
+    "choices": ["Gleise bauen, instand halten und erneuern", "Gleise planen, vermessen und genehmigen", "Stellwerke bedienen und Fahrstraßen einstellen", "Fahrleitungen montieren und Masten setzen"],
+    "grund": "Ablenker jetzt echte Nachbarberufe (Planer, Fahrdienstleiter, Fahrleitungsmonteur)."
+  },
+  "t1q6": {
+    "choices": ["Planum", "Schiene", "Bettung", "Kleineisen"],
+    "grund": "„Schwelle“ durch „Kleineisen“ ersetzt (weniger offensichtlich Oberbau)."
+  },
+  "grundlagen-g1": {
+    "choices": ["Bettungsstärke", "Schotterbettbreite", "Gleisrosthöhe", "Planumsneigung"],
+    "grund": "„Sohlwandtiefe“ (kein Gleisbaubegriff) ersetzt; Ablenker echte Gleisbaumaße."
+  },
+  "grundlagen-g2": {
+    "choices": ["Basalt oder Granit (Hartgestein)", "Kalkstein (Sedimentgestein)", "Sandstein (Sedimentgestein)", "Marmor (Umwandlungsgestein)"],
+    "grund": "Alle Antworten im gleichen Aufbau Gestein + Gesteinsart."
+  },
+  "grundlagen-g3": {
+    "question": "Welche Körnung hat Gleisschotter für Hauptgleise bei der DB üblicherweise?",
+    "choices": ["31,5 bis 63 mm", "16 bis 31,5 mm", "4 bis 22,4 mm", "63 bis 90 mm"],
+    "explanation": "Gleisschotter für Hauptgleise hat bei der DB die Körnung 31,5/63 mm (Hartgestein, gebrochen, nach DIN EN 13450 und DB-Lieferbedingungen). Kleinere Körnungen wie 22,4/31,5 mm werden z. B. für Schotterergänzungen und Nebengleise verwendet.",
+    "source": "DIN EN 13450; DB TL 918061 Gleisschotter",
+    "grund": "Richtige Antwort auf die bei der DB übliche Körnung 31,5/63 mm präzisiert (Quelle sagte das schon); Ablenker reale Siebgrößen."
+  },
+  "grundlagen-g4": {
+    "choices": ["Schiene, Schwelle und Bettung", "Schiene, Schwelle und Planum", "Schiene, Bettung und Erdkörper", "Schwelle, Weiche und Fahrleitung"],
+    "grund": "Planum/Erdkörper (= Unterbau) als typische Verwechslung."
+  },
+  "grundlagen-g5": {
+    "choices": ["Die Spurweite festhalten", "Lasten auf den Unterbau verteilen", "Das Gleis elastisch lagern", "Niederschlagswasser ableiten"],
+    "explanation": "Die Spurweite halten Schwellen und Befestigung fest. Das Schotterbett verteilt Lasten, lagert das Gleis elastisch und entwässert. Sauberer Schotter sorgt übrigens auch für einen hohen Bettungswiderstand – wichtig für Gleisstromkreise.",
+    "grund": "FACHLICH korrigiert: Die alte „NICHT“-Antwort „elektrische Isolierung“ stimmt so nicht (Bettungswiderstand ist für Gleisstromkreise wichtig)."
+  },
+  "grundlagen-g6": {
+    "choices": ["Um Lagestabilität und Dauerhaftigkeit des Gleises zu sichern", "Um die spätere Bettungsreinigung überflüssig zu machen", "Damit für das Gleis weniger Schotter benötigt wird", "Damit Regenwasser langsamer durch den Schotter fließt"],
+    "grund": "Witz-Ablenker („optisch schöner“) ersetzt, Längen angeglichen."
+  },
+  "grundlagen-g7": {
+    "question": "Welche Eigenschaft muss Gleisschotter beim Wasser haben?",
+    "choices": ["Er muss gut wasserdurchlässig sein", "Er muss wasserdicht sein, damit das Planum trocken bleibt", "Er muss feinkörnig sein, damit er Wasser speichert", "Er muss mit Bindemittel verklebt sein"],
+    "grund": "Ablenker als echte Denkfehler formuliert („wasserdicht, damit Planum trocken bleibt“)."
+  },
+  "grundlagen-g8": {
+    "choices": ["Lasten aus dem Oberbau in den Untergrund ableiten", "Schienen und Schwellen in ihrer Lage halten", "Den Fahrstrom zurück zum Unterwerk leiten", "Den Schotter von Feinteilen sauber halten"],
+    "grund": "Richtige Antwort war deutlich länger; Ablenker jetzt Aufgaben anderer Bauteile."
+  },
+  "grundlagen-g9": {
+    "choices": ["Sie trennt Schotter und Erdplanum und verteilt die Lasten", "Sie ersetzt bei Neubauten das Schotterbett ganz", "Sie dichtet das Gleis gegen Regen von oben ab", "Sie macht die Lagerung unter den Schwellen elastisch"],
+    "grund": "Alter Ablenker „Isolierung gegen Frosthebung“ war eigentlich richtig (PSS dient auch dem Frostschutz) – ersetzt."
+  },
+  "grundlagen-g10": {
+    "choices": ["Dämme, Einschnitte und Kunstbauwerke", "Weichen, Kreuzungen und Gleiswechsel", "Bahnsteige, Signale und Stellwerke", "Schwellen, Schotter und Kleineisen"],
+    "grund": "Längen angeglichen, Ablenker aus anderen Anlagenteilen."
+  },
+  "grundlagen-g11": {
+    "choices": ["Beton- oder Asphalttragschicht statt Schotterbett", "Schotterbett, das mit Kunstharz verklebt ist", "Schotterbett auf einer Betonbrücke", "Holzschwellen auf verdichtetem Kies"],
+    "grund": "Alter Ablenker „keine Schwellen, Schienen auf Betontafeln“ trifft auf manche FF-Systeme zu – ersetzt; Schotterverklebung als echte Verwechslung."
+  },
+  "grundlagen-g12": {
+    "choices": ["Sie schützen den Unterbau vor Wasser und Frost", "Sie isolieren die Schienen elektrisch gegen die Schwellen", "Sie ersetzen auf Brücken das Schotterbett", "Sie verhindern Pflanzenwuchs im Schotter"],
+    "grund": "Präzisiert: Schutzschichten schützen den Unterbau/das Planum; Längen angeglichen."
+  },
+  "grundlagen-g13": {
+    "choices": ["Schotter aussieben und von Feinteilen befreien", "Pflanzen und Gras aus dem Schotterbett entfernen", "Frischen Schotter nachschütten und verdichten", "Schotter mit Wasser abspritzen und trocknen"],
+    "grund": "Richtige Antwort war fast doppelt so lang; Ablenker echte andere Arbeiten."
+  },
+  "grundlagen-g14": {
+    "choices": ["Weniger Instandhaltung und dauerhaft stabile Gleislage", "Geringere Baukosten bei gleichen Eigenschaften", "Einfacherer Einbau von Weichen und Kreuzungen", "Höhere Elastizität des Gleiskörpers"],
+    "grund": "Längen angeglichen."
+  },
+  "grundlagen-g15": {
+    "question": "Was regelt die DIN EN 13231-1?",
+    "choices": ["Die Abnahme von Gleisarbeiten im Schotteroberbau", "Die Anforderungen an Gleisschotter", "Die Anforderungen an Spannbetonschwellen", "Profile und Werkstoffe von Vignolschienen"],
+    "grund": "Witz-Ablenker („Farbenkennzeichnung“, „Kostenvoranschläge“) ersetzt durch echte Normen (EN 13450, EN 13230, EN 13674-1)."
+  },
+  "grundlagen-g16": {
+    "choices": ["Sie verbinden Schiene und Schwelle und halten die Lage", "Sie verteilen die Last der Schwelle auf den Schotter", "Sie sichern das Gleis gegen Querverschieben im Schotter", "Sie leiten den Rückstrom zwischen den Gleisen"],
+    "grund": "„Dienen als Ballast“ ersetzt; Ablenker jetzt Aufgaben von Schwelle/Bettung/Erdung."
+  },
+  "grundlagen-g17": {
+    "choices": ["Sie drückt den Schienenfuß mit Vorspannung auf die Unterlage", "Sie hält die Rippenplatte auf der Holzschwelle fest", "Sie verbindet zwei Schienenenden am Stoß", "Sie dämpft Schwingungen zwischen Schiene und Platte"],
+    "grund": "Ablenker jetzt Aufgaben anderer Befestigungsteile (Schwellenschraube, Lasche, Zwischenlage)."
+  },
+  "grundlagen-g18": {
+    "choices": ["Ein gleichmäßig dickes, gut verdichtetes Bett bestimmt die Gleislage", "Wichtig ist nur die Dicke, die Verdichtung ist egal", "Weniger Schotter verbessert die Entwässerung", "Verdichtet wird nur oben, damit Wasser abläuft"],
+    "grund": "Richtige Antwort war deutlich länger – angeglichen."
+  },
+  "grundlagen-g19": {
+    "choices": ["Sie sinkt, weil Feinteile die Hohlräume füllen", "Sie steigt, weil Feinteile wie ein Polster wirken", "Sie bleibt gleich, nur die Entwässerung leidet", "Sie steigt, weil der Schotter lockerer wird"],
+    "explanation": "Feinteile (Abrieb, Erde, Laub) füllen die Hohlräume im Schotter. Das Bett entwässert schlechter, verliert seine Elastizität und die Gleislage wird schneller schlecht – dann ist eine Bettungsreinigung fällig.",
+    "grund": "Begründung präzisiert, Unsinn-Ablenker („elektrisch leitfähiger“) ersetzt durch echte Fehlvorstellung („Polster“)."
+  },
+  "grundlagen-g20": {
+    "choices": ["Sie gehören zum Oberbau", "Sie gehören zum Unterbau", "Sie gehören zur Leit- und Sicherungstechnik", "Sie gehören zu den Kunstbauwerken"],
+    "grund": "Alle Antworten gleich aufgebaut („Sie gehören zu …“)."
+  }
+}

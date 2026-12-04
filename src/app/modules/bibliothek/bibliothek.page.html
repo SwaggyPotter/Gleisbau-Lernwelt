@@ -1,0 +1,122 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start"><a class="glw-home" routerLink="/dashboard" title="Zur Startseite" aria-label="Zur Startseite"><span class="glw-logo"></span></a></ion-buttons>
+    <ion-title>Gleisbau-Bibliothek</ion-title>
+    <ion-buttons slot="end">
+      <ion-button routerLink="/dashboard" fill="clear">
+        <ion-icon slot="start" name="grid-outline"></ion-icon>
+        <span class="toolbar-action-label">Zur Uebersicht</span>
+      </ion-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="game-content">
+  <div class="page-shell">
+    <section class="hero" [class.klein]="anfrage.trim()">
+      <div class="eule" aria-hidden="true">🦉</div>
+      <h1>Gleisbau-Bibliothek</h1>
+      <p class="lede">Alles, was die Lernwelt über Gleisbau weiß, an einem Ort – wie eine Suchmaschine, nur für Gleisbau.</p>
+    </section>
+
+    <form class="suche" (submit)="$event.preventDefault(); absenden()" role="search">
+      <ion-icon name="search-outline" aria-hidden="true"></ion-icon>
+      <input type="search" enterkeyhint="search" autocomplete="off" placeholder="Was willst du nachschlagen? z. B. Spurweite, Rippenplatte …"
+             aria-label="In der Bibliothek suchen" [value]="anfrage" (input)="eingabe($any($event.target).value)" />
+      <button type="button" class="leeren" *ngIf="anfrage" (click)="leeren()" aria-label="Suche leeren">✕</button>
+    </form>
+
+    <p class="statistik" *ngIf="daten">
+      {{ anzahl.gesamt }} Einträge im Regal ·
+      <span class="st geprueft">{{ anzahl.geprueft }} geprüft</span> ·
+      <span class="st belegt">{{ anzahl.belegt }} mit Quelle</span> ·
+      <span class="st ungeprueft">{{ anzahl.ungeprueft }} ungeprüft</span>
+    </p>
+    <p class="statistik" *ngIf="!daten && !ladeFehler">Die Eule sortiert die Regale …</p>
+    <p class="fehler" *ngIf="ladeFehler">Die Bibliothek konnte nicht geladen werden. Bitte Seite neu laden.</p>
+
+    <div class="filter" *ngIf="daten">
+      <button class="chip" [class.aktiv]="art === 'alle'" (click)="waehleArt('alle')">Alles<span *ngIf="anfrage.trim()"> ({{ zahlen['alle'] ?? 0 }})</span></button>
+      <button class="chip" *ngFor="let a of arten" [class.aktiv]="art === a" (click)="waehleArt(a)">
+        <ion-icon [name]="artIcon[a]" aria-hidden="true"></ion-icon>{{ artLabel[a] }}<span *ngIf="anfrage.trim()"> ({{ zahlen[a] ?? 0 }})</span>
+      </button>
+      <label class="nur-geprueft">
+        <input type="checkbox" [checked]="nurGeprueft" (change)="umschaltenGeprueft()" /> Ungeprüftes ausblenden
+      </label>
+    </div>
+
+    <!-- Treffer -->
+    <ng-container *ngIf="daten && anfrage.trim()">
+      <p class="leer" *ngIf="!treffer.length">
+        Nichts gefunden zu „{{ anfrage }}“. Probier ein kürzeres Wort oder einen anderen Begriff.
+      </p>
+      <article class="karte" *ngFor="let t of treffer.slice(0, sichtbar); trackBy: trackId" [class.ungeprueft]="t.e.status === 'ungeprueft'">
+        <ng-container *ngTemplateOutlet="karte; context: { e: t.e, titelHtml: t.titelHtml, schnipsel: t.schnipsel }"></ng-container>
+      </article>
+      <button class="mehr" *ngIf="treffer.length > sichtbar" (click)="mehr()">Mehr anzeigen ({{ treffer.length - sichtbar }} weitere)</button>
+    </ng-container>
+
+    <!-- Regale zum Stöbern -->
+    <ng-container *ngIf="daten && !anfrage.trim()">
+      <section class="beispiele">
+        <span>Beliebte Suchen:</span>
+        <button class="chip klein" *ngFor="let b of beispiele" (click)="beispiel(b)">{{ b }}</button>
+      </section>
+
+      <section class="regale">
+        <ng-container *ngFor="let a of arten">
+          <div class="regal-gruppe" *ngIf="regaleVon(a).length && (art === 'alle' || art === a)">
+            <h2><ion-icon [name]="artIcon[a]" aria-hidden="true"></ion-icon>{{ artLabel[a] }}</h2>
+            <div class="buecher">
+              <button class="buch" *ngFor="let r of regaleVon(a)" [class.aktiv]="regalOffen === r.name" (click)="regalOeffnen(r.name)">
+                <span class="buch-name">{{ r.name }}</span><span class="buch-zahl">{{ r.anzahl }}</span>
+              </button>
+            </div>
+            <ng-container *ngIf="regalOffen && regalIn(a)">
+              <div class="regal-inhalt">
+                <p class="regal-titel">{{ regalOffen }} · {{ regalEintraege.length }} Einträge</p>
+                <article class="karte" *ngFor="let e of regalEintraege; trackBy: trackId" [class.ungeprueft]="e.status === 'ungeprueft'">
+                  <ng-container *ngTemplateOutlet="karte; context: { e: e }"></ng-container>
+                </article>
+              </div>
+            </ng-container>
+          </div>
+        </ng-container>
+      </section>
+    </ng-container>
+
+    <section class="legende" *ngIf="daten">
+      <h2>Wie verlässlich ist ein Eintrag?</h2>
+      <p><span class="badge geprueft">✓ Geprüft</span> Gegen die Quelle abgeglichen oder vom Ausbilder freigegeben.</p>
+      <p><span class="badge belegt">Mit Quelle</span> Aus dem Unterricht oder mit Quellenangabe, aber noch nicht einzeln nachgeprüft.</p>
+      <p><span class="badge ungeprueft">⚠ Ungeprüft</span> Recherche-Fund aus dem Internet. Kann Fehler enthalten. Immer in der Quelle nachlesen.</p>
+      <p class="hinweis">Verbindlich sind immer die Regelwerke (z. B. Ril der DB InfraGO) und dein Ausbilder.
+        <span *ngIf="daten.rechercheStand">Recherche-Stand: {{ daten.rechercheStand }}.</span></p>
+    </section>
+  </div>
+</ion-content>
+
+<ng-template #karte let-e="e" let-titelHtml="titelHtml" let-schnipsel="schnipsel">
+  <div class="karte-kopf">
+    <span class="art"><ion-icon [name]="artIcon[$any(e).art]" aria-hidden="true"></ion-icon>{{ artLabel[$any(e).art] }}</span>
+    <span class="badge" [ngClass]="$any(e).status">{{ statusLabel[$any(e).status] }}</span>
+    <span class="thema" *ngIf="e.thema">{{ e.thema }}</span>
+  </div>
+  <h3 *ngIf="titelHtml" [innerHTML]="titelHtml"></h3>
+  <h3 *ngIf="!titelHtml">{{ e.titel }}</h3>
+  <p class="text" *ngIf="!offen.has(e.id) && schnipsel" [innerHTML]="schnipsel"></p>
+  <p class="text" *ngIf="offen.has(e.id) || !schnipsel" [class.gekuerzt]="!offen.has(e.id) && e.text.length > 260">{{ e.text }}</p>
+  <div class="karte-fuss">
+    <button class="link-knopf" *ngIf="e.text.length > 260" (click)="umschalten(e.id)">{{ offen.has(e.id) ? 'Weniger' : 'Ganzer Text' }}</button>
+    <a class="oeffnen" *ngIf="e.link" [routerLink]="e.link" [queryParams]="e.linkQuery">
+      <ion-icon name="open-outline" aria-hidden="true"></ion-icon>In der App öffnen
+    </a>
+    <span class="quelle" *ngFor="let q of e.quellen">
+      Quelle:
+      <a *ngIf="sicher(q.url) as u; else ohneLink" [href]="u" target="_blank" rel="noopener noreferrer">{{ q.titel }}</a>
+      <ng-template #ohneLink>{{ q.titel }}</ng-template>
+      <span *ngIf="q.stelle"> ({{ q.stelle }})</span>
+    </span>
+    <span class="tot" *ngIf="e.linkTot">⚠ Link war bei der Prüfung nicht erreichbar</span>
+  </div>
+</ng-template>

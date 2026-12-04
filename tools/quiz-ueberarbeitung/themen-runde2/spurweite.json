@@ -1,0 +1,27 @@
+{
+  "t2q3": {
+    "choices": ["Die äußere Schiene liegt höher als die innere", "Die innere Schiene liegt höher als die äußere", "Die Schienen werden zur Gleismitte hin geneigt", "Die Spurweite wird im Bogen vergrößert"],
+    "grund": "„Ganzes Gleis angehoben“ war leicht auszuschließen; ersetzt durch Verwechslung mit der Schienenneigung."
+  },
+  "t2q4": {
+    "choices": ["Je höher die Geschwindigkeit, desto größer muss der Bogenradius sein", "Je höher die Geschwindigkeit, desto kleiner darf der Bogenradius sein", "Je höher die Geschwindigkeit, desto kleiner muss die Überhöhung sein", "Der Radius ist tempounabhängig, nur die Überhöhung wird angepasst"],
+    "grund": "„Radius hängt nur von der Spurweite ab“ war offensichtlich falsch; ersetzt durch typischen Denkfehler."
+  },
+  "spurweite-g9": {
+    "choices": ["Von Geschwindigkeit und Bogenradius", "Von Geschwindigkeit und Schienenprofil", "Von Bogenradius und Achslast", "Nur vom Bogenradius"],
+    "grund": "„Zuglänge und Achslast“ zu weit weg; jetzt enthält jeder Ablenker eine der echten Größen."
+  },
+  "spurweite-g10": {
+    "explanation": "Im Gleisbogen wird die äußere Schiene höher gelegt als die innere. Dadurch wird ein Teil der Fliehkraft durch die Hangabtriebskraft ausgeglichen; Fahrgäste und Gleis werden seitlich weniger belastet.",
+    "grund": "Erklärung sachlich sauber formuliert."
+  },
+  "spurweite-g12": {
+    "choices": ["Damit sich die Krümmung stetig ändert und kein Ruck entsteht", "Damit die Spurweite im Bogen erweitert werden kann", "Damit die Überhöhung im Kreisbogen kleiner sein darf", "Damit auf eine Überhöhungsrampe verzichtet werden kann"],
+    "grund": "„Damit eine Weiche Platz hat“ war leicht auszuschließen."
+  },
+  "spurweite-g14": {
+    "question": "Welchen Gleisbogen müssen Radsätze nach § 21 EBO bei 1.435 mm Spurweite einwandfrei durchfahren können?",
+    "choices": ["Radius 150 m", "Radius 100 m", "Radius 180 m", "Radius 300 m"],
+    "grund": "Richtige Antwort war die längste und als einzige vollständig formuliert; jetzt reine Zahlenfrage mit EBO-Radien als Ablenker."
+  }
+}

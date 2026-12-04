@@ -55,7 +55,7 @@ export interface TycoonOptions {
   onClanProjekt?: (art: string) => void;
   onClanBeitrag?: (betrag: number, schicht: boolean) => void;
   /** Jede beantwortete Fachfrage (Schluessel wie im Themenquiz, z. B. themenquiz:schiene) -- zaehlt fuer die Sterne der App. */
-  onAntwort?: (modulKey: string, richtig: boolean) => void;
+  onAntwort?: (modulKey: string, richtig: boolean, frage?: { id: string; text?: string }) => void;
   /** Ausschreibungen gegen andere Spieler (Server): neue anlegen, bieten, gewonnenen Vertrag abholen (Seite ruft handle.vertrag). */
   onAusschreibungNeu?: (bl: string, richt: number, gegner: { n: string; gebot: number }[]) => void;
   onAusschreibungGebot?: (id: string, gebot: number, versprechen: number) => void;
@@ -2801,7 +2801,8 @@ export function startTycoon(root: HTMLElement, opts: TycoonOptions): TycoonHandl
     const f = q.fragen[q.i], richtig = i === f.correctIndex;
     // Jede Antwort zaehlt fuer die Sterne der passenden Lern-App (Themenquiz-Thema der Frage).
     const key = f._thema ? 'themenquiz:' + f._thema : 'zusatz:tycoon';
-    if (opts.onAntwort) opts.onAntwort(key, richtig); else ProfilSyncService.lokalZaehlen(key, richtig);
+    const frageInfo = f.id ? { id: String(f.id), text: f.question } : undefined;
+    if (opts.onAntwort) opts.onAntwort(key, richtig, frageInfo); else ProfilSyncService.lokalZaehlen(key, richtig, frageInfo);
     q.letzte = 0;
     if (richtig && q.zweck === 'tagesfragen') { q.letzte = tfBezahlen(); q.geld = (q.geld || 0) + q.letzte; }
     if (richtig) { q.ok++; spiele('erfolg'); } else spiele('fehler');

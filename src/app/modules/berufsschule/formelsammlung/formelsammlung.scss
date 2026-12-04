@@ -818,3 +818,24 @@ app-schienendehnung {
 .fs-buch-formel.falsch { border-color: #e5534b; background: rgba(229, 83, 75, .14); }
 .fs-buch-formel-titel { font-weight: 700; font-size: 14px; }
 .fs-buch-vars { font-size: 12px; color: var(--fs-muted); line-height: 1.6; }
+
+// ---------- Arbeitsplatz passt auf den Bildschirm (Tim, 2026-12-04, Vorbild Volumenberechnung) ----------
+// Üben/Umstellen/Einheiten-Falle: Kopf kompakt, Schmierblatt + Ergebnis-Leiste füllen genau die Anzeigefläche.
+.fs-root.arbeitsplatz {
+  height: 100%; display: flex; flex-direction: column; box-sizing: border-box; padding-top: 10px; padding-bottom: 10px;
+  .fs-hero { display: none; }
+  .fs-modi { flex: none; padding-bottom: 6px; margin-bottom: 4px; }
+  .fs-modus { min-height: 44px; }
+  .fs-nav-sterne { margin-left: auto; padding-left: 10px; white-space: nowrap; color: var(--fs-muted); letter-spacing: 2px;
+    .an { color: #f5b301; } }
+  .fs-pruefhinweis.kompakt { flex: none; padding: 4px 6px 4px 12px; margin-bottom: 8px; font-size: 14px; align-items: center; border-left-width: 4px; }
+  fs-ueben, fs-ueben > fs-schmierblatt { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; }
+  .fs-platz { flex: 1 1 auto; height: auto; min-height: 420px; margin-bottom: 0; }
+}
+// Hochkant (Tablet/Handy): Blatt füllt den Bildschirm. Ist Rechner/Aufgabe darunter ausgeklappt, wird die Seite scrollbar.
+@media (max-width: 860px) {
+  .fs-root.arbeitsplatz .fs-platz .fs-blatt-bereich { flex: 1 1 auto; height: auto; min-height: 340px; }
+  .fs-root.arbeitsplatz:has(.fs-platz-rechner:not([hidden])) { height: auto; min-height: 100%; }
+  .fs-root.arbeitsplatz:has(.fs-platz-rechner:not([hidden])) .fs-platz { flex: none; }
+  .fs-root.arbeitsplatz:has(.fs-platz-rechner:not([hidden])) .fs-platz .fs-blatt-bereich { flex: none; height: calc(100dvh - 340px); min-height: 380px; }
+}

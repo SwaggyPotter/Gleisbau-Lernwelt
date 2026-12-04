@@ -1,0 +1,38 @@
+{
+  "as-q2": {
+    "choices": ["Selbstsicherung, Fremdsicherung, technische Sicherung", "Einzelsicherung, Gruppensicherung, Kolonnensicherung", "Automatische, halbautomatische und manuelle Sicherung", "Sichtsicherung, Funksicherung, Signalsicherung"],
+    "grund": "„Tag-, Nacht-, Wochenendsicherung“ war offensichtlich falsch."
+  },
+  "as-q3": {
+    "choices": ["Jeder beobachtet selbst und erkennt Fahrten rechtzeitig", "Ein Warnsystem warnt alle Beschäftigten automatisch", "Der Vorarbeiter beobachtet für die ganze Gruppe", "Die Sicherungsaufsicht warnt jeden Einzelnen persönlich"],
+    "grund": "Richtige Antwort war deutlich die längste; gekürzt."
+  },
+  "as-q6": {
+    "choices": ["Eine eingeteilte Person beobachtet und warnt, nicht jeder selbst", "Bei Fremdsicherung wird das Gleis zusätzlich gesperrt", "Bei Fremdsicherung warnt immer ein automatisches System", "Bei Fremdsicherung entfällt die Sicherheitsfrist"],
+    "grund": "Ablenker („keine Warnkleidung“, „nur bei Dunkelheit“) waren offensichtlich falsch."
+  },
+  "as-q8": {
+    "choices": ["Räumzeit plus Sicherheitszuschlag", "Räumzeit ohne jeden Zuschlag", "Räumzeit mal zwei", "Räumzeit plus Annäherungszeit des Zuges"],
+    "grund": "„Sicherheitszuschlag minus Räumzeit“ ersetzt durch Verwechslung mit der Annäherungszeit."
+  },
+  "as-q9": {
+    "choices": ["Bereich mit Gefahr durch Fahrzeuge, samt Oberleitung", "Der Lichtraum des befahrenen Gleises", "Das Gleis plus ein Schutzstreifen von 2,0 m", "Der Bereich zwischen den beiden Schienen"],
+    "grund": "„Nur Bahnsteigkante“ und „nur unter der Oberleitung“ ersetzt; jetzt Verwechslung mit Lichtraum und Schutzstreifen."
+  },
+  "as-q14": {
+    "choices": ["Gleis für Zugfahrten gesperrt, kein regulärer Zugbetrieb", "Die Fahrleitung über dem Gleis ist ausgeschaltet", "Züge fahren nur mit Schrittgeschwindigkeit vorbei", "Das Gleis ist nur für Güterzüge gesperrt"],
+    "grund": "Richtige Antwort war die längste, „Bauzaun“ war leicht auszuschließen; jetzt Verwechslung mit Ausschaltung der Oberleitung und Langsamfahrstelle."
+  },
+  "as-q17": {
+    "choices": ["Ja, es muss bahntechnisch freigegeben sein", "Nein, jedes geprüfte Gerät mit CE-Zeichen genügt", "Nein, die Sicherungsaufsicht entscheidet vor Ort", "Nur wenn es per Funk statt per Kabel warnt"],
+    "grund": "„Nur nachts“ und „nur über 160 km/h“ ersetzt."
+  },
+  "as-q19": {
+    "choices": ["Vor Zulassung der Fahrt muss die Bestätigung vorliegen", "Die Arbeitsstelle wird nur vor der ersten Fahrt informiert", "Ein Hornsignal des Triebfahrzeugführers genügt", "Eine mündliche Info bei Arbeitsbeginn reicht aus"],
+    "grund": "Richtige Antwort war die längste, Ablenker („nur für Rangierfahrten“, „nach der Fahrt“) offensichtlich falsch."
+  },
+  "as-q20": {
+    "choices": ["Damit Triebfahrzeugführer die Beschäftigten früh erkennen", "Damit die Arbeitsstelle keine Sicherung braucht", "Damit die Sicherungsaufsicht die Gruppe zählen kann", "Damit Beschäftigte bei Kälte besser geschützt sind"],
+    "grund": "„Damit Fahrgäste die Baustelle sehen“ ersetzt."
+  }
+}

@@ -56,6 +56,15 @@ export class AuthService {
     return this.restoring;
   }
 
+  /** Nutzerdaten neu vom Server holen (z. B. nach Namensänderung im Profil); Fehler lassen die Sitzung unberührt. */
+  restoreSessionNeu(): void {
+    if (!this.token) return;
+    this.http.get<{ user: AppUser }>(`${API_BASE_URL}/auth/me`).subscribe({
+      next: res => this.userSubject.next(res.user),
+      error: () => undefined,
+    });
+  }
+
   login(email: string, password: string): Observable<AppUser> {
     return this.http.post<AuthResponse>(`${API_BASE_URL}/auth/login`, { email, password }).pipe(
       tap(res => this.applySession(res)),
@@ -63,16 +72,16 @@ export class AuthService {
     );
   }
 
-  register(email: string, key: string, password: string): Observable<AppUser> {
-    return this.http.post<AuthResponse>(`${API_BASE_URL}/register`, { email, key, password }).pipe(
+  register(email: string, key: string, password: string, datenschutzVersion?: string): Observable<AppUser> {
+    return this.http.post<AuthResponse>(`${API_BASE_URL}/register`, { email, key, password, datenschutzVersion }).pipe(
       tap(res => this.applySession(res)),
       map(res => res.user),
     );
   }
 
   /** Gastzugang: Gast-Passwort + Name ergibt ein Kurzzeitkonto (Chat, Statistik, Meldungen). */
-  gastAnmelden(code: string, name: string): Observable<{ user: AppUser; token: string }> {
-    return this.http.post<AuthResponse>(`${API_BASE_URL}/gast/anmelden`, { code, name }).pipe(
+  gastAnmelden(code: string, name: string, datenschutzVersion?: string): Observable<{ user: AppUser; token: string }> {
+    return this.http.post<AuthResponse>(`${API_BASE_URL}/gast/anmelden`, { code, name, datenschutzVersion }).pipe(
       tap(res => this.applySession(res)),
     );
   }

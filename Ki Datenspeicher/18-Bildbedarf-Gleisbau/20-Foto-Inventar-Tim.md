@@ -77,3 +77,21 @@ entfallen.
 - F004/F005: Schwellentyp (B 70? B 58? Werkschwelle)?
 
 Hinweis: Das erste Foto der fünften Fünfergruppe war ein Duplikat von F030 und wurde nicht noch einmal abgelegt.
+
+
+## Abgleich mit der Unterrichtsvorlage „Oberbauarten im Detail“ (Claude, 2026-11-23)
+
+Fotos mit Kleineisen erneut angesehen und mit den 39 Stücklisten der Vorlage abgeglichen (siehe App: /zusatz/kleineisen, Reiter „Bauteile mit Bildern“).
+
+| Foto | Ergebnis | eingesetzt bei |
+|---|---|---|
+| F007, F008 | Prägung „Rph 6“ passt: Rph 6 gehört laut Vorlage zu K - 60/65 - Holz, Gruppe 1 (Nr. 03/04). Auf den Schrauben steht aber „Ss 8 · 150“, die Vorlage nennt dort Ss 8 - 165. Ausgebaute Platte, Einbaufall unbekannt. | Rph 6 (genau), Ss 8 - 150 (genau) |
+| F001 | Ss 8 mit „150“ und „5.6“, deckt sich mit Tims Notiz „Schwellenschraube SS 150“. | Ss 8 - 150 (genau) |
+| F009 | Zw 687 sicher lesbar, liegt in einer Rippenplatte. Passt zu Rph-/Rpb-Sets mit Zw 687. | Zw 687 (genau) |
+| F024 | Zw 686a lesbar (Zwischenlage der W-Oberbauarten). | Zw 686a (genau) |
+| F026 | Zw 686 lesbar (Zwischenlage K/KS auf Rippenplatte). | Zw 686 (genau) |
+| F035, F036, F039 | **Korrektur:** kein Oberbau K mit „Spannbügel Skl 1“, sondern Oberbau Ks: Hakenschraube mit Mutter drückt eine Spannklemme (Bauform wie Skl 12) auf den Schienenfuß. Unter den Köpfen der Schwellenschrauben sind Federringe zu sehen (F039). „SRp 1 U“ (F036) kommt in der Vorlage nicht vor. | Fe 6 (genau, F039), Skl 12/24, Hs 3255, Uls 6 (Beispiel) |
+| F016, F017 | **Korrektur:** keine Winkelführungsplatte, sondern Rippenplatte auf Betonschwelle mit Hakenschraube und Spannklemme (Bauform Ks auf BS). Nicht eingesetzt, Plattentyp nicht lesbar. | – |
+| F031, F032 | Oberbau W auf Betonschwelle, Wfp mit Prägung „14K“. Schraubenkopf „Sz 21“/„Ss 21“ kommt in der Vorlage nicht vor (dort Ss 35). | Wfp 14K (genau, F032), Skl 14 (Beispiel) |
+
+Stand Bildprüfung in der App: F001–F015 von Tim bewertet (alle „behalten“), F016–F039 noch nicht bewertet. In der Datenbank liegen keine über die App hochgeladenen Fotos (Tabelle photos leer).

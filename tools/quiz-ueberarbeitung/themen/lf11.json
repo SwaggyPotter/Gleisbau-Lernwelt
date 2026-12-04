@@ -1,0 +1,186 @@
+{
+  "LF11-Q1": {
+    "question": "Mit welcher Formel berechnet man die Pfeilhöhe in Sehnenmitte?",
+    "choices": ["hf = ls² / (8 · r)", "hf = ls / (8 · r)", "hf = 8 · r / ls²", "hf = ls² / (2 · r)"],
+    "explanation": "hf = ls² / (8 · r) mit Sehnenlänge ls und Radius r (beide in m). ls²/(2r) wäre die Ordinate y von der Tangente aus – eine typische Verwechslung.",
+    "source": "Formelsammlung Gleisbau, Kap. 1 Pfeilhöhe",
+    "sourceUrl": "",
+    "grund": "LF11 neu geschrieben (Kachel „Gleisbögen herstellen und einmessen“ – alte Fragen betrafen allgemeinen Oberbau und waren doppelt)."
+  },
+  "LF11-Q2": {
+    "question": "Wie groß ist die Pfeilhöhe an einer 20-m-Sehne im Bogen mit r = 500 m?",
+    "choices": ["100 mm", "10 mm", "40 mm", "400 mm"],
+    "explanation": "hf = 20² / (8 · 500) = 400 / 4000 = 0,1 m = 100 mm.",
+    "source": "Formelsammlung Gleisbau, Kap. 1 Pfeilhöhe",
+    "sourceUrl": "",
+    "grund": "LF11 neu geschrieben."
+  },
+  "LF11-Q3": {
+    "question": "Wie ändert sich die Pfeilhöhe, wenn der Radius größer wird (gleiche Sehne)?",
+    "choices": ["Sie wird kleiner", "Sie wird größer", "Sie bleibt gleich", "Sie wird negativ"],
+    "explanation": "Der Radius steht im Nenner: Je größer r, desto flacher der Bogen und desto kleiner die Pfeilhöhe.",
+    "source": "Formelsammlung Gleisbau, Kap. 1 Pfeilhöhe",
+    "sourceUrl": "",
+    "grund": "LF11 neu geschrieben."
+  },
+  "LF11-Q4": {
+    "question": "An einer 20-m-Sehne werden 50 mm Pfeilhöhe gemessen. Welcher Radius liegt vor?",
+    "choices": ["1000 m", "500 m", "2000 m", "100 m"],
+    "explanation": "r = ls² / (8 · hf) = 400 / (8 · 0,05) = 400 / 0,4 = 1000 m. Pfeilhöhe vorher in m umrechnen!",
+    "source": "Formelsammlung Gleisbau, Kap. 1 Pfeilhöhe",
+    "sourceUrl": "",
+    "grund": "LF11 neu geschrieben."
+  },
+  "LF11-Q5": {
+    "question": "Wie ändert sich die Krümmung im Übergangsbogen (Klothoide)?",
+    "choices": ["Gleichmäßig von null bis zur Krümmung des Kreisbogens", "Sie bleibt über die ganze Länge gleich", "Sie springt am Anfang auf den vollen Wert", "Sie nimmt vom Kreisbogen zur Geraden zu"],
+    "explanation": "Im Übergangsbogen wächst die Krümmung gleichmäßig (linear) von 0 (Gerade) bis 1/r (Kreisbogen). So entsteht kein Ruck.",
+    "source": "Formelsammlung Gleisbau, Kap. 3 Übergangsbogen",
+    "sourceUrl": "",
+    "grund": "LF11 neu geschrieben."
+  },
+  "LF11-Q6": {
+    "question": "Mit welcher Formel rechnet man die ausgleichende Überhöhung u₀?",
+    "choices": ["u₀ = 11,8 · v² / r", "u₀ = 11,8 · r / v²", "u₀ = 6,5 · v / r", "u₀ = v² / (12,96 · r)"],
+    "explanation": "u₀ = 11,8 · v² / r (v in km/h, r in m, u₀ in mm). v²/(12,96·r) ist die Querbeschleunigung ohne Überhöhung.",
+    "source": "Formelsammlung Gleisbau, Kap. 11 Überhöhung",
+    "sourceUrl": "",
+    "grund": "LF11 neu geschrieben."
+  },
+  "LF11-Q7": {
+    "question": "Ab welchem Bogenradius verlangt die EBO eine Spurerweiterung?",
+    "choices": ["Unter 175 m", "Unter 300 m", "Unter 500 m", "Unter 1000 m"],
+    "explanation": "Nach § 5 EBO gelten für Radien unter 175 m erhöhte Mindestspurweiten (Spurerweiterung), damit die Radsätze zwängungsfrei durchlaufen.",
+    "source": "§ 5 EBO",
+    "sourceUrl": "https://www.gesetze-im-internet.de/ebo/__5.html",
+    "grund": "LF11 neu geschrieben."
+  },
+  "LF11-Q8": {
+    "question": "Mit welcher Näherung steckt man einen Kreisbogen von der Tangente aus ab?",
+    "choices": ["y ≈ x² / (2 · r)", "y ≈ x² / (8 · r)", "y ≈ x³ / (6 · r)", "y ≈ 2 · r / x²"],
+    "explanation": "Für die Ordinate y im Abstand x vom Bogenanfang gilt näherungsweise y ≈ x²/(2r). x²/(8r) ist die Pfeilhöhenformel (mit Sehne), x³/(6·r·lü) gehört zum Übergangsbogen.",
+    "source": "Formelsammlung Gleisbau, Kap. 2 Kreisbogen",
+    "sourceUrl": "",
+    "grund": "LF11 neu geschrieben."
+  },
+  "LF11-Q9": {
+    "question": "Bis zu welchem Abstand x gilt die Näherung y ≈ x²/(2r) als ausreichend genau?",
+    "choices": ["Bis x = r / 10", "Bis x = r / 2", "Bis x = r", "Bis x = 2 · r"],
+    "explanation": "Bis x ≤ r/10 ist der Fehler der Näherung vernachlässigbar. Darüber muss genau gerechnet werden: y = r − √(r² − x²).",
+    "source": "Formelsammlung Gleisbau, Kap. 2 Kreisbogen",
+    "sourceUrl": "",
+    "grund": "LF11 neu geschrieben."
+  },
+  "LF11-Q10": {
+    "question": "Welche Schiene ist im überhöhten Bogen die Bezugsschiene für die Höhe?",
+    "choices": ["Die bogeninnere Schiene", "Die bogenäußere Schiene", "Eine gedachte Schiene in Gleismitte", "Immer die rechte Schiene in km-Richtung"],
+    "explanation": "Die Höhe (Gradiente) wird an der bogeninneren Schiene geführt. Die äußere Schiene wird um das Maß der Überhöhung angehoben.",
+    "source": "Trackopedia: Überhöhung",
+    "sourceUrl": "",
+    "grund": "LF11 neu geschrieben."
+  },
+  "LF11-Q11": {
+    "question": "Wohin drückt ein Bogen im lückenlosen Gleis bei großer Hitze?",
+    "choices": ["Nach außen", "Nach innen", "Nach oben aus dem Schotter", "Er bewegt sich nicht"],
+    "explanation": "Bei Hitze entsteht Druckspannung. Der Bogen will sich „ausbeulen“ und drückt nach außen. Bei Kälte (Zugspannung) zieht er nach innen. Deshalb ist der Vorkopfschotter an der Bogenaußenseite so wichtig.",
+    "source": "Trackopedia: Lückenloses Gleis",
+    "sourceUrl": "",
+    "grund": "LF11 neu geschrieben."
+  },
+  "LF11-Q12": {
+    "question": "Was gibt das Seitenmaß an einem Gleisvermarkungspunkt an?",
+    "choices": ["Den Sollabstand vom Festpunkt zum Gleis", "Die Höhe des Festpunkts über NN", "Die Kilometrierung des Festpunkts", "Den Radius des Bogens am Festpunkt"],
+    "explanation": "Am Gleisvermarkungspunkt (z. B. an einem Mast) stehen Seitenmaß und Höhenmaß. Mit dem Seitenmaß prüft und richtet man die Lage des Gleises gegenüber dem Festpunkt.",
+    "source": "Trackopedia: Gleisvermarkung",
+    "sourceUrl": "",
+    "grund": "LF11 neu geschrieben."
+  },
+  "LF11-Q13": {
+    "question": "Wie groß ist die Krümmung eines Bogens mit r = 500 m?",
+    "choices": ["2 1/km", "0,5 1/km", "5 1/km", "20 1/km"],
+    "explanation": "k = 1000 / r = 1000 / 500 = 2 1/km.",
+    "source": "Formelsammlung Gleisbau, Kap. 14 Krümmung",
+    "sourceUrl": "",
+    "grund": "LF11 neu geschrieben."
+  },
+  "LF11-Q14": {
+    "question": "Wie lang wird eine gerade Rampe mit 100 mm Überhöhungsänderung und Neigung 1:400?",
+    "choices": ["40 m", "4 m", "25 m", "400 m"],
+    "explanation": "lR = m · Δu / 1000 = 400 · 100 / 1000 = 40 m.",
+    "source": "Formelsammlung Gleisbau, Kap. 12 Rampen",
+    "sourceUrl": "",
+    "grund": "LF11 neu geschrieben."
+  },
+  "LF11-Q15": {
+    "question": "Was bedeutet ein Überhöhungsfehlbetrag (uf > 0)?",
+    "choices": ["Die vorhandene Überhöhung ist kleiner als die ausgleichende", "Die vorhandene Überhöhung ist größer als die ausgleichende", "Die Überhöhungsrampe ist zu kurz", "Die Spurweite im Bogen ist zu klein"],
+    "explanation": "uf = u₀ − u. Ist uf positiv, fährt der Zug schneller als „ausgeglichen“ – die Fahrgäste spüren eine Querbeschleunigung nach außen.",
+    "source": "Formelsammlung Gleisbau, Kap. 11 Überhöhung",
+    "sourceUrl": "",
+    "grund": "LF11 neu geschrieben."
+  },
+  "LF11-Q16": {
+    "question": "Ein langsamer Güterzug fährt durch einen stark überhöhten Bogen. Was passiert?",
+    "choices": ["Er wird nach innen gedrückt (Überhöhungsüberschuss)", "Er wird stark nach außen gedrückt", "Die Spurweite wird kleiner", "Nichts, langsame Züge sind immer ausgeglichen"],
+    "explanation": "Fährt ein Zug langsamer als für die Überhöhung „passend“, ist uf negativ (Überschuss). Er wird zur Bogeninnenseite gedrückt – die Innenschiene wird stärker belastet.",
+    "source": "Formelsammlung Gleisbau, Kap. 9/11",
+    "sourceUrl": "",
+    "grund": "LF11 neu geschrieben."
+  },
+  "LF11-Q17": {
+    "question": "Wo wird die Überhöhung zwischen Gerade und Kreisbogen meist aufgebaut?",
+    "choices": ["In der Rampe im Bereich des Übergangsbogens", "Erst in der Mitte des Kreisbogens", "Schon auf der Geraden vor dem Bogen", "Am Bogenende zur nächsten Geraden"],
+    "explanation": "Die Überhöhungsrampe liegt in der Regel im Übergangsbogen: Krümmung und Überhöhung wachsen gemeinsam, am Kreisbogenanfang ist die volle Überhöhung erreicht.",
+    "source": "Ril 800.0110; Formelsammlung Kap. 12",
+    "sourceUrl": "",
+    "grund": "LF11 neu geschrieben."
+  },
+  "LF11-Q18": {
+    "question": "Wie hängt die Ordinate y im Übergangsbogen vom Abstand x ab?",
+    "choices": ["Mit x hoch drei", "Mit x hoch zwei", "Linear mit x", "Mit der Wurzel aus x"],
+    "explanation": "Kubische Parabel: y = x³ / (6 · r · lü). Doppelter Abstand bedeutet also achtfache Ordinate.",
+    "source": "Formelsammlung Gleisbau, Kap. 3 Übergangsbogen",
+    "sourceUrl": "",
+    "grund": "LF11 neu geschrieben."
+  },
+  "LF11-Q19": {
+    "question": "Wann darf ein Kreisbogen ohne Übergangsbogen an eine Gerade anschließen?",
+    "choices": ["Wenn der Krümmungssprung klein genug ist (Δk ≤ 9000/v²)", "Immer, wenn der Bogen kürzer als 100 m ist", "Nur in Bahnhöfen mit Weichen", "Nie – ein Übergangsbogen ist immer Pflicht"],
+    "explanation": "Ist der Krümmungssprung Δk = 1000/r klein (große Radien, niedrige Geschwindigkeit), kann der Übergangsbogen entfallen. Grenzwert nach Formelsammlung: 9000/v².",
+    "source": "Formelsammlung Gleisbau, Kap. 14 Krümmung und Ruck",
+    "sourceUrl": "",
+    "grund": "LF11 neu geschrieben."
+  },
+  "LF11-Q20": {
+    "question": "Womit misst man im Bogen von Hand die Pfeilhöhe?",
+    "choices": ["Mit gespannter Sehne und Maßstab", "Mit der Spurmesslehre", "Mit der Nivellierlatte", "Mit dem Verschleißmesser"],
+    "explanation": "Eine Schnur bzw. Messsehne wird an der Fahrkante der Außenschiene gespannt; in Sehnenmitte wird der Abstand zur Fahrkante gemessen.",
+    "source": "Trackopedia: Pfeilhöhenmessung",
+    "sourceUrl": "",
+    "grund": "LF11 neu geschrieben."
+  },
+  "LF11-Q21": {
+    "question": "Warum gibt es für Stopfarbeiten im lückenlosen Gleis Temperaturgrenzen?",
+    "choices": ["Weil frisch gestopftes Gleis bei Hitze verwerfen kann", "Weil die Stopfmaschine bei Hitze nicht anspringt", "Weil der Schotter bei Kälte zu hart zum Stopfen ist", "Weil sich die Spurweite bei Hitze nicht messen lässt"],
+    "explanation": "Stopfen lockert den Schotter und senkt den Querverschiebewiderstand. Bei hohen Schienentemperaturen (Druckspannung) droht dann eine Gleisverwerfung – besonders im Bogen.",
+    "source": "Ril 824; Trackopedia: Lückenloses Gleis",
+    "sourceUrl": "",
+    "grund": "LF11 neu geschrieben."
+  },
+  "LF11-Q22": {
+    "question": "Ein Gleisbogen hat r = 250 m. Was gilt für die Spurweite?",
+    "choices": ["Keine Spurerweiterung nach EBO, Grundmaß 1435 mm", "Spurerweiterung um 15 mm vorgeschrieben", "Spurverengung um 5 mm vorgeschrieben", "Die Spurweite hängt nur von der Überhöhung ab"],
+    "explanation": "Die EBO verlangt erhöhte Spurweiten erst unter 175 m. Bei 250 m gilt das Grundmaß 1435 mm.",
+    "source": "§ 5 EBO",
+    "sourceUrl": "https://www.gesetze-im-internet.de/ebo/__5.html",
+    "grund": "LF11 neu geschrieben."
+  },
+  "LF11-Q23": {
+    "question": "Was passiert, wenn ein zu wenig überhöhter Bogen schnell befahren wird?",
+    "choices": ["Querbeschleunigung nach außen, mehr Verschleiß außen", "Querbeschleunigung nach innen, mehr Verschleiß innen", "Die Spurweite wird automatisch größer", "Es passiert nichts, solange der Radius groß ist"],
+    "explanation": "Zu wenig Überhöhung bedeutet Fehlbetrag: Die Fahrgäste spüren eine Beschleunigung nach außen, die Außenschiene wird stärker belastet und verschleißt schneller.",
+    "source": "Formelsammlung Gleisbau, Kap. 9 Querbeschleunigung",
+    "sourceUrl": "",
+    "grund": "LF11 neu geschrieben."
+  }
+}

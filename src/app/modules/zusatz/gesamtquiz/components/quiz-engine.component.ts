@@ -17,7 +17,7 @@ export class GesamtquizEngineComponent implements OnChanges {
   @Input() limit?: number;
   @Input() shuffle = true;
   @Input() title = 'Gesamtquiz';
-  @Output() answered = new EventEmitter<{ id: string; correct: boolean }>();
+  @Output() answered = new EventEmitter<{ id: string; correct: boolean; frage?: string }>();
 
   constructor(
     private alertCtrl: AlertController,
@@ -30,6 +30,8 @@ export class GesamtquizEngineComponent implements OnChanges {
   showSolutions = false;
   currentIndex = 0;
   finishedSummary?: { correct: number; total: number };
+  /** je Frage: richtig/falsch/offen – für das Gleis mit der Lok */
+  ergebnisse: (boolean | null)[] = [];
 
   ngOnChanges(changes: SimpleChanges): void {
     if (changes['questions'] || changes['questionIds'] || changes['limit']) {
@@ -47,6 +49,7 @@ export class GesamtquizEngineComponent implements OnChanges {
     this.showSolutions = false;
     this.currentIndex = 0;
     this.finishedSummary = undefined;
+    this.ergebnisse = this.active.map(() => null);
   }
 
   select(question: QuizQuestion, choiceId: string): void {
@@ -55,7 +58,8 @@ export class GesamtquizEngineComponent implements OnChanges {
     }
     const correct = question.answer === choiceId;
     this.answers[question.id] = { choice: choiceId, correct };
-    this.answered.emit({ id: question.id, correct });
+    this.ergebnisse = this.active.map(q => this.answers[q.id]?.correct ?? null);
+    this.answered.emit({ id: question.id, correct, frage: question.question });
 
     const totalAnswered = Object.keys(this.answers).length;
     if (totalAnswered === this.active.length) {

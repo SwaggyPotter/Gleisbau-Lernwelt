@@ -1,74 +1,75 @@
 @use '../../../konto/konto-theme' as theme;
+@use '../forum-gemeinsam' as fg;
 
 :host {
   @include theme.theme-vars;
 }
 
 @include theme.page-base;
+@include fg.forum-basis;
 
-textarea {
-  display: block;
-  width: 100%;
-  box-sizing: border-box;
-  margin-bottom: 8px;
-  padding: 10px;
-  background: var(--sp-surface);
-  color: var(--sp-text);
+.zurueck { display: inline-block; margin-bottom: 10px; color: var(--sp-text-muted); text-decoration: none; font-size: 0.9rem; }
+
+.thema-kopf {
+  padding: 18px 20px;
+  margin-bottom: 16px;
+  border-radius: var(--sp-radius, 14px);
   border: 1px solid var(--sp-border);
-  border-radius: 6px;
-  font: inherit;
+  border-top: 4px solid var(--kat, var(--sp-accent, #f5b301));
+  background:
+    radial-gradient(circle at 100% 0%, color-mix(in srgb, var(--kat, #f5b301) 18%, transparent), transparent 55%),
+    var(--sp-surface);
+  h1 { margin: 8px 0 6px; font-size: 1.5rem; }
+  .meta { margin: 0 0 8px; color: var(--sp-text-muted); font-size: 0.88rem; strong { color: var(--sp-text); } }
 }
+
+.kat-chip {
+  font-size: 0.75rem;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--kat, #64748b) 25%, transparent);
+}
+
+.knopf.klein { padding: 6px 10px; font-size: 0.82rem; }
+.knopf.warn { color: #e5534b; }
+.link.klein { font-size: 0.8rem; color: var(--sp-text-muted); }
+
+.verlauf { display: flex; flex-direction: column; gap: 12px; margin-bottom: 18px; }
 
 .beitrag {
-  background: var(--sp-surface);
-  border: 1px solid var(--sp-border);
-  border-radius: 8px;
-  padding: 12px;
-  margin-bottom: 10px;
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
 
-  header {
-    display: flex;
-    justify-content: space-between;
-    font-size: 13px;
-    margin-bottom: 6px;
-
-    span { color: var(--sp-text-muted); }
+  .blase {
+    flex: 1;
+    min-width: 0;
+    padding: 10px 14px;
+    border-radius: 4px 14px 14px 14px;
+    border: 1px solid var(--sp-border);
+    background: var(--sp-surface);
   }
+  &.erster .blase { background: color-mix(in srgb, var(--sp-accent, #f5b301) 10%, var(--sp-surface)); }
+
+  header { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 4px; }
+  time { margin-left: auto; font-size: 0.78rem; color: var(--sp-text-muted); }
+  .abzeichen { font-size: 0.7rem; padding: 1px 8px; border-radius: 999px; background: var(--sp-accent, #f5b301); color: #1a1a1a; font-weight: 700; }
+  .text { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.5; }
 }
 
-.text {
-  margin: 0;
-  white-space: pre-wrap;
-  word-break: break-word;
-}
-
-.senden {
-  padding: 12px 18px;
-  border-radius: 8px;
-  border: none;
-  background: var(--sp-accent, #f5b301);
-  color: #1a1a1a;
-  font: inherit;
-  font-weight: 600;
-  cursor: pointer;
-
-  &:disabled { opacity: 0.5; }
-}
-
-.loeschen {
-  padding: 8px 12px;
-  margin: 0 0 10px;
-  border-radius: 6px;
-  border: 1px solid #c4453a;
-  background: transparent;
-  color: #c4453a;
-  font: inherit;
-  font-size: 13px;
-  cursor: pointer;
-
-  &.klein {
-    margin: 8px 0 0;
-    padding: 4px 10px;
-    font-size: 12px;
+.antwort {
+  padding: 14px;
+  border-radius: var(--sp-radius, 14px);
+  border: 1px solid var(--sp-border);
+  background: var(--sp-surface);
+  .antwort-kopf {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+    color: var(--sp-text-muted);
+    strong { color: var(--sp-text); }
+    input { margin: 0; }
   }
 }

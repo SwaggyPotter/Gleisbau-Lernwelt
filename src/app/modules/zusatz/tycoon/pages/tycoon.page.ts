@@ -169,7 +169,7 @@ export class TycoonPage implements AfterViewInit, OnDestroy {
         next: () => { this.handle?.meldung('🤝 Clan-Großprojekt gestartet!'); this.ladeWelt(); },
         error: (err) => this.handle?.meldung(err?.error?.error ?? 'Projekt konnte nicht gestartet werden.'),
       }),
-      onAntwort: (key, richtig) => this.profilSync.melde(key, richtig),
+      onAntwort: (key, richtig, frage) => this.profilSync.melde(key, richtig, frage),
       onClanBeitrag: (betrag, schicht) => this.api.clanBeitrag(betrag, schicht).subscribe({
         next: (r) => { this.handle?.clanBezahlt(schicht ? 0 : betrag, r.fertig ? '🎉 Clan-Großprojekt fertig!' : '🤝 Beitrag: ' + betrag.toLocaleString('de-DE') + ' € (' + Math.round(r.stand / r.ziel * 100) + ' %)'); this.ladeWelt(); },
         error: (err) => this.handle?.meldung(err?.error?.error ?? 'Beitrag nicht möglich.'),

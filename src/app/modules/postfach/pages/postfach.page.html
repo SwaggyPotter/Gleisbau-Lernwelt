@@ -65,7 +65,7 @@
 
     <!-- ===== Eigene Nachrichten ===== -->
     <ng-container *ngIf="angemeldet">
-      <div class="pf-karte" *ngIf="laedt"><ion-spinner name="crescent"></ion-spinner></div>
+      <div class="pf-karte" *ngIf="laedt"><app-lade></app-lade></div>
       <p class="pf-fehler" *ngIf="fehler">{{ fehler }}</p>
       <p class="pf-leer" *ngIf="!laedt && !fehler && !nachrichten.length">Noch keine Nachrichten. Wenn dir jemand schreibt, siehst du es am Briefsymbol rechts unten.</p>
 

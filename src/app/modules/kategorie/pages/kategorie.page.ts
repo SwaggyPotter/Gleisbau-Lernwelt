@@ -1,10 +1,11 @@
 import { Component, OnInit } from '@angular/core';
+import { BildAusblendenService } from '../../../core/quiz-aenderungen/bild-ausblenden.service';
 import { ActivatedRoute } from '@angular/router';
 import {
   QuizTile,
   WISSENSTEST_TILES,
   GLEISBAU_LERNFELD_TILES,
-  BAUBERUFE_TILES,
+  MULTIPLE_CHOICE_TILES,
   RECHENTRAINER_TILES,
   SPIELE_TILES,
 } from '../../../shared/katalog';
@@ -39,6 +40,13 @@ function nachLernfeldnummer(tiles: QuizTile[]): QuizTile[] {
 
 const KATEGORIEN: Kategorie[] = [
   {
+    id: 'multiple-choice',
+    eyebrow: 'Quiz',
+    title: 'Multiple Choice Gleisbau',
+    note: 'Alle Multiple-Choice-Quiz zum Gleisbau: Themen, Lernfelder 10–14, Nivellieren, Gesamtquiz und Prüfungssimulation.',
+    gruppen: [{ tiles: MULTIPLE_CHOICE_TILES }],
+  },
+  {
     id: 'wissenstests',
     eyebrow: 'Themen',
     title: 'Wissenstests',
@@ -56,18 +64,13 @@ const KATEGORIEN: Kategorie[] = [
         note: 'Lernfeld 10 bis 14 — der Schwerpunkt der Ausbildung im Gleisbau.',
         tiles: nachLernfeldnummer(GLEISBAU_LERNFELD_TILES),
       },
-      {
-        title: 'Grundlagen für alle Bauberufe',
-        note: 'Lernfeld 1 — Baustelle einrichten und Sicherheit.',
-        tiles: nachLernfeldnummer(BAUBERUFE_TILES),
-      },
     ],
   },
   {
     id: 'rechentrainer',
     eyebrow: 'Rechnen üben',
-    title: 'Rechentrainer',
-    note: 'Nivellieren, Volumen und Prozentrechnung als Quiz, dazu Gesamtquiz und Materialrechner.',
+    title: 'Rechner',
+    note: 'Nivellieren, Volumen, Prozentrechnung, Material, Weichen, Schienendehnung und Schotter.',
     gruppen: [{ tiles: RECHENTRAINER_TILES }],
   },
   {
@@ -88,7 +91,15 @@ const KATEGORIEN: Kategorie[] = [
 export class KategoriePage implements OnInit {
   kategorie: Kategorie = KATEGORIEN[0];
 
-  constructor(private readonly route: ActivatedRoute) {}
+  constructor(
+    private readonly route: ActivatedRoute,
+    private readonly bildAusblenden: BildAusblendenService,
+  ) {}
+
+  /** Kachelbild nur zeigen, wenn es in der Bilder-Verwaltung nicht aussortiert wurde (2026-11-24). */
+  kachelBild(tile: QuizTile): boolean {
+    return !!tile.image && !this.bildAusblenden.istAusgeblendet(tile.image);
+  }
 
   ngOnInit(): void {
     this.route.paramMap.subscribe((params) => {

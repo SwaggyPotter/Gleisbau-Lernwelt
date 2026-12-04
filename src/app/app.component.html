@@ -5,4 +5,8 @@
 <!-- Quiz-Show: keine schwebenden Knöpfe (Beamer-Bild, Editor-Speichern) -->
 <app-chat-widget *ngIf="unlocked && !quizshow"></app-chat-widget>
 <app-postfach-widget *ngIf="unlocked && !quizshow"></app-postfach-widget>
+<!-- Profil-Knopf oben rechts (XP/Level); nicht auf Vollbild-Seiten mit eigener Oberfläche -->
+<app-profil-widget *ngIf="unlocked && !quizshow && !vollbild"></app-profil-widget>
 <app-melde-flagge *ngIf="unlocked || publicMode"></app-melde-flagge>
+<!-- Einmal den aktuellen Datenschutzhinweisen zustimmen (2026-11-23), nicht über dem Beamer-Bild der Quiz-Show -->
+<app-datenschutz-zustimmung *ngIf="unlocked && datenschutzFehlt && !quizshow" (zugestimmt)="datenschutzOk = true"></app-datenschutz-zustimmung>

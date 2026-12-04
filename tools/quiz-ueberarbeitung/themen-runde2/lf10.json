@@ -1,0 +1,58 @@
+{
+  "LF10-Q5": {
+    "choices": ["Flüssiger Stahl aus einer Reaktion wird in eine Form gegossen", "Strom erhitzt die Enden, dann werden sie gestaucht", "Die Lücke wird mit einer Elektrode aufgefüllt", "Die Enden werden mit Gasbrennern verschmolzen"],
+    "grund": "„Kalt verpresst“ ersetzt durch ein real existierendes Verfahren (Gasschmelzschweißen)."
+  },
+  "LF10-Q6": {
+    "choices": ["Damit Druck- und Zugspannungen im Jahr mäßig bleiben", "Damit die Schweißung keine Vorwärmung braucht", "Damit sich die Schiene danach frei dehnen kann", "Damit im Sommer gar keine Spannung auftritt"],
+    "grund": "Richtige Antwort war die längste; „Schotter verdichten“ und „Spurweite“ ersetzt durch typische Denkfehler zur Neutraltemperatur."
+  },
+  "LF10-Q8": {
+    "choices": ["Weil sich der Schotter setzt und die Lage schrittweise kommt", "Weil jeder Stopfgang nur eine Schwellenseite verdichtet", "Weil erst nach dem dritten Gang geschweißt werden darf", "Weil der Unterschotter erst im zweiten Gang verdichtet wird"],
+    "grund": "Richtige Antwort war die längste, Ablenker („andere Schwellenart“) offensichtlich falsch."
+  },
+  "LF10-Q9": {
+    "choices": ["Setzungen vorwegnehmen, Querverschiebewiderstand erhöhen", "Schienen durch Rütteln auf Neutraltemperatur bringen", "Schotter sieben und die Feinteile entfernen", "Überschüssigen Schotter von den Schwellen kehren"],
+    "grund": "Richtige Antwort war deutlich die längste; gekürzt."
+  },
+  "LF10-Q10": {
+    "choices": ["Damit sie sich gleichmäßig dehnen können", "Damit sie beim Schweißen nicht verrutschen", "Damit sie sich schneller auf Neutraltemperatur erwärmen", "Damit die Zwischenlagen nicht beschädigt werden"],
+    "grund": "„Schotter bleibt sauber“ und „Züge überfahren leichter“ ersetzt."
+  },
+  "LF10-Q12": {
+    "choices": ["Regelprofil herstellen, Schwellen abkehren", "Schotter sieben und Feinteile entfernen", "Gleis anheben und in Sollage richten", "Vorkopfschotter durch Rütteln verdichten"],
+    "grund": "„Schienen schneiden“ ersetzt."
+  },
+  "LF10-Q13": {
+    "choices": ["Gleislage, Spurweite und Überhöhung nach Toleranzen", "Spurweite und Schienenneigung", "Schotterkörnung und Gewicht der Schwellen", "Die Schweißstellen per Ultraschall"],
+    "grund": "„Farbe der Warnmarkierungen“ und „Gewicht des Schotters“ waren Witz-Ablenker."
+  },
+  "LF10-Q14": {
+    "choices": ["Ort, Datum, Schienentemperatur und Schweißer", "Ort, Datum, Lufttemperatur und Bauleiter", "Datum, Schweißportion und Zugnummer", "Ort, Schwellentyp und Schotterkörnung"],
+    "grund": "Drei „Nur …“-Ablenker ersetzt; jetzt muss man wissen, dass die Schienen- und nicht die Lufttemperatur zählt."
+  },
+  "LF10-Q16": {
+    "choices": ["Damit der flüssige Stahl gut mit der Schiene verschmilzt", "Damit sich die Schiene auf Neutraltemperatur dehnt", "Damit die Thermitreaktion überhaupt zündet", "Damit sich der Spalt auf Sollbreite schließt"],
+    "grund": "„Form klebt besser“ und „Schotter trocknet“ ersetzt."
+  },
+  "LF10-Q17": {
+    "choices": ["Höhen- und Seitenlage der Schienenenden", "Nur die Spaltbreite, die Lage richtet sich", "Die Spurweite an den Nachbarschwellen", "Die Klemmkraft der Spannklemmen am Stoß"],
+    "grund": "Witz-Ablenker (Farbe der Portion, Kilometerstein) ersetzt."
+  },
+  "LF10-Q18": {
+    "choices": ["Mit Langschienentransportzügen", "Mit Sattelzügen über die Straße", "Mit Zweiwegebaggern einzeln", "Auf Flachwagen in 30-m-Stücken"],
+    "grund": "„Gleisumbauzug von Hand“ ersetzt."
+  },
+  "LF10-Q19": {
+    "choices": ["Tragfähigkeit und Höhenlage", "Körnung und Kornform", "Bettungsdicke und Schotterprofil", "Temperatur und Frostfreiheit"],
+    "grund": "Witz-Ablenker (Farbe und Geruch, Steine pro m²) ersetzt."
+  },
+  "LF10-Q21": {
+    "choices": ["Damit nachgewiesen ist, dass das Gleis sicher befahrbar ist", "Weil sie nur bei Betonarbeiten vorgeschrieben ist", "Damit das Aufmaß für die Abrechnung entsteht", "Weil erst dann die Gleissperrung beantragt wird"],
+    "grund": "Witz-Ablenker („sonst kein Feierabend“) ersetzt."
+  },
+  "LF10-Q23": {
+    "choices": ["Eine Sicherung nach Sicherungsplan", "Warnkleidung der Klasse 3", "Handzeichen an den Triebfahrzeugführer", "Ein Abstand von 1 m zur Schiene"],
+    "grund": "Drei „Nur …“-Ablenker ersetzt."
+  }
+}

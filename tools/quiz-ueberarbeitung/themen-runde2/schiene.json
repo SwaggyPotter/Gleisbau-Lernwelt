@@ -1,0 +1,51 @@
+{
+  "t3q1": {
+    "choices": ["Schienenkopf, Schienensteg, Schienenfuß", "Schienenkopf, Schienenhals, Schienenfuß", "Fahrfläche, Schienensteg, Schienenfuß", "Schienenkopf, Laschenkammer, Schienenfuß"],
+    "grund": "Erfundene Begriffe („Schienenkammer“, „Schienenbasis“) ersetzt durch echte Begriffe an falscher Stelle."
+  },
+  "t3q2": {
+    "choices": ["Er trägt die Radlast und führt das Rad", "Er überträgt die Kräfte auf die Rippenplatte", "Er leitet die Kräfte zum Schienenfuß weiter", "Er nimmt den Großteil der Biegezugspannung auf"],
+    "grund": "„Neigung 1:40“ gehört zur Unterlage und war leicht auszuschließen; jetzt beschreiben alle Ablenker Aufgaben von Steg und Fuß."
+  },
+  "t3q3": {
+    "question": "Wovon hängt die Längenänderung einer losen Schiene bei Erwärmung NICHT ab?",
+    "choices": ["Vom Schienenprofil (Querschnitt)", "Von der Ausgangslänge der Schiene", "Von der Temperaturänderung", "Vom Ausdehnungskoeffizienten des Stahls"],
+    "explanation": "Für die freie Längenänderung gilt Δl = α · l₀ · ΔT. Der Querschnitt kommt darin nicht vor. Er spielt erst im verschweißten Gleis eine Rolle, wo die Temperaturkraft F = E · A · α · ΔT vom Querschnitt A abhängt.",
+    "source": "Formelsammlung Gleisbau, Kap. Temperatur",
+    "grund": "Alte Frage hatte Witz-Ablenker (Spannklemmen geben nach, Schotter wird weich). Neue Frage verlangt Kenntnis der Formel."
+  },
+  "t3q4": {
+    "choices": ["Schienen zu langen Strängen verschweißt, ohne Dehnungslücken", "Schienen in 120-m-Längen, an den Stößen mit Dehnungslücken", "Schienen verschweißt, an jeder Schwelle mit Dehnfuge", "Schienen mit Isolierstößen verklebt und verlascht"],
+    "grund": "„Schienen auf Schwellen geschweißt“ war unsinnig; jetzt alles realistische Stoßausbildungen."
+  },
+  "t3q5": {
+    "choices": ["Abnutzung des Schienenkopfs durch anlaufende Spurkränze", "Abnutzung der Fahrfläche durch abrollende Räder", "Ausbrüche an der Fahrkante durch Rollkontaktermüdung", "Einbrand in der Fahrfläche durch schleudernde Räder"],
+    "grund": "„Rost“ und „Schienenfuß durch Spannklemmen“ waren leicht auszuschließen; jetzt alles echte Schäden am Schienenkopf."
+  },
+  "schiene-g6": {
+    "choices": ["Er verbindet Kopf und Fuß und leitet die Kräfte weiter", "Er bildet die Fahrkante für den Spurkranz", "Er überträgt die Last flächig auf die Unterlage", "Er nimmt die Spannklemmen der Befestigung auf"],
+    "grund": "„Neigung 1:40“ ersetzt durch Aufgabe des Schienenfußes."
+  },
+  "schiene-g7": {
+    "choices": ["An der Fahrkante (Seitenverschleiß)", "In der Mitte der Fahrfläche (Höhenverschleiß)", "An der äußeren Kopfflanke", "Auf der Fahrfläche als Riffeln"],
+    "grund": "„Unterseite des Schienenfußes“ war unsinnig."
+  },
+  "schiene-g9": {
+    "choices": ["Keine Stöße: ruhigerer Lauf und weniger Instandhaltung", "Keine Längskräfte durch Temperatur im Gleis", "Keine Gefahr von Gleisverwerfungen bei Hitze", "Geringere Anforderungen an das Schotterbett"],
+    "grund": "„Schienen ohne Schweißen tauschen“ war offensichtlich falsch; ersetzt durch typischen Irrtum."
+  },
+  "schiene-g13": {
+    "choices": ["Weil sie sich durch Gleisarbeiten und Setzungen verschiebt", "Weil sie vom Schienenprofil (49E1, 60E1) abhängt", "Weil sie sich im Tagesverlauf mit der Sonne ändert", "Weil sie sich nur auf ±10 K genau messen lässt"],
+    "grund": "„Jedes Jahr im Frühjahr neu festgelegt“ war leicht auszuschließen; „Tagesverlauf“ ist die typische Verwechslung mit der Schienentemperatur."
+  },
+  "schiene-g14": {
+    "choices": ["Das Gleis kann durch Druckspannung verwerfen", "Das Gleis neigt durch Zugspannung zu Schienenbrüchen", "Die Schweißstöße reißen durch Zugspannung auf", "Die Schiene zieht sich zusammen, Lücken öffnen sich"],
+    "grund": "Ablenker drehen jetzt alle das Vorzeichen um (Zug statt Druck); man muss das Prinzip kennen."
+  },
+  "schiene-f4": {
+    "question": "Woran erkennt man Riffeln auf der Fahrfläche?",
+    "choices": ["Regelmäßige Wellen in kurzen Abständen von wenigen Zentimetern", "Einzelne dunkle Mulde mit Rissnetz unter der Oberfläche", "Feine, schräg verlaufende Risse an der Fahrkante", "Eingebrannte Stelle durch durchdrehende Räder"],
+    "explanation": "Riffeln sind periodische Wellen auf der Fahrfläche mit kurzer Wellenlänge (wenige Zentimeter). Eine dunkle Mulde mit Rissnetz ist ein Squat, schräge Risse an der Fahrkante sind Head Checks, eine Brandstelle durch durchdrehende Räder ist eine Schleuderstelle.",
+    "grund": "Alte Lösung („besonders an der Bogeninnenschiene“) war fachlich zu eng, Riffeln treten auch in der Geraden auf. Neue Frage grenzt die vier Schienenfehler voneinander ab."
+  }
+}

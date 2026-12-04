@@ -4,15 +4,15 @@
   "questions": [
     {
       "id": "hw-q1",
-      "question": "Wofuer wird eine Gleiswinde eingesetzt?",
+      "question": "Wofür wird eine Gleiswinde eingesetzt?",
       "choices": [
-        "Zum Anheben und seitlichen Verschieben von Schiene bzw. Gleisrost",
-        "Zum Bohren von Loechern in die Schiene",
-        "Zum Messen der Spurweite",
-        "Zum Verschweissen von Schienenenden"
+        "Zum Anheben und seitlichen Verschieben des Gleises",
+        "Zum Spannen der Schiene vor dem Schweißen",
+        "Zum Anziehen der Schwellenschrauben",
+        "Zum Herausziehen alter Schwellen"
       ],
       "correctIndex": 0,
-      "explanation": "Die Gleiswinde ist ein Hebel- bzw. Hydraulikwerkzeug, mit dem Gleisroste angehoben und seitlich gerueckt werden koennen.",
+      "explanation": "Mit der Gleiswinde (Gleishebewinde) werden Schiene bzw. Gleisrost angehoben und seitlich gerückt, z. B. zum Unterstopfen oder Richten.",
       "source": "Gleishebewinde nach DIN 7355 zum Heben und Verschieben von Gleisen",
       "sourceUrl": "https://www.ballschmidt-hebezeuge.de/gleishebewinden"
     },
@@ -20,12 +20,12 @@
       "id": "hw-q2",
       "question": "Was ist eine Schottergabel?",
       "choices": [
-        "Ein Handwerkzeug mit verstaerkten Zinken zum Bearbeiten und Verteilen von Schotter",
-        "Ein Messgeraet fuer die Gleisueberhoehung",
-        "Ein Werkzeug zum Anziehen von Schienenschrauben",
-        "Eine Bezeichnung fuer den Schienenkopf"
+        "Gabel zum Anheben der Schienen am Fuß",
+        "Gabel mit verstärkten Zinken zum Bewegen von Schotter",
+        "Gabel zum Aussieben verschmutzten Schotters",
+        "Gabelförmige Zange zum Tragen von Schwellen"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Die Schottergabel hat besonders stabile, oft leicht gebogene Zinken, um Schotter im Gleisbett zu bewegen und zu verteilen.",
       "source": "Werkzeuge für Gleisbau enthalten Schotterbearbeitungsgeräte (Ausbauhandwerkzeuge)",
       "sourceUrl": "https://geismar.com/storage/2023/06/geismar-track-tools-catalogue-deu.pdf"
@@ -34,57 +34,54 @@
       "id": "hw-q3",
       "question": "Wozu dient ein Schienenheber?",
       "choices": [
-        "Zum leichten Anheben der Schiene, z. B. beim Austausch von Kleineisen",
-        "Zum Schneiden der Schiene auf Laenge",
-        "Zum Reinigen des Schotterbetts",
-        "Zum Anzeichnen der Spurweite"
+        "Zum Anheben der ganzen Schwelle aus dem Schotter",
+        "Zum Tragen der Schiene durch mehrere Personen",
+        "Zum leichten Anheben der Schiene, z. B. für Zwischenlagen",
+        "Zum Ausrichten der Schienenenden beim Schweißen"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "Der Schienenheber ermoeglicht ein gezieltes, kontrolliertes Anheben der Schiene fuer Wartungs- und Austauscharbeiten.",
       "source": "Schienenhebegerät für Nivellierungs- und Stopfarbeiten im Eisenbahnbau",
-      "sourceUrl": "https://www.pandrol.com/de/product/schienen-hebegeraete/",
-      "imageKey": "q-handwerkzeuge-schraube"
+      "sourceUrl": "https://www.pandrol.com/de/product/schienen-hebegeraete/"
     },
     {
       "id": "hw-q4",
-      "question": "Welches Werkzeug wird typischerweise zum Anziehen der Schwellenschrauben verwendet?",
+      "question": "Womit stellt man sicher, dass Schwellenschrauben mit dem richtigen Anzugsmoment angezogen sind?",
       "choices": [
-        "Schraubenschluessel bzw. Drehmomentschluessel",
-        "Schottergabel",
-        "Nivelliergeraet",
-        "Trennschleifmaschine"
+        "Mit dem Steckschlüssel mit Verlängerung",
+        "Mit dem Schlagschrauber auf höchster Stufe",
+        "Mit dem Ringschlüssel nach Gefühl",
+        "Mit dem Drehmomentschlüssel"
       ],
-      "correctIndex": 0,
-      "explanation": "Schwellenschrauben werden mit einem passenden Schraubenschluessel oder Drehmomentschluessel fest und gleichmaessig angezogen.",
-      "source": "Standardwerkzeuge für Befestigungsmittel im Gleisbau",
-      "sourceUrl": "https://www.pandrol.com/de/product/schienen-hebegeraete/",
-      "imageKey": "q-handwerkzeuge-schraube"
+      "correctIndex": 3,
+      "explanation": "Schwellenschrauben müssen mit dem vorgegebenen Anzugsmoment angezogen werden. Zu fest überlastet Spannklemme und Dübel, zu locker lässt die Schiene wandern. Sicher gelingt das nur mit dem Drehmomentschlüssel oder einer Schraubmaschine mit eingestelltem Moment.",
+      "source": "Trackopedia: Handwerkzeuge",
+      "sourceUrl": "https://www.pandrol.com/de/product/schienen-hebegeraete/"
     },
     {
       "id": "hw-q5",
-      "question": "Welche persoenliche Schutzausruestung (PSA) ist beim Arbeiten mit Handwerkzeugen im Gleis grundsaetzlich vorgeschrieben?",
+      "question": "Welche PSA ist beim Arbeiten mit Handwerkzeugen im Gleis grundsätzlich Pflicht?",
       "choices": [
-        "Warnkleidung, Sicherheitsschuhe und Schutzhandschuhe",
-        "Nur eine Schutzbrille",
-        "Nur ein Gehoerschutz",
-        "Keine, da Handwerkzeuge ungefaehrlich sind"
+        "Warnkleidung, Sicherheitsschuhe und Handschuhe",
+        "Warnkleidung, Gehörschutz und Atemschutz",
+        "Helm, Schutzbrille und Gehörschutz",
+        "Sicherheitsschuhe und Auffanggurt"
       ],
       "correctIndex": 0,
-      "explanation": "Im Gleisbereich gilt grundsaetzlich Warnkleidung, dazu je nach Taetigkeit Sicherheitsschuhe und Handschuhe, um Verletzungen zu vermeiden.",
+      "explanation": "Im Gleisbereich ist Warnkleidung immer Pflicht, dazu Sicherheitsschuhe und Handschuhe. Gehörschutz, Schutzbrille oder Atemschutz kommen je nach Tätigkeit hinzu (z. B. beim Trennschleifen).",
       "source": "Persönliche Schutzbedarfsanalyse im Gleisbau (DIN 14032) schreibt PSA gemäß Arbeitsschu…",
-      "sourceUrl": "https://www.ballschmidt-hebezeuge.de/gleishebewinden",
-      "imageKey": "q-handwerkzeuge-senkschraube"
+      "sourceUrl": "https://www.ballschmidt-hebezeuge.de/gleishebewinden"
     },
     {
       "id": "hw-q6",
       "question": "Warum ist bei Arbeiten mit Handwerkzeugen im Gleisbereich besondere Vorsicht geboten?",
       "choices": [
-        "Wegen der Gefahr durch Zugverkehr und schwere Lasten (Quetschgefahr)",
-        "Weil Handwerkzeuge elektrisch betrieben werden",
-        "Weil dabei immer Funken entstehen",
-        "Weil Handwerkzeuge sehr laut sind"
+        "Weil beim Schlagen auf Stahl immer Funken fliegen",
+        "Wegen Zugverkehr und schwerer Lasten (Quetschgefahr)",
+        "Weil im Gleis nur funkenfreies Werkzeug erlaubt ist",
+        "Weil Handwerkzeug vor Gebrauch abgenommen sein muss"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Neben dem allgemeinen Quetsch- und Verletzungsrisiko besteht im Gleisbereich zusaetzlich die Gefahr durch den laufenden Zugverkehr, daher sind Sicherungsmassnahmen zwingend.",
       "source": "Gefährdungen durch den Bahnbetrieb ergeben sich vorrangig aus Zug- und Rangierfahrten […",
       "sourceUrl": "https://www.dguv.de/fb-bauwesen/sachgebiete/gleisbauarbeiten/index.jsp"
@@ -95,50 +92,50 @@
       "choices": [
         "DIN 7350",
         "DIN 7352",
-        "DIN 7354",
-        "DIN 7355"
+        "DIN 7355",
+        "DIN 7354"
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "explanation": "Gleishebewinden sind nach DIN 7355 als Spezialgeräte für den Einsatz im Gleisbau zugelassen.",
       "source": "Die Gleishebewinde nach DIN 7355 wird zum Heben von Gleisen und Weichen verwendet [2026…",
       "sourceUrl": "https://www.ballschmidt-hebezeuge.de/gleishebewinden"
     },
     {
       "id": "handwerkzeuge-g2",
-      "question": "Welche Ausführung einer Gleishebewinde wird durch die einfachere Konfiguration mit seitlichen Streben gekennzeichnet?",
+      "question": "Womit tragen zwei Arbeiter eine Holzschwelle?",
       "choices": [
-        "Ausführung A",
-        "Ausführung B",
-        "Ausführung C",
-        "Ausführung Standard"
+        "Mit der Schienentragzange",
+        "Mit dem Kuhfuß",
+        "Mit der Schottergabel",
+        "Mit der Schwellenzange"
       ],
-      "correctIndex": 0,
-      "explanation": "Die einfache Ausführung A ist mit seitlichen Streben ausgestattet, während Ausführung B eine Fußplatte hat.",
+      "correctIndex": 3,
+      "explanation": "Die Schwellenzange greift die Schwelle seitlich, zwei Personen tragen sie gemeinsam. Für Schienen gibt es eigene Schienentragzangen.",
       "source": "Gleishebewinde in einfacher und verstärkter Ausführung, gefertigt nach DIN 7355 [2026-0…",
       "sourceUrl": "https://www.boecker-hebezeuge.com/produkte/gleisbau/gleishebewinde/index.php"
     },
     {
       "id": "handwerkzeuge-g3",
-      "question": "Welche Ausführung einer Gleishebewinde wird für den sicheren Einsatz empfohlen?",
+      "question": "Womit tragen mehrere Arbeiter eine Schiene von Hand?",
       "choices": [
-        "Ausführung A ohne Fußplatte",
-        "Verstärkte Ausführung B mit Fußplatte",
-        "Ausführung Standard ohne Sicherheitskurbel",
-        "Beide Ausführungen sind gleichwertig"
+        "Mit Schienentragzangen",
+        "Mit Schwellenzangen",
+        "Mit Gleiswinden",
+        "Mit Kuhfüßen als Tragstange"
       ],
-      "correctIndex": 1,
-      "explanation": "Die verstärkte Ausführung B wird aufgrund der zusätzlichen Fußplatte für mehr Stabilität empfohlen.",
-      "source": "Verstärkte Ausführung mit Fussplatte verfügbar [2026-08-XX]",
+      "correctIndex": 0,
+      "explanation": "Schienentragzangen greifen den Schienenkopf. Je nach Länge tragen mehrere Paare die Schiene gemeinsam. Schwellenzangen sind für Schwellen gebaut und halten eine Schiene nicht sicher.",
+      "source": "Trackopedia: Handwerkzeuge",
       "sourceUrl": "https://www.godo-shop.de/Stahlwinde-BOECKER-Gleishebewinde-mit-speziell-geformter-Bodenplatte-TK5000kg"
     },
     {
       "id": "handwerkzeuge-g4",
       "question": "Welchen Zweck erfüllt die selbsthemmende Sicherheitskurbel an einer Gleishebewinde?",
       "choices": [
-        "Erhöht die Hubgeschwindigkeit",
-        "Hält die Last in jeder Höhe sicher fest",
-        "Verhindert das Ablassen des Hebels",
-        "Reduziert den Kraftaufwand beim Heben"
+        "Sie erhöht die Hubgeschwindigkeit",
+        "Sie hält die Last in jeder Höhe sicher fest",
+        "Sie senkt die Last automatisch ab",
+        "Sie verringert den Kraftaufwand beim Heben"
       ],
       "correctIndex": 1,
       "explanation": "Die Sicherheitskurbel (Siku) sorgt dafür, dass die Last auf der Gleiswinde in jeder Höhe sicher gehalten wird.",
@@ -150,96 +147,95 @@
       "question": "Was bedeutet die Tragfähigkeitsangabe \"3.000 kg\" für eine Gleishebewinde?",
       "choices": [
         "Das Eigengewicht des Geräts",
-        "Die maximale Hubkraft (Hubgewicht)",
-        "Die Mindesthöhe zum Ansetzen",
-        "Die maximale Kurbelkraft"
+        "Die Last, ab der die Winde hält",
+        "Die höchste zulässige Last beim Heben",
+        "Die größte Kraft an der Kurbel"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanation": "Die Tragfähigkeit von 3.000 kg bezeichnet die maximale Hubkraft, die das Gerät sicher erheben kann.",
       "source": "Hubkraft 3000 kg",
       "sourceUrl": "https://www.godo-shop.de/Stahlwinde-BOECKER-Gleishebewinde-mit-Fussplatte-TK3000kg"
     },
     {
       "id": "handwerkzeuge-g6",
-      "question": "Was kennzeichnet eine Gleishebewinde mit einem Eigengewicht von 43 kg?",
+      "question": "Mit welchem Handwerkzeug stopft man Schotter unter eine Schwelle?",
       "choices": [
-        "Sie ist in verstärkter Ausführung B für höhere Lasten ausgelegt",
-        "Sie gehört zur einfachen Ausführung A und ist leichter zu handhaben",
-        "Sie hat eine geringere Tragfähigkeit als Modelle mit 29 kg",
-        "Sie benötigt weniger Wartung als andere Modelle"
+        "Mit der Schottergabel",
+        "Mit der Kreuzhacke",
+        "Mit der Gleisschwungramme",
+        "Mit der Stopfhacke"
       ],
-      "correctIndex": 0,
-      "explanation": "Ein Eigengewicht von 43 kg kennzeichnet die verstärkte Ausführung B für die maximale Tragfähigkeit von 10.000 kg.",
-      "source": "verstärkte Ausführung nach DIN 7355",
+      "correctIndex": 3,
+      "explanation": "Mit der Stopfhacke (Stopfpickel) wird der Schotter von Hand unter die Schwelle geschlagen und verdichtet. Die Schottergabel bewegt und verteilt Schotter nur.",
+      "source": "Trackopedia: Handwerkzeuge",
       "sourceUrl": "https://www.boecker-hebezeuge.com/produkte/gleisbau/gleishebewinde/index.php"
     },
     {
       "id": "handwerkzeuge-g7",
       "question": "Wozu dient ein Schwellenhebegerät beim Gleisbau?",
       "choices": [
-        "Zum Reinigen der Weichen",
-        "Zum Bearbeiten von Holzschwellen",
-        "Zum Anheben der Schwelle zur Befestigungsmittel-Anbringung",
-        "Zum Verteilen von Schotter im Bett"
+        "Zum Anheben der Schwelle beim Einbau der Befestigung",
+        "Zum Kürzen von Holzschwellen auf Länge",
+        "Zum Ziehen alter Schwellen aus dem Schotter",
+        "Zum Verteilen von Schotter im Schwellenfach"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "explanation": "Das Schwellenhebegerät dient zum Anheben der Schwelle, damit die Befestigungsmittel zwischen Schiene und Schwelle angebracht werden können.",
       "source": "Anheben Schwelle Befestigungsmittel-Anbringung",
       "sourceUrl": "https://www.trackopedia.com/lexikon/gleisbau-und-instandhaltung/werkzeuge-und-kleinmaschinen/handwerkzeuge"
     },
     {
       "id": "handwerkzeuge-g8",
-      "question": "Wie kann ein Weichenbesen optimiert werden, um die Lebensdauer der Borsten zu gewährleisten?",
+      "question": "Wofür benutzt man im Gleisbau einen Kuhfuß?",
       "choices": [
-        "Durch häufiges Waschen in heißem Wasser",
-        "Durch Klopfen auf der kleinsten Seitenfläche bei Kälte",
-        "Durch Lagern nur bei hohen Temperaturen",
-        "Durch Verwendung von Schmiermitteln"
+        "Zum Herausstoßen festsitzender Hakenschrauben",
+        "Zum Hebeln und zum Ziehen von Nägeln",
+        "Zum Abschlagen festgerosteter Muttern",
+        "Zum Stopfen von Schotter unter die Schwelle"
       ],
       "correctIndex": 1,
-      "explanation": "Zur Vermeidung von Borstenabnutzung empfiehlt das Reinigen des Kunststoffkörpers nur behutsam auf der kleinsten Seitenfläche auszuklopfen.",
-      "source": "Kälte + Seitenfläche Klopfen",
-      "sourceUrl": "https://www.wimmer-buersten.de/de/produkte/weichenbesen",
-      "imageKey": "q-handwerkzeuge-verschiedene-handgefertigte-bursten-und-"
+      "explanation": "Der Kuhfuß ist eine Brechstange mit gespaltenem, gebogenem Ende. Damit hebelt man Bauteile an und zieht Nägel, zum Beispiel Schienennägel aus Holzschwellen.",
+      "source": "Trackopedia: Handwerkzeuge",
+      "sourceUrl": "https://www.wimmer-buersten.de/de/produkte/weichenbesen"
     },
     {
       "id": "handwerkzeuge-g9",
-      "question": "Aus welchen Materialien besteht der Körper eines typischen Weichenbesens?",
+      "question": "Wofür braucht man den Weichenbesen?",
       "choices": [
-        "Stahl und Eisen",
-        "Aluminium und Kupfer",
-        "Kunststoff mit Polypropylen-Fasern",
-        "Holz und Gummi"
+        "Um Schienenstöße vor dem Schweißen zu säubern",
+        "Um Rost von den Gleitstühlen zu bürsten",
+        "Um Schnee und Schmutz aus den Weichenzungen zu kehren",
+        "Um Fett auf die Gleitstühle aufzutragen"
       ],
       "correctIndex": 2,
-      "explanation": "Der Weichenbesenkörper besteht aus Kunststoff, in den Polypropylen-Fasern gestanzt sind.",
-      "source": "Kunststoffkörper mit Polypropylen-Fasern",
+      "explanation": "Mit dem Weichenbesen werden Schnee, Eis, Laub und Schotterkörner zwischen Zunge und Backenschiene entfernt. Sonst kann die Zunge nicht sauber anliegen und die Weiche meldet eine Störung.",
+      "source": "Trackopedia: Handwerkzeuge",
       "sourceUrl": "https://www.wimmer-buersten.de/de/produkte/weichenbesen"
     },
     {
       "id": "handwerkzeuge-g10",
-      "question": "Warum ist beim Einsatz von Weichenbesen zu beachten, dass der Kunststoffkörper bei Kälte spröder wird?",
+      "question": "Warum muss ein Werkzeug mit gesplittertem Stiel aussortiert werden?",
       "choices": [
-        "Um die Borsten besser auf den Schienen zu halten",
-        "Zur Vermeidung von Querreißungen und Bruchgefahr",
-        "Um die Lebensdauer des Besens zu verlängern",
-        "Damit sich kein Schnee am Besen festsetzt"
+        "Weil das Werkzeug dann nicht mehr isoliert",
+        "Weil Splitter in den Schotter fallen können",
+        "Weil es dann nur noch einhändig benutzt werden darf",
+        "Weil der Stiel brechen und verletzen kann"
       ],
-      "correctIndex": 1,
-      "explanation": "Da der Kunststoff bei Kälte spröder wird, ist eine unsachgemäße Belastung in Querrichtung zu vermeiden.",
-      "source": "Weichenbesen wimmer-buersten.de",
+      "correctIndex": 3,
+      "explanation": "Beschädigte Stiele können beim Schlagen brechen, Splitter verletzen die Hände. Werkzeuge vor Gebrauch prüfen und Schäden melden.",
+      "source": "DGUV Information 201-021; Trackopedia: Handwerkzeuge",
       "sourceUrl": "https://www.wimmer-buersten.de/de/produkte/weichenbesen"
     },
     {
       "id": "handwerkzeuge-g11",
-      "question": "Was ist die Hauptfunktion eines Hackenschraubenausstoßers?",
+      "question": "Wozu dient ein Hakenschraubenausstoßer?",
       "choices": [
-        "Zum Reinigen von Schraubenlöchern",
-        "Zum zerstörungsfreien Herausstoßen von ausgehärteten Hackenschrauben",
-        "Zum Anziehen von Muttern an Rippenplatten",
-        "Zum Abbrechen eingedrossener Schraubbolzen"
+        "Festsitzende Hakenschrauben herausstoßen",
+        "Schraubenlöcher im Holz reinigen",
+        "Muttern an der Rippenplatte anziehen",
+        "Abgerissene Schrauben ausbohren"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanation": "Bei längerer Liegedauer verbinden sich die Hackenschrauben mit den Rippenplatten, so dass dieses Spezialwerkzeug das zerstörungsfreie Herausstoßen ermöglicht.",
       "source": "Trackopedia Handwerkzeuge",
       "sourceUrl": "https://www.trackopedia.com/lexikon/gleisbau-und-instandhaltung/werkzeuge-und-kleinmaschinen/handwerkzeuge"
@@ -248,13 +244,13 @@
       "id": "handwerkzeuge-g12",
       "question": "Wozu dient ein Kaltschrotmeißel im Gleisbau?",
       "choices": [
-        "Zum Abtragen von Korrosion von Schienen",
-        "Zum Abschlagen von Schweißwulsten und Entfernen eingeklemmter Muttern",
-        "Zum Bearbeiten von Holzschwellen",
-        "Zum Bohren in Stahlkonstruktionen"
+        "Alte Holzschwellen spalten",
+        "Festgerostete Muttern abschlagen",
+        "Löcher in Stahlträger bohren",
+        "Schweißnähte glatt schleifen"
       ],
       "correctIndex": 1,
-      "explanation": "Der Kaltschrotmeißel wird zum Abschlag von Schweißwulsten verwendet, besonders beim Entfernen von Hackenschrauben-Muttern.",
+      "explanation": "Mit dem Kaltschrotmeißel (Kaltmeißel) lassen sich kalte Stahlteile abschlagen, z. B. festgerostete Muttern oder Schraubenköpfe, die sich nicht mehr lösen lassen.",
       "source": "Trackopedia Handwerkzeuge",
       "sourceUrl": "https://www.trackopedia.com/lexikon/gleisbau-und-instandhaltung/werkzeuge-und-kleinmaschinen/handwerkzeuge"
     },
@@ -262,26 +258,26 @@
       "id": "handwerkzeuge-g13",
       "question": "Wann kommt ein Durchtreiber beim Gleisbau zum Einsatz?",
       "choices": [
-        "Zum Durchbohren von Holzschwellen für Schrauben",
-        "Wenn bei Holzschwellen der Schraubenkopf abgedreht und herausgezogen ist, aber der Rest in der Schwelle bleibt",
-        "Zum Durchtrennen verrosteter Schienenverbindungen",
-        "Zum Durchschlagen von festgeschweißten Muttern"
+        "Um Löcher für Schwellenschrauben vorzubohren",
+        "Um verrostete Laschen vom Steg zu lösen",
+        "Um Schraubenreste aus der Holzschwelle zu schlagen",
+        "Um Dübel in die Betonschwelle zu drücken"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanation": "Bei Holzschwellen dient der Durchtreiber dazu, den Schraubenrest aus der Schwelle herauszuschlagen, wenn nur der Kopf abgedreht wurde.",
       "source": "Trackopedia Handwerkzeuge",
       "sourceUrl": "https://www.trackopedia.com/lexikon/gleisbau-und-instandhaltung/werkzeuge-und-kleinmaschinen/handwerkzeuge"
     },
     {
       "id": "handwerkzeuge-g14",
-      "question": "Wofür wird eine Gleisschwungramme beim Richtungsfehler-Korrektur im Gleis verwendet?",
+      "question": "Wofür wird eine Gleisschwungramme verwendet?",
       "choices": [
-        "Zum vertikalen Heben von Schienen bei Profilfreiheitsmangel",
-        "Zum horizontalen Verschieben des Gleises bei kleineren Richtungsfehlern ohne Stopfmaschine",
-        "Zum Anheben von Weichenzungen beim Ausrichten",
-        "Zum seitlichen Richten der Spurmitte nach Schottern"
+        "Gleis bei Höhenfehlern von Hand anheben",
+        "Vorkopfschotter nach dem Stopfen verdichten",
+        "Schwellen im Schotter auf Abstand rücken",
+        "Gleis bei kleinen Richtungsfehlern seitlich rücken"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanation": "Bei kleineren Richtungsfehlern kann das Gleis mit der Gleisschwungramme horizontal verschoben werden, wenn keine Stopf- und Richtmaschine verfügbar ist.",
       "source": "Trackopedia Heben Richten Verdichten",
       "sourceUrl": "https://www.trackopedia.com/lexikon/gleisbau-und-instandhaltung/maschineller-gleisbau/heben-richten-verdichten"
@@ -290,13 +286,13 @@
       "id": "handwerkzeuge-g15",
       "question": "Welchen Zweck hat ein Dechsel bei der Instandhaltung von Holzschwellen?",
       "choices": [
-        "Zum Einschlagen von Schwellenschrauben",
-        "Zur Herausarbeitung von zerfasertem und zersplittertem Holz bei Einkerbungen",
-        "Zum Abstreichen von Lack auf den Schwellen",
-        "Zum Bearbeiten von Metallschienenenden"
+        "Schwelle unter der Rippenplatte eben abarbeiten",
+        "Schwellenschrauben in das Holz einschlagen",
+        "Holzschwellen auf die richtige Länge kürzen",
+        "Rippenplatte auf der Schwelle ausrichten"
       ],
-      "correctIndex": 1,
-      "explanation": "Der Dechsel entfernt durch äußere Einflüsse beschädigtes Holz, wodurch weniger witterungsbedingte Angriffsflächen entstehen.",
+      "correctIndex": 0,
+      "explanation": "Mit dem Dechsel wird die Holzschwelle an der Auflagefläche der Rippenplatte bearbeitet: Zerfasertes oder eingedrücktes Holz wird abgearbeitet, damit die Platte wieder eben aufliegt.",
       "source": "Dechsel (2024)",
       "sourceUrl": "https://www.trackopedia.com/lexikon/gleisbau-und-instandhaltung/werkzeuge-und-kleinmaschinen/handwerkzeuge"
     },
@@ -304,10 +300,10 @@
       "id": "handwerkzeuge-g16",
       "question": "Wozu dient ein Weichenmontierhebel im Gleisbau?",
       "choices": [
-        "Zum Lösen von Muttern an Schienenstößen",
-        "Zu kleinen und wendigen Arbeiten in Zwischenräumen bei Weichenzungen oder Antriebselementen",
-        "Zum Anheben ganzer Schwellen im Wechselbereich",
-        "Zum Bohren von Montageöffnungen in Holzschwellen"
+        "Muttern an verlaschten Schienenstößen lösen",
+        "Kleine Arbeiten in engen Bereichen der Weiche",
+        "Ganze Weichenschwellen aus dem Schotter heben",
+        "Löcher für Schrauben in Holzschwellen bohren"
       ],
       "correctIndex": 1,
       "explanation": "Beim Weicheneinbau sind kleine, wendige Werkzeuge notwendig, die in den Zwischenräumen beim Antrieb oder bei den Zungen verwendet werden können.",

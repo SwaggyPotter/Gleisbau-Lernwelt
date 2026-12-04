@@ -38,7 +38,7 @@
   </div>
 
   <ng-template #stateBlock>
-    <ion-spinner *ngIf="loading"></ion-spinner>
+    <app-lade *ngIf="loading" text="Fragen werden geladen …"></app-lade>
     <p *ngIf="error">{{ error }}</p>
   </ng-template>
 </ion-content>

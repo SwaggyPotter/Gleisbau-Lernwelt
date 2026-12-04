@@ -21,6 +21,7 @@ export type ShowPhase = 'warten' | 'runde' | 'frage' | 'ende';
 export interface BuehnenStand {
   code: string;
   rev: number;
+  quizId: number | null;
   phase: ShowPhase;
   runde: 'haupt' | 'final';
   index: number;

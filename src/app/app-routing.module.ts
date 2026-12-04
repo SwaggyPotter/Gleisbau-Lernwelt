@@ -87,6 +87,11 @@ const routes: Routes = [
           .then(m => m.SchienenratenModule)
       },
       {
+        path: 'zusatz/kleineisen',
+        loadChildren: () => import('./modules/zusatz/kleineisen/kleineisen.module')
+          .then(m => m.KleineisenModule)
+      },
+      {
         path: 'zusatz/quizduell',
         loadChildren: () => import('./modules/zusatz/quizduell/quizduell.module')
           .then(m => m.QuizduellModule)
@@ -124,6 +129,11 @@ const routes: Routes = [
           .then(m => m.LernfortschrittModule)
       },
       {
+        path: 'bibliothek',
+        loadChildren: () => import('./modules/bibliothek/bibliothek.module')
+          .then(m => m.BibliothekModule)
+      },
+      {
         path: 'zusatz/glossar',
         loadChildren: () => import('./modules/zusatz/glossar/glossar.module')
           .then(m => m.GlossarModule)
@@ -139,8 +149,8 @@ const routes: Routes = [
           .then(m => m.FormelsammlungModule)
       },
       {
+        // seit 2026-11-15 für alle mit Seiten-Login (Seiten-Gate-Guard gilt weiter), kein Konto nötig
         path: 'forum',
-        canActivate: [authGuard],
         loadChildren: () => import('./modules/forum/forum.module')
           .then(m => m.ForumModule)
       },
@@ -176,6 +186,12 @@ const routes: Routes = [
         path: 'quellenverzeichnis',
         loadChildren: () => import('./quellenverzeichnis/quellenverzeichnis.module')
           .then(m => m.QuellenverzeichnisPageModule)
+      },
+      {
+        path: 'datenschutz',
+        data: { oeffentlich: true },
+        loadChildren: () => import('./datenschutz/datenschutz.module')
+          .then(m => m.DatenschutzPageModule)
       },
       {
         path: 'rechte',

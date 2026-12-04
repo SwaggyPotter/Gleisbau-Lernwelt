@@ -4,331 +4,325 @@
   "questions": [
     {
       "id": "LF11-Q1",
-      "question": "Was gehoert zum Oberbau?",
+      "question": "Mit welcher Formel berechnet man die Pfeilhöhe in Sehnenmitte?",
       "choices": [
-        "Schienen, Schwellen, Schotter, Kleineisen",
-        "Asphalt",
-        "Pflaster",
-        "Betonfundamente"
+        "hf = ls² / (8 · r)",
+        "hf = ls / (8 · r)",
+        "hf = 8 · r / ls²",
+        "hf = ls² / (2 · r)"
       ],
       "correctIndex": 0,
-      "explanation": "Diese Elemente bilden den eigentlichen Gleisoberbau.",
-      "source": "Oberbau = Gleisbettung, Schotter und Schienenunterstützung mit Befestigungsmitteln (Sta…",
-      "sourceUrl": "https://de.wikipedia.org/wiki/Oberbau_(Eisenbahn)"
+      "explanation": "hf = ls² / (8 · r) mit Sehnenlänge ls und Radius r (beide in m). ls²/(2r) wäre die Ordinate y von der Tangente aus – eine typische Verwechslung.",
+      "source": "Formelsammlung Gleisbau, Kap. 1 Pfeilhöhe",
+      "sourceUrl": ""
     },
     {
       "id": "LF11-Q2",
-      "question": "Die Spurweite beschreibt ...",
+      "question": "Wie groß ist die Pfeilhöhe an einer 20-m-Sehne im Bogen mit r = 500 m?",
       "choices": [
-        "den Abstand der Schieneninnenkanten",
-        "die Schienenhoehe",
-        "die Laenge",
-        "das Gewicht"
+        "10 mm",
+        "100 mm",
+        "40 mm",
+        "400 mm"
       ],
-      "correctIndex": 0,
-      "explanation": "Die Spurweite ist ein zentraler Sicherheitsparameter des Gleises.",
-      "source": "Wikipedia, Artikel Spurweite (Schienenverkehr) (eigene Zusammenfassung, Stand 2024-08)",
-      "sourceUrl": "https://de.wikipedia.org/wiki/Spurweite_(Schienenverkehr)"
+      "correctIndex": 1,
+      "explanation": "hf = 20² / (8 · 500) = 400 / 4000 = 0,1 m = 100 mm.",
+      "source": "Formelsammlung Gleisbau, Kap. 1 Pfeilhöhe",
+      "sourceUrl": ""
     },
     {
       "id": "LF11-Q3",
-      "question": "Wozu dienen Kleineisen?",
+      "question": "Der Radius wird verdoppelt, die Sehne bleibt gleich. Wie ändert sich die Pfeilhöhe?",
       "choices": [
-        "Befestigung der Schiene auf der Schwelle",
-        "Entwaesserung",
-        "Laermschutz",
-        "Markierung"
+        "Sie verdoppelt sich",
+        "Sie wird ein Viertel so groß",
+        "Sie halbiert sich",
+        "Sie bleibt gleich"
       ],
-      "correctIndex": 0,
-      "explanation": "Kleineisen halten Schiene und Spur in definierter Lage.",
-      "source": "Trackopedia, Lexikonartikel Kleineisen (eigene Zusammenfassung, Stand 2024-08)",
-      "sourceUrl": "https://www.trackopedia.com/lexikon/infrastruktur/oberbau/befestigungsmittel/kleineisen"
+      "correctIndex": 2,
+      "explanation": "hf = ls² / (8 · r): Der Radius steht im Nenner und nicht im Quadrat. Doppelter Radius bedeutet also halbe Pfeilhöhe. Ein Viertel ergäbe sich bei halber Sehnenlänge.",
+      "source": "Formelsammlung Gleisbau, Kap. 1 Pfeilhöhe",
+      "sourceUrl": ""
     },
     {
       "id": "LF11-Q4",
-      "question": "Warum wird gestopft?",
+      "question": "An einer 20-m-Sehne werden 50 mm Pfeilhöhe gemessen. Welcher Radius liegt vor?",
       "choices": [
-        "um das Gleis lagegerecht zu fixieren",
-        "um Schotter zu reinigen",
-        "um Schwellen zu kuerzen",
-        "wegen Optik"
+        "500 m",
+        "2000 m",
+        "100 m",
+        "1000 m"
       ],
-      "correctIndex": 0,
-      "explanation": "Stopfen verdichtet den Schotter unter der Schwelle und stellt die Lage ein.",
-      "source": "Wikipedia, Artikel Stopfen (Gleisbau) (eigene Zusammenfassung, Stand 2024-08)",
-      "sourceUrl": "https://de.wikipedia.org/wiki/Stopfen_(Gleisbau)"
+      "correctIndex": 3,
+      "explanation": "r = ls² / (8 · hf) = 400 / (8 · 0,05) = 400 / 0,4 = 1000 m. Pfeilhöhe vorher in m umrechnen!",
+      "source": "Formelsammlung Gleisbau, Kap. 1 Pfeilhöhe",
+      "sourceUrl": ""
     },
     {
       "id": "LF11-Q5",
-      "question": "Warum wird das Gleis vermessen?",
+      "question": "Wie ändert sich die Krümmung im Übergangsbogen (Klothoide)?",
       "choices": [
-        "zur Kontrolle der Sicherheit und Fahrqualitaet",
-        "nur fuer Dokumentation",
-        "fuer Abrechnung",
-        "wegen Optik"
+        "Gleichmäßig von null bis zur Krümmung des Kreisbogens",
+        "Sie bleibt über die ganze Länge gleich",
+        "Sie springt am Anfang auf den vollen Wert",
+        "Sie nimmt vom Kreisbogen zur Geraden zu"
       ],
       "correctIndex": 0,
-      "explanation": "Nur gemessene Gleislagen sind sicher und betrieblich belastbar.",
-      "source": "Peters Rail, Seite Gleisvermessung (eigene Zusammenfassung)",
-      "sourceUrl": "https://www.petersrail.eu/gleisvermessung/"
+      "explanation": "Im Übergangsbogen wächst die Krümmung gleichmäßig (linear) von 0 (Gerade) bis 1/r (Kreisbogen). So entsteht kein Ruck.",
+      "source": "Formelsammlung Gleisbau, Kap. 3 Übergangsbogen",
+      "sourceUrl": ""
     },
     {
       "id": "LF11-Q6",
-      "question": "Was erfolgt nach dem Stopfen?",
+      "question": "Mit welcher Formel rechnet man die ausgleichende Überhöhung u₀?",
       "choices": [
-        "Vermessen und Nachrichten",
-        "Schienen abbauen",
-        "Planum entfernen",
-        "Asphaltieren"
+        "u₀ = 11,8 · r / v²",
+        "u₀ = 11,8 · v² / r",
+        "u₀ = 6,5 · v / r",
+        "u₀ = v² / (12,96 · r)"
       ],
-      "correctIndex": 0,
-      "explanation": "Nach Stopfarbeiten wird die Lage gemessen und gezielt nachgerichtet.",
-      "source": "2024-08-26",
-      "sourceUrl": "https://de.wikipedia.org/wiki/Stopfen_(Gleisbau)"
+      "correctIndex": 1,
+      "explanation": "u₀ = 11,8 · v² / r (v in km/h, r in m, u₀ in mm). v²/(12,96·r) ist die Querbeschleunigung ohne Überhöhung.",
+      "source": "Formelsammlung Gleisbau, Kap. 11 Überhöhung",
+      "sourceUrl": ""
     },
     {
       "id": "LF11-Q7",
-      "question": "Was ist im Gleisbereich lebenswichtig?",
+      "question": "Ab welchem Bogenradius verlangt die EBO eine Spurerweiterung?",
       "choices": [
-        "Sicherung gegen Zugverkehr",
-        "schneller arbeiten",
-        "Handy",
-        "Abkuerzungen"
+        "Unter 300 m",
+        "Unter 500 m",
+        "Unter 175 m",
+        "Unter 1000 m"
       ],
-      "correctIndex": 0,
-      "explanation": "Wirksame Sicherung gegen Zugverkehr hat absolute Prioritaet.",
-      "source": "2024-08-26",
-      "sourceUrl": "https://www.uv-bund-bahn.de/praevention/fachthemen/bahn/projekte/safety-check-fuer-den-gleisbau"
+      "correctIndex": 2,
+      "explanation": "Nach § 5 EBO gelten für Radien unter 175 m erhöhte Mindestspurweiten (Spurerweiterung), damit die Radsätze zwängungsfrei durchlaufen.",
+      "source": "§ 5 EBO",
+      "sourceUrl": "https://www.gesetze-im-internet.de/ebo/__5.html"
     },
     {
       "id": "LF11-Q8",
-      "question": "Was ist ein sicherheitsrelevanter Fehler?",
+      "question": "Mit welcher Näherung steckt man einen Kreisbogen von der Tangente aus ab?",
       "choices": [
-        "falsche Spurweite oder lose Befestigungen",
-        "schmutziger Schotter",
-        "fehlende Farbe",
-        "Werkzeug"
+        "y ≈ x² / (8 · r)",
+        "y ≈ x³ / (6 · r)",
+        "y ≈ 2 · r / x²",
+        "y ≈ x² / (2 · r)"
       ],
-      "correctIndex": 0,
-      "explanation": "Lage- und Befestigungsfehler betreffen direkt die Betriebssicherheit.",
-      "source": "2024-08-26",
-      "sourceUrl": "https://de.wikipedia.org/wiki/Gleisgeometrie"
+      "correctIndex": 3,
+      "explanation": "Für die Ordinate y im Abstand x vom Bogenanfang gilt näherungsweise y ≈ x²/(2r). x²/(8r) ist die Pfeilhöhenformel (mit Sehne), x³/(6·r·lü) gehört zum Übergangsbogen.",
+      "source": "Formelsammlung Gleisbau, Kap. 2 Kreisbogen",
+      "sourceUrl": ""
     },
     {
       "id": "LF11-Q9",
-      "question": "Der Oberbau besteht aus ...",
+      "question": "Bis zu welchem Abstand x gilt die Näherung y ≈ x²/(2r) als ausreichend genau?",
       "choices": [
-        "Schiene, Schwelle und Schotter",
-        "nur Schiene",
-        "nur Beton",
-        "Pflaster und Asphalt"
+        "Bis x = r / 10",
+        "Bis x = r / 2",
+        "Bis x = r",
+        "Bis x = 2 · r"
       ],
       "correctIndex": 0,
-      "explanation": "Diese Elemente bilden zusammen die tragende Gleisstruktur oben.",
-      "source": "2024-08-26",
-      "sourceUrl": "https://de.wikipedia.org/wiki/Oberbau_(Eisenbahn)"
+      "explanation": "Bis x ≤ r/10 ist der Fehler der Näherung vernachlässigbar. Darüber muss genau gerechnet werden: y = r − √(r² − x²).",
+      "source": "Formelsammlung Gleisbau, Kap. 2 Kreisbogen",
+      "sourceUrl": ""
     },
     {
       "id": "LF11-Q10",
-      "question": "Der Unterbau ...",
+      "question": "Welche Schiene ist im überhöhten Bogen die Bezugsschiene für die Höhe?",
       "choices": [
-        "traegt den Oberbau",
-        "ersetzt den Oberbau",
-        "ist nur fuer Optik",
-        "ist entbehrlich"
+        "Die bogenäußere Schiene",
+        "Die bogeninnere Schiene",
+        "Eine gedachte Schiene in Gleismitte",
+        "Immer die rechte Schiene in km-Richtung"
       ],
-      "correctIndex": 0,
-      "explanation": "Ohne tragfaehigen Unterbau kann die Gleisstruktur nicht dauerhaft funktionieren.",
-      "source": "2024-08-26",
-      "sourceUrl": "https://de.wikipedia.org/wiki/Unterbau_(Eisenbahn)"
+      "correctIndex": 1,
+      "explanation": "Die Höhe (Gradiente) wird an der bogeninneren Schiene geführt. Die äußere Schiene wird um das Maß der Überhöhung angehoben.",
+      "source": "Trackopedia: Überhöhung",
+      "sourceUrl": ""
     },
     {
       "id": "LF11-Q11",
-      "question": "Die Spurweite ist ...",
+      "question": "Wohin drückt ein Bogen im lückenlosen Gleis bei großer Hitze?",
       "choices": [
-        "sicherheitsrelevant",
-        "nur eine Kennzahl",
-        "nur fuer Statistik",
-        "unwichtig"
+        "Nach innen",
+        "Nach oben aus dem Schotter",
+        "Nach außen",
+        "In Längsrichtung zum Bogenanfang"
       ],
-      "correctIndex": 0,
-      "explanation": "Spurweitenfehler koennen unmittelbar zu Betriebsgefaehrdungen fuehren.",
-      "source": "Wikipedia",
-      "sourceUrl": "https://de.wikipedia.org/wiki/Spurweite_(Schienenverkehr)"
+      "correctIndex": 2,
+      "explanation": "Bei Hitze entsteht Druckspannung. Der Bogen will sich „ausbeulen“ und drückt nach außen. Bei Kälte (Zugspannung) zieht er nach innen. Deshalb ist der Vorkopfschotter an der Bogenaußenseite so wichtig.",
+      "source": "Trackopedia: Lückenloses Gleis",
+      "sourceUrl": ""
     },
     {
       "id": "LF11-Q12",
-      "question": "Kleineisen haben die Hauptaufgabe ...",
+      "question": "Was gibt das Seitenmaß an einem Gleisvermarkungspunkt an?",
       "choices": [
-        "die Schiene zu befestigen",
-        "den Schotter zu reinigen",
-        "Wasser abzufuehren",
-        "Lack aufzutragen"
+        "Die Höhe des Festpunkts über NN",
+        "Die Kilometrierung des Festpunkts",
+        "Den Radius des Bogens am Festpunkt",
+        "Den Sollabstand vom Festpunkt zum Gleis"
       ],
-      "correctIndex": 0,
-      "explanation": "Sie sorgen fuer die sichere Verbindung zwischen Schiene und Schwelle.",
-      "source": "Trackopedia",
-      "sourceUrl": "https://www.trackopedia.com/lexikon/infrastruktur/oberbau/befestigungsmittel/kleineisen"
+      "correctIndex": 3,
+      "explanation": "Am Gleisvermarkungspunkt (z. B. an einem Mast) stehen Seitenmaß und Höhenmaß. Mit dem Seitenmaß prüft und richtet man die Lage des Gleises gegenüber dem Festpunkt.",
+      "source": "Trackopedia: Gleisvermarkung",
+      "sourceUrl": ""
     },
     {
       "id": "LF11-Q13",
-      "question": "Schotterbett hat unter anderem die Aufgabe ...",
+      "question": "Wie groß ist die Krümmung eines Bogens mit r = 500 m?",
       "choices": [
-        "Lastverteilung und Entwaesserung",
-        "nur Markierung",
-        "nur Daemmung",
-        "nur Gewichtserhoehung"
+        "2 1/km",
+        "0,5 1/km",
+        "5 1/km",
+        "20 1/km"
       ],
       "correctIndex": 0,
-      "explanation": "Schotter sichert Lastabtrag, Lagehaltung und Wasserabfluss.",
-      "source": "Trackopedia",
-      "sourceUrl": "https://www.trackopedia.com/lexikon/infrastruktur/oberbau/schotter/"
+      "explanation": "k = 1000 / r = 1000 / 500 = 2 1/km.",
+      "source": "Formelsammlung Gleisbau, Kap. 14 Krümmung",
+      "sourceUrl": ""
     },
     {
       "id": "LF11-Q14",
-      "question": "Stopfen dient vor allem ...",
+      "question": "Wie lang wird eine gerade Rampe mit 100 mm Überhöhungsänderung und Neigung 1:400?",
       "choices": [
-        "dem Einstellen der Gleislage",
-        "dem Wechsel der Schiene",
-        "dem Schottertransport",
-        "der Optik"
+        "4 m",
+        "40 m",
+        "25 m",
+        "400 m"
       ],
-      "correctIndex": 0,
-      "explanation": "Durch Stopfen wird Schotter gezielt unter die Schwellen eingebracht und verdichtet.",
-      "source": "Wacker Neuson",
-      "sourceUrl": "https://www.wackerneuson.de/insights-ueberblick/was-ist-gleisbau-aufgaben-maschinen-und-loesungen-im-ueberblick"
+      "correctIndex": 1,
+      "explanation": "lR = m · Δu / 1000 = 400 · 100 / 1000 = 40 m.",
+      "source": "Formelsammlung Gleisbau, Kap. 12 Rampen",
+      "sourceUrl": ""
     },
     {
       "id": "LF11-Q15",
-      "question": "Beim Stopfen sind moeglich ...",
+      "question": "Was bedeutet ein Überhöhungsfehlbetrag (uf > 0)?",
       "choices": [
-        "Hand- und Maschinenverfahren",
-        "nur Handstopfen",
-        "nur Maschinenstopfen",
-        "kein Stopfen"
+        "Die vorhandene Überhöhung ist größer als die ausgleichende",
+        "Die Überhöhungsrampe ist zu kurz",
+        "Die vorhandene Überhöhung ist kleiner als die ausgleichende",
+        "Die Spurweite im Bogen ist zu klein"
       ],
-      "correctIndex": 0,
-      "explanation": "Je nach Baustelle kommen manuelle oder maschinelle Verfahren zum Einsatz.",
-      "source": "Wikipedia",
-      "sourceUrl": "https://de.wikipedia.org/wiki/Stopfen_(Gleisbau)"
+      "correctIndex": 2,
+      "explanation": "uf = u₀ − u. Ist uf positiv, fährt der Zug schneller als „ausgeglichen“ – die Fahrgäste spüren eine Querbeschleunigung nach außen.",
+      "source": "Formelsammlung Gleisbau, Kap. 11 Überhöhung",
+      "sourceUrl": ""
     },
     {
       "id": "LF11-Q16",
-      "question": "Warum ist Gleisvermessung wichtig?",
+      "question": "Ein langsamer Güterzug fährt durch einen stark überhöhten Bogen. Was passiert?",
       "choices": [
-        "sie sichert Fahrqualitaet",
-        "nur fuer Fotos",
-        "nur fuer Abrechnung",
-        "nur fuer Statistiken"
+        "Er wird stark nach außen gedrückt",
+        "Die Außenschiene wird stärker belastet",
+        "Nichts, langsame Züge sind immer ausgeglichen",
+        "Er wird nach innen gedrückt (Überhöhungsüberschuss)"
       ],
-      "correctIndex": 0,
-      "explanation": "Messdaten sind Grundlage fuer sichere und ruhige Fahrdynamik.",
-      "source": "Gleisqualitaet sichert Fahrcomfort und Sicherheit`",
-      "sourceUrl": "https://www.sitech.de/ingenieurleistungen/gleisbauvermessung"
+      "correctIndex": 3,
+      "explanation": "Fährt ein Zug langsamer als für die Überhöhung „passend“, ist uf negativ (Überschuss). Er wird zur Bogeninnenseite gedrückt – die Innenschiene wird stärker belastet.",
+      "source": "Formelsammlung Gleisbau, Kap. 9/11",
+      "sourceUrl": ""
     },
     {
       "id": "LF11-Q17",
-      "question": "Nach dem Stopfen wird das Gleis ...",
+      "question": "Wo wird die Überhöhung zwischen Gerade und Kreisbogen meist aufgebaut?",
       "choices": [
-        "kontrolliert und nachgerichtet",
-        "abgebaut",
-        "ignoriert",
-        "asphaltiert"
+        "In der Rampe im Bereich des Übergangsbogens",
+        "Erst in der Mitte des Kreisbogens",
+        "Schon auf der Geraden vor dem Bogen",
+        "Am Bogenende zur nächsten Geraden"
       ],
       "correctIndex": 0,
-      "explanation": "Kontrolle nach Stopfarbeiten ist fester Teil des Einbauprozesses.",
-      "source": "Stopfen erfordert Kontrolle und Nachrichten`",
-      "sourceUrl": "https://www.plassertheurer.com/fileadmin/user_upload/Mediathek/Publikationen/EI_9_2024_Phasen_des_Stopfprozesses.pdf"
+      "explanation": "Die Überhöhungsrampe liegt in der Regel im Übergangsbogen: Krümmung und Überhöhung wachsen gemeinsam, am Kreisbogenanfang ist die volle Überhöhung erreicht.",
+      "source": "Ril 800.0110; Formelsammlung Kap. 12",
+      "sourceUrl": ""
     },
     {
       "id": "LF11-Q18",
-      "question": "Welche Schwellenart ist Standard?",
+      "question": "Wie hängt die Ordinate y im Übergangsbogen vom Abstand x ab?",
       "choices": [
-        "Betonschwellen",
-        "Holzschwellen",
-        "Stahlschwellen",
-        "Kunststoffschwellen"
+        "Mit x hoch zwei",
+        "Mit x hoch drei",
+        "Linear mit x",
+        "Mit der Wurzel aus x"
       ],
-      "correctIndex": 0,
-      "explanation": "Im Regeloberbau werden heute ueberwiegend Betonschwellen verwendet.",
-      "source": "Betonschwellen sind heute Standard`",
-      "sourceUrl": "https://de.wikipedia.org/wiki/Schwelle_(Bahn)",
-      "imageKey": "q-lf11-rail-track"
+      "correctIndex": 1,
+      "explanation": "Kubische Parabel: y = x³ / (6 · r · lü). Doppelter Abstand bedeutet also achtfache Ordinate.",
+      "source": "Formelsammlung Gleisbau, Kap. 3 Übergangsbogen",
+      "sourceUrl": ""
     },
     {
       "id": "LF11-Q19",
-      "question": "Holzschwellen sind heute vor allem ...",
+      "question": "Wann darf ein Kreisbogen ohne Übergangsbogen an eine Gerade anschließen?",
       "choices": [
-        "fuer Sonderfaelle",
-        "immer Standard",
-        "verboten",
-        "nur fuer Tunnel"
+        "Wenn der Bogen kürzer als 100 m ist",
+        "Nie, ein Übergangsbogen ist Pflicht",
+        "Wenn der Krümmungssprung klein genug ist",
+        "Nur bei Radien unter 300 m"
       ],
-      "correctIndex": 0,
-      "explanation": "Holzschwellen kommen meist in besonderen Bereichen zum Einsatz.",
-      "source": "Holzschwellen nur in Sonderfällen`",
-      "sourceUrl": "https://www.holzschwellenoberbau.de/technische-infos/einsatzgebiete-der-holzschwelle-heute/",
-      "imageKey": "q-lf11-rail-track"
+      "correctIndex": 2,
+      "explanation": "Ist der Krümmungssprung Δk = 1000/r klein (große Radien, niedrige Geschwindigkeit), kann der Übergangsbogen entfallen. Grenzwert nach Formelsammlung: 9000/v².",
+      "source": "Formelsammlung Gleisbau, Kap. 14 Krümmung und Ruck",
+      "sourceUrl": ""
     },
     {
       "id": "LF11-Q20",
-      "question": "Lose Kleineisen sind ...",
+      "question": "Womit misst man im Bogen von Hand die Pfeilhöhe?",
       "choices": [
-        "gefaehrlich",
-        "unproblematisch",
-        "nur optisch auffaellig",
-        "normal"
+        "Mit der Spurmesslehre",
+        "Mit der Nivellierlatte",
+        "Mit dem Verschleißmesser",
+        "Mit gespannter Sehne und Maßstab"
       ],
-      "correctIndex": 0,
-      "explanation": "Befestigungsfehler beeinflussen Spur- und Lagehaltung unmittelbar.",
-      "source": "Lose Kleinteile sind gefährlich`",
-      "sourceUrl": "https://www.uv-bund-bahn.de/fileadmin/mediastore/files/201-021.pdf",
-      "imageKey": "q-lf11-rail-track"
+      "correctIndex": 3,
+      "explanation": "Eine Schnur bzw. Messsehne wird an der Fahrkante der Außenschiene gespannt; in Sehnenmitte wird der Abstand zur Fahrkante gemessen.",
+      "source": "Trackopedia: Pfeilhöhenmessung",
+      "sourceUrl": ""
     },
     {
       "id": "LF11-Q21",
-      "question": "Die groesste Gefahr im Gleisbereich ist oft ...",
+      "question": "Warum gibt es für Stopfarbeiten im lückenlosen Gleis Temperaturgrenzen?",
       "choices": [
-        "Zugverkehr",
-        "Farbmangel",
-        "fehlende Notizen",
-        "leichter Regen"
+        "Weil frisch gestopftes Gleis bei Hitze verwerfen kann",
+        "Weil sich die Schienen bei Hitze nicht anheben lassen",
+        "Weil der Schotter bei Kälte zu hart zum Stopfen ist",
+        "Weil die Messanlage der Maschine bei Hitze ungenau ist"
       ],
       "correctIndex": 0,
-      "explanation": "Gegen Zugverkehr muss immer wirksam gesichert werden.",
-      "source": "DGUV Regelwerk zum Gleisbau",
-      "sourceUrl": "https://www.dguv.de/fb-bauwesen/sachgebiete/gleisbauarbeiten/regelwerk_gleisbau/index.jsp",
-      "imageKey": "q-lf11-rail-track"
+      "explanation": "Stopfen lockert den Schotter und senkt den Querverschiebewiderstand. Bei hohen Schienentemperaturen (Druckspannung) droht dann eine Gleisverwerfung – besonders im Bogen.",
+      "source": "Ril 824; Trackopedia: Lückenloses Gleis",
+      "sourceUrl": ""
     },
     {
       "id": "LF11-Q22",
-      "question": "Warnkleidung im Gleisbau ist ...",
+      "question": "Ein Gleisbogen hat r = 250 m. Was gilt für die Spurweite?",
       "choices": [
-        "Pflicht",
-        "nur bei Nacht",
-        "optional",
-        "nur fuer Gaeste"
+        "Spurerweiterung um 15 mm vorgeschrieben",
+        "Keine Spurerweiterung nach EBO, Grundmaß 1435 mm",
+        "Spurerweiterung um 5 mm vorgeschrieben",
+        "Spurverengung um 5 mm vorgeschrieben"
       ],
-      "correctIndex": 0,
-      "explanation": "Sichtbarkeit ist eine zentrale Schutzmassnahme im Gleisbereich.",
-      "source": "DGUV Vorschrift 78",
-      "sourceUrl": "https://publikationen.dguv.de/widgets/pdf/download/article/1529",
-      "imageKey": "q-lf11-rail-track"
+      "correctIndex": 1,
+      "explanation": "Die EBO verlangt erhöhte Spurweiten erst unter 175 m. Bei 250 m gilt das Grundmaß 1435 mm.",
+      "source": "§ 5 EBO",
+      "sourceUrl": "https://www.gesetze-im-internet.de/ebo/__5.html"
     },
     {
       "id": "LF11-Q23",
-      "question": "Welcher Grundsatz gilt immer?",
+      "question": "Was passiert, wenn ein zu wenig überhöhter Bogen schnell befahren wird?",
       "choices": [
-        "Sicherheit geht vor Zeitdruck",
-        "Zeitdruck geht vor Sicherheit",
-        "Abkuerzungen sind erlaubt",
-        "Messungen sind optional"
+        "Querbeschleunigung nach innen, mehr Verschleiß innen",
+        "Querbeschleunigung nach außen, mehr Verschleiß innen",
+        "Querbeschleunigung nach außen, mehr Verschleiß außen",
+        "Querbeschleunigung nach innen, mehr Verschleiß außen"
       ],
-      "correctIndex": 0,
-      "explanation": "Gerade im Gleisbereich hat sichere Ausfuehrung absolute Prioritaet.",
-      "source": "SAFETY CHECK Gleisbau",
-      "sourceUrl": "https://www.uv-bund-bahn.de/praevention/fachthemen/bahn/projekte/safety-check-fuer-den-gleisbau",
-      "imageKey": "q-lf11-rail-track"
+      "correctIndex": 2,
+      "explanation": "Zu wenig Überhöhung bedeutet Fehlbetrag: Die Fahrgäste spüren eine Beschleunigung nach außen, die Außenschiene wird stärker belastet und verschleißt schneller.",
+      "source": "Formelsammlung Gleisbau, Kap. 9 Querbeschleunigung",
+      "sourceUrl": ""
     }
   ]
 }

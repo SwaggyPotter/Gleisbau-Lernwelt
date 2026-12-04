@@ -12,6 +12,7 @@ import {
   mm,
   KATEGORIE_BEISPIEL,
   FORMEN_FLAECHE,
+  GLEISBAU_PROFILE,
 } from '../../../../shared/schienenprofile';
 
 type Modus = 'formen' | 'profil' | 'werte';
@@ -72,7 +73,12 @@ export class SchienenratenPage {
   profilRunde!: ProfilRunde;
   profilAntwort: SchienenProfil | null = null;
 
+  /** Modus 3: nur die Gleisbau-Regelprofile (Standard) oder alle Profile der Tabelle */
+  werteAuswahl: 'gleisbau' | 'alle' = 'gleisbau';
+  readonly gleisbauProfile = GLEISBAU_PROFILE;
   werteProfil!: SchienenProfil;
+  /** zaehlt hoch, damit die Eingabefelder bei jedem neuen Profil leer neu entstehen */
+  werteRunde = 0;
   wertePfad = '';
   werteBem!: Bemassung;
   werteEingabe: WerteEingabe = { hoehe: null, fussbreite: null, kopfbreite: null, steg: null };
@@ -170,12 +176,21 @@ export class SchienenratenPage {
   // ---------------- Modus 3: Werte eintragen ----------------
 
   neueWerteRunde(): void {
-    this.werteProfil = PROFILE[Math.floor(Math.random() * PROFILE.length)];
+    const liste = this.werteAuswahl === 'gleisbau' ? GLEISBAU_PROFILE : PROFILE;
+    const kandidaten = liste.filter((x) => x !== this.werteProfil); // nicht zweimal dasselbe hintereinander
+    this.werteProfil = kandidaten[Math.floor(Math.random() * kandidaten.length)];
     const p = this.werteProfil;
     this.wertePfad = schienenPfad(p.kategorie, p.hoeheMm, p.fussbreiteMm, p.kopfbreiteMm, p.stegstaerkeMm);
     this.werteBem = schienenBemassung(p.kategorie, p.hoeheMm, p.fussbreiteMm, p.kopfbreiteMm, { hoehe: 'H = ?', kopf: 'Kopf = ?', fuss: 'Fuß = ?' });
     this.werteEingabe = { hoehe: null, fussbreite: null, kopfbreite: null, steg: null };
     this.werteAusgewertet = false;
+    this.werteRunde++;
+  }
+
+  setWerteAuswahl(a: 'gleisbau' | 'alle'): void {
+    if (this.werteAuswahl === a) return;
+    this.werteAuswahl = a;
+    this.neueWerteRunde();
   }
 
   pruefeWerte(): void {
@@ -183,8 +198,8 @@ export class SchienenratenPage {
     const p = this.werteProfil;
     const passt = (eingabe: number | null, real: number): boolean => {
       if (eingabe === null || isNaN(eingabe)) return false;
-      const toleranz = Math.max(2, real * 0.08);
-      return Math.abs(eingabe - real) <= toleranz;
+      // genau wie in der Tabelle (Tim, 2026-11-26: 72,5 statt 75 mm darf nicht als richtig zählen)
+      return Math.abs(eingabe - real) < 0.05;
     };
     this.werteErgebnis = {
       hoehe: passt(this.werteEingabe.hoehe, p.hoeheMm),

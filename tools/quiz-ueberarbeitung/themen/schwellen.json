@@ -1,0 +1,106 @@
+{
+  "t4q1": {
+    "choices": ["Lasten auf die Bettung verteilen und die Spurweite halten", "Lasten auf die Bettung verteilen und den Gleisabstand halten", "Die Schiene direkt mit dem Planum verbinden", "Den Rückstrom ableiten und Schall dämpfen"],
+    "explanation": "Schwellen verteilen die Radlasten aus der Schiene auf das Schotterbett und halten beide Schienen auf Spurweite. Der Gleisabstand ist dagegen der Abstand zwischen zwei Gleisen.",
+    "grund": "FACHFEHLER behoben: Als richtig galt „Sicherung des Gleisabstands“ – gemeint ist die Spurweite. Gleisabstand bleibt als Verwechslungs-Ablenker."
+  },
+  "t4q2": {
+    "question": "Aus welchen drei Werkstoffen bestehen Schwellen im deutschen Netz am häufigsten?",
+    "choices": ["Beton, Holz und Stahl", "Beton, Kunststoff und Aluminium", "Holz, Gusseisen und Glasfaser", "Stahl, Granit und Kunststoff"],
+    "grund": "Frage präzisiert („am häufigsten“, Kunststoffschwellen gibt es auch); Ablenker gleich aufgebaut."
+  },
+  "t4q3": {
+    "choices": ["Längere Lebensdauer und keine Fäulnis", "Leichter und einfacher von Hand zu tragen", "Elastischer als Holz, dadurch ruhigerer Lauf", "Keine Zwischenlage unter der Schiene nötig"],
+    "grund": "„Sie sind immer günstiger“ ersetzt; Ablenker typische Fehlannahmen (Beton ist schwerer und steifer)."
+  },
+  "t4q4": {
+    "choices": ["Sie hält die Schiene in Lage und überträgt die Kräfte", "Sie verteilt die Last der Schwelle auf den Schotter", "Sie hält die Schwellen untereinander auf Abstand", "Sie erzeugt die Überhöhung im Gleisbogen"],
+    "grund": "„dient nur der optischen Ausrichtung“ ersetzt, Längen angeglichen."
+  },
+  "t4q5": {
+    "question": "Worauf muss man beim Verlegen der Schwellen achten?",
+    "choices": ["Richtiger Schwellenabstand und rechtwinklig zur Gleisachse", "Möglichst kleiner Abstand, die Richtung ist egal", "Gleiche Oberkante aller Schwellen, der Abstand ist egal", "Im Bogen alle Schwellen parallel zueinander legen"],
+    "grund": "Witz-Ablenker („schief ist egal“) ersetzt; im Bogen liegen Schwellen radial, nicht parallel."
+  },
+  "schwellen-g1": {
+    "question": "Wofür steht die Bezeichnung der Betonschwelle „B70“?",
+    "choices": ["Betonschwelle, Bauart 1970", "Betonschwelle, 70 cm breit", "Betonschwelle für 70 km/h", "Betonschwelle mit 70 kg Spannstahl"],
+    "explanation": "Die Zahl steht für das Bauart-Jahr: B58, B70 und B90 sind Spannbetonschwellen-Bauarten der Jahre 1958, 1970 und 1990. Die B70 ist bis heute die häufigste Betonschwelle im DB-Netz.",
+    "source": "Wikipedia: Bahnschwelle; Trackopedia: Betonschwelle",
+    "grund": "Herstellerangabe „Achslast 25 t“ ließ sich nicht sicher bestätigen – durch Grundwissen-Frage ersetzt."
+  },
+  "schwellen-g2": {
+    "choices": ["2600 mm", "2400 mm", "2500 mm", "2800 mm"],
+    "grund": "2200 mm durch 2500 mm ersetzt (näher dran)."
+  },
+  "schwellen-g3": {
+    "choices": ["Zylinderdruckfestigkeit 50 N/mm², Würfeldruckfestigkeit 60 N/mm²", "Würfeldruckfestigkeit 50 N/mm², Zylinderdruckfestigkeit 60 N/mm²", "Biegezugfestigkeit 50 N/mm², Druckfestigkeit 60 N/mm²", "Druckfestigkeit 50 N/mm² nach 60 Tagen Aushärtung"],
+    "grund": "Witz-Ablenker („Preis 50–60 Euro“) ersetzt; vertauschte Werte als Falle."
+  },
+  "schwellen-g4": {
+    "question": "Warum sind Betonschwellen vorgespannt (Spannbeton)?",
+    "choices": ["Damit der Beton unter Biegung nicht reißt", "Damit die Schwelle leichter wird", "Damit die Schwelle elastischer ist als Holz", "Damit Schienenschrauben besser halten"],
+    "explanation": "Beton hält Druck gut aus, Zug aber kaum. Die Spannstähle drücken den Beton vor – so entstehen unter der Biegung durch die Radlast keine Risse.",
+    "grund": "Herstellerangabe „max. 250 km/h“ ließ sich nicht sicher bestätigen – durch Verständnisfrage ersetzt."
+  },
+  "schwellen-g5": {
+    "choices": ["Rund 280 kg", "Rund 180 kg", "Rund 230 kg", "Rund 350 kg"],
+    "grund": "„Rund“ ergänzt (Herstellerwerte schwanken leicht), Ablenker gleichmäßig verteilt."
+  },
+  "schwellen-g6": {
+    "choices": ["Geringe Bauhöhe und hoher Querverschiebewiderstand", "Geringeres Gewicht und keine Zwischenlage nötig", "Höhere zulässige Geschwindigkeit als Beton", "Elektrisch isolierend, ideal für Gleisstromkreise"],
+    "grund": "Richtige Antwort präzisiert; „elektrisch isolierend“ als echte Fehlvorstellung (Stahl leitet)."
+  },
+  "schwellen-g7": {
+    "question": "Wo werden Y-Stahlschwellen vor allem eingesetzt?",
+    "choices": ["In engen Bögen und wo wenig Bauhöhe da ist", "Auf Hochgeschwindigkeitsstrecken über 250 km/h", "In der Festen Fahrbahn auf Brücken", "Nur in Weichen und Kreuzungen"],
+    "grund": "Konkrete Zulassungsgrenze „bis 120 km/h“ ließ sich nicht sicher bestätigen – Frage auf Einsatzbereich umgestellt."
+  },
+  "schwellen-g8": {
+    "question": "Wie verändert die Imprägnierung die Lebensdauer einer Holzschwelle?",
+    "choices": ["Etwa drei- bis viermal so lang (30–45 statt rund 10 Jahre)", "Etwa doppelt so lang (20 statt rund 10 Jahre)", "Etwa zehnmal so lang (100 statt rund 10 Jahre)", "Gleich lang – sie schützt nur vor Rissen"],
+    "grund": "Witz-Ablenker ersetzt, alle Antworten im gleichen Aufbau."
+  },
+  "schwellen-g9": {
+    "choices": ["60 cm", "45 cm", "50 cm", "75 cm"],
+    "grund": "Doppelte Angaben in Klammern entfernt."
+  },
+  "schwellen-g10": {
+    "question": "Wie heißen Schwellen, die längs unter der Schiene liegen statt quer zum Gleis?",
+    "choices": ["Langschwellen", "Querschwellen", "Zwillingsschwellen", "Weichenschwellen"],
+    "explanation": "Die übliche Bauform sind Querschwellen. Langschwellen liegen längs unter den Schienen (z. B. bei manchen Brücken- und Straßenbahn-Bauarten).",
+    "grund": "Doppelte Frage zu t4q2 durch Begriffsfrage Quer-/Langschwelle ersetzt."
+  },
+  "schwellen-g11": {
+    "choices": ["300 mm", "260 mm", "280 mm", "320 mm"],
+    "grund": "Unverändert gute Zahlen-Ablenker, nur neu gemischt."
+  },
+  "schwellen-g12": {
+    "choices": ["Sie hält die Flächenpressung auf dem Schotter gering", "Sie verringert den Verschleiß der Fahrfläche", "Sie ersetzt die Planumsschutzschicht", "Sie erhöht die Klemmkraft der Befestigung"],
+    "grund": "Unsinn-Ablenker („68 cm²“) ersetzt, Längen angeglichen."
+  },
+  "schwellen-g13": {
+    "question": "Warum braucht man bei Stahlschwellen im Bereich von Gleisstromkreisen eine isolierte Befestigung?",
+    "choices": ["Weil Stahl leitet und die Schienen sonst kurzschließen würde", "Weil Stahlschwellen im Schotter schneller rosten", "Weil sich Stahl stärker dehnt als die Schiene", "Weil die Spannklemmen sonst magnetisch werden"],
+    "explanation": "Gleisstromkreise brauchen zwischen den beiden Schienen einen hohen Widerstand. Eine Stahlschwelle würde beide Schienen elektrisch verbinden – deshalb werden die Schienen auf Stahlschwellen isoliert befestigt.",
+    "grund": "Zahlenangabe „2,6 m Schotterbett“ ließ sich nicht sicher bestätigen – durch wichtige Praxisfrage (Isolierung) ersetzt."
+  },
+  "schwellen-g14": {
+    "choices": ["Hart, druckfest und nach dem Tränken lange haltbar", "Es sind die billigsten heimischen Hölzer", "Sie sind weich und lassen sich gut nageln", "Nur diese Hölzer lassen sich überhaupt tränken"],
+    "grund": "Richtige Antwort war doppelt so lang – angeglichen."
+  },
+  "schwellen-g15": {
+    "choices": ["Sie schützt vor Feuchtigkeit, Pilzen und Insekten", "Sie erhöht die Biegefestigkeit des Holzes", "Sie macht das Holz leitfähig für Gleisstromkreise", "Sie verhindert das Reißen beim Bohren"],
+    "grund": "Witz-Ablenker („schmelzfähig“, „Ästhetik“) ersetzt."
+  },
+  "schwellen-g16": {
+    "question": "Was unterscheidet Schotteroberbau und Feste Fahrbahn?",
+    "choices": ["Schwellen im Schotterbett – statt Gleis auf Beton oder Asphalt", "Nur Holzschwellen – statt nur Stahlschwellen", "Für Hochgeschwindigkeit – statt für Nebenbahnen", "Ohne Schwellen – statt Schwellen auf verdichtetem Kies"],
+    "grund": "Richtige Antwort war fünfmal so lang wie die anderen – alle jetzt im Muster „Schotteroberbau – statt Feste Fahrbahn“."
+  },
+  "schwellen-g17": {
+    "question": "Welche Doppelaufgabe hat die Schwelle?",
+    "choices": ["Sie hält die Spurweite und trägt die Lasten ab", "Sie hält die Spurweite und leitet den Rückstrom", "Sie trägt die Lasten ab und dämpft den Schall", "Sie hält den Gleisabstand und trägt die Lasten ab"],
+    "grund": "Richtige Antwort war viel länger; Ablenker jetzt gleich aufgebaut mit je einem falschen Teil."
+  }
+}

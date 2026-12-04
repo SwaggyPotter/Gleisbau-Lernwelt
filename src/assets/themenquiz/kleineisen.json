@@ -4,68 +4,71 @@
   "questions": [
     {
       "id": "ke-q1",
-      "question": "Was versteht man im Gleisbau unter dem Begriff \"Kleineisen\"?",
+      "question": "Was versteht man im Gleisbau unter „Kleineisen“?",
       "choices": [
-        "Sammelbegriff fuer alle kleinen Befestigungsteile der Schiene (Klemmen, Platten, Schrauben, Duebel)",
-        "Eine besondere Schienenform fuer Weichen",
-        "Kleine Reststuecke von durchtrennten Schienen",
-        "Werkzeuge zum Anheben der Schiene"
+        "Sammelbegriff für die Befestigungsteile der Schiene",
+        "Sammelbegriff für alle Bauteile einer Weiche",
+        "Sammelbegriff für alle Eisenteile unter 1 kg",
+        "Sammelbegriff für Schienen unter 49 kg/m"
       ],
       "correctIndex": 0,
-      "explanation": "Kleineisen ist der Sammelbegriff fuer alle kleinteiligen Bauteile, mit denen die Schiene auf der Schwelle befestigt wird.",
+      "explanation": "Kleineisen ist der Sammelbegriff für alle kleinteiligen Bauteile, mit denen die Schiene auf der Schwelle befestigt wird: Spannklemmen, Rippen- und Winkelführungsplatten, Schrauben, Federringe, Dübel und Zwischenlagen.",
       "source": "Schienen, Schwellen und Kleineisen (das sind die Befestigungsteile der Schiene auf der…",
       "sourceUrl": "https://de.wikipedia.org/wiki/Schiene_(Bahn)"
     },
     {
       "id": "ke-q2",
-      "question": "Welche Aufgabe hat die Spannklemme (z. B. Skl-Klemme)?",
+      "question": "Welche Aufgabe hat die Spannklemme (z. B. Skl 14)?",
       "choices": [
-        "Sie presst den Schienenfuss elastisch auf die Unterlage und sichert die Schiene gegen Verschieben",
-        "Sie verbindet zwei Schienenenden miteinander",
-        "Sie misst die Spurweite",
-        "Sie daempft nur den Zugleraerm"
+        "Sie verbindet zwei Schienenenden am Stoß",
+        "Sie drückt den Schienenfuß federnd auf die Unterlage",
+        "Sie hält die Rippenplatte auf der Schwelle fest",
+        "Sie dämpft die Schwingungen unter der Schiene"
       ],
-      "correctIndex": 0,
-      "explanation": "Die elastische Spannklemme druecke den Schienenfuss federnd auf die Unterlage und haelt die Schiene seitlich fest, laesst aber geringe Laengsbewegungen zu.",
+      "correctIndex": 1,
+      "explanation": "Die elastische Spannklemme drückt den Schienenfuß federnd auf die Unterlage und hält die Schiene gegen Kippen und Wandern fest.",
       "source": "Trackopedia, Lexikonartikel Befestigungsmittel (eigene Zusammenfassung, 24.8.2026)",
-      "sourceUrl": "https://www.trackopedia.com/lexikon/infrastruktur/oberbau/befestigungsmittel"
+      "sourceUrl": "https://www.trackopedia.com/lexikon/infrastruktur/oberbau/befestigungsmittel",
+      "imageKey": "foto:F032"
     },
     {
       "id": "ke-q3",
-      "question": "Welche Funktion hat die Zwischenlage zwischen Schiene und Schwelle bzw. Rippenplatte?",
+      "question": "Welche Aufgabe hat die Zwischenlage unter der Schiene?",
       "choices": [
-        "Daempfung von Stoessen und Schwingungen sowie elektrische Isolierung",
-        "Erhoehung der Schienentemperatur",
-        "Verlaengerung der Schiene bei Hitze",
-        "Anzeige der Spurweite"
+        "Sie hält die Schiene seitlich in der Spur",
+        "Sie erhöht die Klemmkraft der Spannklemme",
+        "Sie dämpft Stöße und isoliert elektrisch",
+        "Sie gibt der Schiene die Neigung 1 : 40"
       ],
-      "correctIndex": 0,
-      "explanation": "Die elastische Zwischenlage federt Stoesse ab, reduziert Verschleiss und Laerm und isoliert die Schiene elektrisch von der Unterlage.",
+      "correctIndex": 2,
+      "explanation": "Die elastische Zwischenlage federt Stöße ab, verringert Verschleiß und Lärm und isoliert die Schiene elektrisch von der Schwelle – wichtig für Gleisstromkreise.",
       "source": "Zwischenlagen ... dämpfen Stoß und Schwingungen, elektrische Isolierung durch Elastizit…",
-      "sourceUrl": "https://www.wirthwein.de/rail-infrastructure/zwischenlagen"
+      "sourceUrl": "https://www.wirthwein.de/rail-infrastructure/zwischenlagen",
+      "imageKey": "foto:F009"
     },
     {
       "id": "ke-q4",
       "question": "Was ist eine Rippenplatte?",
       "choices": [
-        "Eine gerippte Unterlagsplatte, die die Last der Schiene auf die Holzschwelle verteilt",
-        "Ein Werkzeug zum Trennen von Schienen",
-        "Ein Messgeraet fuer die Ueberhoehung",
-        "Ein Teil der Weichenzunge"
+        "Gerippte Führungsplatte aus Kunststoff auf Beton",
+        "Gerippte Lasche zum Verbinden zweier Schienen",
+        "Geriffelte Gleitplatte unter der Weichenzunge",
+        "Gerippte Unterlagsplatte auf der Holzschwelle"
       ],
-      "correctIndex": 0,
-      "explanation": "Die Rippenplatte liegt zwischen Schiene und Holzschwelle, verteilt die Last grossflaechig und kann die Schienenneigung sicherstellen.",
+      "correctIndex": 3,
+      "explanation": "Die Rippenplatte liegt zwischen Schiene und Holzschwelle, verteilt die Last großflächig und gibt die Schienenneigung 1 : 40 vor. Auf Betonschwellen übernimmt die Winkelführungsplatte die seitliche Führung.",
       "source": "Heinrich Krug GmbH, Produktseite Rippenplatten (eigene Zusammenfassung, 24.8.2026)",
-      "sourceUrl": "https://www.heinrich-krug.de/oberbau/rippenplatten/"
+      "sourceUrl": "https://www.heinrich-krug.de/oberbau/rippenplatten/",
+      "imageKey": "foto:F036"
     },
     {
       "id": "ke-q5",
-      "question": "Wozu dienen Duebel bei Betonschwellen im Zusammenhang mit der Schienenbefestigung?",
+      "question": "Wozu dienen Dübel in Betonschwellen?",
       "choices": [
-        "Zur Aufnahme der Schwellenschrauben, mit denen die Befestigung verschraubt wird",
-        "Zur Daempfung von Schwingungen",
-        "Zur elektrischen Isolierung der Schiene",
-        "Zur Messung der Spurweite"
+        "Sie nehmen die Schwellenschrauben auf",
+        "Sie nehmen die Hakenschrauben auf",
+        "Sie halten die Spannstähle in der Schwelle",
+        "Sie isolieren die Spannklemme elektrisch"
       ],
       "correctIndex": 0,
       "explanation": "In Betonschwellen eingelassene Duebel nehmen die Schwellenschrauben auf, mit denen Klemmen bzw. Platten fest verschraubt werden.",
@@ -76,41 +79,42 @@
       "id": "ke-q6",
       "question": "Warum muss die Zwischenlage elastisch sein und nicht starr?",
       "choices": [
-        "Um Erschuetterungen zu daempfen und den Verschleiss von Schiene und Schwelle zu verringern",
-        "Damit die Schiene sich staerker ausdehnen kann",
-        "Damit die Spurweite variabel bleibt",
-        "Um Gewicht einzusparen"
+        "Damit die Schiene in Längsrichtung gleiten kann",
+        "Um Stöße zu dämpfen und den Verschleiß zu senken",
+        "Damit die Klemmkraft der Spannklemme steigt",
+        "Damit sich die Schiene stärker ausdehnen kann"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Eine elastische Zwischenlage nimmt dynamische Kraefte aus dem Zugverkehr auf und schont dadurch Schiene, Befestigung und Schwelle.",
       "source": "elastische Zwischenlage dämpft Erschütterungen und verringert Verschleiß (Stand: 2024)",
-      "sourceUrl": "https://www.calenberg-ingenieure.de/anwendungsbereiche/bahn/elastische-schienenbefestigungen.htm"
+      "sourceUrl": "https://www.calenberg-ingenieure.de/anwendungsbereiche/bahn/elastische-schienenbefestigungen.htm",
+      "imageKey": "foto:F029"
     },
     {
       "id": "ke-q7",
-      "question": "Welchen Vorteil hat eine elastische Schienenbefestigung gegenueber einer starren Befestigung?",
+      "question": "Welchen Vorteil hat eine elastische Schienenbefestigung gegenüber einer starren?",
       "choices": [
-        "Geringerer Verschleiss, bessere Lastverteilung und Geraeuschminderung",
-        "Sie ist grundsaetzlich billiger in der Herstellung",
-        "Sie benoetigt keine Wartung",
-        "Sie erhoeht die zulaessige Spurweite"
+        "Billiger in der Herstellung und im Einbau",
+        "Wartungsfrei über die ganze Lebensdauer",
+        "Weniger Verschleiß, bessere Lastverteilung, leiser",
+        "Keine Zwischenlage unter der Schiene nötig"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "Elastische Befestigungssysteme daempfen Stoesse und Schwingungen, was Verschleiss und Laerm reduziert und die Lebensdauer der Gleisanlage erhoeht.",
       "source": "Vorteile: geringerer Verschleiß, bessere Lastverteilung und Geräuschminderung (Stand: 2…",
       "sourceUrl": "https://www.getzner.com/de/produkte/bahn/zwischenlagen"
     },
     {
       "id": "kleineisen-g1",
-      "question": "Welche Komponente verbindet die Schiene über eine sogenannte Rippenplatte mit der Schwelle zu einem Gleisrahmen?",
+      "question": "Wie heißt der Oberbau mit Rippenplatte, Klemmplatte und Hakenschraube auf Holzschwellen?",
       "choices": [
-        "Die Spannklemme allein",
-        "Die Klemmplatte",
-        "Das Kleineisen (Befestigungsmittel)",
-        "Der Duebel"
+        "Oberbau W",
+        "Oberbau FF",
+        "Oberbau S49",
+        "Oberbau K"
       ],
-      "correctIndex": 2,
-      "explanation": "Zu den Befestigungsmitteln im Gleisbau zählen unter anderem die Kleineisen, die nötig sind, um die Gleise mit den Schwellen zu verbinden. Dazu gehören Schraubenmuttern, Federringe, Schwellenschrauben und Klemmplatten.",
+      "correctIndex": 3,
+      "explanation": "K steht für Klemmplatten-Oberbau: Die Rippenplatte wird mit Schwellenschrauben auf der Holzschwelle befestigt, die Schiene mit Klemmplatte bzw. Spannklemme (Ks) und Hakenschraube. Der Oberbau W mit Winkelführungsplatte ist typisch für Betonschwellen.",
       "source": "Befestigungsmittel verbinden die Schiene über eine sogenannte Rippenplatte mit der Schw…",
       "sourceUrl": "https://www.trackopedia.com/lexikon/infrastruktur/oberbau/befestigungsmittel/kleineisen"
     },
@@ -118,242 +122,445 @@
       "id": "kleineisen-g2",
       "question": "Aus welchem Material sind die Spannklemmen gefertigt?",
       "choices": [
-        "Aluminium",
-        "Zink",
-        "Hochspannender Federstahl",
-        "Kupfer"
+        "Federstahl",
+        "Sphäroguss (GJS)",
+        "Baustahl S235",
+        "Stahlguss"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "explanation": "Federringe, sowie auch die sonstigen im Oberbau verwendeten Spannmittel, werden aus hochelastischem Federstahl gefertigt. Eine Spannklemme ist gut verspannt, wenn die Federringe soweit zusammengedrückt sind, dass ein Spielraum von etwa 1 mm bleibt.",
       "source": "Railmate, Seite Schienenklammern (eigene Zusammenfassung, Stand 24.8.2026)",
-      "sourceUrl": "https://railmate.de/Schienenklammern"
+      "sourceUrl": "https://railmate.de/Schienenklammern",
+      "imageKey": "foto:F017"
     },
     {
       "id": "kleineisen-g3",
-      "question": "Wie wird die elastische kraftschlüssige Verspannung zwischen Schwelle und Schiene erreicht?",
+      "question": "Wie wird die Spannklemme im Oberbau Ks verspannt?",
       "choices": [
-        "Durch feste Verschraubung ohne Federweg",
-        "Die Spannklemme wird mittels Hakenschraube, Unterlegscheibe und Mutter an der Rippenplatte verschraubt",
-        "Nur mit Hilfe von Klebstoff",
-        "Durch Aufpressen mit einer Presse"
+        "Mit Schwellenschraube direkt in den Dübel",
+        "Mit Hakenschraube und Mutter an der Rippenplatte",
+        "Mit Schwellenschraube und Federring im Holz",
+        "Mit Keilen in die Rippenplatte geschlagen"
       ],
       "correctIndex": 1,
       "explanation": "Die Spannklemme Skl wird im Gleisoberbau Ks mit einer Hakenschraube, einer Unterlegscheibe und einer Mutter an der Rippenplatte verschraubt. Sie zeichnet sich durch ihre gute Klemmkraft und hohe Elastizität aus.",
       "source": "Eine Hakenschraube hält die Spannklemme in der richtigen Position fest und wird mit ein…",
-      "sourceUrl": "https://eti-industries.com/kleineisen-verschraubungen"
+      "sourceUrl": "https://eti-industries.com/kleineisen-verschraubungen",
+      "imageKey": "foto:F039"
     },
     {
       "id": "kleineisen-g4",
-      "question": "Welche Federkraft erreicht die elastische Schienenbefestigung SKL pro Klemme?",
+      "question": "Wofür steht die Abkürzung „Skl“ in Oberbau-Teilelisten?",
       "choices": [
-        "5 kN/Klemme",
-        "8 kN/Klemme",
-        "12 kN/Klemme",
-        "15 kN/Klemme"
+        "Schienenkeil",
+        "Schwellenklammer",
+        "Spannklemme",
+        "Stoßklemme"
       ],
       "correctIndex": 2,
-      "explanation": "Die Federkraft der elastischen Schienenbefestigung SKL beträgt ca. 12 kN/Klemme. Diese Kraft ermöglicht eine dauerhafte federnde Verspannung mit gutem Durchschub- und Verdrehwiderstand.",
+      "explanation": "Skl = Spannklemme (z. B. Skl 14 im Oberbau W 14). Weitere Kürzel: Ss = Schwellenschraube, Hs = Hakenschraube, Rp = Rippenplatte, Wfp = Winkelführungsplatte, Zw = Zwischenlage.",
       "source": "voestalpine Railway Systems, Produktseite elastische Schienenbefestigung SKL (eigene Zusammenfassung)",
       "sourceUrl": "https://www.voestalpine.com/railway-systems/de/produkte/elastische-schienenbefestigung-skl/"
     },
     {
       "id": "kleineisen-g5",
-      "question": "Welche Befestigungskategorien der EN13481-Serie erfüllt die elastische Schienenbefestigung?",
+      "question": "Welches Teil führt bei der W-Befestigung auf Betonschwellen die Schiene seitlich?",
       "choices": [
-        "Nur Kategorie A und B",
-        "Kategorien C und D",
-        "Kategorien A, B, C, D und E",
-        "Kategorien F und G"
+        "Rippenplatte",
+        "Zwischenlage",
+        "Federring",
+        "Winkelführungsplatte"
       ],
-      "correctIndex": 2,
-      "explanation": "Die Spannklemmen gewährleisten eine dauerhafte federnde Verspannung für Befestigungskategorien A, B, C, D und E gemäß EN13481-Serie.",
+      "correctIndex": 3,
+      "explanation": "Die Winkelführungsplatte (Wfp) aus Kunststoff liegt in der Aussparung der Betonschwelle, führt die Schiene seitlich, leitet Seitenkräfte in die Schwelle und isoliert elektrisch.",
       "source": "voestalpine Railway Systems, Produktseite elastische Schienenbefestigung SKL (eigene Zusammenfassung)",
-      "sourceUrl": "https://www.voestalpine.com/railway-systems/de/produkte/elastische-schienenbefestigung-skl/"
+      "sourceUrl": "https://www.voestalpine.com/railway-systems/de/produkte/elastische-schienenbefestigung-skl/",
+      "imageKey": "foto:F034"
     },
     {
       "id": "kleineisen-g6",
-      "question": "Welche Länge hat eine Hakenschraube Hs 24 für den Oberbau K?",
+      "question": "Welche Schraube hält im Oberbau K/Ks die Klemme an der Rippenplatte?",
       "choices": [
-        "30 mm",
-        "40 mm",
-        "50 mm",
-        "60 mm"
+        "Hakenschraube",
+        "Schwellenschraube",
+        "Laschenschraube",
+        "Dübelschraube"
       ],
-      "correctIndex": 1,
-      "explanation": "Für die Hakenschraube Hs 24 (Oberbau K) beträgt die Länge 40 mm mit einem Gewicht von 0,445 kg. Der Schaft ist halbkreisförmig am unteren Ende gestaltet.",
+      "correctIndex": 0,
+      "explanation": "Die Hakenschraube hakt mit ihrem Kopf in die Rippenplatte ein und spannt mit Mutter die Klemmplatte bzw. Spannklemme. Die Rippenplatte selbst wird mit Schwellenschrauben auf der Holzschwelle befestigt.",
       "source": "Trackopedia, Lexikonartikel Kleineisen (eigene Zusammenfassung, 24.8.2026)",
-      "sourceUrl": "https://www.trackopedia.com/lexikon/infrastruktur/oberbau/befestigungsmittel/kleineisen"
+      "sourceUrl": "https://www.trackopedia.com/lexikon/infrastruktur/oberbau/befestigungsmittel/kleineisen",
+      "imageKey": "foto:F035"
     },
     {
       "id": "kleineisen-g7",
-      "question": "Welche Länge hat eine Hakenschraube Hs 32 für den Oberbau Ks?",
+      "question": "Womit wird die Rippenplatte auf der Holzschwelle befestigt?",
       "choices": [
-        "40 mm",
-        "50 mm",
-        "55 mm",
-        "65 mm"
+        "Mit Hakenschrauben",
+        "Mit Schwellenschrauben",
+        "Mit Spannklemmen",
+        "Mit Laschenschrauben"
       ],
-      "correctIndex": 2,
-      "explanation": "Die Hakenschraube Hs 32 für den Oberbau Ks hat eine Länge von 55 mm und wiegt 0,503 kg. Sie ist am unteren Ende halbkreisförmig ausgeformt und passt in den Schwalbenschwanz der Rippenplatte.",
+      "correctIndex": 1,
+      "explanation": "Die Rippenplatte wird mit Schwellenschrauben (z. B. Ss 25) auf der Holzschwelle befestigt. Die Hakenschraube hält dagegen die Klemme an der Rippenplatte; sie hakt mit ihrem Kopf in die Rippenplatte ein.",
       "source": "Trackopedia, Lexikonartikel Kleineisen (eigene Zusammenfassung, 24.8.2026)",
-      "sourceUrl": "https://www.trackopedia.com/lexikon/infrastruktur/oberbau/befestigungsmittel/kleineisen"
+      "sourceUrl": "https://www.trackopedia.com/lexikon/infrastruktur/oberbau/befestigungsmittel/kleineisen",
+      "imageKey": "foto:F008"
     },
     {
       "id": "kleineisen-g8",
-      "question": "Welches Drehmoment ist nötig, um eine Schiene mittels Hakenschraube auf der Rippenplatte zu befestigen?",
+      "question": "Mit welcher Neigung zur Gleismitte werden Schienen in Deutschland eingebaut?",
       "choices": [
-        "50–70 Nm",
-        "100–130 Nm",
-        "180–220 Nm",
-        "250–300 Nm"
+        "1 : 20",
+        "1 : 100",
+        "1 : 40",
+        "1 : 400"
       ],
       "correctIndex": 2,
-      "explanation": "Mittels der Hakenschraube und einem Drehmoment von ca. 180–220 Nm kann die Schiene auf den Rippenplatten befestigt werden.",
-      "source": "Trackopedia, Lexikonartikel Kleineisen (eigene Zusammenfassung, 24.8.2026)",
+      "explanation": "Die Schienen stehen mit 1 : 40 zur Gleismitte geneigt. Die Neigung kommt von der Rippenplatte (Holzschwelle) bzw. der Schienenauflage der Betonschwelle. 1 : 400 wäre dagegen eine Rampenneigung.",
+      "source": "Trackopedia: Schienenneigung",
       "sourceUrl": "https://www.trackopedia.com/lexikon/infrastruktur/oberbau/befestigungsmittel/kleineisen"
     },
     {
       "id": "kleineisen-g9",
-      "question": "Welche Länge hat eine Schwellenschraube Ss 5?",
+      "question": "Warum werden die Schienen zur Gleismitte geneigt eingebaut?",
       "choices": [
-        "100 mm",
-        "110 mm bis 120 mm",
-        "150 mm",
-        "180 mm"
+        "Damit die Spurweite im Bogen größer wird",
+        "Damit die Schiene beim Bremsen nicht wandert",
+        "Damit die Fliehkraft im Bogen ausgeglichen wird",
+        "Damit das kegelige Rad mittig auf dem Kopf läuft"
       ],
-      "correctIndex": 2,
-      "explanation": "Die Schwellenschraube Ss 5 hat eine Länge von 150 mm und ein Gewicht von 0,543 kg. Sie besitzt ein Gewinde aus Holz für Holz- und Betonschwellen.",
-      "source": "Schwellenschraube Ss5- 24x150mm nach Zeichnung Iotksch 218",
+      "correctIndex": 3,
+      "explanation": "Die Radlaufflächen sind kegelig. Durch die Neigung 1 : 40 trifft das Rad die Schiene etwa in Kopfmitte – das gibt einen ruhigen Lauf und weniger Verschleiß.",
+      "source": "Trackopedia: Schienenneigung",
       "sourceUrl": "https://www.goehmann.com/index.php?article_id=412&clang=1"
     },
     {
       "id": "kleineisen-g10",
-      "question": "Welche Länge hat eine Schwellenschraube Ss 7?",
+      "question": "Wofür steht die Abkürzung „Zw“ in Oberbau-Teilelisten?",
       "choices": [
-        "150 mm",
-        "160 mm",
-        "180 mm",
-        "200 mm"
+        "Zwischenlage",
+        "Zwischenschiene",
+        "Zwangsschiene",
+        "Zwillingsschwelle"
       ],
-      "correctIndex": 2,
-      "explanation": "Die Schwellenschraube Ss 7 hat eine Länge von 180 mm und ein Gewicht von 0,636 kg. Sie ist für größere Belastungen im Oberbau gedacht.",
-      "source": "Schwellenschraube Ss7 24x180mm nach Zeichnung Iotksch 212",
-      "sourceUrl": "https://www.goehmann.com/index.php?article_id=412&clang=0"
+      "correctIndex": 0,
+      "explanation": "Zw steht für Zwischenlage, z. B. Zw 687 unter der Schiene. Zwischenschiene, Zwangsschiene und Zwillingsschwelle gibt es zwar auch, sie haben aber andere Kürzel.",
+      "source": "Trackopedia: Kleineisen",
+      "sourceUrl": "https://www.goehmann.com/index.php?article_id=412&clang=0",
+      "imageKey": "foto:F026"
     },
     {
       "id": "kleineisen-g11",
       "question": "Welchen Zweck hat der konische Schaft unterhalb des Kopfes einer Schwellenschraube?",
       "choices": [
-        "Zur optischen Gestaltung",
-        "Um das Gewinde beim Eindrehen fest in die Löcher und Holzfasern einzupresen",
-        "Zur Vermeidung von Rostbildung",
-        "Zur Erhöhung der Drehbarkeit"
+        "Regenwasser läuft nicht ins Bohrloch",
+        "Das Gewinde presst sich fest in das Holz",
+        "Die Rippenplatte wird seitlich zentriert",
+        "Der Kopf reißt beim Anziehen nicht ab"
       ],
       "correctIndex": 1,
       "explanation": "Durch die konische Form des Schaftes unterhalb des Kopfes presst sich das Gewinde des Schraubenhalses beim Eindrehen fest in die Löcher und die Holzfasern ein. Die Schwelle muss aber vorgebohrt werden.",
       "source": "Durch die konische Form des Schaftes unterhalb des Kopfes der Schraube presst sich das…",
-      "sourceUrl": "https://www.trackopedia.com/lexikon/infrastruktur/oberbau/befestigungsmittel/kleineisen"
+      "sourceUrl": "https://www.trackopedia.com/lexikon/infrastruktur/oberbau/befestigungsmittel/kleineisen",
+      "imageKey": "foto:F001"
     },
     {
       "id": "kleineisen-g12",
       "question": "Warum haben Federringe eine zusätzliche Wölbung pro Gang?",
       "choices": [
-        "Zur optischen Unterscheidung",
-        "Damit jeder Gang einen Spielraum von etwa 1 mm lässt, was die Elastizität erhöht",
-        "Um den Ring stabiler zu machen",
-        "Zur Vereinfachung der Montage"
+        "Damit sie sich beim Anziehen nicht verdrehen",
+        "Damit sie die Schraube elektrisch isolieren",
+        "Damit sie federn und ca. 1 mm Spiel bleibt",
+        "Damit sie als Abstandhalter zur Platte dienen"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanation": "Federringe sind so ausgebildet, dass jeder Gang eine zusätzliche Wölbung hat. Eine Schienenbefestigung ist gut verspannt, wenn die Federringe soweit zusammengedrückt sind, dass ein Spielraum von etwa 1 mm verbleibt.",
       "source": "Eine Schienenbefestigung ist gut verspannt, wenn die Federringe soweit zusammengedrückt…",
       "sourceUrl": "https://www.trackopedia.com/lexikon/infrastruktur/oberbau/befestigungsmittel/kleineisen"
     },
     {
       "id": "kleineisen-g13",
-      "question": "Welche Funktion erfüllt das Zungenvorrichtungs-Element (Kpo 3) bei der Spannklemmenbefestigung?",
+      "question": "Welche Befestigung ist für die Betonschwelle B70 typisch?",
       "choices": [
-        "Es dient als Lager für die Schraubenmutter",
-        "Es wird dort eingebaut, wo sich keine Zwischenlagen zwischen Gleitstuhlplatten oder Rippenplatten und Fahrschiene befinden",
-        "Es erhöht die Federkraft der Klemme",
-        "Es ist nur ästhetischer Natur"
+        "Ks mit Spannklemme Skl 12 und Rippenplatte",
+        "K mit Klemmplatte und Hakenschraube",
+        "System 300 mit Spannklemme Skl 15",
+        "W 14 mit Spannklemme Skl 14"
       ],
-      "correctIndex": 1,
-      "explanation": "Für den Bereich der Zungenvorrichtung wird eine Kpo 3 eingebaut dort, wo sich keine Zwischenlagen zwischen Gleitstuhlplatten bzw. Rippenplatten und Fahrschiene befinden.",
-      "source": "Für den Bereich der Zungenvorrichtung (Gewicht / Stück = 0,620 kg), wird dort eine Kpo…",
-      "sourceUrl": "https://www.trackopedia.com/lexikon/infrastruktur/oberbau/befestigungsmittel/kleineisen"
+      "correctIndex": 3,
+      "explanation": "Auf der B70 sitzt meist die Befestigung W 14: Winkelführungsplatten, Spannklemme Skl 14, Schwellenschraube mit Dübel und Zwischenlage. Der Oberbau K mit Rippenplatte gehört zur Holzschwelle.",
+      "source": "Trackopedia: Oberbau W; voestalpine: Schienenbefestigung W 14",
+      "sourceUrl": "https://www.trackopedia.com/lexikon/infrastruktur/oberbau/befestigungsmittel/kleineisen",
+      "imageKey": "foto:F033"
     },
     {
       "id": "kleineisen-g14",
-      "question": "Welche Vorteile bietet die elastische Schienenbefestigung im durchgehend verschweißten Gleis?",
+      "question": "Welche Kräfte muss die Befestigung im lückenlosen Gleis besonders aufnehmen?",
       "choices": [
-        "Geringerer Verschleiß, bessere Lastverteilung und Geräuschminderung",
-        "Sie ist einfacher zu montieren als starre Befestigungen",
-        "Sie reduziert den Materialverbrauch um 50 %",
-        "Sie ist kostengünstiger in der Herstellung"
+        "Längskräfte aus Temperatur und Bremsen",
+        "Vor allem die senkrechten Radlasten",
+        "Vor allem Querkräfte aus der Bogenfahrt",
+        "Vor allem Schwingungen aus Schienenriffeln"
       ],
       "correctIndex": 0,
-      "explanation": "Ein wesentlicher Vorteil der elastischen Schienenbefestigung gegenüber einer starren Befestigung ist geringerer Verschleiß, bessere Lastverteilung und Geräuschminderung.",
-      "source": "Elastische Zwischenlagen reduzieren Verschleiß, Last wird auf mehrere Stützpunkte verte…",
+      "explanation": "Im verschweißten Gleis entstehen große Längskräfte durch Temperaturänderungen und Brems-/Anfahrkräfte. Die Befestigung muss die Schiene gegen Durchschieben (Wandern) auf der Schwelle halten.",
+      "source": "Trackopedia: Lückenloses Gleis",
       "sourceUrl": "https://www.calenberg-ingenieure.de/anwendungsbereiche/bahn/elastische-schienenbefestigungen.htm"
     },
     {
       "id": "kleineisen-g15",
       "question": "Warum muss die Mittelschleife der Spannklemme bei der Montage noch einen geringen Abstand zum Schienenfuß aufweisen?",
       "choices": [
-        "Damit die Klemme nicht zu fest gespannt wird und plastische Verformung verhindert wird",
-        "Weil der Schienenfuß später nachgebessert werden muss",
-        "Um den Halt von Muttern zu verbessern",
-        "Weil es keine normative Vorgabe ist"
+        "Damit die Schiene frei in Längsrichtung gleitet",
+        "Damit die Federarme nicht überlastet werden",
+        "Damit man die Klemme leichter lösen kann",
+        "Damit die Zwischenlage nicht zerdrückt wird"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Der optimale Einbauzustand ist erreicht, wenn die Mittelschleife noch einen geringen Abstand zum Schienenfuß aufweist. Eine plastische Verformung der Federarme ist so nicht möglich.",
       "source": "Mittelschleife mit geringem Abstand zum Schienenfuß schützt Federarm vor Überlastung un…",
-      "sourceUrl": "https://cdnstorevoestalpine.blob.core.windows.net/documents/659686/original/railwaysystems_factsheet_Alternatives_Schienenbefestigungssystem_de.pdf"
+      "sourceUrl": "https://cdnstorevoestalpine.blob.core.windows.net/documents/659686/original/railwaysystems_factsheet_Alternatives_Schienenbefestigungssystem_de.pdf",
+      "imageKey": "foto:F016"
     },
     {
       "id": "kleineisen-g16",
-      "question": "Welches Material wird für die Platten der Spannklemmenbefestigung verwendet?",
+      "question": "Wie nennt man Schienen, Schwellen und Befestigung zusammen (ohne Schotter)?",
       "choices": [
-        "Leichtmetalllegierungen",
-        "Aluminiumguss",
-        "Baustahl oder Sphäroguss GJS / Stahlguss",
-        "Kunststoff mit Stahlversteifungen"
+        "Gleisbett",
+        "Gleiskörper",
+        "Gleisrost",
+        "Unterbau"
       ],
       "correctIndex": 2,
-      "explanation": "Die Platten werden aus Baustahl, Sphäroguss GJS oder Stahlguss gefertigt. Für den Korrosionsschutz kann eine verzinkte Ausführung gewählt werden.",
-      "source": "Klemmplatten aus Baustahl oder Sphäroguss GJS / Stahlguss.",
-      "sourceUrl": "https://cdnstorevoestalpine.blob.core.windows.net/documents/659686/original/railwaysystems_factsheet_Alternatives_Schienenbefestigungssystem_de.pdf",
-      "imageKey": "q-kleineisen-rippenplatte2"
+      "explanation": "Schienen, Schwellen und Befestigungsmittel bilden zusammen den Gleisrost. Mit dem Schotterbett zusammen spricht man vom Oberbau.",
+      "source": "Trackopedia: Gleisrost",
+      "sourceUrl": "https://cdnstorevoestalpine.blob.core.windows.net/documents/659686/original/railwaysystems_factsheet_Alternatives_Schienenbefestigungssystem_de.pdf"
     },
     {
       "id": "kleineisen-g17",
-      "question": "Welche Spannklemmenarten sind für den Gleisoberbau Ks üblich?",
+      "question": "Welche Teile braucht ein verlaschter Schienenstoß?",
       "choices": [
-        "Nur einfache Klemmen ohne Feder",
-        "Spannklemme Skl 2, Skl 3, Skl 12, Skl 14 und montierte Sätze",
-        "Nur Weichenklemmen mit speziellen Auslegern",
-        "Nur temporäre Montageklemmen aus Holz"
+        "Rippenplatten und Hakenschrauben",
+        "Spannklemmen und Dübel",
+        "Winkelführungsplatten und Zwischenlagen",
+        "Laschen und Laschenschrauben"
       ],
-      "correctIndex": 1,
-      "explanation": "Die Spannklemmen für den Gleisoberbau werden in vielen Varianten lagervorrätig gehalten, unter anderem Spannklemme Skl 12, Skl 14, Skl 2, Skl 3 sowie montierte Sätze.",
-      "source": "Für den Gleisoberbau Ks üblich: Skl 2, Skl 3, Skl 12, Skl 14.",
+      "correctIndex": 3,
+      "explanation": "Am verlaschten Stoß werden die beiden Schienenenden mit zwei Laschen (innen und außen) und Laschenschrauben verbunden. Die Laschen liegen in der Laschenkammer zwischen Kopf und Fuß.",
+      "source": "Trackopedia: Schienenstoß",
       "sourceUrl": "https://cdnstorevoestalpine.blob.core.windows.net/documents/659629/original/railwaysystems_factsheet_Elastische_Schienenbefestigung_de.pdf",
-      "imageKey": "q-kleineisen-rippenplatte2"
+      "imageKey": "foto:F015"
     },
     {
       "id": "kleineisen-g18",
       "question": "Warum können die Spannklemmen mit oder ohne Korrosionsschutz geliefert werden?",
       "choices": [
-        "Weil es vom Wetter an der Baustelle abhängt",
-        "Weil der Korrosionsschutz nachträglich angewendet werden kann",
-        "Um entsprechend den Umweltbedingungen anzupassen und Lebensdauer zu sichern",
-        "Nur um Gewicht einzusparen"
+        "Je nach Umgebung, z. B. im Tunnel oder am Bahnübergang",
+        "Weil Korrosionsschutz die Klemmkraft verringert",
+        "Weil Klemmen im Tunnel ohnehin nicht rosten",
+        "Weil verzinkte Klemmen nur auf Holz zugelassen sind"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "explanation": "Der Korrosionsschutz wird gemäß Anforderung entsprechend den Umweltbedingungen geliefert, damit die Bauteile unter verschiedenen Bedingungen ihre Lebensdauer erhalten.",
       "source": "Mit oder ohne Korrosionsschutz je nach Umweltbedingungen (z.B. Bahnübergänge, Tunnel),…",
-      "sourceUrl": "https://www.schubarth.ch/de/produkte/eisenbahn-oberbau/schienenbefestigungen/einzelteile-komponenten.html",
-      "imageKey": "q-kleineisen-pandrol-clip-statue"
+      "sourceUrl": "https://www.schubarth.ch/de/produkte/eisenbahn-oberbau/schienenbefestigungen/einzelteile-komponenten.html"
+    },
+    {
+      "id": "kleineisen-bsi01",
+      "question": "Welches Drehmoment ist beim Anziehen der Schwellenschraube der W-Befestigung in der Regel höchstens zulässig?",
+      "choices": [
+        "150 Nm",
+        "250 Nm",
+        "400 Nm",
+        "550 Nm"
+      ],
+      "correctIndex": 1,
+      "explanation": "Laut Ril 824.5050 beträgt das maximal zulässige Drehmoment in der Regel 250 Nm.",
+      "source": "BSI-Schwellenbroschüre „Betonschwellen, Feste Fahrbahn & Komponenten im Netz der DB AG“, 3. Aufl. 2025 (Nachdruck 2026), S. 42",
+      "sourceUrl": "https://betonschwellenindustrie.de/fileadmin/user_upload/4_informationen-downloads/BSI-26001_Schwellenbroschuere_2026_lay3.pdf"
+    },
+    {
+      "id": "kleineisen-bsi02",
+      "question": "Wie groß darf der Luftspalt zwischen Mittelschleife der Spannklemme und Winkelführungsplatte nach dem Verspannen höchstens sein?",
+      "choices": [
+        "0,5 mm",
+        "2 mm",
+        "5 mm",
+        "1 cm"
+      ],
+      "correctIndex": 0,
+      "explanation": "Die Mittelschleife muss in der Ausnehmung der Wfp aufliegen, oder es darf ein Luftspalt von höchstens 0,5 mm bleiben. Geprüft wird mit der Fühlerlehre.",
+      "source": "BSI-Schwellenbroschüre „Betonschwellen, Feste Fahrbahn & Komponenten im Netz der DB AG“, 3. Aufl. 2025 (Nachdruck 2026), S. 42",
+      "sourceUrl": "https://betonschwellenindustrie.de/fileadmin/user_upload/4_informationen-downloads/BSI-26001_Schwellenbroschuere_2026_lay3.pdf"
+    },
+    {
+      "id": "kleineisen-bsi03",
+      "question": "Die W-Befestigung kommt vormontiert vom Schwellenwerk. Was macht man nach dem Einlegen der Schiene zuerst?",
+      "choices": [
+        "Schwellenschraube ca. 2–3 Umdrehungen lösen",
+        "Spannklemme abnehmen und umdrehen",
+        "Winkelführungsplatte ausbauen",
+        "Zwischenlage herausziehen"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nach dem Einlegen der Schiene wird die Schwellenschraube ca. 2–3 Umdrehungen gelöst. Dann schiebt man die Spannklemme aus der Vormontage- in die Montagestellung, bis die Federarme auf der Schiene liegen.",
+      "source": "BSI-Schwellenbroschüre „Betonschwellen, Feste Fahrbahn & Komponenten im Netz der DB AG“, 3. Aufl. 2025 (Nachdruck 2026), S. 42",
+      "sourceUrl": "https://betonschwellenindustrie.de/fileadmin/user_upload/4_informationen-downloads/BSI-26001_Schwellenbroschuere_2026_lay3.pdf"
+    },
+    {
+      "id": "kleineisen-bsi04",
+      "question": "Was unterscheidet den KS-Oberbau vom K-Oberbau?",
+      "choices": [
+        "Spannklemme Skl 12 und Uls 6 statt Klemmplatte Kpo 6 und Federring Fe 6",
+        "Winkelführungsplatten statt Rippenplatte",
+        "Holzschwelle statt Betonschwelle",
+        "Keine Hakenschrauben mehr"
+      ],
+      "correctIndex": 0,
+      "explanation": "Der KS-Oberbau ist wie der K-Oberbau aufgebaut, hat aber die Spannklemme Skl 12 mit Unterlegscheibe Uls 6 statt Klemmplatte Kpo 6 und Federring Fe 6. Auch mit Skl 24 und elastischer Zwischenlage möglich.",
+      "source": "BSI-Schwellenbroschüre „Betonschwellen, Feste Fahrbahn & Komponenten im Netz der DB AG“, 3. Aufl. 2025 (Nachdruck 2026), S. 37",
+      "sourceUrl": "https://betonschwellenindustrie.de/fileadmin/user_upload/4_informationen-downloads/BSI-26001_Schwellenbroschuere_2026_lay3.pdf"
+    },
+    {
+      "id": "kleineisen-bsi05",
+      "question": "Bei welchen Winkelführungsplatten werden die Isoliereinlagen Ei 31 und Ei 32 gebraucht?",
+      "choices": [
+        "Nur bei Winkelführungsplatten aus Stahl",
+        "Nur bei Winkelführungsplatten aus Kunststoff",
+        "Bei allen Winkelführungsplatten",
+        "Nur auf Holzschwellen"
+      ],
+      "correctIndex": 0,
+      "explanation": "Isoliereinlagen (Ei 19, Ei 27, Ei 31 innen, Ei 32 außen) gehören nur zu Stahl-Winkelführungsplatten. Kunststoff-Wfp isolieren selbst.",
+      "source": "BSI-Schwellenbroschüre „Betonschwellen, Feste Fahrbahn & Komponenten im Netz der DB AG“, 3. Aufl. 2025 (Nachdruck 2026), S. 36",
+      "sourceUrl": "https://betonschwellenindustrie.de/fileadmin/user_upload/4_informationen-downloads/BSI-26001_Schwellenbroschuere_2026_lay3.pdf"
+    },
+    {
+      "id": "kleineisen-bsi06",
+      "question": "Wo sitzt die Isoliereinlage Ei 31?",
+      "choices": [
+        "Innen (Gleisinnenseite)",
+        "Außen (Gleisaußenseite)",
+        "Unter der Zwischenlage",
+        "Im Dübel"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ei 31 ist die innere, Ei 32 die äußere Isoliereinlage der W-Befestigung mit Stahl-Wfp.",
+      "source": "BSI-Schwellenbroschüre „Betonschwellen, Feste Fahrbahn & Komponenten im Netz der DB AG“, 3. Aufl. 2025 (Nachdruck 2026), S. 36",
+      "sourceUrl": "https://betonschwellenindustrie.de/fileadmin/user_upload/4_informationen-downloads/BSI-26001_Schwellenbroschuere_2026_lay3.pdf"
+    },
+    {
+      "id": "kleineisen-bsi07",
+      "question": "Welche Schwellenschraube gehört zum Kunststoffdübel Sdü 25 im Schotteroberbau?",
+      "choices": [
+        "Ss 35 mit Rundgewinde",
+        "Ss 8 mit Spitzgewinde",
+        "Hakenschraube Hs 32",
+        "Bundschwellenschraube Bss 6"
+      ],
+      "correctIndex": 0,
+      "explanation": "Der unten offene Dübel Sdü 25 wird mit der Rundgewinde-Schraube Ss 35 im Schotteroberbau verwendet.",
+      "source": "BSI-Schwellenbroschüre „Betonschwellen, Feste Fahrbahn & Komponenten im Netz der DB AG“, 3. Aufl. 2025 (Nachdruck 2026), S. 83",
+      "sourceUrl": "https://betonschwellenindustrie.de/fileadmin/user_upload/4_informationen-downloads/BSI-26001_Schwellenbroschuere_2026_lay3.pdf"
+    },
+    {
+      "id": "kleineisen-bsi08",
+      "question": "Welchen Vorteil hat das Rundgewinde der Schwellenschraube Ss 35?",
+      "choices": [
+        "Sie kann kein neues Gewinde in den Dübel schneiden, Fehlmontage wird verhindert",
+        "Sie braucht keinen Dübel",
+        "Sie hält ohne Unterlegscheibe",
+        "Sie ist leichter als jede andere Schraube"
+      ],
+      "correctIndex": 0,
+      "explanation": "Durch das Rundgewinde ist kein Einschneiden eines neuen Gewindes in den Dübel mehr möglich. Die Schraube lässt sich leicht und ohne Beschädigung des Dübels eindrehen.",
+      "source": "BSI-Schwellenbroschüre „Betonschwellen, Feste Fahrbahn & Komponenten im Netz der DB AG“, 3. Aufl. 2025 (Nachdruck 2026), S. 83",
+      "sourceUrl": "https://betonschwellenindustrie.de/fileadmin/user_upload/4_informationen-downloads/BSI-26001_Schwellenbroschuere_2026_lay3.pdf"
+    },
+    {
+      "id": "kleineisen-bsi09",
+      "question": "Welcher Dübel ist seit November 2016 zugelassen und passt sowohl für Rundgewinde- als auch für Spitzgewindeschrauben?",
+      "choices": [
+        "Sdü S3",
+        "Sdü 9",
+        "Sdü 21",
+        "Wellendübel aus Hartholz"
+      ],
+      "correctIndex": 0,
+      "explanation": "Der Sdü S3 ist seit November 2016 zugelassen, sowohl für Rundgewindeschrauben wie die Ss 35 als auch für Spitzgewindeschrauben wie die Ss 25.",
+      "source": "BSI-Schwellenbroschüre „Betonschwellen, Feste Fahrbahn & Komponenten im Netz der DB AG“, 3. Aufl. 2025 (Nachdruck 2026), S. 81",
+      "sourceUrl": "https://betonschwellenindustrie.de/fileadmin/user_upload/4_informationen-downloads/BSI-26001_Schwellenbroschuere_2026_lay3.pdf"
+    },
+    {
+      "id": "kleineisen-bsi10",
+      "question": "Welcher Dübel mit welcher Schraube wird bei der Festen Fahrbahn verwendet?",
+      "choices": [
+        "Sdü 26 (unten geschlossen) mit Ss 36",
+        "Sdü 25 (unten offen) mit Ss 35",
+        "Wellendübel mit Ss 8",
+        "Sdü 9 mit Bss 6"
+      ],
+      "correctIndex": 0,
+      "explanation": "Für die Feste Fahrbahn gibt es den unten geschlossenen Dübel Sdü 26 mit der Schraube Ss 36. Der unten offene Sdü 25 mit Ss 35 ist für den Schotteroberbau.",
+      "source": "BSI-Schwellenbroschüre „Betonschwellen, Feste Fahrbahn & Komponenten im Netz der DB AG“, 3. Aufl. 2025 (Nachdruck 2026), S. 83",
+      "sourceUrl": "https://betonschwellenindustrie.de/fileadmin/user_upload/4_informationen-downloads/BSI-26001_Schwellenbroschuere_2026_lay3.pdf"
+    },
+    {
+      "id": "kleineisen-bsi11",
+      "question": "Woraus bestanden die Dübel der Spannbetonschwellen von 1949 bis 1966?",
+      "choices": [
+        "Wellendübel aus getränktem Hartholz",
+        "Kunststoffdübel Sdü 25",
+        "Stahlhülsen",
+        "Gummidübel"
+      ],
+      "correctIndex": 0,
+      "explanation": "Von 1949 bis 1966 wurden Wellendübel aus getränktem Hartholz eingebaut. Danach folgten Kunststoffdübel (Sdü 9, 1982 Sdü 9a, 1990 Sdü 20, ab 1992 Sdü 21/22, ab 2002 Sdü 25/26).",
+      "source": "BSI-Schwellenbroschüre „Betonschwellen, Feste Fahrbahn & Komponenten im Netz der DB AG“, 3. Aufl. 2025 (Nachdruck 2026), S. 81",
+      "sourceUrl": "https://betonschwellenindustrie.de/fileadmin/user_upload/4_informationen-downloads/BSI-26001_Schwellenbroschuere_2026_lay3.pdf"
+    },
+    {
+      "id": "kleineisen-bsi12",
+      "question": "Mit welchem Drehmoment wird die Sechskantschraube M 27 der Durchsteckverschraubung bei Weichen angezogen?",
+      "choices": [
+        "300 ± 50 Nm",
+        "150 ± 20 Nm",
+        "250 Nm höchstens",
+        "800 ± 100 Nm"
+      ],
+      "correctIndex": 0,
+      "explanation": "Für die Sechskantschraube M 27 sind mindestens 300 ± 50 Nm festgelegt, für die Befestigung von Radlenkerstützen 550 ± 50 Nm.",
+      "source": "BSI-Schwellenbroschüre „Betonschwellen, Feste Fahrbahn & Komponenten im Netz der DB AG“, 3. Aufl. 2025 (Nachdruck 2026), S. 42",
+      "sourceUrl": "https://betonschwellenindustrie.de/fileadmin/user_upload/4_informationen-downloads/BSI-26001_Schwellenbroschuere_2026_lay3.pdf"
+    },
+    {
+      "id": "kleineisen-bsi13",
+      "question": "Welche Teile gehören zum Leistenplatten-Oberbau?",
+      "choices": [
+        "Leistenplatte Lp 1a, Klemmplatte Kp 342a, Bundschwellenschraube Bss 6, Federring Fe 19",
+        "Rippenplatte Rph 1, Hakenschraube, Klemmplatte Kpo 6",
+        "Winkelführungsplatte Wfp 14K und Spannklemme Skl 14",
+        "Grundplatte Grp E 14 und Zwischenplatte Zwp E 14"
+      ],
+      "correctIndex": 0,
+      "explanation": "Der Leistenplatten-Oberbau (Schiene 49 E5) besteht aus Zwischenlage Zw 672, Wellendübel aus Hartholz, Bundschwellenschraube Bss 6, Federring Fe 19, Klemmplatte Kp 342a und Leistenplatte Lp 1a.",
+      "source": "BSI-Schwellenbroschüre „Betonschwellen, Feste Fahrbahn & Komponenten im Netz der DB AG“, 3. Aufl. 2025 (Nachdruck 2026), S. 37",
+      "sourceUrl": "https://betonschwellenindustrie.de/fileadmin/user_upload/4_informationen-downloads/BSI-26001_Schwellenbroschuere_2026_lay3.pdf"
+    },
+    {
+      "id": "kleineisen-bsi14",
+      "question": "Welcher Ersatzdübel wird verwendet, wenn ein beschädigter Kunststoffschraubdübel Sdü 9 oder Sdü 9a getauscht wird?",
+      "choices": [
+        "Sdü 9b",
+        "Sdü 21b",
+        "Sdü 25b",
+        "Wellendübel"
+      ],
+      "correctIndex": 0,
+      "explanation": "Beschädigte Sdü 9 und Sdü 9a werden durch den Sdü 9b ersetzt. Für Sdü 20 und Sdü 21 gibt es den Sdü 21b, für Sdü 25/26 den Sdü 25b/26b.",
+      "source": "BSI-Schwellenbroschüre „Betonschwellen, Feste Fahrbahn & Komponenten im Netz der DB AG“, 3. Aufl. 2025 (Nachdruck 2026), S. 82",
+      "sourceUrl": "https://betonschwellenindustrie.de/fileadmin/user_upload/4_informationen-downloads/BSI-26001_Schwellenbroschuere_2026_lay3.pdf"
     }
   ]
 }

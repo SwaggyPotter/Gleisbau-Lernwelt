@@ -38,12 +38,73 @@
 
 <ion-content class="dash-content" [fullscreen]="true">
  <div class="dash-shell home">
-  <input class="home-suche" type="search" placeholder="App suchen" [value]="suche" (input)="suche = $any($event.target).value" />
+  <!-- Begrüßung je nach Tageszeit, dahinter ein langsam fahrendes Gleis (2026-11-24) -->
+  <section class="gruss" [ngClass]="'zeit-' + tageszeit.phase" aria-label="Begrüßung">
+    <div class="gruss-bild" aria-hidden="true">
+      <span class="gruss-sonne"></span>
+      <span class="gruss-sterne"></span>
+      <span class="gruss-signal"><i class="rot"></i><i class="gruen"></i></span>
+      <div class="gruss-perspektive">
+        <div class="gruss-gleis"><span class="gruss-schiene links"></span><span class="gruss-schiene rechts"></span></div>
+      </div>
+    </div>
+    <div class="gruss-text">
+      <h1>{{ tageszeit.gruss }}{{ vorname ? ', ' + vorname : '' }}!</h1>
+      <p>{{ unterzeile }}</p>
+    </div>
+  </section>
+
+  <div class="suche-zeile">
+    <input class="home-suche" type="search" placeholder="App suchen" [value]="suche" (input)="suche = $any($event.target).value" />
+    <button *ngIf="istAdmin && !bearbeiten" type="button" class="layout-knopf" (click)="bearbeitenStarten()" title="Ordner anlegen und Apps verschieben">✎ Startseite bearbeiten</button>
+  </div>
+
+  <!-- ================= Bearbeiten-Modus (nur Admin): Ordner + Apps ================= -->
+  <section *ngIf="bearbeiten" class="layout-editor">
+    <div class="le-kopf">
+      <div>
+        <h2>Startseite bearbeiten</h2>
+        <p>Ordner anlegen, umbenennen, einfärben und sortieren. Apps mit der Auswahl in einen anderen Ordner schieben, mit ▲▼ sortieren. Gilt nach dem Speichern für alle.</p>
+      </div>
+      <div class="le-aktionen">
+        <button type="button" (click)="neuerOrdner()">＋ Neuer Ordner</button>
+        <button type="button" *ngIf="hatEigeneAufteilung" (click)="aufStandardZuruecksetzen()">↺ Standard</button>
+        <button type="button" (click)="bearbeitenAbbrechen()">Abbrechen</button>
+        <button type="button" class="haupt" [disabled]="bearbeitenSpeichert" (click)="bearbeitenSpeichern()">{{ bearbeitenSpeichert ? 'Speichert …' : '✓ Speichern' }}</button>
+      </div>
+    </div>
+    <p class="le-fehler" *ngIf="bearbeitenFehler">{{ bearbeitenFehler }}</p>
+
+    <div class="le-ordner" *ngFor="let o of entwurf; let oi = index; let erster = first; let letzter = last" [style.--ordner]="o.farbe">
+      <div class="le-ordner-kopf">
+        <input class="le-titel" [(ngModel)]="o.titel" maxlength="60" placeholder="Ordnername" />
+        <span class="le-farben">
+          <button type="button" *ngFor="let f of ordnerFarben" class="le-farbe" [class.aktiv]="o.farbe === f" [style.background]="f" (click)="o.farbe = f" [attr.aria-label]="'Farbe ' + f"></button>
+        </span>
+        <span class="le-knoepfe">
+          <button type="button" [disabled]="erster" (click)="ordnerVerschieben(oi, -1)" title="Ordner nach oben">▲</button>
+          <button type="button" [disabled]="letzter" (click)="ordnerVerschieben(oi, 1)" title="Ordner nach unten">▼</button>
+          <button type="button" class="weg" (click)="ordnerLoeschen(oi)" [title]="o.tiles.length ? 'Erst Apps verschieben' : 'Ordner löschen'">🗑</button>
+        </span>
+      </div>
+      <p class="le-leer" *ngIf="!o.tiles.length">Leer – schieb Apps aus anderen Ordnern hierher.</p>
+      <div class="le-app" *ngFor="let id of o.tiles; let ti = index; let ersteApp = first; let letzteApp = last" [class.versteckt]="kachelVersteckt(id)">
+        <ion-icon [name]="kachelIcon(id)"></ion-icon>
+        <span class="le-app-name">{{ kachelTitel(id) }}<small *ngIf="kachelVersteckt(id)"> · versteckt</small></span>
+        <select [ngModel]="o.id" (ngModelChange)="appInOrdner(id, oi, $event)" [attr.aria-label]="'Ordner für ' + kachelTitel(id)">
+          <option *ngFor="let z of entwurf" [ngValue]="z.id">{{ z.titel || '(ohne Namen)' }}</option>
+        </select>
+        <button type="button" [disabled]="ersteApp" (click)="appVerschieben(oi, ti, -1)" title="Nach vorne">▲</button>
+        <button type="button" [disabled]="letzteApp" (click)="appVerschieben(oi, ti, 1)" title="Nach hinten">▼</button>
+      </div>
+    </div>
+  </section>
   <p class="info-zeile">
     <span class="haken-mini">✓</span> = fachlich geprüft · <span class="kreuz-mini">✕</span> = noch nicht geprüft, Fehler möglich – gerne melden · <span class="test-mini">?</span> = Testphase: nach jeder Aufgabe kurz bestätigen oder Problem melden.
     <ng-container *ngIf="gast"><br />Als Gast kannst du nur die farbigen Apps nutzen, die grauen sind gesperrt.</ng-container>
   </p>
 
+  <ng-container *ngIf="!bearbeiten">
   <section *ngFor="let g of gruppen; trackBy: trackGruppe" class="ordner" [style.--ordner]="g.farbe">
     <h2>{{ g.titel }}</h2>
     <div class="grid">
@@ -93,8 +154,10 @@
     </div>
   </section>
   <p class="leer" *ngIf="gruppen.length === 0">Keine App gefunden.</p>
+  </ng-container>
 
   <footer class="app-footer">
+    <a [routerLink]="'/datenschutz'">Datenschutz</a>
     <a [routerLink]="'/bildnachweise'">Bildnachweise</a>
     <a [routerLink]="'/quellenverzeichnis'">Quellenverzeichnis</a>
     <a [routerLink]="'/rechte'">Rechte an Quellen und Bildern</a>

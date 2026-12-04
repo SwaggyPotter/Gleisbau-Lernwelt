@@ -21,9 +21,24 @@ function fall(l2: number, l3: number): { formelId: string; satz: string; gesucht
     : { formelId: 'v-rampe', satz: 'Alle drei Kanten sind verschieden lang → allgemeine Formel mit l1 + l2 + l3.', gesucht: 'Rampenvolumen, allgemein (l1, l2, l3)' };
 }
 
+/**
+ * Einsetzen-Schritt – mit derselben Formel, die die Aufgabe nennt (Durchrechnung 2026-11-15: bei „→ Variante“
+ * stand im Lösungsweg die allgemeine Formel l1 + l2 + l3).
+ */
 function vSchritt(hK: number, h: number, l1: number, l2: number, l3: number): string {
   const v = rampenvolumen(hK, h, l1, l2, l3);
-  return `V = \\frac{${zl(hK, 2)} \\cdot ${zl(h, 2)}}{6} \\cdot (${zl(l1, 2)} + ${zl(l2, 2)} + ${zl(l3, 2)}) = ${zl((hK * h) / 6, 4)} \\cdot ${zl(l1 + l2 + l3, 2)} = ${zl(v, 2)}\\,\\text{m}^3`;
+  const klammer = l2 === l3 ? `${zl(l1, 2)} + 2 \\cdot ${zl(l2, 2)}` : `${zl(l1, 2)} + ${zl(l2, 2)} + ${zl(l3, 2)}`;
+  return `V = \\frac{${zl(hK, 2)} \\cdot ${zl(h, 2)}}{6} \\cdot (${klammer}) = ${zl((hK * h) / 6, 4)} \\cdot ${zl(l1 + l2 + l3, 2)} = ${zl(v, 2)}\\,\\text{m}^3`;
+}
+
+/** Formel-Schritt und Tipp passend zum Fall (allgemein / Variante l2 = l3). */
+function formelSchritt(l2: number, l3: number) {
+  return l2 === l3
+    ? s('Formel (Variante, weil l2 = l3):', 'V = \\frac{h_K \\cdot h}{6} \\cdot (l_1 + 2 \\cdot l_2)')
+    : s('Formel (allgemein):', 'V = \\frac{h_K \\cdot h}{6} \\cdot (l_1 + l_2 + l_3)');
+}
+function vTipp(l2: number, l3: number): string {
+  return l2 === l3 ? 'Erst hK · h / 6, dann mal (l1 + 2 · l2) – oben und am Fuß ist die Rampe gleich breit.' : 'Erst hK · h / 6, dann mal die Summe der drei Kanten.';
 }
 
 function werte(): { hK: number; h: number; l1: number; l2: number; l3: number } {
@@ -51,8 +66,8 @@ function uebenV(stufe: Stufe): Aufgabe {
     frage: 'Berechne das Volumen V in m³.',
     gesucht: { sym: 'V', name: f.gesucht, einheit: 'm³' },
     loesung: roundTo(v, 1), nk: 1,
-    tipp: 'Erst hK · h / 6, dann mal die Summe der drei Kanten.',
-    schritte: [s('Formel:', 'V = \\frac{h_K \\cdot h}{6} \\cdot (l_1 + l_2 + l_3)'), s('Einsetzen:', vSchritt(hK, h, l1, l2, l3))],
+    tipp: vTipp(l2, l3),
+    schritte: [formelSchritt(l2, l3), s('Einsetzen:', vSchritt(hK, h, l1, l2, l3))],
   });
 }
 
@@ -150,7 +165,7 @@ function einheitenCm(stufe: Stufe): Aufgabe {
     gesucht: { sym: 'V', name: f.gesucht, einheit: 'm³' },
     loesung: roundTo(v, 1), nk: 1,
     tipp: 'h in m umrechnen (÷ 100) – sonst ist das Volumen 100-mal zu groß.',
-    schritte: [s('h in m:', `h = ${zl(hCm, 0)}\\,\\text{cm} = ${zl(h, 2)}\\,\\text{m}`), s('Einsetzen:', vSchritt(hK, h, l1, l2, l3))],
+    schritte: [s('h in m:', `h = ${zl(hCm, 0)}\\,\\text{cm} = ${zl(h, 2)}\\,\\text{m}`), formelSchritt(l2, l3), s('Einsetzen:', vSchritt(hK, h, l1, l2, l3))],
   });
 }
 
@@ -164,10 +179,11 @@ function einheitenLkw(stufe: Stufe): Aufgabe {
     gegeben: [geg('h_K', 'Rampenlänge', hK, 'm', 0), geg('h', 'Höhe an der Wand', h, 'm', 2), geg('l_1', 'Kante unten', l1, 'm', 2), geg('l_2', 'Kante oben', l2, 'm', 2), geg('l_3', 'Kante am Fuß', l3, 'm', 2)],
     frage: 'Volumen in Litern?',
     gesucht: { sym: 'V', name: f.gesucht, einheit: 'l' },
-    loesung: roundTo(v * 1000, -2), nk: 0,
+    // Musterlösung = Wert im Lösungsweg (vorher auf 100 l gerundet: 963.700 l vs. 963.667 l im Weg)
+    loesung: roundTo(v * 1000, 0), nk: 0,
     rel: 0.01,
     tipp: 'Erst m³ ausrechnen, dann × 1000.',
-    schritte: [s('Volumen:', vSchritt(hK, h, l1, l2, l3)), s('In Liter:', `V = ${zl(v, 2)} \\cdot 1000 = ${zl(v * 1000, 0)}\\,\\text{l}`)],
+    schritte: [formelSchritt(l2, l3), s('Volumen:', vSchritt(hK, h, l1, l2, l3)), s('In Liter:', `V = ${zl(v, 3)}\\,\\text{m}^3 \\cdot 1000 = ${zl(v * 1000, 0)}\\,\\text{l}`)],
   });
 }
 

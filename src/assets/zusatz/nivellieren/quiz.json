@@ -1,165 +1,319 @@
 {
-  "meta": { "lernfeld": "02", "title": "Nivellieren im Gleisbau", "version": "1.0" },
+  "meta": {
+    "lernfeld": "02",
+    "title": "Nivellieren im Gleisbau",
+    "version": "2.0"
+  },
   "questions": [
     {
       "id": "Q1",
       "block": "lf02-b1",
       "type": "mcq_single",
-      "question": "Was ist der Rueckblick (RB)?",
+      "question": "Was ist der Rückblick (RB)?",
       "choices": [
-        { "id": "A", "text": "Ablesung auf dem Zielpunkt" },
-        { "id": "B", "text": "Ablesung auf einem Punkt mit bekannter Hoehe" },
-        { "id": "C", "text": "Die Instrumentenhoehe" },
-        { "id": "D", "text": "Der Abstand zwischen zwei Punkten" }
+        {
+          "id": "A",
+          "text": "Ablesung an dem Punkt, dessen Höhe gesucht ist"
+        },
+        {
+          "id": "B",
+          "text": "Höhe der Ziellinie über dem Bezugspunkt"
+        },
+        {
+          "id": "C",
+          "text": "Ablesung an einem Punkt mit bekannter Höhe"
+        },
+        {
+          "id": "D",
+          "text": "Waagerechter Abstand zwischen Gerät und Latte"
+        }
       ],
-      "answer": "B",
-      "explain": "RB wird auf den bekannten Ausgangspunkt gemessen, um IH zu bilden.",
+      "answer": "C",
+      "explain": "Der Rückblick wird an einem Punkt mit bekannter Höhe abgelesen. Mit ihm bestimmt man die Instrumentenhöhe (IH = H + RB).",
       "difficulty": "easy",
-      "tags": ["grundlagen", "rbvb"]
+      "tags": [
+        "grundlagen",
+        "rbvb"
+      ]
     },
     {
       "id": "Q2",
       "block": "lf02-b1",
       "type": "mcq_single",
-      "question": "Welche Gleichung ist fuer das differenzielle Nivellement korrekt?",
+      "question": "Welche Gleichung gilt beim Nivellement für die neue Höhe?",
       "choices": [
-        { "id": "A", "text": "H_neu = H_alt + VB - RB" },
-        { "id": "B", "text": "H_neu = H_alt + RB - VB" },
-        { "id": "C", "text": "IH = H_alt - RB" },
-        { "id": "D", "text": "IH = H_alt + VB" }
+        {
+          "id": "A",
+          "text": "H_neu = H_alt + RB − VB"
+        },
+        {
+          "id": "B",
+          "text": "H_neu = H_alt + VB − RB"
+        },
+        {
+          "id": "C",
+          "text": "H_neu = H_alt − RB − VB"
+        },
+        {
+          "id": "D",
+          "text": "H_neu = H_alt + RB + VB"
+        }
       ],
-      "answer": "B",
-      "explain": "Standard: Hoehe neu = Hoehe alt + Rueckblick - Vorblick.",
+      "answer": "A",
+      "explain": "Die Instrumentenhöhe ist H_alt + RB, davon zieht man den Vorblick ab: H_neu = H_alt + RB − VB.",
       "difficulty": "easy",
-      "tags": ["formel", "grundlagen"]
+      "tags": [
+        "formel",
+        "grundlagen"
+      ]
     },
     {
       "id": "Q3",
       "block": "lf02-b4",
       "type": "mcq_single",
-      "question": "Warum pendelst du die Latte leicht hin und her?",
+      "question": "Warum wird die Nivellierlatte leicht vor und zurück gependelt?",
       "choices": [
-        { "id": "A", "text": "Um sie zu reinigen" },
-        { "id": "B", "text": "Damit der Kompensator schneller arbeitet" },
-        { "id": "C", "text": "Um den kleinsten Wert und damit senkrechten Stand zu treffen" },
-        { "id": "D", "text": "Um den groessten Wert zu finden" }
+        {
+          "id": "A",
+          "text": "Damit sich der Kompensator schneller einpendelt"
+        },
+        {
+          "id": "B",
+          "text": "Um den größten Wert zu finden – dann steht sie senkrecht"
+        },
+        {
+          "id": "C",
+          "text": "Um Schmutz von der Latteneinteilung zu schütteln"
+        },
+        {
+          "id": "D",
+          "text": "Um den kleinsten Wert zu treffen – dann steht sie senkrecht"
+        }
       ],
-      "answer": "C",
-      "explain": "Pendeln hilft, den senkrechten Stand zu finden; der kleinste Wert ist korrekt.",
+      "answer": "D",
+      "explain": "Steht die Latte schräg, liest man zu viel ab. Beim Pendeln ist der kleinste Wert der richtige – dann steht die Latte senkrecht.",
       "difficulty": "easy",
-      "tags": ["latte", "praxis"]
+      "tags": [
+        "latte",
+        "praxis"
+      ]
     },
     {
       "id": "Q4",
       "block": "lf02-b3",
       "type": "mcq_single",
-      "question": "Wozu dient ein Schleifennivellement (Messzug mit Rueckschluss)?",
+      "question": "Wozu dient ein Schleifennivellement (Messzug zurück zum Start)?",
       "choices": [
-        { "id": "A", "text": "Nur um schneller zu messen" },
-        { "id": "B", "text": "Zur Kontrolle des Schlussfehlers, weil Start = Ziel" },
-        { "id": "C", "text": "Zum Messen von Winkeln" },
-        { "id": "D", "text": "Zum Abstecken von Radien" }
+        {
+          "id": "A",
+          "text": "Um ganz ohne Rückblicke messen zu können"
+        },
+        {
+          "id": "B",
+          "text": "Zur Kontrolle des Schlussfehlers, weil Start = Ziel"
+        },
+        {
+          "id": "C",
+          "text": "Um die Instrumentenhöhe einmalig festzulegen"
+        },
+        {
+          "id": "D",
+          "text": "Um Höhen ohne bekannten Festpunkt zu bestimmen"
+        }
       ],
       "answer": "B",
-      "explain": "Der Rueckschluss erlaubt, den Schlussfehler zu bestimmen und die Qualitaet zu pruefen.",
+      "explain": "Endet der Messzug wieder am Startpunkt, muss die Höhenänderung null sein. Die Abweichung ist der Schlussfehler – ein Maß für die Messgenauigkeit.",
       "difficulty": "medium",
-      "tags": ["verfahren", "kontrolle"]
+      "tags": [
+        "verfahren",
+        "kontrolle"
+      ]
     },
     {
       "id": "Q5",
       "block": "lf02-b7",
       "type": "mcq_single",
-      "question": "Was pruefst du mit dem Zwei-Punkt-Test?",
+      "question": "Was prüft man mit dem Zwei-Punkt-Test (Justierprüfung)?",
       "choices": [
-        { "id": "A", "text": "Ob die Latte geeicht ist" },
-        { "id": "B", "text": "Ob die Ziellinie des Geraets wirklich horizontal ist" },
-        { "id": "C", "text": "Ob die Batterie voll ist" },
-        { "id": "D", "text": "Ob RB und VB gleich lang sind" }
+        {
+          "id": "A",
+          "text": "Ob die Nivellierlatte die richtige Länge hat"
+        },
+        {
+          "id": "B",
+          "text": "Ob die Dosenlibelle richtig eingespielt ist"
+        },
+        {
+          "id": "C",
+          "text": "Ob die Ziellinie des Geräts wirklich waagerecht ist"
+        },
+        {
+          "id": "D",
+          "text": "Ob Rückblick und Vorblick gleich lang sind"
+        }
       ],
-      "answer": "B",
-      "explain": "Zwei-Punkt-Test prueft die Kollimation (horizontale Ziellinie) des Nivelliers.",
+      "answer": "C",
+      "explain": "Beim Zwei-Punkt-Test misst man denselben Höhenunterschied aus zwei Aufstellungen. Weichen die Ergebnisse ab, ist die Ziellinie geneigt und das Gerät muss justiert werden.",
       "difficulty": "medium",
-      "tags": ["qualitaet", "test"]
+      "tags": [
+        "qualitaet",
+        "test"
+      ]
     },
     {
       "id": "Q6",
       "block": "lf02-b2",
       "type": "mcq_single",
-      "question": "Welcher Vorteil spricht fuer ein Digitalnivellier?",
+      "question": "Welcher Vorteil spricht für ein Digitalnivellier?",
       "choices": [
-        { "id": "A", "text": "Keine Stromversorgung noetig" },
-        { "id": "B", "text": "Weniger Ablesefehler durch Barcode-Latte und Datenexport" },
-        { "id": "C", "text": "Es ist immer genauer als jedes optische Geraet" },
-        { "id": "D", "text": "Man braucht keine Latte" }
+        {
+          "id": "A",
+          "text": "Weniger Ablesefehler und direkter Datenexport"
+        },
+        {
+          "id": "B",
+          "text": "Höhere Genauigkeit auch mit normaler Holzlatte"
+        },
+        {
+          "id": "C",
+          "text": "Es misst ohne Sichtverbindung zur Latte"
+        },
+        {
+          "id": "D",
+          "text": "Es muss nie justiert werden"
+        }
       ],
-      "answer": "B",
-      "explain": "Digitalnivelliere reduzieren Ablesefehler und koennen Daten speichern/exportieren.",
+      "answer": "A",
+      "explain": "Das Digitalnivellier liest eine Strichcode-Latte elektronisch ab. Ablesefehler entfallen, die Werte lassen sich direkt speichern und exportieren. Eine Latte und Strom braucht es trotzdem.",
       "difficulty": "medium",
-      "tags": ["geraet", "digital"]
+      "tags": [
+        "geraet",
+        "digital"
+      ]
     },
     {
       "id": "Q7",
       "block": "lf02-b7",
       "type": "mcq_single",
-      "question": "Was beschreibt der Schlussfehler e in einem Messzug?",
+      "question": "Was beschreibt der Schlussfehler in einem Messzug?",
       "choices": [
-        { "id": "A", "text": "Summe aller RB" },
-        { "id": "B", "text": "Differenz zwischen berechneter und bekannter Endhoehe" },
-        { "id": "C", "text": "Hoehe des Stativs" },
-        { "id": "D", "text": "Anzahl der Umsetzungen" }
+        {
+          "id": "A",
+          "text": "Summe aller Rückblicke des Messzugs"
+        },
+        {
+          "id": "B",
+          "text": "Differenz zwischen RB und VB einer Aufstellung"
+        },
+        {
+          "id": "C",
+          "text": "Anzahl der Instrumentenaufstellungen"
+        },
+        {
+          "id": "D",
+          "text": "Differenz zwischen berechneter und bekannter Endhöhe"
+        }
       ],
-      "answer": "B",
-      "explain": "Schlussfehler = berechnete Endhoehe minus bekannte Endhoehe; zeigt Messqualitaet.",
+      "answer": "D",
+      "explain": "Der Schlussfehler ist die Abweichung zwischen der gemessenen (berechneten) und der bekannten Höhe am Endpunkt.",
       "difficulty": "medium",
-      "tags": ["qualitaet", "schlussfehler"]
+      "tags": [
+        "qualitaet",
+        "schlussfehler"
+      ]
     },
     {
       "id": "Q8",
       "block": "lf02-b4",
       "type": "mcq_single",
-      "question": "Was ist ein guter erster Schritt nach dem Aufsetzen des Geraets?",
+      "question": "Was ist der erste Schritt nach dem Aufstellen des Nivelliers?",
       "choices": [
-        { "id": "A", "text": "Sofort RB ablesen" },
-        { "id": "B", "text": "Libelle zentrieren und Geraet fest verschrauben" },
-        { "id": "C", "text": "Latte auf den Boden legen" },
-        { "id": "D", "text": "Akkus entnehmen" }
+        {
+          "id": "A",
+          "text": "Sofort den Vorblick ablesen"
+        },
+        {
+          "id": "B",
+          "text": "Gerät horizontieren (Dosenlibelle einspielen)"
+        },
+        {
+          "id": "C",
+          "text": "Das Fernrohr auf die Latte scharfstellen"
+        },
+        {
+          "id": "D",
+          "text": "Den Kompensator von Hand festklemmen"
+        }
       ],
       "answer": "B",
-      "explain": "Standsicherheit und Waage sind Basis, bevor du abliest.",
+      "explain": "Zuerst wird das Gerät mit den Fußschrauben horizontiert, bis die Dosenlibelle einspielt. Erst dann arbeitet der Kompensator richtig.",
       "difficulty": "easy",
-      "tags": ["aufbau", "praxis"]
+      "tags": [
+        "aufbau",
+        "praxis"
+      ]
     },
     {
       "id": "Q9",
       "block": "lf02-b6",
       "type": "mcq_single",
-      "question": "Wozu nutzt du die Beziehung Summe(RB) - Summe(VB)?",
+      "question": "Wozu nutzt man die Rechenprobe Σ RB − Σ VB?",
       "choices": [
-        { "id": "A", "text": "Um die Instrumentenhoehe zu finden" },
-        { "id": "B", "text": "Zur Plausibilitaet: sie ergibt die Hoehenaenderung zwischen Start und Ende" },
-        { "id": "C", "text": "Um den Abstand zweier Punkte zu berechnen" },
-        { "id": "D", "text": "Um den Kompensator zu pruefen" }
+        {
+          "id": "A",
+          "text": "Sie ergibt den Höhenunterschied zwischen Start und Ende"
+        },
+        {
+          "id": "B",
+          "text": "Sie ergibt die Instrumentenhöhe der letzten Aufstellung"
+        },
+        {
+          "id": "C",
+          "text": "Sie ergibt den Abstand zwischen zwei Punkten"
+        },
+        {
+          "id": "D",
+          "text": "Sie ergibt die Genauigkeit des Kompensators"
+        }
       ],
-      "answer": "B",
-      "explain": "Die Differenz der Summen ist die Hoehenaenderung; in einer Schleife sollte sie nahe 0 sein.",
+      "answer": "A",
+      "explain": "Summe der Rückblicke minus Summe der Vorblicke = Höhenänderung vom Start- zum Endpunkt. So prüft man die Rechnung im Feldbuch.",
       "difficulty": "medium",
-      "tags": ["rechnen", "plausibilitaet"]
+      "tags": [
+        "rechnen",
+        "plausibilitaet"
+      ]
     },
     {
       "id": "Q10",
       "block": "lf02-b8",
       "type": "mcq_single",
-      "question": "Welche Fehlerquelle ist in der Praxis besonders haeufig?",
+      "question": "Welche Fehlerquelle ist beim Nivellieren in der Praxis besonders häufig?",
       "choices": [
-        { "id": "A", "text": "Zu kurze Latte" },
-        { "id": "B", "text": "Latte nicht senkrecht gehalten" },
-        { "id": "C", "text": "Zu viel Licht" },
-        { "id": "D", "text": "Keine Notizen machen" }
+        {
+          "id": "A",
+          "text": "Zu kurze Zielweiten"
+        },
+        {
+          "id": "B",
+          "text": "Zu warme Lufttemperatur"
+        },
+        {
+          "id": "C",
+          "text": "Latte nicht senkrecht gehalten"
+        },
+        {
+          "id": "D",
+          "text": "Zu feine Latteneinteilung"
+        }
       ],
-      "answer": "B",
-      "explain": "Schief gehaltene Latte fuehrt zu zu grossen Ablesungen und ist ein typischer Fehler.",
+      "answer": "C",
+      "explain": "Eine schräg gehaltene Latte ergibt immer zu große Ablesungen. Deshalb Latte mit Dosenlibelle oder durch Pendeln senkrecht halten.",
       "difficulty": "easy",
-      "tags": ["fehler", "latte"]
+      "tags": [
+        "fehler",
+        "latte"
+      ]
     }
   ]
 }

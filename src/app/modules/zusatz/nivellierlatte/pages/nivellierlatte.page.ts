@@ -43,6 +43,10 @@ interface RodLabel {
 }
 
 const STORAGE_KEY = 'nivellierlatte-highscore';
+const EINGABE_KEY = 'nivellierlatte-eingabe';
+
+/** Startwert der Drehräder (bewusst neutral, verrät nichts über den Zielwert). */
+const RAD_START = 1;
 
 @Component({
   selector: 'app-nivellierlatte',
@@ -76,6 +80,13 @@ export class NivellierlattePage {
   distanceM = 0;
 
   guessInput = '';
+  /** Anleitung hinter dem i-Knopf in der Kopfleiste (2026-11-27, spart Platz auf dem Handy). */
+  infoOffen = false;
+  /** Drehrad (Handy-Standard, keine Tastatur) oder Tastatur-Eingabe (Laptop-Standard). */
+  eingabeArt: 'rad' | 'tastatur' = 'tastatur';
+  radWert = RAD_START;
+  radOben = RAD_START;
+  radUnten = RAD_START;
   feedback: 'correct' | 'wrong' | null = null;
   lastDiffMm = 0;
 
@@ -97,6 +108,7 @@ export class NivellierlattePage {
   constructor(private readonly profilSync: ProfilSyncService) {
     this.buildRod();
     this.bestStreak = Number(localStorage.getItem(STORAGE_KEY) ?? 0);
+    this.eingabeArt = this.startEingabeArt();
     this.next();
   }
 
@@ -145,8 +157,22 @@ export class NivellierlattePage {
     return `0 ${top} ${STAFF_W} ${span}`;
   }
 
+  wechsleEingabe(): void {
+    this.eingabeArt = this.eingabeArt === 'rad' ? 'tastatur' : 'rad';
+    try { localStorage.setItem(EINGABE_KEY, this.eingabeArt); } catch { /* egal */ }
+  }
+
+  private startEingabeArt(): 'rad' | 'tastatur' {
+    try {
+      const gespeichert = localStorage.getItem(EINGABE_KEY);
+      if (gespeichert === 'rad' || gespeichert === 'tastatur') return gespeichert;
+    } catch { /* egal */ }
+    // Touch-Geräte (Handy/Tablet): Drehrad, sonst schiebt die Bildschirmtastatur die Latte weg
+    return typeof matchMedia === 'function' && matchMedia('(pointer: coarse)').matches ? 'rad' : 'tastatur';
+  }
+
   submit(): void {
-    const guess = this.parseNumber(this.guessInput);
+    const guess = this.eingabeArt === 'rad' ? this.radWert : this.parseNumber(this.guessInput);
     if (isNaN(guess)) return;
 
     const diffMm = Math.abs(guess - this.target) * 1000;
@@ -164,11 +190,15 @@ export class NivellierlattePage {
       this.streak = 0;
     }
     this.profilSync.melde('zusatz:nivellierlatte', this.feedback === 'correct');
+    // Distanz-Räder starten beim eigenen Ablesewert – dann muss man nur noch wenig drehen
+    this.radOben = guess;
+    this.radUnten = guess;
   }
 
   submitDistance(): void {
-    const upper = this.parseNumber(this.upperGuessInput);
-    const lower = this.parseNumber(this.lowerGuessInput);
+    const rad = this.eingabeArt === 'rad';
+    const upper = rad ? this.radOben : this.parseNumber(this.upperGuessInput);
+    const lower = rad ? this.radUnten : this.parseNumber(this.lowerGuessInput);
     if (isNaN(upper) || isNaN(lower)) return;
 
     this.distanceGuessM = (upper - lower) * this.stadiaConstant;
@@ -186,6 +216,7 @@ export class NivellierlattePage {
     this.distanceFeedback = null;
     this.upperGuessInput = '';
     this.lowerGuessInput = '';
+    this.radWert = RAD_START;
 
     const steps = Math.round((this.maxDistanceM - this.minDistanceM) / this.distanceStepM);
     this.distanceM = this.minDistanceM + this.distanceStepM * Math.floor(Math.random() * (steps + 1));
@@ -245,7 +276,7 @@ export class NivellierlattePage {
       this.rodLabels.push({
         x: (patternLeft ? HALF_W : 0) + HALF_W / 2,
         y: dmTop + UNITS_PER_DM * 0.75 + 12,
-        text: (value / 10).toFixed(1).replace('.', ','),
+        text: String(value).padStart(2, '0'),
       });
     }
     this.rodFieldLines.push(dmCount * UNITS_PER_DM);

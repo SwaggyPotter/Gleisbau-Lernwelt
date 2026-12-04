@@ -4,6 +4,146 @@ autor: Claude
 ---
 
 
+### 2026-11-24 (71) — Inhalte aus der BSI-Schwellenbroschüre eingebaut (deployt 2026-11-24; Backup deploy/backup-bsi-inhalte-2026-11-24)
+- Autor: Claude
+- Auftrag Tim: BSI-Schwellenbroschüre ansehen (betonschwellenindustrie.de) und alles daraus einbauen. Quelle: 3. Aufl. 2025, Nachdruck 2026; Zusammenfassung in [[19-Gleisbau-Wissensbibliothek/Themen/Q01-BSI-Schwellenbroschuere-2026]].
+- Kleineisen-Seite: 9 neue Oberbauarten als Gruppe „Weitere Oberbauarten (BSI-Broschüre)“: Leistenplatten-Oberbau (Lp 1a), Klemmplatten-Oberbau mit Bss 4a, Klemmplatten-Oberbau, Rusplatten-Oberbau, E 14, W 14 T 600, W 21 T 1000, Weiche Dübelverschraubung „DW“, Weiche Durchsteckverschraubung. 33 neue Teile, 2 neue Bauteil-Arten (Grund-/Zwischenplatte, Durchsteckverschraubung). Die Broschüre nennt keine Stückzahlen → Mengen aus den Schnittzeichnungen abgeleitet, Sets als „Mengen noch nicht fachlich geprüft“ markiert, mit „Noch offen“-Hinweisen; sie erscheinen nicht in Zufallsaufgaben, nur bei gezielter Auswahl. Bestehende Sets 01–39 unverändert.
+- Quiz: 14 neue Fragen in „Schienenbefestigung und Kleineisen“ (Drehmoment 250 Nm, Luftspalt 0,5 mm, Montage W, KS vs. K, Ei 31/32, Dübel-Generationen, Ss 35/Sdü 25, Sdü S3, Sdü 26/Ss 36, Ersatzdübel, M 27 300 Nm, Leistenplatten-Oberbau) und 12 in „Schwellen“ (B 70 Gewicht/Länge/Neigung, So/Wo, Kennzeichnung S/N, Fußbreite, WS/WK, BBS 1, Bohrungen, Rheda, B 07). Je Frage Quelle mit Druckseite und PDF-Link. Fragenzahlen in topics.json und katalog.ts angepasst (39 bzw. 34).
+- Glossar: 10 neue Einträge mit BSI-Quelle (Winkelführungsplatte, Schwellenschraube, Kunststoffdübel, Isoliereinlage, Klemmplatte, Leistenplatte, Bundschwellenschraube, Durchsteckverschraubung, Spannbetonschwelle, Besohlte Schwelle). Noch nicht vom Admin freigegeben.
+- Zeichnungen/Fotos der Broschüre NICHT übernommen (urheberrechtlich geschützt).
+
+### 2026-11-24 (70) — Bilder-Verwaltung vereinfacht: Ja / Nein + Kommentar, Kleineisen-Vorschläge integriert (deployt 2026-11-24; Backup deploy/backup-bilderverwaltung-2026-11-24)
+- Autor: Claude
+- Auftrag Tim: Kleineisen-Bilder zu den normalen Bildern packen; abgehakte Bilder sollen aussortiert werden statt in der Liste zu bleiben; „Behalten“/„Entfernen“ bewirkten gefühlt nichts; Konzept Ja/Nein + Kommentar übernehmen.
+- Befund: „Entfernen“ blendete Bilder nur in Quizfragen aus, alles andere (Kleineisen-Seite, Kacheln) zeigte sie weiter; in der Liste blieben alle Bilder stehen (Filter stand auf „Alle“). „Behalten“ war nur eine Markierung ohne Wirkung. Stand Server: 47 Entfernen, 28 Behalten, Rest offen.
+- Neu /konto/bilder: Quellen-Knöpfe (Alle, Kleineisen-Vorschläge, Bilder in der App, Deine Fotos, Hochgeladen) mit Anzahl offener Bilder; Stand-Knöpfe Offen (Standard) / ✓ Ja / ✗ Aussortiert / Alle; je Karte ✓ Ja, ✗ Nein, Kommentarfeld; Abhaken nimmt die Karte sofort aus „Offen“, „Rückgängig“-Leiste 8 s. Kategorie-Auswahl entfernt (gespeicherte Kategorien bleiben erhalten), „Unsicher“ entfällt. Kleineisen-Vorschläge zeigen „Ist das: <Teil>?“ und sind nach Teilen sortiert; Import/Rechercheauftrag steht unter der Quelle „Kleineisen-Vorschläge“. /konto/kleineisen-bilder leitet dorthin um, eigene Seite und Startseiten-Link entfernt.
+- „Nein“ wirkt jetzt überall: core/quiz-aenderungen/bild-ausblenden.service.ts blendet jedes <img> mit aussortierter Adresse aus (Wikimedia-Varianten werden über den Dateinamen erkannt), Kleineisen-Seite filtert aussortierte Bilder aus ihrer Galerie (nächstes Bild rückt nach), Kategorie-Kacheln zeigen dann das Symbol. In der Bilder-Verwaltung bleiben sie unter „Aussortiert“ sichtbar.
+- Backend: kleineisen_bildvorschlaege bekommt Spalte notiz (Kommentar), PATCH nimmt status und/oder notiz.
+- Lokal mit nachgebautem Backend getestet (Ja/Nein/Rückgängig/Kommentar gespeichert, Umleitung, aussortiertes Foto F008 verschwindet auf /zusatz/kleineisen).
+
+### 2026-11-24 (69) — Kleineisen-Bildvorschläge zum Abhaken (deployt 2026-11-24 nach Tims Freigabe; Backup deploy/backup-kleineisenbilder-2026-11-24)
+- Autor: Claude
+- Auftrag Tim: Für alle Teile aus „Kleineisen zusammenstellen“ im Internet Bilder suchen; als Admin eine Übersicht mit Bild, Teilname und Quelle, nur noch ✓ (ist es) oder ✗ (ist es nicht) anklicken; Vorschläge vor Bestätigung nicht für Gäste sichtbar. Später sollen weitere Vorschläge aus einem Claude-Rechercheauftrag dazukommen.
+- Suche: Wikimedia Commons (Kategorien „Oberbau K“, „Vossloh rail fastenings“ + Volltextsuche), Herstellerseiten Vossloh (System W 14, KS 24) und Semperit (Wfp 3b-22). Ergebnis: 15 Bilder → 40 Vorschläge (ein Bild kann mehreren Teilen zugeordnet sein), jeweils als „genau“ (Typ erkennbar) oder „Beispiel der Bauart“. Typgenaue Fotos einzelner DB-Teile (Rpb 17/21, Zw 691/872, Kpo 9, Uls, Ei 31/32, Lp 1a) gibt es frei im Netz praktisch nicht; eBay/Bildersuchmaschinen blockieren automatische Abrufe.
+- Lizenz: Commons-Bilder frei (CC BY-SA/GFDL/gemeinfrei). Vossloh- und Semperit-Bilder sind Herstellerbilder → in der Prüfseite mit „⚠ Lizenz klären“ markiert; vor einer Öffnung der Seite klären oder verwerfen.
+- Backend: backend/src/routes/kleineisen-bilder.ts, Tabelle kleineisen_bildvorschlaege (status offen/ok/nein, UNIQUE teil+bild), Startwerte aus backend/src/data/kleineisen-bildvorschlaege.ts (nur neue werden eingefügt). GET /api/kleineisen-bilder öffentlich = nur bestätigte; /vorschlaege (Liste, PATCH Status, POST Import, DELETE) nur Admin.
+- Frontend: Admin-Seite /konto/kleineisen-bilder (Link „Kleineisen-Bilder“ in der Admin-Leiste der Startseite): nach Bauteil-Art gruppiert, Filter Offen/Bestätigt/Verworfen/Alle, große ✓/✗-Knöpfe, Bild und „Quelle öffnen“ führen zur Originalseite, Liste „Noch ganz ohne Bild“. Unten: Rechercheauftrag für Claude kopieren (mit allen erlaubten Teil-IDs) + JSON-Import mit Prüfung der Teil-IDs.
+- /zusatz/kleineisen lädt bestätigte Vorschläge nach und zeigt sie wie die festen Bilder (genau/Beispiel).
+- Lokal mit nachgebautem Backend getestet (40 Karten, ✓/✗ gespeichert, falsche Teil-ID wird abgelehnt, Handy-Ansicht ok).
+
+### 2026-11-24 (68) — Duellmodus gegen echte Mitspieler (deployt 2026-11-24 nach Tims Freigabe; Backup deploy/backup-duell-2026-11-24 inkl. db.sql.gz)
+- Autor: Claude
+- Auftrag Tim: Duellmodus, jeder kann sich mit einem anderen battlen, am Ende Ergebnisse vergleichen und Sieger bestimmen, auf dem Profil anzeigen, in der Lobby sehen, wer in welcher Kategorie sucht.
+- Ablauf: /zusatz/quizduell ist jetzt die Duell-Lobby (altes Bot-Duell unter /zusatz/quizduell/bot). Kategorie wählen (alle Themen außer LF01 + „Alles gemischt“) → offenes Duell mit 10 zufälligen Fragen. „Wer sucht gerade?“ zeigt Name, Bild, Kategorie, Siege, ob gerade online (Lobby in den letzten 30 s offen) oder wartend. Sucht schon jemand dieselbe Kategorie, wird direkt angenommen. Nimmt jemand an, springt der Suchende automatisch ins Spiel. Herausforderer darf schon vorlegen (asynchron wie Quizduell).
+- Spiel (/zusatz/quizduell/spiel/:id): 10 Fragen, je 20 s, zwei Gleise (du/Gegner, Gegner-Ergebnis erst nach eigener Antwort sichtbar), Server prüft jede Antwort. Sieger: mehr richtige, bei Gleichstand kürzere Gesamtzeit, sonst unentschieden. Warten auf den Gegner live, Ergebnis mit Pokal/Konfetti, Frage-für-Frage-Vergleich, Revanche. Level-/Abzeichen-Fenster werden während der Fragen zurückgehalten (belohnung.ts fensterPausieren).
+- Backend: backend/src/routes/duelle.ts, Tabellen duelle + duell_antworten (ON DELETE CASCADE), offene Duelle verfallen nach 3 Tagen, laufende werden nach 3 Tagen gewertet. Max. 3 offene Suchen je Konto. GET /api/duelle/* vom Rate-Limit ausgenommen (Abfrage alle 2,5–3 s, Schul-WLAN = eine IP).
+- Profil: Duell-Karte in der Übersicht (Siege/Unentschieden/Niederlagen/Siegquote, letzte 5 Duelle), Profil-Fenster mit Zeile „⚔️ Duelle“. /profil/me liefert duelle-Bilanz. Neue Abzeichen: Erster Duellsieg, Duell-Meister (10 Siege).
+- Datenschutz: Abschnitt Duellmodus + Lerntage ergänzt, DATENSCHUTZ_VERSION 2026-11-24-1 (alle werden einmal neu gefragt).
+- Nur mit Konto (auch Gastkonto); ohne Konto Hinweis + Link zum Bot-Duell.
+
+### 2026-11-24 (67) — Animationen & Belohnungen: Quiz, Profil, Startseite (deployt 2026-11-24, Backup deploy/backup-effekte-2026-11-24 inkl. db.sql.gz)
+- Autor: Claude
+- Auftrag Tim: alle Ideen aus „Quiz und Lernen“, „Profil und Belohnung“, „Startseite und Bedienung“ einbauen (Designs je Saison, Signal-Farbsystem, eigene Lernfeld-Symbole später besprechen).
+- Quiz: richtige Antwort leuchtet grün auf, falsche wackelt, richtige wird hervorgehoben (src/theme/effekte.scss, gilt für alle .quiz-card). Nivellieren/Prozentrechnung/Volumen zeigen jetzt sofort richtig/falsch und gehen nach 0,8 s (richtig) bzw. 1,4 s (falsch) automatisch weiter (vorher Sprung ohne Rückmeldung). Themenquiz: nach der letzten Frage Knopf „Zum Ergebnis“ (letzte Rückmeldung bleibt sichtbar).
+- Fortschritt als Gleis mit Lok (shared/effekte/gleis-fortschritt, jede Frage = Schwelle grün/rot; > 40 Fragen durchgehendes Gleis). Ergebnis-Karte (shared/effekte/quiz-ergebnis): Punkte zählen hoch, 1–3 Sterne (ab 40/70/90 %), Konfetti aus Schotter und Schwellen bei 100 %. In allen 5 Quiz-Ansichten.
+- Serie: ab 3, 5, 10 (jede weitere 10) richtigen in Folge Hinweis oben (Flamme / Signal auf Grün), zählt über alle Lern-Apps (core/profil/belohnung.ts serienZaehlerStarten).
+- Profil: Level-Aufstieg als großes Fenster mit Plakette + Konfetti (statt kleiner Blase). Abzeichen-Fenster (Abzeichen klappt auf) statt Toast. Profilseite: Abzeichen klappen nacheinander auf. 5 neue Abzeichen: Oberbau-Kenner (50 richtige in Schiene/Schwellen/Kleineisen/Bettung/Spurweite), Kleineisen-Profi (30), Dranbleiber/Wochenserie/Eiserne Schiene (3/7/30 Tage am Stück).
+- Tages-Serie: neue Tabelle lern_tage (Tag in Europe/Berlin, bei jedem /stats/sync), einmalig aus module_stats.updated_at vorbefüllt (19 Tage, 12 Konten). /profil/me liefert lerntage {tage, serie, besteSerie, heute} + abzeichen. Kalender (5 Wochen, Flammen) im Profil-Fenster (shared/effekte/lern-kalender).
+- Startseite: Begrüßung je Tageszeit (Morgen/Tag/Abend/Nacht mit Sonne/Mond/Sternen, Signal leuchtet abends/nachts) mit Vorname und Tages-Serie, dahinter langsam fahrendes Gleis in Perspektive, Akzentfarbe des Designs. Kacheln heben sich beim Drüberfahren, werden beim Antippen kleiner.
+- Bedienung: Draisine als Ladeanzeige (shared/effekte/lade, ersetzt alle 8 ion-spinner) und als Startbild in index.html; dünner Ladebalken oben bei Seitenwechseln > 150 ms.
+- Schalter „Animationen & Effekte“ im Profil-Fenster (auch ohne Konto), localStorage glw-animationen; „Bewegung reduzieren“ am Gerät schaltet standardmäßig aus (html.glw-ohne-animation).
+- Getestet lokal (Desktop + 390 px, simuliertes Konto für Level/Abzeichen/Kalender) und live (Begrüßung, Gleis, Rückmeldung).
+
+### 2026-11-23 (66) — Daumen hoch/runter bei jeder Quizfrage (deployt 2026-11-23, Backup deploy/backup-daumen-2026-11-23)
+- Autor: Claude
+- Auftrag Tim: Bei jeder Quizfrage Daumen hoch (Frage gut) / Daumen runter (Problem), Zähler für alle sichtbar, nach Daumen runter kleines überspringbares Meldefenster.
+- Baustein src/app/shared/frage-bewertung (standalone, natives <dialog>), eingesetzt in allen 5 Quiz-Ansichten: Themenquiz (auch Trassenplan), Gesamtquiz, Nivellieren, Prozentrechnung, Volumen. Formelsammlung/Quiz-Duell/Prüfungssimulation nicht (keine festen Einzelfragen bzw. kein Feedback während des Quiz).
+- Backend: Tabelle frage_bewertungen (frage = "<thema>:<frage-id>", waehler = user:/geraet:, wert ±1), GET/POST /api/bewertungen, Admin-Liste GET /api/bewertungen/uebersicht (noch ohne Seite). Gleicher Daumen nochmal = zurücknehmen.
+- Daumen runter mit Grund/Kommentar → normale Meldung (question_reports, reason „Daumen runter: …“) → Meldungen-Workflow.
+- Datenschutztext ergänzt, DATENSCHUTZ_VERSION 2026-11-23-2 → alle stimmen einmal neu zu.
+- Test auf der echten Seite: Zählen, Zurücknehmen, Fenster, Überspringen ok; Teststimmen wieder entfernt (Tabelle leer).
+
+### 2026-11-23 (65) — Bilder zu den Kleineisen, Abgleich von Tims Fotos (deployt 2026-11-23, Backup deploy/backup-kleineisen-bilder-2026-11-23)
+- Autor: Claude
+- Kleineisen-Seite: neuer Reiter „4 · Bauteile mit Bildern“ (alle 40 Teile, Großansicht mit Blättern), Vorschaubilder in jeder Stückliste. Zuordnung in modules/zusatz/kleineisen/data/kleineisen-bilder.ts: „genau“ (Prägung lesbar/benannt) vs. „Beispiel“ (Bauart passt, Typ nicht bestimmt), gezielt je Teil.
+- Quellen: 9 eigene Fotos (F001, F007, F008, F009, F024, F026, F032, F035, F039) + 7 Wikimedia-Commons-Bilder (S.Wetzel, Falk2, Alter Fritz, Polizeiruf; CC BY-SA/CC0), Letztere in bildnachweise.json und bilder-katalog.json ergänzt (Katalog von Hand, build-katalog.cjs würde Einträge verlieren).
+- Stand: 10 Teile mit genauem Bild, 37 mit Beispielbild; ohne Bild: Lp 1a, Ei 31, Ei 32.
+- Tims Uploads geprüft: keine App-Uploads in der DB; F001–F015 bewertet, F016–F039 offen. Abgleich mit der Vorlage im Foto-Inventar ergänzt (Korrekturen F016/F017, F035/F036/F039 = Oberbau Ks; F007/F008 Rph 6 mit Ss 8-150 statt -165).
+
+### 2026-11-23 (64) — Datenschutzhinweise + Pflicht-Zustimmung (deployt 2026-11-23, Backup deploy/backup-datenschutz-2026-11-23)
+- Autor: Claude
+- Auftrag Tim: Datenschutzhinweise aktualisieren, jeder muss vor der Anmeldung einmal per Häkchen zustimmen.
+- Text: src/app/shared/datenschutz/datenschutz-text.component.html (beruht auf den echten Tabellen; Version in datenschutz.ts, bei wesentlicher Änderung erhöhen → alle werden neu gefragt). Seite /datenschutz (öffentlich), Link im Fuß der Startseite.
+- Pflicht-Häkchen in der Login-Maske (Anmelden + Gastzugang, Fenster mit dem Text) und auf /konto/registrieren. Wer schon angemeldet ist, bekommt einmal ein Zustimmungsfenster (Ablehnen = abmelden).
+- Zustimmung je Gerät im localStorage (glw-datenschutz) und am Konto: users.datenschutz_am/_version (Gast, Registrierung, POST /api/auth/datenschutz). Admin sieht es in „Konten & Aktivität“ je Konto.
+- Damit der Text stimmt: Server-Protokoll ohne Authorization/Cookie/Gate-Header (pino redact), API-Log auf 3 × 10 MB begrenzt (docker-compose logging).
+- Offen: Verantwortlicher (voller Name, Anschrift) fehlt – steht als „folgt mit dem Impressum“. Bekannte Lücke: quiz_sessions hat keinen ON DELETE, Konto-Löschung könnte daran scheitern (nicht geprüft).
+
+### 2026-11-23 (63) — Live-Anzeige „Gerade online“, neues Seiten-Passwort (deployt 2026-11-23, Backup deploy/backup-kleineisen-2026-11-23)
+- Autor: Claude
+- Problem Tim: Startseite zeigte 6 online, unter Aktivität war niemand zu sehen. Ursache: Online-Zähler war ein anonymer Ping je offenem Browser (jede Minute), die Aktivität meldet nur Seitenwechsel/Bedienung – beides nicht verknüpft.
+- Fix: Presence-Ping schickt jetzt Konto (Auth-Interceptor) und aktuelle Seite, auch bei jedem Seitenwechsel. Tabelle presence + user_id, pfad, seit. Neuer Admin-Endpunkt GET /api/presence/live. Auf „Konten & Aktivität“ oben Kasten „Gerade online“ (Name, Gast/Admin, aktuelle App, seit wann, grau = Tab im Hintergrund), alle 20 s neu.
+- Seiten-Passwort neu (siehe Gedächtnis server_deployment). Altes gilt weiter für gespeicherte Anmeldungen, damit niemand abgemeldet wird (site-gate, Caddyfile, forum.ts).
+
+### 2026-11-23 (62) — Neue Seite „Kleineisen zusammenstellen“ (/zusatz/kleineisen, deployt 2026-11-23)
+- Autor: Claude
+- Auftrag Tim: Kleineisen je Oberbau selbst zusammenstellen, Beispiel K 49 Holzschwelle Gruppe 1 (Rph 1, Ss 8/165, Fe 6, Zw 686, Hs 26/65 mit M 22, Kpo 6; 2 Auflager je Schwelle).
+- Modi: Zusammenstellen (Teile-Regal mit Ablenkern, Menge je Schwelle, Prüfen/Lösung), Stückliste (je Auflager/Schwelle/gesamt für n Schwellen), Bedarf berechnen (Zufallsaufgabe).
+- Daten: modules/zusatz/kleineisen/data/kleineisen-sets.ts — neue Sets dort ergänzen, Mengen je Auflager. Kachel spiel-kleineisen, Statistik-Schlüssel zusatz:kleineisen.
+- Nachtrag gleicher Tag: Tim schickte Fotos der Unterrichtsvorlage „Oberbauarten im Detail“ (Nr. 09–39, Quelle „Befestigungsmittel mit Tabellen“ S. 29–45). Alle 31 Sets übernommen (K, KS, W 3 St, W 3, W 14K, W 14K 900, W 97, L/Skl), inkl. Prüfhinweisen der Vorlage. Hakenschraube mit Mutter als eine Position (Hs 2665/3255 mit DB M 22), Alternativen („Skl 12 oder 24“, „Zw 872/691/686“) zählen beim Zusammenstellen jeweils als richtig.
+- Nachtrag 2: Nr. 01–08 (K auf Holz Gruppe 1 und BS 65/66, PDF-S. 22–28) ergänzt, neues Teil Rph 6. Nr. 01 bestätigt Tims erstes Beispiel inkl. 6 × Fe 6 je Auflager; das ungeprüfte Set ist durch Nr. 01 ersetzt. Jetzt 39 Sets, alle aus der Vorlage. Offen nur noch: Was ist „AHS“? Nicht deployt.
+
+### 2026-11-19 (61) — Quiz-Bilder: alle alten raus, nur passende eigene Fotos rein (deployt 2026-11-19, Backup deploy/backup-bilder-2026-11-19)
+- Autor: Claude
+- Auftrag Tim: Bilder passten oft nicht zur Frage (z. B. Spannklemme) – alle Bilder aus allen Quiz entfernen, dann Tims kategorisierte Fotos passend einsetzen.
+- 157 imageKeys aus allen 17 Themenquiz-Dateien entfernt (auch lf01). Server-Überschreibungen hatten keine Bilder. Gesamtquiz hatte nie Bilder (neu erzeugt).
+- schiene-f1/f2/f3 („Welcher Schienenfehler ist auf dem Bild zu sehen?“) als beschreibende Fragen umformuliert (Riffeln, Head Checks, Squat).
+- 24 Fragen bekommen Tims eigene Fotos (foto:F001–F039), jedes Foto einzeln angesehen: Spannklemmen/W-Befestigung, Rippenplatte/Oberbau Ks, Zwischenlagen, Laschen- und Isolierstoß, Herzstück, Radlenker, Gleitstühle, Betonschwellen. Zuordnung mit Begründung in tools/quiz-ueberarbeitung/bilder-neu-2026-11-19.cjs.
+- Nicht verwendet: F003, F007, F010, F011, F012, F018–F025, F027, F028, F030 (keine passende Frage oder Beschreibung unklar). Bild-Spiele (Baumaschinen/Schienen erkennen, Nivellierlatte) bewusst unverändert.
+
+### 2026-11-19 (60) — Sterne je Konto, Profil-Knopf mit Level/XP, Belohnungseffekt (deployt 2026-11-19, Backup deploy/backup-profil-2026-11-19)
+- Autor: Claude
+- Sterne (Startseite + Formelsammlung) zählen nur noch je Konto (auch Gastkonto) aus module_stats; ohne Konto keine Sterne (shared/sterne.ts, setzeKontoAntworten).
+- Alle Antworten gehen jetzt ans Konto, auch Quiz-Duell, Schienenmesser, Schienenraten, Tycoon (vorher nur lokal): ProfilSyncService.lokalZaehlen meldet über statische Instanz und löst das Ereignis glw-antwort aus.
+- Profil-Knopf oben rechts (core/profil/profil-widget.component.ts): Profilbild oder Figur, Ring = XP-Balken, Level darunter; Fenster mit Bild ändern (256×256 JPEG), Name ändern (Gäste behalten „(Gast)“), Level-Titel, Zahlen, Link zum Profil. Erste Kopfzeile jeder Seite rückt 62 px ein (styles.scss). Nicht auf Quiz-Show, Tycoon, 3D-Modelle.
+- XP: +10 je richtige Antwort (rückwirkend aus module_stats). Level L→L+1 braucht 100+50·(L−1) XP; Titel Neuling … Bauleiter, danach Gleisbau-Legende (shared/level.ts).
+- Effekt: Sterne-Explosion am Klickpunkt, „+10 XP“ fliegt zum Profil-Knopf, Balken füllt sich bei Ankunft; Level-Aufstieg mit großer Explosion und Blase (core/profil/belohnung.ts). Reduzierte Bewegung respektiert.
+- Backend: routes/profil.ts (GET /api/profil/me, PUT/DELETE /api/profil/bild, PATCH /api/profil/name), Spalte users.avatar_bild, /stats/sync liefert xp.
+
+### 2026-11-19 (59) — Admin-Seite „Konten & Aktivität“ (deployt 2026-11-19, mit Quiz-Runde 2)
+- Autor: Claude
+- Auftrag Tim: alle Konten sehen, wann wer da war, wer wie viele Meldungen gemacht hat, was am meisten genutzt wird (um das zuerst zu optimieren).
+- Backend: neuer Endpunkt GET /api/aktivitaet/uebersicht (nur Admin) in backend/src/routes/aktivitaet.ts – alle Konten ohne Tycoon-Bots, Gast-Gruppe, angelegt, letzte Anmeldung, Tage der letzten 30 Tage, Meldungen (Liste), Quiz-Antworten je Modul, Forum-Beiträge, zuletzt geübt/Tycoon; dazu App- und Modul-Rangliste (getrennt nach Admin).
+- Frontend /konto/aktivitaet: Reiter Konten (Suche, Gruppe, Sortierung, 30-Tage-Leiste, aufklappbare Meldungen), Was genutzt wird (App-Rangliste, Quiz-Rangliste, Meldungen nach Thema; Admins standardmäßig ausgeblendet), Geräte ohne Konto.
+- Befund 19.11.: 19 Gastkonten (BBG3 9, Infrago Ost 3 10); 8 BBG3-Konten seit 11.11. nicht mehr da; Nivellierlatte ist die mit Abstand meistgenutzte App bei Azubis.
+- Server-Backup: deploy/backup-konten-2026-11-19/ (backend-routes.tgz, frontend-dist.tgz). Build in www/ enthält auch die Quiz-Runde 2.
+
+### 2026-11-18 (58) — Quiz-Überarbeitung Runde 2: „man muss es wissen“ (deployt 2026-11-19)
+- Tims Auftrag: Jede Multiple-Choice-Antwort soll zur Frage passen, keine Ausschluss-Lösungen mehr. Alle 403 Themenfragen + 10 Nivellier-Fragen gelesen; 223 Themenfragen + 10 Nivellier-Fragen geändert, 14 Fragen neu gestellt (z. B. „Welche Maschine stopft?“ → DGS-Frage). Bericht `docs/quiz-ueberarbeitung/runde2/README.md`.
+- Witz-/Fremd-Ablenker ersetzt durch typische Fachverwechslungen; „Nur …“-Muster entfernt; ~30 Erklärungen/Quellen, die zu anderen Fragen gehörten, korrigiert (v. a. Trassenplan, Kleineisen, Handwerkzeuge).
+- Nivellier-Kachel (`src/assets/zusatz/nivellieren/quiz.json`): vorher immer Antwort B + Ablenker wie „Akkus entnehmen“ → jetzt dieselben überarbeiteten Fragen wie im Gesamtquiz, Positionen verteilt.
+- Werkzeug: `anwenden.cjs <thema> --runde2` (Teil-Patches aus `themen-runde2/`). Gesamtquiz neu erzeugt (413 Fragen).
+- Offen: Deploy (Upload vom Auto-Mode blockiert) und 6 alte LF10-Server-Überschreibungen („Original wiederherstellen“ im Admin).
+
+### 2026-11-15 (57) — Multiple Choice Gleisbau, Forum für alle, Quiz-Überarbeitung (deployt 2026-11-15)
+- Startseite: Spiele · Rechner (statt „Rechner & Trainer“) · Berufsschule · **Multiple Choice Gleisbau** (11 Wissenstests + LF10–14 + Gesamtquiz + Prüfungssimulation + Quiz-Duell, `MULTIPLE_CHOICE_TILES`) · Mehr (mit Forum für alle). LF01–09 ausgeblendet (Datei bleibt, Quiz-Duell filtert lf01).
+- Forum: Konto ODER Seiten-Login (Header x-glw-gate = Gate-Cookie-Hash, Geräte-Schlüssel, Anzeigename), Kategorien, Suche, Avatare, neue Optik; ohne Seiten-Login 401. DB: gast_name/gast_key/kategorie.
+- Alle 403 Fragen der 16 Themen mit Faktencheck neu aufgebaut (Werkzeug `tools/quiz-ueberarbeitung/`, Bericht `docs/quiz-ueberarbeitung/README.md`): richtige Antwort klar am längsten 185 → 3, 7 Fachfehler behoben, LF10–14 passend zu den Kachelthemen neu geschrieben, unbelegbare Datenblatt-/Trivia-Fragen ersetzt. Gesamtquiz aus den Themen neu erzeugt (413 Fragen, ohne LF01).
+- Aufräumen (gleicher Tag): Quiz-Duell zurück zu „Spiele“, „Nivellieren im Gleisbau“ (Wissensquiz) → „Multiple Choice Gleisbau“, doppelte Kachel „Offline-Modus“ unter „Rechner“ entfernt (gibt es als „Offline nutzen“ unter „Mehr“), Trassenplan eigener Ordner (`TRASSENPLAN_TILES`).
+- Startseite selbst einteilen (Admin): Knopf „✎ Startseite bearbeiten“ → Ordner anlegen/umbenennen/färben/sortieren/löschen (nur leer), Apps per Auswahl verschieben und sortieren, „↺ Standard“. Gespeichert auf dem Server (`/api/startseite`, Tabelle `startseite_layout`, Lesen offen, Ändern nur Admin), gilt für alle. Neue Apps landen automatisch im Standard-Ordner bzw. „Neue Apps“. Bei eigener Aufteilung gilt die Reihenfolge des Admins (keine Sortierung nach Freigabe).
+- Sicherheit: Admin hat wieder ein eigenes Passwort (nicht mehr = Seiten-Passwort). Das Seiten-Gate meldet nicht mehr automatisch als Admin an; beim Passwortwechsel beendet der Server alle alten Admin-Sitzungen. Nur Tim kann damit Startseite, App-Status, Fragen usw. ändern.
+- Offen: 6 alte Server-Überschreibungen (lf10) überdecken neue LF10-Fragen – Löschen braucht Tims OK (Sicherung in docs/quiz-ueberarbeitung).
+
+### 2026-11-15 (56) — Formelsammlung: komplette Durchrechnung + Freigabe für die Schüler (deployt 2026-11-15; alle 20 Kacheln erst „geprüft“, auf Tims Wunsch danach auf 🟡 „Testphase“ + „für Gäste sichtbar“)
+- Bericht: `docs/formelsammlung-freigabe/FREIGABE-BERICHT-2026-11-15.md`; Protokoll aller 153 Aufgaben (17 Apps × Üben/Umstellen/Einheiten × Stufe 1–3) + 32 Rechner von Claude von Hand nachgerechnet: alle Ergebnisse richtig.
+- Oberflächentest im Browser (`tools/formelsammlung-tests/oberflaeche-qa.mjs`): 459 Aufgaben richtig gewertet, 51 falsche abgelehnt, 32 Rechner reagieren, 17 Prüfungen je 8/8, 0 KaTeX-/Konsolenfehler.
+- Behoben: gerundetes v im Lösungsweg (Rampen, Übergangslänge: „61“ statt „61,2“), Rampenvolumen-Variante (Lösungsweg nutzte allgemeine Formel), Liter-Musterlösung ≠ Lösungsweg, Text „Bettung frisch und stark verdichtet“ → „eingefahren und stark verdichtet“. Neuer Regressionstest, `npm run durchrechnen:formeln`, Auswahlknöpfe tragen `data-wert` (für Tests).
+- Freigabe: alle 20 Formelsammlungs-Kacheln im Katalog `geprueft: true`. Server hat noch Pfeilhöhe/Kreisbogen/Ausrundung auf „Testphase“ → im Drei-Punkte-Menü auf „geprüft“ stellen.
+
+### 2026-11-15 (55) — Guru: Gehirn-Netz wie Obsidian, größeres Eingabefeld (deployt 2026-11-15)
+- Neuer Reiter „🕸 Netz“ (`GET /api/guru/graph`): Notizen als Punkte (Farbe = Ordner), [[Links]] als Linien, Klick zeigt Herkunft (Guru/Tim/Website), Datum, Links rein/raus, fehlende Links; Liste „Zuletzt angelegt“.
+- Eingabefeld leert sich nach Enter zuverlässig (Spracherkennung wird abgebrochen statt gestoppt), Feld größer.
+
 ### 2026-11-13 (54) — Guru-Chat: sofortiges Feedback (deployt 2026-11-13)
 - Enter → eigene Nachricht erscheint sofort, Feld wird frei, Denkblase „🤖 Denkt nach … 12 s“ (zählt hoch). Server antwortet sofort, die Guru-Antwort entsteht im Hintergrund; die Seite fragt alle 1,5 s nach (`GET /guru/chat?nach=<id>`).
 - KI-Warteschlange mit Vorrang: Chat-Fragen vor Aufträgen/Nachtarbeit (laufende Rechnung wird nicht abgebrochen); Denkblase sagt dann „Wartet kurz – die KI rechnet noch an einem Auftrag …“. Live-Ansicht oben: „💬 Beantwortet deine Frage: …“.
@@ -1848,3 +1988,49 @@ Projektstart.
 Dieses Log ist bewusst grob (auf Commit-Ebene), nicht auf Datei-Ebene. Für
 Details zu einem einzelnen Commit: `git show --stat <hash>` bzw. `git show <hash>`
 im Projektverzeichnis.
+
+### 2026-11-25 (72) — Absturz auf „Konten & Aktivität“ behoben (deployt 2026-11-25; Backup deploy/backup-aktivitaet-fix-2026-11-25)
+- Autor: Claude
+- Meldung Tim: Reiter „Was genutzt wird“ / „Geräte ohne Konto“ lassen die Seite abstürzen.
+- Ursache: Der Bild-Ausblender von (70) (MutationObserver) lief in der Angular-Zone; jede DOM-Änderung löste eine Änderungserkennung aus, die Ranglisten erzeugten dabei neue Zeilen → neue DOM-Änderung → Endlosschleife, Browser fror ein.
+- Behebung: Beobachter läuft jetzt außerhalb der Angular-Zone (NgZone.runOutsideAngular); Ranglisten zusätzlich mit trackBy. Lokal mit Testdaten nachgestellt und geprüft: alle drei Reiter reagieren sofort.
+
+### 2026-11-26 (73) — Schienen erkennen: Gleisbau-Profile bei „Werte eintragen“ (deployt 2026-11-26; Backup deploy/backup-schienenprofile-2026-11-26)
+- Autor: Claude
+- Wunsch Tim: Profile 40, 49, 54, 60 und R65 bei „Maße eintragen“.
+- Modus 3 hat jetzt die Auswahl „Gleisbau-Profile“ (Standard: 40 E1/S 41, 49 E5/S 49, 54 E4/S 54, 60 E2/UIC 60, R 65) oder „Alle Profile“. Eigene Liste GLEISBAU_PROFILE in shared/schienenprofile.ts (nicht in PROFILE, damit „Profil erraten“ keine maßgleichen Doppel bekommt). Fußbreiten laut BSI-Broschüre bestätigt (125/125/150 mm).
+- Nebenbei: Eingabefelder werden beim nächsten Profil jetzt geleert (blieben vorher stehen); kein Profil zweimal hintereinander.
+- Auffällig, NICHT geändert: Schienenmesser führt 54E4 mit 159/70/140 mm (das sind die Maße von 54 E1); laut BSI hat 54 E4 125 mm Fußbreite → Tim fragen.
+
+### 2026-11-26 (74) — Schienen erkennen: Maße müssen genau stimmen (deployt 2026-11-26; Backup deploy/backup-schienen-genau-2026-11-26)
+- Autor: Claude
+- Meldung Tim: R 65 mit Kopf 72,5 und Steg 17,2 wurde als richtig gewertet (Toleranz war ±8 %, mind. 2 mm).
+- Jetzt zählt nur der genaue Tabellenwert (Komma oder Punkt egal); Hinweistext angepasst. Lokal mit Tims Beispiel geprüft: Kopf und Steg rot.
+
+### 2026-11-26 (75) — Schienenmesser: 54 E4 korrigiert (deployt 2026-11-26; Backup deploy/backup-54e4-2026-11-26)
+- Autor: Claude
+- Auf Tims OK: 54E4 im SKM1-Schienenmesser von 159/70/140/16 (Maße der 54 E1) auf 154/67/125/16 mm (Höhe/Kopf/Fuß/Steg) geändert, auch in der Maßtabelle der Seite. Fuß 125 mm laut BSI-Broschüre. Kalibrierung des Messers rechnet sich aus den Maßen neu; lokal geprüft (Lösung 153,3 + 0,7 = 154 mm).
+
+### 2026-11-26 (76) — Geräte-Check 1: Nivellierlatte ablesen (deployt 2026-11-26; Backup deploy/backup-nivellierlatte-geraete-2026-11-26)
+- Autor: Claude
+- Auftrag Tim: Apps nacheinander auf Laptop/Tablet/Handy prüfen, Start mit „Nivellierlatte ablesen“.
+- Geprüft in 13 Größen (Laptop 1920/1366/1280, iPad hoch/quer, iPad Pro, Android-Tablet, iPhone SE/14/Pro Max, Galaxy S, Pixel, Handy quer), jeweils vor und nach einer Antwort; Werkzeug: scratchpad qa-geraete.mjs (Überlauf, Eingabe sichtbar, Titel ganz, Knopf verdeckt).
+- Befunde/Behebungen: Eingabe lag auf Laptops mit 768 px Höhe und Handys unter dem Bildrand → Eingabe/Rückmeldung jetzt rechts neben dem Zielfernrohr (Laptop/Tablet), Handy: kompakter Kopf, 5 Zahlen in einer Reihe, Latte neben Zielfernrohr, Zielfernrohr passt sich der Breite an. Innenabstand wirkte nicht (Inhalt klebte am Handy-Rand) → Ionic-Variablen. Melde-Flagge verdeckte „Ablesen“ → 180 px Scrollraum unten (Handy), rechts 84 px Rand (Handy quer). Entfernungsaufgabe: auf dem Handy kleines zweites Zielfernrohr bei den Eingabefeldern. Platzhalter gekürzt, enterkeyhint.
+- Global: src/global.scss wird NICHT gebaut (angular.json nutzt styles.scss) – deren Handy-Regeln wirkten nie. Nur die Kopfzeilen-Regel übernommen: „Zur Übersicht“-Text unter 640 px ausblenden (Symbol bleibt), Titel wird nicht mehr abgeschnitten. Alle 48 Stellen haben ein Symbol.
+- Offen/allgemein: Die drei schwebenden Knöpfe (Postfach, Flagge, Chat) belegen auf Handys rechts unten ~170 px und können in jeder App Knöpfe verdecken.
+
+### 2026-11-27 (77) — Admin-Anmeldung robuster (deployt; Backup deploy/backup-admin-login-2026-11-27)
+- Autor: Claude
+- Tim: Admin-Login „geht nicht“. Server-Login mit `gleisbau` + Admin-Passwort funktionierte (HTTP 200), auch die Maske im Test-Browser. Vermutete Ursache auf Tims Gerät: Großschreibung/Leerzeichen durchs Handy oder vom Browser eingetragenes Seiten-Passwort (gleicher Nutzername).
+- /konto/anmelden: Eingabe wird getrimmt und kleingeschrieben (alle Konten in der DB sind kleingeschrieben), Feld heißt „E-Mail oder Nutzername“ (type text, keine Auto-Großschreibung/-Korrektur), Auge-Symbol zum Anzeigen des Passworts, Hinweis bei Fehler. Live getestet mit „ Gleisbau “ und Passwort mit Leerzeichen am Ende → Admin-Profil.
+
+### 2026-11-27 (78) — Nivellierlatte: Drehrad statt Tastatur, Lattenzahlen wieder ohne Komma (deployt; Backup deploy/backup-nivellierlatte-drehrad-2026-11-27)
+- Autor: Claude
+- Tim: Auf dem Handy schiebt die Tastatur die Latte weg → Drehrad wie beim iPhone gewünscht (Ziel: iPhone 13). Lattenbeschriftung „1,6/1,5“ wieder zu „16/15“ (Dezimeterteilung).
+- Eigene Komponente `app-mess-rad` (components/mess-rad.component.ts): vier Walzen m/dm/cm/mm mit Einrasten (scroll-snap), Mausrad, Antippen, Pfeil-/Zifferntasten; Ionic-Picker nicht genommen, weil fest 200 px hoch. Kompakt-Variante für die zwei Entfernungsräder nebeneinander.
+- Touch-Geräte starten mit Drehrad, Laptop mit Tastatur; Umschalt-Link „Lieber mit Tastatur/Drehrad“ (gemerkt im Browser). Entfernungsräder starten beim eigenen Ablesewert.
+- Handy-Layout: kurzer Kopftext, Eingabe über Latte/Zielfernrohr (unten rechts liegen die schwebenden Knöpfe). iPhone 13 (390×664 sichtbar): Rad, Latte und Zielfernrohr ohne Scrollen gleichzeitig sichtbar; getestet auch Galaxy 360, Pro Max, iPad, Laptop 1366; iPhone SE und Handy quer brauchen etwas Scrollen fürs ganze Zielfernrohr.
+
+### 2026-11-27 (79) — Nivellierlatte: Anleitung hinter i-Knopf (deployt; Backup deploy/backup-nivellierlatte-info-2026-11-27)
+- Autor: Claude
+- Tim: Erklärtext als aufklappbares „i“, damit oben mehr Platz ist. i-Knopf in der Kopfleiste (alle Geräte), Anleitung klappt als Kasten auf, „Schließen“ bzw. erneutes Tippen klappt zu. Kurztext auf dem Handy entfällt, oberer Abstand verkleinert. iPhone 13: Rad, Latte, Zielfernrohr mit Luft sichtbar; iPhone SE: Zielfernrohr jetzt ganz sichtbar.

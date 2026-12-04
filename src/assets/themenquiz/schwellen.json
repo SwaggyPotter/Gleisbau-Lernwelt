@@ -4,28 +4,28 @@
   "questions": [
     {
       "id": "t4q1",
-      "question": "Welche Hauptaufgabe haben Schwellen im Gleisbau?",
+      "question": "Wie heißt der Widerstand, den Schwellen und Schotter dem seitlichen Verschieben des Gleises entgegensetzen?",
       "choices": [
-        "Lastverteilung auf das Bettungsmaterial und Sicherung des Gleisabstands",
-        "Direkte Verbindung zwischen Schiene und Planum",
-        "Stromableitung beim Fahrbetrieb",
-        "Dämpfung von Schallimmissionen"
+        "Querverschiebewiderstand",
+        "Längsverschiebewiderstand",
+        "Durchschubwiderstand",
+        "Bettungsmodul"
       ],
       "correctIndex": 0,
-      "explanation": "Schwellen verteilen die Radlasten aus der Schiene auf das Schotterbett und halten den richtigen Gleisabstand (Spurweite).",
-      "source": "Wikipedia, Schwelle`",
+      "explanation": "Der Querverschiebewiderstand entsteht durch Reibung an der Schwellensohle, an den Flanken und am Vorkopfschotter. Er verhindert, dass das Gleis seitlich ausweicht oder sich bei Hitze verwirft. Der Durchschubwiderstand beschreibt dagegen, wie fest die Schiene in Längsrichtung in der Befestigung gehalten wird.",
+      "source": "Trackopedia: Querverschiebewiderstand",
       "sourceUrl": "https://de.wikipedia.org/wiki/Schwelle_(Bahn)"
     },
     {
       "id": "t4q2",
-      "question": "Welche Schwellentypen werden im Eisenbahngleisbau eingesetzt?",
+      "question": "Aus welchen drei Werkstoffen bestehen Schwellen im deutschen Netz am häufigsten?",
       "choices": [
-        "Holzschwelle, Betonschwelle und Stahlschwelle",
-        "Nur Holz- und Kunststoffschwellen",
-        "Alu- und Glasfaser-Schwellen",
-        "Nur Betonschwellen"
+        "Beton, Holz und Kunststoff",
+        "Beton, Holz und Stahl",
+        "Beton, Stahl und Kunststoff",
+        "Holz, Stahl und Kunststoff"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Im Eisenbahngleisbau kommen vorwiegend Holz-, Beton- und Stahlschwellen zum Einsatz. Betonschwellen sind im Regelfahrweg am weitesten verbreitet.",
       "source": "Wikipedia, Schwelle`",
       "sourceUrl": "https://de.wikipedia.org/wiki/Schwelle_(Bahn)"
@@ -34,155 +34,153 @@
       "id": "t4q3",
       "question": "Welcher Vorteil haben Betonschwellen gegenüber Holzschwellen?",
       "choices": [
-        "Längere Lebensdauer und keine Fäulnisgefahr",
-        "Sie sind leichter zu transportieren",
-        "Sie benötigen keine Befestigungsmittel",
-        "Sie sind immer günstiger"
+        "Leichter und einfacher von Hand zu tragen",
+        "Elastischer als Holz, dadurch ruhigerer Lauf",
+        "Längere Lebensdauer und keine Fäulnis",
+        "Keine Zwischenlage unter der Schiene nötig"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "Betonschwellen sind langlebig, widerstandsfähig gegen Fäulnis und behalten ihre Form auch unter hohen Belastungen über viele Jahre.",
       "source": "Wikiteka`",
-      "sourceUrl": "https://de.wikiteka.com/dokument/schwellen-gleisbau-materialien-schaden-losungen/"
+      "sourceUrl": "https://de.wikiteka.com/dokument/schwellen-gleisbau-materialien-schaden-losungen/",
+      "imageKey": "foto:F006"
     },
     {
       "id": "t4q4",
       "question": "Wozu dient die Schienenbefestigung auf der Schwelle?",
       "choices": [
-        "Sie fixiert die Schiene in der richtigen Position und übernimmt Kraftübertragung",
-        "Sie ersetzt das Schotterbett",
-        "Sie dient nur der optischen Ausrichtung",
-        "Sie isoliert die Schwelle gegen Feuchtigkeit"
+        "Sie lässt die Schiene in Längsrichtung frei gleiten",
+        "Sie isoliert die Schiene nur elektrisch von der Schwelle",
+        "Sie verteilt die Last der Schwelle auf den Schotter",
+        "Sie hält die Schiene in Lage und überträgt die Kräfte"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "Die Schienenbefestigung (Klemmen, Platten, Schrauben) hält die Schiene in der vorgesehenen Lage und überträgt Kräfte auf die Schwelle.",
       "source": "Je, Gleisbefestigung`",
       "sourceUrl": "https://railmate.de/Gleisbefestigung"
     },
     {
       "id": "t4q5",
-      "question": "Was muss bei der Schwelleinstellung im Gleis beachtet werden?",
+      "question": "Wie werden Querschwellen im Gleisbogen ausgerichtet?",
       "choices": [
-        "Richtiger Achsabstand und korrekte Ausrichtung in Längs- und Querrichtung",
-        "Nur das Gewicht der Schwelle ist relevant",
-        "Schwellen können willkürlich verschoben werden",
-        "Es spielt keine Rolle, ob die Schwelle schief liegt"
+        "Rechtwinklig zur Gleisachse, also radial",
+        "Parallel zueinander wie in der Geraden",
+        "Rechtwinklig zur Sehne des Bogens",
+        "Schräg, außen um eine halbe Teilung versetzt"
       ],
       "correctIndex": 0,
-      "explanation": "Der Schwellenachsenabstand und die korrekte Lage sind wichtig für gleichmäßige Lastverteilung und Stabilität des Gleises.",
-      "source": "Wikipedia, Schwelle`",
+      "explanation": "Querschwellen liegen immer rechtwinklig zur Gleisachse. Im Bogen zeigen sie deshalb zum Bogenmittelpunkt (radial). Der Schwellenabstand ist außen etwas größer als innen.",
+      "source": "Trackopedia: Schwellen",
       "sourceUrl": "https://de.wikipedia.org/wiki/Schwelle_(Bahn)"
     },
     {
       "id": "schwellen-g1",
-      "question": "Wie groß ist die zulässige Achslast für eine Betonschwelle vom Typ B70?",
+      "question": "Wofür steht die Bezeichnung der Betonschwelle „B70“?",
       "choices": [
-        "200 kN",
-        "225 kN",
-        "250 kN (25 t)",
-        "280 kN"
+        "Betonschwelle, 70 cm breit",
+        "Betonschwelle, Bauart 1970",
+        "Betonschwelle für 70 km/h",
+        "Betonschwelle mit 70 kg Spannstahl"
       ],
-      "correctIndex": 2,
-      "explanation": "Die Betonschwelle B70 ist laut Herstellerdatenblatt für Achslasten bis 25 t (rund 250 kN) ausgelegt und damit für hohe Betriebsbeanspruchungen geeignet.",
-      "source": "Zulässige Achslast 25 t`",
-      "sourceUrl": "https://www.railone.de/produkte-loesungen/fern-gueterverkehr/schotteroberbau/betonschwelle-b70/",
-      "imageKey": "q-schwellen-db-museum-rail-and-concrete-sleeper-cros"
+      "correctIndex": 1,
+      "explanation": "Die Zahl steht für das Bauart-Jahr: B58, B70 und B90 sind Spannbetonschwellen-Bauarten der Jahre 1958, 1970 und 1990. Die B70 ist bis heute die häufigste Betonschwelle im DB-Netz.",
+      "source": "Wikipedia: Bahnschwelle; Trackopedia: Betonschwelle",
+      "sourceUrl": "https://www.railone.de/produkte-loesungen/fern-gueterverkehr/schotteroberbau/betonschwelle-b70/"
     },
     {
       "id": "schwellen-g2",
       "question": "Welche Standard-Länge hat eine normale Gleisschwelle aus Beton?",
       "choices": [
-        "2200 mm",
         "2400 mm",
+        "2500 mm",
         "2600 mm",
         "2800 mm"
       ],
       "correctIndex": 2,
       "explanation": "Die Betonschwelle B70 hat eine Standardlänge von 2600 mm, was als typische Länge für Schotteroberbau gilt.",
       "source": "Länge 2600 mm`",
-      "sourceUrl": "https://www.railone.de/produkte-loesungen/fern-gueterverkehr/schotteroberbau/betonschwelle-b70/",
-      "imageKey": "q-schwellen-db-museum-rail-and-concrete-sleeper-cros"
+      "sourceUrl": "https://www.railone.de/produkte-loesungen/fern-gueterverkehr/schotteroberbau/betonschwelle-b70/"
     },
     {
       "id": "schwellen-g3",
       "question": "Was bedeutet die Betonstärkenangabe \"C 50/60\" bei der Betonschwelle B70?",
       "choices": [
-        "Die Zylinderdruckfestigkeit beträgt 50 N/mm², die Würfeldruckfestigkeit 60 N/mm²",
-        "Der Preis ist mit Kategorie 50-60 Euro/m² gestaffelt",
-        "Die Schwelle ist 50 cm lang und 60 mm dick",
-        "Das Betonvolumen beträgt 50 Liter für eine 60-cm lange Schwelle"
+        "Würfeldruckfestigkeit 50 N/mm², Zylinderdruckfestigkeit 60 N/mm²",
+        "Biegezugfestigkeit 50 N/mm², Druckfestigkeit 60 N/mm²",
+        "Druckfestigkeit 50 N/mm² nach 60 Tagen Aushärtung",
+        "Zylinderdruckfestigkeit 50 N/mm², Würfeldruckfestigkeit 60 N/mm²"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "C 50/60 bezeichnet die Druckfestigkeit des Betons (Zylinderdruckfestigkeit) mit 50 N/mm² und den würfelförmigen Bruchwert von 60 N/mm².",
       "source": "Betongüte C 50/60`",
-      "sourceUrl": "https://www.railone.de/produkte-loesungen/fern-gueterverkehr/schotteroberbau/betonschwelle-b70/",
-      "imageKey": "q-schwellen-db-museum-rail-and-concrete-sleeper-cros"
+      "sourceUrl": "https://www.railone.de/produkte-loesungen/fern-gueterverkehr/schotteroberbau/betonschwelle-b70/"
     },
     {
       "id": "schwellen-g4",
-      "question": "Wie groß ist die maximale zulässige Geschwindigkeit für eine B70-Betonschwelle im Schotteroberbau?",
+      "question": "Warum sind Betonschwellen vorgespannt (Spannbeton)?",
       "choices": [
-        "120 km/h",
-        "200 km/h",
-        "250 km/h",
-        "300 km/h"
+        "Damit der Beton unter Biegung nicht reißt",
+        "Damit der Beton höhere Druckkräfte aufnimmt",
+        "Damit sie bei Frost nicht durch Wasser platzt",
+        "Damit die Schwelle elastischer ist als Holz"
       ],
-      "correctIndex": 2,
-      "explanation": "Die Betonschwelle B70 ist für eine maximale Geschwindigkeit von 250 km/h zugelassen und wird auf Hochgeschwindigkeitsstrecken eingesetzt.",
-      "source": "Max. Geschwindigkeit 250 km/h`",
+      "correctIndex": 0,
+      "explanation": "Beton hält Druck gut aus, Zug aber kaum. Die Spannstähle drücken den Beton vor – so entstehen unter der Biegung durch die Radlast keine Risse.",
+      "source": "Wikipedia: Spannbeton; Trackopedia: Betonschwelle",
       "sourceUrl": "https://www.railone.de/produkte-loesungen/fern-gueterverkehr/schotteroberbau/betonschwelle-b70/",
-      "imageKey": "q-schwellen-db-museum-rail-and-concrete-sleeper-cros"
+      "imageKey": "foto:F004"
     },
     {
       "id": "schwellen-g5",
       "question": "Wie viel wiegt eine Betonschwelle B70 ohne Befestigungssystem?",
       "choices": [
-        "200 kg",
-        "234 kg",
-        "280 kg",
-        "315 kg"
+        "Rund 180 kg",
+        "Rund 280 kg",
+        "Rund 230 kg",
+        "Rund 350 kg"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "explanation": "Eine B70-Betonschwelle wiegt laut Herstellerdatenblatt ca. 280 kg ohne Befestigungselemente (Betonvolumen 114 Liter).",
       "source": "Gewicht ohne Befestigung 280 kg`",
       "sourceUrl": "https://www.railone.de/produkte-loesungen/fern-gueterverkehr/schotteroberbau/betonschwelle-b70/",
-      "imageKey": "q-schwellen-db-museum-rail-and-concrete-sleeper-cros"
+      "imageKey": "foto:F005"
     },
     {
       "id": "schwellen-g6",
       "question": "Was ist der Hauptvorteil von Y-Stahlschwellen gegenüber Betonschwellen?",
       "choices": [
-        "Geringere Bauhöhe und höhere Gleislagestabilität auch bei engen Bogenradien",
-        "Längere Lebensdauer (bis zu 100 Jahre)",
-        "Kostengünstigere Anschaffung als Beton",
-        "Keine Wartung erforderlich"
+        "Geringeres Gewicht und keine Zwischenlage nötig",
+        "Höhere zulässige Geschwindigkeit als Beton",
+        "Geringe Bauhöhe und hoher Querverschiebewiderstand",
+        "Längere Lebensdauer, da kein Verschleiß im Schotter"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "Y-Stahlschwellen bieten eine geringe Bauhöhe und hohe Gleislagestabilität, was besonders bei engen Bogenradien wichtig ist.",
       "source": "--",
       "sourceUrl": "https://de.wikipedia.org/wiki/Schwelle_(Bahn)"
     },
     {
       "id": "schwellen-g7",
-      "question": "In welchem Geschwindigkeitsbereich sind Y-Stahlschwellen auf Schotteroberbau im deutschen Netz zugelassen?",
+      "question": "Wo werden Y-Stahlschwellen vor allem eingesetzt?",
       "choices": [
-        "Bis 100 km/h",
-        "Bis 120 km/h",
-        "Bis 160 km/h",
-        "Bis 200 km/h"
+        "Auf Hochgeschwindigkeitsstrecken über 250 km/h",
+        "In der Festen Fahrbahn auf Brücken",
+        "Nur in Weichen und Kreuzungen",
+        "In engen Bögen und wo wenig Bauhöhe da ist"
       ],
-      "correctIndex": 1,
-      "explanation": "In Deutschland sind Y-Stahlschwellen bis zu Geschwindigkeiten von 120 km/h auf Schotteroberbau möglich.",
+      "correctIndex": 3,
+      "explanation": "Y-Stahlschwellen haben eine geringe Bauhöhe und einen hohen Querverschiebewiderstand. Deshalb setzt man sie vor allem in engen Bögen und dort ein, wo wenig Bauhöhe zur Verfügung steht. In Deutschland sind sie im Schotteroberbau bis etwa 120 km/h zugelassen.",
       "source": "--",
       "sourceUrl": "https://www.trackopedia.com/lexikon/infrastruktur/oberbau/schwellen/stahlschwellen/"
     },
     {
       "id": "schwellen-g8",
-      "question": "Wie viel länger ist die Lebensdauer einer imprägnierten Holzschwelle im Vergleich zu einem unbehandelten Schwelblock?",
+      "question": "Wie verändert die Imprägnierung die Lebensdauer einer Holzschwelle?",
       "choices": [
-        "Das Leben ist 3x so lang (6-12 Jahre → 30-45 Jahre)",
-        "Die Nutzungsdauer bleibt gleich, nur die Optik verbessert sich",
-        "Sie hält kürzer, weil das Imprägniermittel das Holz mit der Zeit zersetzt",
-        "Eine imprägnierte Holzschwelle hält nur halb so lange wie Beton"
+        "Etwa drei- bis viermal so lang (30–45 statt rund 10 Jahre)",
+        "Etwa doppelt so lang (20 statt rund 10 Jahre)",
+        "Etwa zehnmal so lang (100 statt rund 10 Jahre)",
+        "Gleich lang – sie schützt nur vor Rissen"
       ],
       "correctIndex": 0,
       "explanation": "Imprägnierte Holzschwellen (aus Buche oder Eiche) erreichen eine Lebensdauer von 30 bis 45 Jahren, während unbehandeltes Holz deutlich kürzer dauert.",
@@ -193,28 +191,27 @@
       "id": "schwellen-g9",
       "question": "Welcher Abstand wird typischerweise zwischen den Querschwellen im Schotteroberbau eingehalten?",
       "choices": [
-        "40 cm (400 mm Achsabstand)",
-        "50 cm (500 mm Achsabstand)",
-        "60 cm (600 mm Achsabstand)",
-        "100 cm (1000 mm Achsabstand)"
+        "45 cm",
+        "60 cm",
+        "50 cm",
+        "75 cm"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "explanation": "Im Schotteroberbau werden Schwellen im Abstand von ca. 60 cm verlegt, was dem Standardabstand entspricht.",
       "source": "trackopedia.com – oberbauformen",
-      "sourceUrl": "https://www.trackopedia.com/lexikon/infrastruktur/oberbau/oberbauformen/",
-      "imageKey": "q-schwellen-db-museum-rail-and-concrete-sleeper-cros"
+      "sourceUrl": "https://www.trackopedia.com/lexikon/infrastruktur/oberbau/oberbauformen/"
     },
     {
       "id": "schwellen-g10",
-      "question": "Welche Schwellentypen werden im Eisenbahnbau verwendet?",
+      "question": "Wie heißen Schwellen, die längs unter der Schiene liegen statt quer zum Gleis?",
       "choices": [
-        "Nur Betonschwellen für Hauptstrecken, nur Holzschwellen für Nebenstrecken",
-        "Holzschwelle, Betonschwelle, Stahlschwelle (Y-Schwelle)",
-        "Nur Fachwerkschwellen aus Holz",
-        "Nur Gussstahl Schwellen in Glockenform"
+        "Querschwellen",
+        "Zwillingsschwellen",
+        "Langschwellen",
+        "Weichenschwellen"
       ],
-      "correctIndex": 1,
-      "explanation": "Man unterscheidet zwischen Querschwellen und Langschwellen, mit Typen Holz, Beton und Stahl.",
+      "correctIndex": 2,
+      "explanation": "Die übliche Bauform sind Querschwellen. Langschwellen liegen längs unter den Schienen (z. B. bei manchen Brücken- und Straßenbahn-Bauarten).",
       "source": "traintrackshq.com – eisenbahnschwellen",
       "sourceUrl": "https://traintrackshq.com/de/eisenbahnschwellen/"
     },
@@ -224,41 +221,39 @@
       "choices": [
         "260 mm",
         "280 mm",
-        "300 mm",
-        "320 mm"
+        "320 mm",
+        "300 mm"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "explanation": "Die Betonschwelle B70 hat eine Breite von 300 mm und eine Höhe von 234 mm.",
       "source": "B70-Betonschwelle Breite 300 mm",
-      "sourceUrl": "https://www.railone.de/produkte-loesungen/fern-gueterverkehr/schotteroberbau/betonschwelle-b70/",
-      "imageKey": "q-schwellen-db-museum-rail-and-concrete-sleeper-cros"
+      "sourceUrl": "https://www.railone.de/produkte-loesungen/fern-gueterverkehr/schotteroberbau/betonschwelle-b70/"
     },
     {
       "id": "schwellen-g12",
       "question": "Warum ist eine große Auflagerfläche der Schwelle wichtig?",
       "choices": [
-        "Sie verteilt die Last großflächig auf die Bettung und hält die Flächenpressung gering",
-        "Sie ist nur für die Montage notwendig, aber nicht für Lastverteilung relevant",
-        "Sie beträgt 68 cm² bei einer Schwelle mit 2600 mm Länge",
-        "Sie hat keinen Einfluss auf die Gleislagestabilität"
+        "Sie hält die Flächenpressung auf dem Schotter gering",
+        "Sie verhindert das Wandern der Schiene in Längsrichtung",
+        "Sie erhöht die Klemmkraft der Befestigung",
+        "Sie verringert den Verschleiß der Fahrfläche"
       ],
       "correctIndex": 0,
       "explanation": "Die Auflagerfläche (gesamt) von 6801 cm² ist entscheidend für die Lastverteilung auf das Bettungsmaterial und sorgt für geringe Flächenpressung.",
       "source": "Lastverteilung durch Bettung aus gebrochenem Hartgestein gewährleistet gleichmäßige Kra…",
-      "sourceUrl": "https://www.lok-report.de/news/deutschland/industrie/60851-steiner-consult-fachbericht-instandhaltung-des-eisenbahnoberbaus.html",
-      "imageKey": "q-schwellen-db-museum-rail-and-concrete-sleeper-cros"
+      "sourceUrl": "https://www.lok-report.de/news/deutschland/industrie/60851-steiner-consult-fachbericht-instandhaltung-des-eisenbahnoberbaus.html"
     },
     {
       "id": "schwellen-g13",
-      "question": "Was ist ein Vorteil der Y-Stahlschwelle bei der Schotterbettung?",
+      "question": "Warum braucht man bei Stahlschwellen im Bereich von Gleisstromkreisen eine isolierte Befestigung?",
       "choices": [
-        "Sie benötigt nur 2,6 m an der Schotterbettoberkante (Vorkopfschotter eingerechnet)",
-        "Die Bettung muss aus Spezialmaterial bestehen",
-        "Sie benötigt 4,0 m Schotterbettung für Stabilität",
-        "Der Vorkopfschotter ist nicht erforderlich"
+        "Weil Stahlschwellen im Schotter schneller rosten",
+        "Weil Stahl leitet und die Schienen sonst kurzschließen würde",
+        "Weil sich Stahl stärker dehnt als die Schiene",
+        "Weil sonst die Rückstromführung der Oberleitung ausfällt"
       ],
-      "correctIndex": 0,
-      "explanation": "Die Y-Stahlschwelle ermöglicht eine schmale Schotterbettung von nur 2,6 m an der Oberkante, was Platz bei Kurven spart und Material einspart.",
+      "correctIndex": 1,
+      "explanation": "Gleisstromkreise brauchen zwischen den beiden Schienen einen hohen Widerstand. Eine Stahlschwelle würde beide Schienen elektrisch verbinden – deshalb werden die Schienen auf Stahlschwellen isoliert befestigt.",
       "source": "Y-Stahlschwelle benötigt nur 2,6 m an der Schotterbettoberkante (Vorkopfschotter einger…",
       "sourceUrl": "https://de.wikipedia.org/wiki/Schwelle_(Bahn)"
     },
@@ -266,12 +261,12 @@
       "id": "schwellen-g14",
       "question": "Warum werden Holzschwellen in der Regel aus Buche oder Eiche gefertigt?",
       "choices": [
-        "Diese Hölzer haben hohe Druckfestigkeit, Biegesteifigkeit und sind witterungsbeständig nach Imprägnierung",
-        "Buche und Eiche sind die kostengünstigsten Hölzer für Schwellen",
-        "Beide Arten von Holz sind weich und leicht zu bearbeiten",
-        "Nur diese Holzarten lassen sich imprägnieren"
+        "Leicht und dadurch gut von Hand zu verlegen",
+        "Auch ohne Tränkung dauerhaft witterungsbeständig",
+        "Hart, druckfest und nach dem Tränken lange haltbar",
+        "Nadelholz ist für Gleisschwellen nicht zugelassen"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "Die mechanische Beanspruchung erfordert hartes Holz wie Buche oder Eiche mit hoher Widerstandskraft.",
       "source": "Buche und Eiche haben hohe Druckfestigkeit, Biegesteifigkeit; nach Imprägnierung witter…",
       "sourceUrl": "https://trackopedia.com/lexikon/infrastruktur/oberbau/schwellen/holzschwellen/"
@@ -280,45 +275,211 @@
       "id": "schwellen-g15",
       "question": "Welche Aufgabe hat die Imprägnierung bei Holzschwellen?",
       "choices": [
-        "Sie schützt vor Feuchtigkeit, Fäulnis und biologischen Angriffen",
-        "Sie verbessert die elektrische Leitfähigkeit für Signale",
-        "Sie macht das Holz härter und schmelzfähig",
-        "Sie dient primär der Ästhetik, hat aber keine technische Funktion"
+        "Sie erhöht die Biegefestigkeit des Holzes",
+        "Sie verhindert das Reißen beim Bohren",
+        "Sie härtet das Holz unter der Rippenplatte",
+        "Sie schützt vor Feuchtigkeit, Pilzen und Insekten"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "Die Imprägnierung ist notwendig, um die Holzschwelle vor Feuchtigkeit, Fäulnisgefahr und anderen Schädigungen zu schützen.",
       "source": "Imprägnierung schützt vor Feuchtigkeit, Fäulnispilzen und biologischen Angriffen (Insek…",
       "sourceUrl": "https://holzschutz-gutachten24.de/traenken-und-impraegnieren-von-hoelzern-methoden-verfahren-und-regelungen/"
     },
     {
       "id": "schwellen-g16",
-      "question": "Was bedeutet \"Schotteroberbau\" im Gegensatz zur \"Festen Fahrbahn\"?",
+      "question": "Was unterscheidet Schotteroberbau und Feste Fahrbahn?",
       "choices": [
-        "Schotteroberbau = Schienen auf Holz-, Beton- oder Stahlschwellen im Schotterbett; Feste Fahrbahn = Gleis direkt auf bzw. in einer Beton- oder Asphalttragschicht",
-        "Der Oberbau mit Kies ist teurer und unpassend für Hochgeschwindigkeit",
-        "Schotteroberbau ist nur für Holzschwellen, fester Aufbau nur für Stahl",
-        "Schotteroberbau wird nur bei Y-Stahlschwellen verwendet"
+        "Schwellen im Schotterbett – statt Gleis auf Beton- oder Asphaltschicht",
+        "Gleis auf Betonschicht – statt Schwellen im Schotterbett",
+        "Schwellen im Schotter – statt Schwellen auf Kiessand",
+        "Schotter nur unter den Schwellen – statt auch dazwischen"
       ],
       "correctIndex": 0,
       "explanation": "Beim Schotteroberbau liegen die Schwellen im Schotterbett, während bei der Festen Fahrbahn das Gleis direkt auf bzw. in einer Beton- oder Asphalttragschicht befestigt ist.",
       "source": "Oberbaumform Schotteroberbau vs Feste Fahrbahn",
-      "sourceUrl": "https://de.wikipedia.org/wiki/Oberbau_(Eisenbahn)",
-      "imageKey": "q-schwellen-db-museum-rail-and-concrete-sleeper-cros"
+      "sourceUrl": "https://de.wikipedia.org/wiki/Oberbau_(Eisenbahn)"
     },
     {
       "id": "schwellen-g17",
-      "question": "Warum ist die Spurhaltung eine Hauptaufgabe der Schwellen?",
+      "question": "Welche Doppelaufgabe hat die Schwelle?",
       "choices": [
-        "Die Schwelle hält die beiden Schienen im richtigen Abstand (Spurweite) und überträgt zugleich die Kräfte auf die Bettung",
-        "Nur bei Betonschwellen wird die Spurhaltung erreicht",
-        "Die Y-Stahlschwelle ist kein Spurhalter",
-        "Holzschwellen benötigen keinen Spurhalter, da sie weich sind"
+        "Sie hält die Spurweite und leitet den Rückstrom",
+        "Sie hält die Spurweite und trägt die Lasten ab",
+        "Sie trägt die Lasten ab und dämpft den Schall",
+        "Sie hält den Gleisabstand und trägt die Lasten ab"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Die Schwelle ist Träger und Spurhalter zugleich – sie fixiert die Schienen in der richtigen Position (Spurweite) und überträgt die Kräfte auf das Bettungsmaterial.",
       "source": "https://de-academic.com/dic.nsf/dewiki/381085 || Schwellen-Funktion Spurweite",
-      "sourceUrl": "https://de.wikipedia.org/wiki/Schwelle_(Bahn)",
-      "imageKey": "q-schwellen-db-museum-rail-and-concrete-sleeper-cros"
+      "sourceUrl": "https://de.wikipedia.org/wiki/Schwelle_(Bahn)"
+    },
+    {
+      "id": "schwellen-bsi01",
+      "question": "Wie schwer ist eine vormontierte Spannbetonschwelle B 70 W ungefähr?",
+      "choices": [
+        "ca. 204 kg",
+        "ca. 304 kg",
+        "ca. 404 kg",
+        "ca. 574 kg"
+      ],
+      "correctIndex": 1,
+      "explanation": "Die B 70 W wiegt vormontiert ca. 304 kg. Zum Vergleich: B 90 W ca. 355 kg, Breitschwelle BBS 1 W ca. 574 kg.",
+      "source": "BSI-Schwellenbroschüre „Betonschwellen, Feste Fahrbahn & Komponenten im Netz der DB AG“, 3. Aufl. 2025 (Nachdruck 2026), S. 7",
+      "sourceUrl": "https://betonschwellenindustrie.de/fileadmin/user_upload/4_informationen-downloads/BSI-26001_Schwellenbroschuere_2026_lay3.pdf"
+    },
+    {
+      "id": "schwellen-bsi02",
+      "question": "Wie lang ist die Spannbetonschwelle B 70?",
+      "choices": [
+        "2400 mm",
+        "2500 mm",
+        "2600 mm",
+        "2800 mm"
+      ],
+      "correctIndex": 2,
+      "explanation": "Die B 70 ist 2600 mm lang (Maßzeichnung in der Broschüre).",
+      "source": "BSI-Schwellenbroschüre „Betonschwellen, Feste Fahrbahn & Komponenten im Netz der DB AG“, 3. Aufl. 2025 (Nachdruck 2026), S. 7",
+      "sourceUrl": "https://betonschwellenindustrie.de/fileadmin/user_upload/4_informationen-downloads/BSI-26001_Schwellenbroschuere_2026_lay3.pdf"
+    },
+    {
+      "id": "schwellen-bsi03",
+      "question": "Welche Schienenneigung ist in die Spannbetonschwelle B 70 W eingearbeitet?",
+      "choices": [
+        "1:20",
+        "1:40",
+        "1:60",
+        "keine"
+      ],
+      "correctIndex": 1,
+      "explanation": "Die Schienenauflager der B 70 W haben eine Neigung von 1:40. Die B 70 Wo ist die Ausführung ohne Schienenneigung.",
+      "source": "BSI-Schwellenbroschüre „Betonschwellen, Feste Fahrbahn & Komponenten im Netz der DB AG“, 3. Aufl. 2025 (Nachdruck 2026), S. 7",
+      "sourceUrl": "https://betonschwellenindustrie.de/fileadmin/user_upload/4_informationen-downloads/BSI-26001_Schwellenbroschuere_2026_lay3.pdf"
+    },
+    {
+      "id": "schwellen-bsi04",
+      "question": "Was bedeutet „So“ in der Bezeichnung B 70 So W?",
+      "choices": [
+        "Sohlenschwelle, also mit Besohlung",
+        "Sonderlänge",
+        "Schwelle ohne Schienenneigung",
+        "Stromschienen-Ausführung"
+      ],
+      "correctIndex": 0,
+      "explanation": "„So“ steht für Sohlenschwelle: Die Schwelle hat eine elastische Besohlung an der Unterseite. Sie ist mit „SO“ geprägt und der Sohlentyp farbig gekennzeichnet.",
+      "source": "BSI-Schwellenbroschüre „Betonschwellen, Feste Fahrbahn & Komponenten im Netz der DB AG“, 3. Aufl. 2025 (Nachdruck 2026), S. 7",
+      "sourceUrl": "https://betonschwellenindustrie.de/fileadmin/user_upload/4_informationen-downloads/BSI-26001_Schwellenbroschuere_2026_lay3.pdf"
+    },
+    {
+      "id": "schwellen-bsi05",
+      "question": "Was ist bei der B 70 Wo anders als bei der B 70 W?",
+      "choices": [
+        "Sie hat keine Schienenneigung",
+        "Sie ist besohlt",
+        "Sie ist für Stromschienen",
+        "Sie ist aus Holz"
+      ],
+      "correctIndex": 0,
+      "explanation": "Die B 70 Wo ist wie die B 70 W, jedoch ohne Schienenneigung.",
+      "source": "BSI-Schwellenbroschüre „Betonschwellen, Feste Fahrbahn & Komponenten im Netz der DB AG“, 3. Aufl. 2025 (Nachdruck 2026), S. 7",
+      "sourceUrl": "https://betonschwellenindustrie.de/fileadmin/user_upload/4_informationen-downloads/BSI-26001_Schwellenbroschuere_2026_lay3.pdf"
+    },
+    {
+      "id": "schwellen-bsi06",
+      "question": "Welche Zusatzkennzeichnung tragen Schwellen mit dem Dübel Sdü S3 seit 2017?",
+      "choices": [
+        "S",
+        "N",
+        "W",
+        "K"
+      ],
+      "correctIndex": 0,
+      "explanation": "Schwellen mit Sdü S3 sind ab 2017 mit „S“ gekennzeichnet. Schwellen mit Sdü 25 bzw. 26 tragen seit 2002/2003 die Zusatzbezeichnung „N“.",
+      "source": "BSI-Schwellenbroschüre „Betonschwellen, Feste Fahrbahn & Komponenten im Netz der DB AG“, 3. Aufl. 2025 (Nachdruck 2026), S. 7",
+      "sourceUrl": "https://betonschwellenindustrie.de/fileadmin/user_upload/4_informationen-downloads/BSI-26001_Schwellenbroschuere_2026_lay3.pdf"
+    },
+    {
+      "id": "schwellen-bsi07",
+      "question": "Für welche Schienenfußbreite ist die B 70 W-60 gebaut?",
+      "choices": [
+        "125 mm",
+        "140 mm",
+        "150 mm",
+        "180 mm"
+      ],
+      "correctIndex": 2,
+      "explanation": "B 70 W-60 ist für Schienen 60 E2 mit 150 mm Fußbreite, B 70 W-54 für 54 E4 und 49 E5 mit 125 mm Fußbreite.",
+      "source": "BSI-Schwellenbroschüre „Betonschwellen, Feste Fahrbahn & Komponenten im Netz der DB AG“, 3. Aufl. 2025 (Nachdruck 2026), S. 7",
+      "sourceUrl": "https://betonschwellenindustrie.de/fileadmin/user_upload/4_informationen-downloads/BSI-26001_Schwellenbroschuere_2026_lay3.pdf"
+    },
+    {
+      "id": "schwellen-bsi08",
+      "question": "Was bedeuten „WS“ und „WK“ beim W-Oberbau auf Betonschwellen?",
+      "choices": [
+        "WS = Stahl-Winkelführungsplatte, WK = Kunststoff-Winkelführungsplatte",
+        "WS = Weichenschwelle, WK = Kreuzung",
+        "WS = Schotteroberbau, WK = Feste Fahrbahn",
+        "WS = Spannklemme, WK = Klemmplatte"
+      ],
+      "correctIndex": 0,
+      "explanation": "Die W-Befestigung gibt es als „WS“ mit Stahl-Wfp oder als „WK“ mit Kunststoff-Wfp.",
+      "source": "BSI-Schwellenbroschüre „Betonschwellen, Feste Fahrbahn & Komponenten im Netz der DB AG“, 3. Aufl. 2025 (Nachdruck 2026), S. 7",
+      "sourceUrl": "https://betonschwellenindustrie.de/fileadmin/user_upload/4_informationen-downloads/BSI-26001_Schwellenbroschuere_2026_lay3.pdf"
+    },
+    {
+      "id": "schwellen-bsi09",
+      "question": "Was ist die BBS 1?",
+      "choices": [
+        "Eine Spannbeton-Breitschwelle",
+        "Eine Holzschwelle",
+        "Eine Stahlschwelle",
+        "Eine Zweiblockschwelle für die Feste Fahrbahn"
+      ],
+      "correctIndex": 0,
+      "explanation": "BBS 1 W ist eine Spannbeton-Breitschwelle (ab 1996, vormontiert ca. 574 kg) mit W-Oberbau.",
+      "source": "BSI-Schwellenbroschüre „Betonschwellen, Feste Fahrbahn & Komponenten im Netz der DB AG“, 3. Aufl. 2025 (Nachdruck 2026), S. 9",
+      "sourceUrl": "https://betonschwellenindustrie.de/fileadmin/user_upload/4_informationen-downloads/BSI-26001_Schwellenbroschuere_2026_lay3.pdf"
+    },
+    {
+      "id": "schwellen-bsi10",
+      "question": "Wie groß darf der Durchmesser einer Bohrung in einer Beton-Gleisschwelle (z. B. für Eurobalisen) höchstens sein?",
+      "choices": [
+        "10 mm",
+        "16 mm",
+        "25 mm",
+        "40 mm"
+      ],
+      "correctIndex": 1,
+      "explanation": "Zulässig sind bei Gleisschwellen höchstens 16 mm Durchmesser, bei Weichenschwellen 20 mm, Bohrtiefe höchstens 90 mm. Die Befestigung wird mit Kunstharzmörtel eingeklebt.",
+      "source": "BSI-Schwellenbroschüre „Betonschwellen, Feste Fahrbahn & Komponenten im Netz der DB AG“, 3. Aufl. 2025 (Nachdruck 2026), S. 84",
+      "sourceUrl": "https://betonschwellenindustrie.de/fileadmin/user_upload/4_informationen-downloads/BSI-26001_Schwellenbroschuere_2026_lay3.pdf"
+    },
+    {
+      "id": "schwellen-bsi11",
+      "question": "Wie wird bei der Festen Fahrbahn Bauart „Rheda“ gebaut?",
+      "choices": [
+        "Ein mit Spindeln ausgerichteter Gleisrost wird einbetoniert",
+        "Fertigteilplatten werden untergossen",
+        "Schwellen werden auf Asphalt verankert",
+        "Schienen werden in Betonblöcke eingegossen"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bei Rheda wird ein mittels Spindeln ausgerichteter Gleisrost einbetoniert. Bögl und Porr nutzen Fertigteilplatten, GETRAC verankert Spannbetonschwellen auf Asphalt.",
+      "source": "BSI-Schwellenbroschüre „Betonschwellen, Feste Fahrbahn & Komponenten im Netz der DB AG“, 3. Aufl. 2025 (Nachdruck 2026), S. 43",
+      "sourceUrl": "https://betonschwellenindustrie.de/fileadmin/user_upload/4_informationen-downloads/BSI-26001_Schwellenbroschuere_2026_lay3.pdf"
+    },
+    {
+      "id": "schwellen-bsi12",
+      "question": "Welche Schwelle ist die Standard-Gleisschwelle mit der Schienenbefestigung W 21?",
+      "choices": [
+        "B 07 W-60",
+        "B 53",
+        "BS 65",
+        "B 9"
+      ],
+      "correctIndex": 0,
+      "explanation": "Die Spannbetonschwelle B 07 W-60 (ab 2008, vormontiert ca. 360 kg) hat die Schienenbefestigung W 21. B 53, BS 65 und B 9 sind ältere Bauformen.",
+      "source": "BSI-Schwellenbroschüre „Betonschwellen, Feste Fahrbahn & Komponenten im Netz der DB AG“, 3. Aufl. 2025 (Nachdruck 2026), S. 10",
+      "sourceUrl": "https://betonschwellenindustrie.de/fileadmin/user_upload/4_informationen-downloads/BSI-26001_Schwellenbroschuere_2026_lay3.pdf"
     }
   ]
 }

@@ -5,7 +5,9 @@ import {
   QuizTile,
   WISSENSTEST_TILES,
   GLEISBAU_LERNFELD_TILES,
-  BAUBERUFE_TILES,
+  MULTIPLE_CHOICE_TILES,
+  MC_ZUSATZ_TILES,
+  TRASSENPLAN_TILES,
   RECHENTRAINER_TILES,
   SPIELE_TILES,
   BERUFSSCHULE_TILES,
@@ -15,10 +17,16 @@ import {
 import { gastZugangBis } from '../core/site-gate/site-gate.component';
 import { AppEinstellung, AppStatusService } from '../core/app-status/app-status.service';
 import { AuthService } from '../core/auth/services/auth.service';
-import { MAX_STERNE, naechsteStufe, richtigeAntworten, sterneFuer } from '../shared/sterne';
+import { MAX_STERNE, hatKontoSterne, naechsteStufe, richtigeAntworten, sterneFuer } from '../shared/sterne';
+import { Profil, ProfilService } from '../core/profil/profil.service';
+import { levelAus } from '../shared/level';
 import { alleAppTiles } from '../shared/katalog';
 import { PresenceService } from '../core/presence/presence.service';
 import { AktivitaetService } from '../core/aktivitaet/aktivitaet.service';
+import { StartseiteLayoutService, StartseitenOrdner } from '../core/startseite/startseite-layout.service';
+
+/** Ein angezeigter Ordner der Startseite. */
+type Gruppe = { id: string; titel: string; farbe: string; tiles: QuizTile[] };
 
 type TileProgress = {
   answered: number;
@@ -49,11 +57,13 @@ export class DashboardPage {
 
   private readonly appGruppen = [
     { titel: 'Spiele', farbe: '#e4572e', tiles: SPIELE_TILES },
-    { titel: 'Rechner & Trainer', farbe: '#2e86ab', tiles: RECHENTRAINER_TILES },
+    // Tim 2026-11-15: „Rechner & Trainer“ → „Rechner“ (Quiz-Kacheln raus), Wissenstests + LF10–14 + Gesamtquiz/
+    // Prüfungssimulation/Quiz-Duell → „Multiple Choice Gleisbau“, LF01–09 ausgeblendet.
+    { titel: 'Rechner', farbe: '#2e86ab', tiles: RECHENTRAINER_TILES },
     { titel: 'Berufsschule – Formelsammlung lernen', farbe: '#e1a100', tiles: BERUFSSCHULE_TILES },
-    { titel: 'Lernfelder Gleisbau (LF10–14)', farbe: '#59a14f', tiles: GLEISBAU_LERNFELD_TILES },
-    { titel: 'Lernfelder Bauberufe (LF01–09)', farbe: '#b07aa1', tiles: BAUBERUFE_TILES },
-    { titel: 'Wissenstests', farbe: '#d99a00', tiles: WISSENSTEST_TILES },
+    { titel: 'Multiple Choice Gleisbau', farbe: '#59a14f', tiles: MULTIPLE_CHOICE_TILES },
+    // Tim 2026-11-15: Trassenplan als eigener Ordner, Nivellieren → Multiple Choice, Offline nur noch unter „Mehr“
+    { titel: 'Trassenplan', farbe: '#8e6cc9', tiles: TRASSENPLAN_TILES },
   ];
 
   /** Startseite als Handy-Homescreen: alle Apps in farbigen Ordnern, per Suche filterbar. */
@@ -68,22 +78,70 @@ export class DashboardPage {
   menueFuer: string | null = null;
   menueFehler: string | null = null;
 
-  private alleGruppen: { titel: string; farbe: string; tiles: QuizTile[] }[] = [];
-  private gefiltert: { titel: string; farbe: string; tiles: QuizTile[] }[] = [];
+  private alleGruppen: Gruppe[] = [];
+  private gefiltert: Gruppe[] = [];
   private filterKey = '\0';
+  /** Zählt hoch, wenn sich die eigene Ordner-Aufteilung ändert. */
+  private layoutVersion = 0;
+
+  /* ---------- Ordner: Standard aus dem Code oder eigene Aufteilung (Tim 2026-11-15) ---------- */
+
+  private static ordnerId(titel: string): string {
+    const map: Record<string, string> = { 'Berufsschule – Formelsammlung lernen': 'berufsschule', 'Multiple Choice Gleisbau': 'multiple-choice' };
+    return map[titel] ?? titel.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  }
+
+  /** Standard-Aufteilung aus dem Code (inkl. „Mehr“ mit Forum). */
+  private standardOrdner(): StartseitenOrdner[] {
+    return [...this.appGruppen, { titel: 'Mehr', farbe: '#7f8c8d', tiles: [this.forumTile, ...this.sonstigeTiles] }]
+      .map(g => ({ id: DashboardPage.ordnerId(g.titel), titel: g.titel, farbe: g.farbe, tiles: g.tiles.map(t => t.id) }));
+  }
+
+  /** Alle Kacheln, die auf der Startseite vorkommen können. */
+  private get kachelNachId(): Map<string, QuizTile> {
+    return new Map([...this.appGruppen.flatMap(g => g.tiles), this.forumTile, ...this.sonstigeTiles].map(t => [t.id, t]));
+  }
+
+  /**
+   * Gültige Aufteilung: die gespeicherte (ohne unbekannte Kacheln). Apps, die darin fehlen (z. B. neu
+   * hinzugekommene), landen in ihrem Standard-Ordner – gibt es den nicht mehr, im Ordner „Neue Apps“.
+   */
+  private effektiveOrdner(): StartseitenOrdner[] {
+    const layout = this.layoutService.layout;
+    const standard = this.standardOrdner();
+    if (!layout?.ordner?.length) return standard;
+    const bekannt = this.kachelNachId;
+    const ordner = layout.ordner.map(o => ({ ...o, tiles: o.tiles.filter(id => bekannt.has(id)) }));
+    const vergeben = new Set(ordner.flatMap(o => o.tiles));
+    for (const s of standard) {
+      for (const id of s.tiles) {
+        if (vergeben.has(id)) continue;
+        let ziel = ordner.find(o => o.id === s.id);
+        if (!ziel) {
+          ziel = ordner.find(o => o.id === 'neue-apps');
+          if (!ziel) { ziel = { id: 'neue-apps', titel: 'Neue Apps', farbe: '#7f8c8d', tiles: [] }; ordner.push(ziel); }
+        }
+        ziel.tiles.push(id);
+        vergeben.add(id);
+      }
+    }
+    return ordner;
+  }
 
   /** Startseite als Handy-Homescreen: alle Apps in farbigen Ordnern, per Suche filterbar.
    *  Das Ergebnis wird gecacht, damit Angular bei jedem Zyklus dieselben Objekte sieht (sonst Endlos-Neuaufbau). */
-  get gruppen(): { titel: string; farbe: string; tiles: QuizTile[] }[] {
-    const key = this.suche + '|' + this.eingeloggt + '|' + this.istAdmin + '|' + this.statusVersion;
+  get gruppen(): Gruppe[] {
+    const key = this.suche + '|' + this.eingeloggt + '|' + this.istAdmin + '|' + this.statusVersion + '|' + this.layoutVersion;
     if (key === this.filterKey) return this.gefiltert;
     this.filterKey = key;
-    this.alleGruppen = [...this.appGruppen, { titel: 'Mehr', farbe: '#7f8c8d', tiles: this.eingeloggt ? [this.forumTile, ...this.sonstigeTiles] : this.sonstigeTiles }]
+    const eigeneAufteilung = !!this.layoutService.layout;
+    const bekannt = this.kachelNachId;
+    this.alleGruppen = this.effektiveOrdner()
+      .map(o => ({ id: o.id, titel: o.titel, farbe: o.farbe, tiles: o.tiles.map(id => bekannt.get(id)!).filter(Boolean) }))
       // Versteckte Apps sieht nur der Admin (blass mit Hinweis)
       .map(g => ({ ...g, tiles: this.istAdmin ? g.tiles : g.tiles.filter(t => this.appStatus.einstellung(t).sichtbarkeit !== 'versteckt') }))
-      // Innerhalb jedes Ordners: freigegeben + geprüft vorne, dann freigegeben, dann geprüft, Rest; versteckt ganz hinten.
-      // Stabil sortiert – innerhalb einer Stufe bleibt die Katalog-Reihenfolge.
-      .map(g => (g.titel === 'Mehr' ? g : { ...g, tiles: this.nachFreigabeSortiert(g.tiles) }))
+      // Standard: innerhalb jedes Ordners freigegeben + geprüft vorne (stabil). Eigene Aufteilung: Reihenfolge des Admins.
+      .map(g => (eigeneAufteilung || g.id === 'mehr' ? g : { ...g, tiles: this.nachFreigabeSortiert(g.tiles) }))
       .filter(g => g.tiles.length > 0);
     const q = this.normalizeText(this.suche.trim());
     if (!q) {
@@ -155,8 +213,98 @@ export class DashboardPage {
     this.menueFuer = null;
   }
 
-  trackGruppe(_i: number, g: { titel: string }): string {
-    return g.titel;
+  /* ---------- Bearbeiten-Modus: Ordner anlegen, Apps verschieben (nur Admin, Tim 2026-11-15) ---------- */
+
+  bearbeiten = false;
+  entwurf: StartseitenOrdner[] = [];
+  bearbeitenFehler = '';
+  bearbeitenSpeichert = false;
+  readonly ordnerFarben = ['#e4572e', '#2e86ab', '#e1a100', '#59a14f', '#8e6cc9', '#d64b8a', '#17a2b8', '#7f8c8d'];
+
+  get hatEigeneAufteilung(): boolean {
+    return !!this.layoutService.layout;
+  }
+
+  bearbeitenStarten(): void {
+    this.entwurf = this.effektiveOrdner().map(o => ({ ...o, tiles: [...o.tiles] }));
+    this.bearbeitenFehler = '';
+    this.menueFuer = null;
+    this.bearbeiten = true;
+  }
+
+  bearbeitenAbbrechen(): void {
+    this.bearbeiten = false;
+  }
+
+  kachelTitel(id: string): string {
+    return this.kachelNachId.get(id)?.title ?? id;
+  }
+
+  kachelIcon(id: string): string {
+    return this.kachelNachId.get(id)?.icon ?? 'apps-outline';
+  }
+
+  kachelVersteckt(id: string): boolean {
+    const t = this.kachelNachId.get(id);
+    return !!t && this.appStatus.einstellung(t).sichtbarkeit === 'versteckt';
+  }
+
+  ordnerVerschieben(i: number, richtung: -1 | 1): void {
+    const j = i + richtung;
+    if (j < 0 || j >= this.entwurf.length) return;
+    [this.entwurf[i], this.entwurf[j]] = [this.entwurf[j], this.entwurf[i]];
+  }
+
+  neuerOrdner(): void {
+    let n = 1;
+    while (this.entwurf.some(o => o.id === 'ordner-' + n)) n++;
+    this.entwurf.push({ id: 'ordner-' + n, titel: 'Neuer Ordner', farbe: this.ordnerFarben[(this.entwurf.length) % this.ordnerFarben.length], tiles: [] });
+  }
+
+  ordnerLoeschen(i: number): void {
+    if (this.entwurf[i].tiles.length) { this.bearbeitenFehler = `„${this.entwurf[i].titel}“ ist nicht leer – erst die Apps in andere Ordner verschieben.`; return; }
+    if (this.entwurf.length <= 1) return;
+    this.entwurf.splice(i, 1);
+    this.bearbeitenFehler = '';
+  }
+
+  appInOrdner(tileId: string, vonIndex: number, zielId: string): void {
+    const von = this.entwurf[vonIndex];
+    const ziel = this.entwurf.find(o => o.id === zielId);
+    if (!ziel || ziel === von) return;
+    von.tiles = von.tiles.filter(id => id !== tileId);
+    ziel.tiles.push(tileId);
+  }
+
+  appVerschieben(ordnerIndex: number, tileIndex: number, richtung: -1 | 1): void {
+    const tiles = this.entwurf[ordnerIndex].tiles;
+    const j = tileIndex + richtung;
+    if (j < 0 || j >= tiles.length) return;
+    [tiles[tileIndex], tiles[j]] = [tiles[j], tiles[tileIndex]];
+  }
+
+  bearbeitenSpeichern(): void {
+    const leer = this.entwurf.find(o => !o.titel.trim());
+    if (leer) { this.bearbeitenFehler = 'Jeder Ordner braucht einen Namen.'; return; }
+    this.bearbeitenSpeichert = true;
+    this.bearbeitenFehler = '';
+    const layout = { ordner: this.entwurf.map(o => ({ ...o, titel: o.titel.trim() })) };
+    this.layoutService.speichern(layout).subscribe({
+      next: () => { this.bearbeitenSpeichert = false; this.bearbeiten = false; },
+      error: e => { this.bearbeitenSpeichert = false; this.bearbeitenFehler = e?.error?.error ?? 'Speichern fehlgeschlagen.'; },
+    });
+  }
+
+  aufStandardZuruecksetzen(): void {
+    if (!confirm('Eigene Ordner löschen und die Standard-Aufteilung wiederherstellen?')) return;
+    this.layoutService.zuruecksetzen().subscribe({
+      next: () => { this.bearbeiten = false; },
+      error: () => { this.bearbeitenFehler = 'Zurücksetzen fehlgeschlagen.'; },
+    });
+  }
+
+  trackGruppe(_i: number, g: { id: string }): string {
+    return g.id;
   }
   tileProgressByLink: Record<string, TileProgress> = {};
   /** Sterne je Kachel (1/10/50/150/250 richtige Antworten); fehlt = Kachel ohne Fragen */
@@ -180,10 +328,10 @@ export class DashboardPage {
     {
       id: 'bereich-lernfelder',
       title: 'Lernfelder',
-      description: 'Quiz nach Lernfeldern — Baustelle (LF01) und Gleisbau (LF10-14).',
+      description: 'Quiz zu den Gleisbau-Lernfeldern 10–14.',
       icon: 'library-outline',
       link: '/kategorie/lernfelder',
-      count: GLEISBAU_LERNFELD_TILES.length + BAUBERUFE_TILES.length,
+      count: GLEISBAU_LERNFELD_TILES.length,
     },
     {
       id: 'bereich-rechentrainer',
@@ -207,7 +355,7 @@ export class DashboardPage {
   private readonly alleQuizKacheln: QuizTile[] = [
     ...WISSENSTEST_TILES,
     ...GLEISBAU_LERNFELD_TILES,
-    ...BAUBERUFE_TILES,
+    ...MC_ZUSATZ_TILES,
     ...RECHENTRAINER_TILES,
     ...SPIELE_TILES,
   ];
@@ -215,16 +363,59 @@ export class DashboardPage {
   readonly user$ = this.auth.currentUser$;
   readonly online$ = this.presence.online$;
 
+  /* ---------- Begrüßung (2026-11-24) ---------- */
+  private profilStand: Profil | null = null;
+  private nameAusKonto = '';
+
+  get tageszeit(): { phase: 'morgen' | 'tag' | 'abend' | 'nacht'; gruss: string } {
+    const h = new Date().getHours();
+    if (h >= 5 && h < 10) return { phase: 'morgen', gruss: 'Guten Morgen' };
+    if (h >= 10 && h < 17) return { phase: 'tag', gruss: 'Hallo' };
+    if (h >= 17 && h < 22) return { phase: 'abend', gruss: 'Guten Abend' };
+    return { phase: 'nacht', gruss: 'Noch wach' };
+  }
+
+  get vorname(): string {
+    const n = (this.profilStand?.name || this.nameAusKonto || '').replace(/\s*\(Gast\)\s*$/i, '').trim();
+    return n.split(/\s+/)[0] ?? '';
+  }
+
+  get unterzeile(): string {
+    const p = this.profilStand;
+    const t = p?.lerntage;
+    if (t?.serie) {
+      const tage = `🔥 ${t.serie} ${t.serie === 1 ? 'Tag' : 'Tage'} am Stück`;
+      return t.tage.includes(t.heute) ? `${tage} – stark, weiter so!` : `${tage} – heute noch eine Aufgabe, dann bleibt die Flamme an.`;
+    }
+    if (p) {
+      const l = levelAus(p.xp);
+      return `Level ${l.level} · ${l.titel} – heute schon gelernt? Eine Aufgabe startet deine Serie.`;
+    }
+    switch (this.tageszeit.phase) {
+      case 'morgen': return 'Ein paar Fragen zum Kaffee? Such dir eine App aus.';
+      case 'tag': return 'Schön, dass du da bist. Such dir eine App aus.';
+      case 'abend': return 'Feierabend-Runde? Zehn Fragen gehen immer.';
+      default: return 'Die Signale stehen auf Grün – aber Schlaf ist auch wichtig.';
+    }
+  }
+
   constructor(
     private readonly auth: AuthService,
     private readonly presence: PresenceService,
     private readonly appStatus: AppStatusService,
     aktivitaet: AktivitaetService,
     private readonly http: HttpClient,
+    private readonly layoutService: StartseiteLayoutService,
+    profil: ProfilService,
   ) {
+    // Sterne zählen je Konto: neu berechnen, sobald das Profil geladen ist oder eine Antwort zählt
+    profil.profil$.subscribe(p => { this.profilStand = p; this.sterneAktualisieren(); });
+    this.layoutService.layout$.subscribe(() => this.layoutVersion++);
+    this.layoutService.laden();
     this.presence.start();
     aktivitaet.start();
     this.auth.currentUser$.subscribe(u => {
+      this.nameAusKonto = u?.fullName ?? '';
       this.eingeloggt = !!u;
       this.istAdmin = u?.role === 'admin';
       this.liveStarten();
@@ -332,7 +523,7 @@ export class DashboardPage {
     let inProgress = 0;
     let planned = 0;
 
-    for (const tile of [...WISSENSTEST_TILES, ...GLEISBAU_LERNFELD_TILES, ...BAUBERUFE_TILES]) {
+    for (const tile of [...WISSENSTEST_TILES, ...GLEISBAU_LERNFELD_TILES]) {
       const total = tile.questionCount ?? 0;
       if (!tile.topicId || total <= 0) continue;
 
@@ -356,7 +547,9 @@ export class DashboardPage {
       const r = richtigeAntworten(t);
       if (r === null) continue;
       const n = naechsteStufe(r);
-      s[t.id] = { anzahl: sterneFuer(r), titel: `${r} richtige Antworten` + (n ? ` – nächster Stern ab ${n}` : ' – alle Sterne!') };
+      s[t.id] = hatKontoSterne()
+        ? { anzahl: sterneFuer(r), titel: `${r} richtige Antworten` + (n ? ` – nächster Stern ab ${n}` : ' – alle Sterne!') }
+        : { anzahl: 0, titel: 'Sterne gibt es nur mit Konto – bitte anmelden' };
     }
     this.sterneById = s;
   }

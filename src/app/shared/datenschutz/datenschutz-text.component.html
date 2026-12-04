@@ -1,0 +1,145 @@
+<div class="ds">
+  <p class="ds-stand">Stand: {{ stand }}</p>
+
+  <h2>Kurz zusammengefasst</h2>
+  <ul>
+    <li>Die Gleisbau Lernwelt ist eine private Lernplattform für Azubis im Gleisbau. Sie ist nicht öffentlich und nicht kommerziell.</li>
+    <li>Wir speichern nur, was die App zum Lernen, für Konten, für die Gemeinschaftsfunktionen und für die Verbesserung der Inhalte braucht.</li>
+    <li>Es gibt keine Werbung, kein Tracking durch fremde Firmen und keinen Verkauf von Daten.</li>
+    <li>Der Admin kann sehen, wer wann online war und welche Apps genutzt werden. Mehr dazu unten.</li>
+  </ul>
+
+  <h2>1. Wer ist verantwortlich?</h2>
+  <p>
+    Verantwortlich ist Tim, der Betreiber der Gleisbau Lernwelt. Vollständiger Name und Anschrift folgen mit dem Impressum.
+    Für alle Fragen zum Datenschutz kannst du Tim direkt ansprechen oder ihm über die Melde-Flagge bzw. das Postfach in der App schreiben.
+  </p>
+
+  <h2>2. Wo laufen die Daten?</h2>
+  <p>
+    Die App und die Datenbank laufen auf einem eigenen Server von Tim in Deutschland. Es gibt keinen externen Hoster.
+    Cloudflare wird nur für die Namensauflösung der Adresse (DNS) genutzt. Die Inhalte laufen nicht über Cloudflare.
+    Auch die KI des „Gleisbau-Gurus“ läuft auf diesem Server. Es werden keine Daten an fremde KI-Dienste geschickt.
+  </p>
+
+  <h2>3. Welche Daten werden verarbeitet?</h2>
+
+  <h3>Anmeldung mit dem Seiten-Passwort</h3>
+  <p>
+    Nutzername und Seiten-Passwort werden in deinem Browser gespeichert, damit du nicht jedes Mal neu eingeben musst.
+    Dazu setzt die App ein Cookie (<code>glw_gate</code>) mit einem Prüfwert. Ohne dieses Cookie gibt der Server keine Lerninhalte heraus.
+  </p>
+
+  <h3>Gastzugang</h3>
+  <p>
+    Mit einem Gast-Passwort legst du ein Kurzzeitkonto an. Gespeichert werden der Name, den du eingibst,
+    das benutzte Gast-Passwort, das Ablaufdatum und ein Sitzungsschlüssel. Der Sitzungsschlüssel liegt in deinem Browser
+    und als Cookie (<code>glw_gast</code>), damit du Bilder und Fragen laden kannst.
+  </p>
+
+  <h3>Konto mit Registrierungs-Schlüssel</h3>
+  <p>
+    Gespeichert werden deine E-Mail-Adresse, dein Name und dein Lehrjahr (beides kommt vom Schlüssel), der benutzte Schlüssel und dein Passwort.
+    Das Passwort wird nur verschlüsselt als sogenannter Hash gespeichert. Niemand kann es im Klartext lesen, auch der Admin nicht.
+  </p>
+
+  <h3>Lernstand und Spiele</h3>
+  <p>
+    Mit Konto oder Gastkonto werden gespeichert: richtige und falsche Antworten je Lernmodul, Quiz-Durchläufe, Erfahrungspunkte und Level,
+    Erfolge, deine Einstellungen (zum Beispiel das gewählte Design), ein Profilbild, falls du eins hochlädst, und dein Spielstand im Gleisbau Tycoon
+    samt Spielaktionen wie Gebote, Duelle oder Clans. Außerdem die Tage, an denen du gelernt hast (für die Tages-Serie).
+  </p>
+  <p>
+    <strong>Lernhilfe durch den Ausbilder:</strong> Bei Quizfragen wird außerdem gespeichert, welche Frage du wie oft richtig oder falsch
+    beantwortet hast. Diese Übersicht sieht nur der Administrator (Ausbilder) – zusammen mit deinen Lernmodulen, Meldungen und genutzten Apps –,
+    damit er erkennt, wo du noch Unterstützung brauchst. Andere Azubis sehen das nicht.
+  </p>
+  <p>
+    <strong>Duellmodus:</strong> Wenn du ein Duell suchst oder annimmst, werden Kategorie, Fragen, deine Antworten mit Antwortzeit und das Ergebnis
+    gespeichert. Dein Anzeigename, dein Profilbild, die gesuchte Kategorie und deine Zahl an Siegen sind dabei für alle anderen mit Konto sichtbar,
+    dein Gegner sieht außerdem dein Ergebnis. Offene Duelle, die niemand annimmt, werden nach 3 Tagen gelöscht.
+  </p>
+
+  <h3>Aktivität und Online-Anzeige</h3>
+  <p>Damit Tim sieht, ob und wie die App genutzt wird, werden erfasst:</p>
+  <ul>
+    <li>wann du zum ersten und zuletzt da warst,</li>
+    <li>welche Seiten und Apps du öffnest und wie oft,</li>
+    <li>an welchen Tagen du aktiv warst und wie viele Aktionen du gemacht hast (Tippen und Klicken, höchstens alle paar Minuten gezählt).</li>
+  </ul>
+  <p>
+    Solange die Seite offen ist, meldet sich dein Browser etwa jede Minute. Daraus entsteht die Online-Anzeige:
+    Der Admin sieht live, welches Konto gerade online ist, in welcher App und seit wann. Auf der Startseite sehen alle nur die Anzahl.
+  </p>
+  <p>
+    Mit Konto wird das deinem Konto zugeordnet. Ohne Konto nur einer zufälligen Geräte-Kennung, die in deinem Browser liegt.
+    Es wird nicht gespeichert, was du in Aufgaben eintippst.
+  </p>
+
+  <h3>Was du selbst schreibst</h3>
+  <ul>
+    <li><strong>Forum:</strong> Name, Text und Zeitpunkt deiner Beiträge. Ohne Konto zusätzlich eine Geräte-Kennung, damit du deine Beiträge wieder bearbeiten kannst. Die Kennung wird nur verschlüsselt gespeichert.</li>
+    <li><strong>Chat:</strong> dein Konto, der Text und der Zeitpunkt.</li>
+    <li><strong>Meldungen zu Fragen:</strong> die gemeldete Frage, der Grund und dein Kommentar. Mit Konto ist die Meldung deinem Konto zugeordnet, außer du meldest anonym.</li>
+    <li><strong>Postfach:</strong> Nachrichten, die der Admin dir schickt, und ob du sie gelesen hast.</li>
+    <li><strong>Daumen hoch / Daumen runter bei Quizfragen:</strong> deine Bewertung der Frage, deinem Konto bzw. deiner Geräte-Kennung zugeordnet. Alle sehen nur die Anzahl der Daumen, niemand sieht, wer wie bewertet hat. Gibst du nach „Daumen runter“ einen Grund an, wird daraus eine Meldung zur Frage.</li>
+  </ul>
+  <p>Forum- und Chat-Beiträge können alle angemeldeten Nutzer lesen.</p>
+
+  <h3>Server-Protokolle</h3>
+  <p>
+    Bei jeder Anfrage an den Server werden technische Daten protokolliert: IP-Adresse, Zeitpunkt, aufgerufene Adresse und Browser-Kennung.
+    Das dient dazu, Fehler zu finden und Angriffe abzuwehren. Die Protokolle haben eine feste Größe und werden automatisch überschrieben.
+    Anmeldeschlüssel und Passwörter werden dabei nicht protokolliert.
+  </p>
+
+  <h3>Im Browser gespeichert</h3>
+  <p>
+    Die App speichert einiges nur auf deinem Gerät (im sogenannten localStorage): deine Anmeldung, die Geräte-Kennung,
+    Lernfortschritt ohne Konto, Einstellungen, Zwischenstände und deine Datenschutz-Zustimmung. Das kannst du jederzeit löschen,
+    indem du die Website-Daten im Browser löschst. Dann musst du dich neu anmelden.
+  </p>
+
+  <h3>Bilder von Wikimedia Commons</h3>
+  <p>
+    Einige Bilder auf der Startseite werden direkt von Wikimedia Commons geladen. Dabei bekommt die Wikimedia Foundation (USA)
+    deine IP-Adresse und die Browser-Kennung, wie bei jedem Aufruf einer Website. Details stehen in der
+    Datenschutzerklärung der Wikimedia Foundation.
+  </p>
+
+  <h2>4. Wofür und auf welcher Grundlage?</h2>
+  <ul>
+    <li><strong>Konto, Lernstand, Gemeinschaftsfunktionen, Aktivität und Online-Anzeige:</strong> auf Grundlage deiner Einwilligung (Art. 6 Abs. 1 Buchst. a DSGVO), die du beim Anmelden gibst.</li>
+    <li><strong>Server-Protokolle und Sicherheits-Cookies:</strong> berechtigtes Interesse an einem sicheren, funktionierenden Betrieb (Art. 6 Abs. 1 Buchst. f DSGVO).</li>
+  </ul>
+  <p>Deine Daten werden nicht an Dritte weitergegeben und nicht für Werbung genutzt. Deine Ausbilder bekommen keine Auswertungen über dich.</p>
+
+  <h2>5. Wie lange wird gespeichert?</h2>
+  <ul>
+    <li>Tageswerte der Aktivität: 180 Tage, danach automatisch gelöscht.</li>
+    <li>Online-Meldungen: nach einem Tag automatisch gelöscht.</li>
+    <li>Konto, Gastkonto und alles, was daran hängt: bis das Konto gelöscht wird. Ein Gastkonto läuft ab, die Daten bleiben aber gespeichert, bis Tim es löscht oder du die Löschung verlangst.</li>
+    <li>Eine Konto-Löschung wird nach 30 Tagen Wartezeit endgültig. Dabei werden auch Lernstand, Aktivität, Forum- und Chat-Beiträge, Postfach und Spielstand gelöscht. Meldungen zu Fragen bleiben ohne deinen Namen erhalten, damit die Korrektur der Frage nachvollziehbar bleibt.</li>
+  </ul>
+
+  <h2>6. Deine Rechte</h2>
+  <p>Du hast das Recht auf:</p>
+  <ul>
+    <li>Auskunft, welche Daten über dich gespeichert sind,</li>
+    <li>Berichtigung falscher Daten,</li>
+    <li>Löschung deiner Daten und deines Kontos,</li>
+    <li>Einschränkung der Verarbeitung und Widerspruch,</li>
+    <li>Herausgabe deiner Daten in einem gängigen Format.</li>
+  </ul>
+  <p>
+    Du kannst deine Einwilligung jederzeit widerrufen. Sag dafür Tim Bescheid. Dann wird dein Konto gelöscht.
+    Was bis dahin verarbeitet wurde, bleibt rechtmäßig.
+  </p>
+  <p>Du kannst dich außerdem bei einer Datenschutz-Aufsichtsbehörde beschweren, zum Beispiel in dem Bundesland, in dem du wohnst.</p>
+
+  <h2>7. Freiwilligkeit</h2>
+  <p>
+    Die Nutzung ist freiwillig. Ohne Zustimmung kannst du die Lernwelt nicht mit Anmeldung nutzen,
+    aber die öffentlich freigegebenen Inhalte weiterhin ansehen. Du hast dadurch keine Nachteile in Ausbildung oder Berufsschule.
+  </p>
+</div>

@@ -1,45 +1,96 @@
 @use '../../../konto/konto-theme' as theme;
+@use '../forum-gemeinsam' as fg;
 
 :host {
   @include theme.theme-vars;
 }
 
 @include theme.page-base;
+@include fg.forum-basis;
 
-input,
-textarea {
-  display: block;
-  width: 100%;
-  box-sizing: border-box;
-  margin-bottom: 8px;
-  padding: 10px;
-  background: var(--sp-surface);
-  color: var(--sp-text);
+.forum-hero {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding: 20px;
+  margin-bottom: 14px;
+  border-radius: var(--sp-radius, 14px);
   border: 1px solid var(--sp-border);
-  border-radius: 6px;
-  font: inherit;
+  background:
+    radial-gradient(circle at 100% 0%, color-mix(in srgb, var(--sp-accent, #f5b301) 22%, transparent), transparent 55%),
+    var(--sp-surface);
+
+  h1 { margin: 2px 0 6px; }
+  .lede { margin: 0; max-width: 560px; color: var(--sp-text-muted); }
 }
 
-.neu-knopf {
-  padding: 12px 18px;
-  border-radius: 8px;
-  border: none;
-  background: var(--sp-accent, #f5b301);
-  color: #1a1a1a;
-  font: inherit;
-  font-weight: 600;
-  cursor: pointer;
-  margin-bottom: 12px;
+.ich {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 0.92rem;
+  color: var(--sp-text-muted);
+  strong { color: var(--sp-text); }
+}
 
-  &:disabled { opacity: 0.5; }
+.name-form {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  label { font-weight: 600; color: var(--sp-text); }
+  .zeile { display: flex; gap: 6px; }
+  input { margin: 0; min-width: 0; }
+}
+
+.werkzeug {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+  .suche { flex: 1; margin: 0; border-radius: 999px; padding: 10px 16px; }
 }
 
 .neu-form {
-  margin-bottom: 16px;
+  padding: 14px;
+  margin-bottom: 14px;
+  border-radius: var(--sp-radius, 14px);
+  border: 1px solid var(--sp-border);
+  background: var(--sp-surface);
 }
 
+.kat-wahl, .filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 10px;
+
+  button {
+    border: 1px solid var(--sp-border);
+    background: var(--sp-surface);
+    color: var(--sp-text);
+    border-radius: 999px;
+    padding: 6px 12px;
+    font: inherit;
+    font-size: 0.86rem;
+    cursor: pointer;
+    small { opacity: 0.6; margin-left: 2px; }
+    &.aktiv {
+      background: var(--kat, var(--sp-accent, #f5b301));
+      border-color: transparent;
+      color: #fff;
+      font-weight: 700;
+    }
+  }
+}
+.filter { margin-bottom: 14px; }
+
 .leer {
+  text-align: center;
   color: var(--sp-text-muted);
+  padding: 30px 0;
+  .leer-icon { font-size: 2.4rem; margin: 0; }
 }
 
 .themen {
@@ -51,19 +102,58 @@ textarea {
   gap: 8px;
 
   a {
-    display: block;
-    padding: 12px;
-    background: var(--sp-surface);
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    padding: 12px 14px;
+    border-radius: 12px;
     border: 1px solid var(--sp-border);
-    border-radius: 8px;
+    border-left: 4px solid var(--kat, var(--sp-border));
+    background: var(--sp-surface);
     color: var(--sp-text);
     text-decoration: none;
+    transition: transform 0.12s, box-shadow 0.12s;
+
+    &:hover { transform: translateY(-1px); box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18); }
+  }
+
+  .inhalt { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px; }
+  .kopf { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+  strong { font-size: 1.02rem; }
+  .kat-chip {
+    font-size: 0.72rem;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: color-mix(in srgb, var(--kat, #64748b) 22%, transparent);
+    color: var(--sp-text);
+    white-space: nowrap;
+  }
+  .vorschau {
+    color: var(--sp-text-muted);
+    font-size: 0.88rem;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+  }
+  .meta { font-size: 0.78rem; color: var(--sp-text-muted); }
+  .zaehler {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 44px;
+    padding: 4px 6px;
+    border-radius: 10px;
+    background: color-mix(in srgb, var(--kat, var(--sp-accent, #f5b301)) 20%, transparent);
+    font-weight: 800;
+    font-size: 1.05rem;
+    small { font-size: 0.62rem; font-weight: 600; opacity: 0.75; }
+    &.leer { background: var(--sp-surface-2); opacity: 0.7; }
   }
 }
 
-.meta {
-  display: block;
-  margin-top: 4px;
-  font-size: 12px;
-  color: var(--sp-text-muted);
+@media (max-width: 560px) {
+  .forum-hero { padding: 16px; }
+  .werkzeug { flex-direction: column; }
+  .themen .vorschau { -webkit-line-clamp: 1; }
 }

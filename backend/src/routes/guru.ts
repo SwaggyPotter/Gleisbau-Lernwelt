@@ -616,6 +616,43 @@ export function starteGuruArbeiter(): void {
 }
 
 /* Rueckverweise wie in Obsidian: Notizen, die [[name]] (oder nur den Dateinamen) verlinken */
+/**
+ * Gehirn-Netz wie die Graph-Ansicht in Obsidian (Tim 2026-11-15): alle Notizen als Knoten, [[Links]] als Kanten.
+ * Ein Link „[[Name]]“, „[[Ordner/Name]]“, „[[Name|Alias]]“ oder „[[Name#Abschnitt]]“ wird über den vollen Pfad
+ * oder den Dateinamen aufgelöst; Links auf (noch) nicht vorhandene Notizen kommen als „fehlt“ mit.
+ */
+guruRouter.get('/graph', asyncHandler(async (_req, res) => {
+  const { rows } = await pool.query(`SELECT id, pfad, inhalt, quelle, erstellt_am, geaendert_am FROM guru_notizen ORDER BY pfad`);
+  const ohneMd = (p: string) => p.replace(/\.md$/i, '').toLowerCase();
+  const nachPfad = new Map<string, number>();
+  const nachName = new Map<string, number>();
+  for (const r of rows) {
+    nachPfad.set(ohneMd(r.pfad), r.id);
+    const n = ohneMd(r.pfad.slice(r.pfad.lastIndexOf('/') + 1));
+    if (!nachName.has(n)) nachName.set(n, r.id);
+  }
+  const kanten: { von: number; zu: number }[] = [];
+  const fehlt = new Map<string, number[]>();
+  const gesehen = new Set<string>();
+  for (const r of rows) {
+    for (const m of String(r.inhalt).matchAll(/\[\[([^\]|#]+)(?:[#|][^\]]*)?\]\]/g)) {
+      const ziel = m[1].trim().toLowerCase();
+      const zu = nachPfad.get(ziel) ?? nachName.get(ziel.slice(ziel.lastIndexOf('/') + 1));
+      if (zu === undefined) { fehlt.set(m[1].trim(), [...new Set([...(fehlt.get(m[1].trim()) ?? []), r.id])]); continue; }
+      if (zu === r.id) continue;
+      const k = r.id + '>' + zu;
+      if (gesehen.has(k)) continue;
+      gesehen.add(k);
+      kanten.push({ von: r.id, zu });
+    }
+  }
+  const knoten = rows.map((r) => ({
+    id: r.id, pfad: r.pfad, quelle: r.quelle, laenge: String(r.inhalt).length, erstellt_am: r.erstellt_am, geaendert_am: r.geaendert_am,
+    tags: [...new Set([...String(r.inhalt).matchAll(/(?:^|\s)#([\p{L}\p{N}_-]+)/gu)].map((m) => m[1]))].slice(0, 8),
+  }));
+  res.set('Cache-Control', 'no-store').json({ knoten, kanten, fehlt: [...fehlt.entries()].slice(0, 200).map(([name, von]) => ({ name, von })) });
+}));
+
 guruRouter.get('/rueckverweise', asyncHandler(async (req, res) => {
   const name = z.string().min(1).max(200).parse(req.query['name']);
   const kurzname = name.slice(name.lastIndexOf('/') + 1);

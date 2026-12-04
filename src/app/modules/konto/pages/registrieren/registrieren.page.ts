@@ -1,6 +1,7 @@
 import { Component } from '@angular/core';
 import { Router } from '@angular/router';
 import { AuthService } from '../../../../core/auth/services/auth.service';
+import { DATENSCHUTZ_VERSION, datenschutzMerken } from '../../../../shared/datenschutz/datenschutz';
 
 @Component({
   selector: 'app-registrieren',
@@ -13,6 +14,7 @@ export class RegistrierenPage {
   key = '';
   password = '';
   passwordWiederholen = '';
+  zustimmung = false;
   busy = false;
   fehler: string | null = null;
 
@@ -32,10 +34,15 @@ export class RegistrierenPage {
       this.fehler = 'Die Passwörter stimmen nicht überein.';
       return;
     }
+    if (!this.zustimmung) {
+      this.fehler = 'Bitte den Datenschutzhinweisen zustimmen.';
+      return;
+    }
 
     this.busy = true;
-    this.auth.register(this.email.trim(), this.key.trim().toUpperCase(), this.password).subscribe({
+    this.auth.register(this.email.trim(), this.key.trim().toUpperCase(), this.password, DATENSCHUTZ_VERSION).subscribe({
       next: () => {
+        datenschutzMerken();
         this.busy = false;
         this.router.navigateByUrl('/konto/profil');
       },

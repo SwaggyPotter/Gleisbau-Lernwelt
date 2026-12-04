@@ -32,6 +32,8 @@ export class QuizAenderungenService {
   private geladen = false;
   /** In der Bilder-Verwaltung auf „Entfernen“ gesetzte Bilder (normalisierte imageKeys). */
   private entfernt = new Set<string>();
+  /** Meldet jede Änderung der entfernten Bilder (für das Ausblenden überall in der App). */
+  readonly entfernt$ = new BehaviorSubject<Set<string>>(new Set());
 
   constructor(private readonly http: HttpClient) {}
 
@@ -45,7 +47,7 @@ export class QuizAenderungenService {
     this.geladen = true;
     this.http.get<{ aenderungen: AenderungenMap; entfernteBilder?: string[] }>(`${API_BASE_URL}/quiz-aenderungen`).pipe(
       timeout(6000),
-      tap(r => { this.entfernt = new Set((r.entfernteBilder ?? []).map(bildSchluessel)); }),
+      tap(r => { this.entfernt = new Set((r.entfernteBilder ?? []).map(bildSchluessel)); this.entfernt$.next(new Set(this.entfernt)); }),
       map(r => r.aenderungen ?? {}),
       catchError(() => of(this.stand.value ?? {})),
     ).subscribe(a => this.stand.next(a));
@@ -60,6 +62,7 @@ export class QuizAenderungenService {
   bildEntferntSetzen(key: string, entfernt: boolean): void {
     const k = bildSchluessel(key);
     if (entfernt) this.entfernt.add(k); else this.entfernt.delete(k);
+    this.entfernt$.next(new Set(this.entfernt));
     if (this.stand.value) this.stand.next({ ...this.stand.value });
   }
 

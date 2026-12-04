@@ -1,0 +1,50 @@
+{
+  "LF12-Q1": {
+    "choices": ["Zungenvorrichtung, Zwischenschienen, Herzstück", "Zungenvorrichtung, Radlenker, Weichenantrieb", "Backenschienen, Zwischenschienen, Flügelschienen", "Zungenvorrichtung, Herzstück, Weichenschwellen"],
+    "grund": "Prellbock, Gleissperre und Weichensignal waren leicht auszuschließen; jetzt bestehen alle Ablenker aus echten Weichenteilen."
+  },
+  "LF12-Q4": {
+    "choices": ["Der Schnittpunkt der Gleisachsen von Stamm- und Zweiggleis", "Die Mitte zwischen Zungenspitze und Herzstückspitze", "Die Mitte zwischen Weichenanfang und Weichenende", "Der Punkt, an dem der Weichenantrieb sitzt"],
+    "grund": "„Halbe Länge der längsten Schwelle“ ersetzt."
+  },
+  "LF12-Q9": {
+    "choices": ["Weil es dann keine führungslose Stelle gibt", "Weil sie weniger Antriebskraft brauchen", "Weil die Weiche dann kürzer gebaut werden kann", "Weil sie sich bei Hitze nicht verklemmen"],
+    "grund": "„Billiger“, „keine Heizung“, „ohne Antrieb“ waren leicht auszuschließen."
+  },
+  "LF12-Q11": {
+    "choices": ["Er hält die anliegende Zunge sicher in der Endlage", "Er meldet die Endlage an das Stellwerk", "Er stellt die Zungen in die andere Lage um", "Er verhindert das Wandern der Schienen"],
+    "grund": "„Gegen Schnee“ und „gegen Diebstahl“ ersetzt durch Aufgaben von Antrieb und Endlagenprüfer."
+  },
+  "LF12-Q12": {
+    "choices": ["Damit die Sperrpause im Gleis kurz bleibt", "Weil Weichenteile nur im Werk verschweißt werden", "Damit die Weiche danach nicht gestopft werden muss", "Weil Weichen auf ebenem Beton montiert sein müssen"],
+    "grund": "„Nur im Winter eingebaut“ und „leichter“ ersetzt."
+  },
+  "LF12-Q13": {
+    "choices": ["Mit Gleisbaukran oder Weichentransportwagen", "Mit Schienentragzangen von Hand", "Mit dem Gleisumbauzug fortlaufend", "Mit Zweiwegebaggern Schwelle für Schwelle"],
+    "grund": "DGS und Planiermaschine ersetzt."
+  },
+  "LF12-Q14": {
+    "choices": ["Weil Stamm- und Zweiggleis auseinanderlaufen", "Weil Holz- und Betonschwellen gemischt werden", "Damit die Weiche Querkräfte besser aufnimmt", "Damit der Weichenantrieb Platz hat"],
+    "grund": "„Damit der Schotter besser hält“ ersetzt."
+  },
+  "LF12-Q15": {
+    "choices": ["Spurweite, Zungenanlage und Rillenweiten", "Nur Spurweite und Überhöhung", "Schotterkörnung und Schwellenabstand", "Pfeilhöhen im Stammgleis"],
+    "grund": "Witz-Ablenker (Farbe der Laterne, Gewicht der Zungen) ersetzt."
+  },
+  "LF12-Q16": {
+    "choices": ["Sonst kann der Spurkranz auflaufen – Entgleisungsgefahr", "Sonst meldet das Stellwerk Störung, befahrbar bleibt sie", "Sonst wird die Spurweite im Zweiggleis zu klein", "Sonst verschleißt nur die Backenschiene schneller"],
+    "grund": "„Kilometrierung“, „lauter“, „friert ein“ ersetzt."
+  },
+  "LF12-Q19": {
+    "choices": ["Sie tragen und führen das Rad über die Herzstücklücke", "Sie halten die Zungen in der Endlage", "Sie verbinden das Herzstück mit dem Antrieb", "Sie bilden selbst die Herzstückspitze"],
+    "grund": "„Regenwasser ableiten“ ersetzt."
+  },
+  "LF12-Q20": {
+    "choices": ["Zwischen Flügelschiene und Herzstückspitze", "Zwischen Backenschiene und Zungenspitze", "Am Stoß zwischen Weiche und Gleis", "An der Zungenwurzel am Ende der Zunge"],
+    "grund": "„Unter dem Weichenantrieb“ ersetzt."
+  },
+  "LF12-Q23": {
+    "choices": ["Aus Manganhartstahlguss", "Aus Grauguss", "Aus Sphäroguss (GJS)", "Aus Baustahl S235"],
+    "grund": "Aluminium, Spannbeton und Kunststoff waren leicht auszuschließen; jetzt alles Eisenwerkstoffe."
+  }
+}

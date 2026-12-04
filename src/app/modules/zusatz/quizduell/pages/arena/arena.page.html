@@ -1,0 +1,151 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start"><a class="glw-home" routerLink="/dashboard" title="Zur Startseite" aria-label="Zur Startseite"><span class="glw-logo"></span></a></ion-buttons>
+    <ion-title>Duell</ion-title>
+    <ion-buttons slot="end">
+      <ion-button routerLink="/dashboard" fill="clear">
+        <ion-icon slot="start" name="grid-outline"></ion-icon>
+        <span class="toolbar-action-label">Zur Uebersicht</span>
+      </ion-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="game-content">
+  <div class="page-shell arena">
+    <section class="kopf">
+      <div class="kopf-text">
+        <p class="eyebrow">Duellmodus</p>
+        <h1>Tritt gegen andere an</h1>
+        <p class="lede">Ihr bekommt beide dieselben 10 Fragen, je 20 Sekunden Zeit. Mehr richtige Antworten gewinnen, bei Gleichstand entscheidet die Zeit.</p>
+      </div>
+      @if (lobby) {
+        <div class="bilanz" aria-label="Deine Duell-Bilanz">
+          <div class="b sieg"><strong>{{ lobby.bilanz.siege }}</strong><span>Siege</span></div>
+          <div class="b remis"><strong>{{ lobby.bilanz.unentschieden }}</strong><span>Unentsch.</span></div>
+          <div class="b nied"><strong>{{ lobby.bilanz.niederlagen }}</strong><span>Niederl.</span></div>
+        </div>
+      }
+    </section>
+
+    @if (!(user$ | async)) {
+      <div class="karte hinweis-karte">
+        <ion-icon name="person-circle-outline"></ion-icon>
+        <div>
+          <strong>Für Duelle brauchst du ein Konto</strong>
+          <p>Ein Gastkonto reicht. Damit sehen die anderen deinen Namen und dein Ergebnis landet auf deinem Profil.</p>
+          <div class="knoepfe">
+            <ion-button routerLink="/konto/anmelden">Anmelden</ion-button>
+            <ion-button fill="outline" routerLink="/zusatz/quizduell/bot">Gegen Bot üben</ion-button>
+          </div>
+        </div>
+      </div>
+    } @else {
+      @if (angenommenHinweis) {
+        <div class="angenommen" role="status">⚔️ {{ angenommenHinweis }}</div>
+      }
+
+      <!-- ===== Wer sucht gerade? ===== -->
+      <section class="karte">
+        <h2>Wer sucht gerade?</h2>
+        @if (!lobby) {
+          <app-lade text="Lobby wird geladen"></app-lade>
+        } @else if (!suchende.length) {
+          <p class="leer">Gerade sucht niemand. Leg selbst ein Duell an, dann sehen es die anderen hier.</p>
+        } @else {
+          <ul class="liste">
+            @for (s of suchende; track s.id) {
+              <li class="eintrag" [class.passt]="passt(s)">
+                <span class="avatar" [class.online]="s.online">
+                  @if (s.bild) { <img [src]="s.bild" alt=""> } @else { {{ initialen(s.name) }} }
+                </span>
+                <div class="e-text">
+                  <strong>{{ s.name }}</strong>
+                  <span class="e-kat">{{ s.kategorieTitel }}</span>
+                  <span class="e-meta">
+                    @if (s.online) { <span class="live">sucht gerade</span> } @else { wartet {{ seit(s.erstellt) }} }
+                    · {{ s.siege }} {{ s.siege === 1 ? 'Sieg' : 'Siege' }}
+                    @if (s.vorgelegt) { · hat schon vorgelegt }
+                  </span>
+                </div>
+                <ion-button size="small" [disabled]="beschaeftigt" (click)="annehmen(s)">Annehmen</ion-button>
+              </li>
+            }
+          </ul>
+        }
+      </section>
+
+      <!-- ===== Duell suchen ===== -->
+      <section class="karte">
+        <h2>Duell suchen</h2>
+        <p class="unter">Wähle eine Kategorie. Sucht dort schon jemand, geht es sofort los.</p>
+        <div class="kategorien" role="radiogroup" aria-label="Kategorie">
+          @for (k of kategorien; track k.id) {
+            <button type="button" class="kat" role="radio" [attr.aria-checked]="gewaehlt?.id === k.id"
+                    [class.aktiv]="gewaehlt?.id === k.id" (click)="gewaehlt = k">
+              {{ k.titel }}
+            </button>
+          }
+        </div>
+        @if (fehler) { <p class="fehler">{{ fehler }}</p> }
+        <ion-button expand="block" class="such-knopf" [disabled]="!gewaehlt || beschaeftigt" (click)="suchen()">
+          <ion-icon slot="start" name="flash-outline"></ion-icon>
+          {{ gewaehlt ? 'Gegner suchen: ' + gewaehlt.titel : 'Gegner suchen' }}
+        </ion-button>
+
+        @for (d of offene; track d.id) {
+          <div class="eigene-suche">
+            <span class="puls" aria-hidden="true"></span>
+            <div class="es-text">
+              <strong>Du suchst: {{ d.kategorieTitel }}</strong>
+              <span>{{ seit(d.erstellt) }} · {{ d.ich.beantwortet >= 10 ? 'schon vorgelegt: ' + d.ich.richtig + '/10' : 'du kannst schon vorlegen' }}</span>
+            </div>
+            @if (d.ich.beantwortet < 10) {
+              <ion-button size="small" fill="outline" (click)="oeffnen(d)">Vorlegen</ion-button>
+            }
+            <ion-button size="small" fill="clear" color="medium" (click)="abbrechen(d)" aria-label="Suche abbrechen">
+              <ion-icon name="close-outline"></ion-icon>
+            </ion-button>
+          </div>
+        }
+      </section>
+
+      <!-- ===== Meine Duelle ===== -->
+      @if (laufende.length || fertige.length) {
+        <section class="karte">
+          <h2>Deine Duelle</h2>
+          <ul class="liste">
+            @for (d of laufende; track d.id) {
+              <li class="eintrag klickbar" (click)="oeffnen(d)">
+                <span class="avatar">
+                  @if (d.gegner?.bild) { <img [src]="d.gegner?.bild" alt=""> } @else { {{ initialen(d.gegner?.name) }} }
+                </span>
+                <div class="e-text">
+                  <strong>gegen {{ d.gegner?.name }}</strong>
+                  <span class="e-kat">{{ d.kategorieTitel }}</span>
+                  <span class="e-meta" [class.dran]="d.ich.beantwortet < 10">{{ laufStatus(d) }}</span>
+                </div>
+                <ion-icon name="chevron-forward-outline" class="pfeil"></ion-icon>
+              </li>
+            }
+            @for (d of fertige; track d.id) {
+              <li class="eintrag klickbar" (click)="oeffnen(d)">
+                <span class="avatar">
+                  @if (d.gegner?.bild) { <img [src]="d.gegner?.bild" alt=""> } @else { {{ initialen(d.gegner?.name) }} }
+                </span>
+                <div class="e-text">
+                  <strong>gegen {{ d.gegner?.name }}</strong>
+                  <span class="e-kat">{{ d.kategorieTitel }}</span>
+                  <span class="e-meta">{{ d.ich.richtig }} : {{ d.gegner?.richtig }} richtig</span>
+                </div>
+                <span class="ergebnis" [class]="'ergebnis ' + d.ergebnis">{{ ergebnisText(d) }}</span>
+              </li>
+            }
+          </ul>
+        </section>
+      }
+
+      <p class="bot-link"><a routerLink="/zusatz/quizduell/bot">Lieber erst üben? Duell gegen einen Bot</a></p>
+    }
+  </div>
+</ion-content>

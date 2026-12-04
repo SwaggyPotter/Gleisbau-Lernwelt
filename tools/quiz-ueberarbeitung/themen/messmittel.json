@@ -1,0 +1,102 @@
+{
+  "mm-q1": {
+    "question": "Was misst ein Spurweitenmessgerät?",
+    "choices": ["Den Abstand der Innenkanten beider Schienenköpfe", "Den Abstand der Außenkanten beider Schienenfüße", "Den Abstand der Schienenmitten auf der Schwelle", "Den Abstand zwischen zwei benachbarten Gleisen"],
+    "grund": "Ablenker jetzt andere Abstände statt „Schienentemperatur“, Umlaute ergänzt."
+  },
+  "mm-q2": {
+    "question": "Welche Regelspurweite gilt in Deutschland nach der EBO?",
+    "choices": ["1435 mm", "1000 mm", "1520 mm", "1668 mm"],
+    "grund": "1600 mm durch 1668 mm (Iberische Breitspur) ersetzt."
+  },
+  "mm-q3": {
+    "question": "Wozu wird ein Nivelliergerät im Gleisbau eingesetzt?",
+    "choices": ["Um Höhenunterschiede zu messen, z. B. die Gleishöhe", "Um Winkel zwischen zwei Gleisachsen zu messen", "Um die Spurweite an vielen Stellen zu messen", "Um den Abstand zum Festpunkt waagerecht zu messen"],
+    "grund": "Ablenker jetzt Aufgaben anderer Messgeräte (Theodolit, Spurlehre, Festpunktmessung)."
+  },
+  "mm-q4": {
+    "question": "Was versteht man unter der Pfeilhöhe?",
+    "choices": ["Abstand zwischen Sehne und Gleisbogen in Sehnenmitte", "Höhenunterschied zwischen äußerer und innerer Schiene", "Abstand zwischen Bogenanfang und Bogenmitte", "Höhe des Schienenkopfes über der Schwelle"],
+    "grund": "Überhöhung als Verwechslung ergänzt, Längen angeglichen."
+  },
+  "mm-q5": {
+    "question": "Warum wird beim lückenlosen Gleis die Schienentemperatur gemessen?",
+    "choices": ["Um Spannungen aus der Wärmedehnung zu beurteilen", "Um die zulässige Fahrgeschwindigkeit zu berechnen", "Um die Spurweite an die Wärme anzupassen", "Um den Verschleiß der Schwellen zu prüfen"],
+    "grund": "Richtige Antwort war doppelt so lang – gekürzt."
+  },
+  "mm-q6": {
+    "question": "Was bezeichnet die Neutraltemperatur beim lückenlosen Gleis?",
+    "choices": ["Die Temperatur, bei der die Schiene spannungsfrei ist", "Die durchschnittliche Jahrestemperatur am Einbauort", "Die niedrigste je gemessene Schienentemperatur", "Die Temperatur, bei der Schotter am besten verdichtet"],
+    "grund": "Präzisiert (spannungsfrei, nicht nur „verlegt“), Umlaute ergänzt."
+  },
+  "mm-q7": {
+    "question": "Welches Hilfsmittel prüft den Verschleiß des Schienenprofils?",
+    "choices": ["Eine Profil-Messschablone", "Ein Nivelliergerät", "Eine Pfeilhöhenmesslatte", "Eine Wasserwaage"],
+    "grund": "Spurweitenmessgerät durch Pfeilhöhenlatte ersetzt (beide messen nicht das Profil)."
+  },
+  "messmittel-g2": {
+    "question": "Im geraden Gleis wird eine Spurweite von 1.442 mm gemessen. Was bedeutet das?",
+    "choices": ["Die Spur ist 7 mm weiter als das Grundmaß", "Die Spur ist 7 mm enger als das Grundmaß", "Die Überhöhung beträgt 7 mm", "Die Pfeilhöhe weicht um 7 mm ab"],
+    "explanation": "Grundmaß 1.435 mm. 1.442 − 1.435 = 7 mm zu weit. Das liegt noch unter dem Höchstmaß von 1.465 mm in Hauptgleisen, sollte aber beobachtet werden (z. B. Seitenverschleiß, lockere Befestigung).",
+    "grund": "Herstellerangabe „±1 mm Genauigkeit“ durch Rechen-/Verständnisfrage ersetzt."
+  },
+  "messmittel-g3": {
+    "question": "Die Pfeilhöhen in einem Kreisbogen schwanken stark von Punkt zu Punkt. Was bedeutet das?",
+    "choices": ["Der Bogen hat Richtungsfehler", "Die Spurweite ist zu groß", "Die Überhöhung ist zu klein", "Die Schienen sind stark verschlissen"],
+    "explanation": "Im Kreisbogen ist der Radius gleich – also müssen auch die Pfeilhöhen gleich sein. Starke Schwankungen zeigen Richtungsfehler, die z. B. mit der Stopfmaschine gerichtet werden.",
+    "grund": "Frage zum „l-förmigen Spurlineal mit Basismarke“ war unverständlich – durch Praxis-Frage ersetzt."
+  },
+  "messmittel-g4": {
+    "question": "Womit bestimmt man bei der Vermessung die Gleishöhe?",
+    "choices": ["Mit Nivelliergerät und Nivellierlatte", "Mit Spurmesslehre und Wasserwaage", "Mit Pfeilhöhenlatte und Messschnur", "Mit Maßband und Senklot"],
+    "grund": "Produktname „Visiergerät VIG 1300“ durch allgemeine Frage ersetzt."
+  },
+  "messmittel-g5": {
+    "question": "Was zeigt die Libelle (Luftblase) an einer Überhöhungsmesslehre an?",
+    "choices": ["Ob die Lehre waagerecht steht", "Wie groß die Spurweite ist", "Wie warm die Schiene ist", "Wie stark der Kopf verschlissen ist"],
+    "grund": "Herstellerwert „±0,7 mm pro Meter“ durch Verständnisfrage ersetzt."
+  },
+  "messmittel-g6": {
+    "choices": ["Spurweite und Überhöhung", "Spurweite und Pfeilhöhe", "Überhöhung und Längsneigung", "Spurweite und Schienenverschleiß"],
+    "grund": "Ablenker jetzt andere sinnvolle Messgrößen-Paare."
+  },
+  "messmittel-g7": {
+    "choices": ["In der Sehnenmitte wird der Abstand zum Gleis gemessen", "Am Sehnenende wird der Abstand zur Tangente gemessen", "In der Sehnenmitte wird die Überhöhung gemessen", "An beiden Sehnenenden wird die Spurweite verglichen"],
+    "grund": "Richtige Antwort war doppelt so lang, Tippfehler in Ablenker („Schienenabnutungsprofil“)."
+  },
+  "messmittel-g8": {
+    "question": "An welcher Schiene wird die Pfeilhöhe im Bogen gemessen?",
+    "choices": ["An der Fahrkante der bogenäußeren Schiene", "An der Fahrkante der bogeninneren Schiene", "An der Gleismitte zwischen den Schienen", "An der Oberkante der Schwellen"],
+    "explanation": "Die Messsehne wird an der Fahrkante der bogenäußeren Schiene angelegt, dort wird in Sehnenmitte die Pfeilhöhe gemessen.",
+    "source": "Trackopedia: Pfeilhöhenmessung",
+    "grund": "Herstellerfrage („Wuppertaler Messlatten zugelassen“) durch Praxis-Frage ersetzt."
+  },
+  "messmittel-g9": {
+    "question": "In welchem Schienentemperatur-Bereich wird in Deutschland neutralisiert?",
+    "choices": ["20–26 °C", "10–15 °C", "15–20 °C", "26–32 °C"],
+    "grund": "Frage klarer formuliert; Werte unverändert (Neutraltemperatur 23 °C ± 3 K)."
+  },
+  "messmittel-g10": {
+    "question": "Mit welchem Gerät prüft man den Seitenverschleiß der Schiene?",
+    "choices": ["Mit dem Schienenkopf-Verschleißmesser", "Mit der Spurmesslehre", "Mit der Nivellierlatte", "Mit der Pfeilhöhenmesslatte"],
+    "grund": "Herstellerdetail (Messwinkel 22,5°/45°/67,5°) durch Zuordnungsfrage ersetzt."
+  },
+  "messmittel-g11": {
+    "question": "Welches Fahrzeug erfasst die Gleislage auf langen Strecken automatisch?",
+    "choices": ["Das Gleismessfahrzeug", "Die Schotterplaniermaschine", "Die Bettungsreinigungsmaschine", "Der Dynamische Gleisstabilisator"],
+    "grund": "Herstellerwerbung (Lasersensoren im Mikrometerbereich) durch Grundwissen ersetzt."
+  },
+  "messmittel-g12": {
+    "choices": ["Abstände zu Festpunkten aufmessen und Gleislage prüfen", "Spurweite in engen Bögen messen", "Temperatur der Schienenoberfläche messen", "Neutraltemperatur des Gleises prüfen"],
+    "grund": "Längen angeglichen."
+  },
+  "messmittel-g13": {
+    "choices": ["Überhöhung", "Verwindung", "Pfeilhöhe", "Spurweite"],
+    "explanation": "Überhöhung = Höhenunterschied der beiden Schienen an einer Stelle. Verwindung = Änderung der Überhöhung auf einer bestimmten Länge.",
+    "grund": "„Gleislage“ durch „Verwindung“ ersetzt – echte Verwechslungsgefahr."
+  },
+  "messmittel-g14": {
+    "choices": ["1.430 mm", "1.425 mm", "1.432 mm", "1.435 mm"],
+    "grund": "Ablenker näher am Grenzwert."
+  }
+}

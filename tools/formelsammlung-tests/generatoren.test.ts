@@ -13,7 +13,7 @@ import { MINI_APPS } from '../../src/app/modules/berufsschule/formelsammlung/app
 import { pruefeZahl } from '../../src/app/modules/berufsschule/formelsammlung/kern/pruefen';
 import { Aufgabe, AufgabenModus, Stufe } from '../../src/app/modules/berufsschule/formelsammlung/kern/typen';
 import { formel } from '../../src/app/modules/berufsschule/formelsammlung/kern/daten';
-import { fmt, umrechnen } from '../../src/app/modules/berufsschule/formelsammlung/kern/zahlen';
+import { fmt, umrechnen, zl } from '../../src/app/modules/berufsschule/formelsammlung/kern/zahlen';
 
 const N = 400;
 const MODI: AufgabenModus[] = ['ueben', 'umstellen', 'einheiten'];
@@ -97,6 +97,35 @@ for (const app of MINI_APPS) {
     }
   });
 }
+
+/** Funde der Durchrechnung vom 2026-11-15 – dürfen nicht wiederkommen. */
+test('Durchrechnung 2026-11-15: Lösungsweg zeigt die Werte, mit denen gerechnet wird', () => {
+  const app = (id: string) => MINI_APPS.find(a => a.id === id)!;
+  for (let i = 0; i < 400; i++) {
+    // m/s → km/h: die umgerechnete Geschwindigkeit (z. B. 61,2) muss so im Einsetzen-Schritt stehen
+    for (const id of ['rampen', 'uebergangslaenge']) {
+      const a = app(id).generiere('einheiten', 1);
+      const kmh = a.schritte.find(s => s.text.startsWith('v in km/h'));
+      if (!kmh) continue;
+      const wert = /= ([\d\\,{}]+)\\,\\tfrac/.exec(kmh.latex!)![1];
+      const einsetzen = a.schritte.find(s => s.text.startsWith('Einsetzen'))!.latex!;
+      assert.ok(einsetzen.includes(`\\cdot ${wert} \\cdot`), `${id}: km/h-Wert ${wert} fehlt im Einsetzen-Schritt: ${einsetzen}`);
+    }
+    // Rampenvolumen: nennt die Aufgabe die Variante (l2 = l3), rechnet auch der Lösungsweg mit l1 + 2 · l2
+    for (const modus of MODI) {
+      const a = app('rampenvolumen').generiere(modus, (1 + (i % 3)) as Stufe);
+      if (a.formelId !== 'v-rampe-variante' || a.art !== 'zahl') continue;
+      const weg = a.schritte.map(s => s.latex ?? '').join(' ');
+      assert.ok(/l_1 \+ 2 \\cdot l_2/.test(weg), `rampenvolumen/${modus}: Variante genannt, Lösungsweg ohne l1 + 2·l2`);
+      assert.ok(!/l_1 \+ l_2 \+ l_3/.test(weg), `rampenvolumen/${modus}: Variante genannt, Lösungsweg mit allgemeiner Formel`);
+      // Liter: Musterlösung = Zahl im letzten Schritt
+      if (a.gesucht.einheit === 'l') {
+        const letzte = a.schritte[a.schritte.length - 1].latex!;
+        assert.ok(letzte.endsWith(`= ${zl(a.loesung, 0)}\\,\\text{l}`), `rampenvolumen Liter: Musterlösung ${a.loesung} ≠ Lösungsweg ${letzte}`);
+      }
+    }
+  }
+});
 
 test('Rechner liefern die Referenzwerte', () => {
   const app = (id: string) => MINI_APPS.find(a => a.id === id)!;

@@ -1,0 +1,74 @@
+{
+  "t1q1": {
+    "explanation": "Der Eisenbahnfahrweg besteht aus dem Oberbau (Schiene, Schwelle, Befestigung, Bettung), dem Unterbau (Erdkörper mit Planum, Dämme, Einschnitte, Entwässerung) und den Kunstbauwerken wie Brücken und Tunnel.",
+    "grund": "Erklärung nannte den unklaren Begriff „Bodenrampe“."
+  },
+  "t1q2": {
+    "choices": ["Schienen tragen, Spur halten und Lasten verteilen", "Schienen gegen Wandern sichern und Strom ableiten", "Schienen tragen, Spur halten und elektrisch verbinden", "Schienen tragen, Längskräfte aufnehmen, entwässern"],
+    "grund": "„Überhöhung erzeugen“ und „Bettung verdichten“ waren leicht auszuschließen."
+  },
+  "t1q3": {
+    "explanation": "Zum Unterbau gehören der Erdkörper mit Planum, Dämme, Einschnitte und die Entwässerung. Schotterbett, Schwellen, Schienen und Weichen gehören zum Oberbau.",
+    "grund": "Erklärung nannte den unklaren Begriff „Bodenrampe“."
+  },
+  "t1q4": {
+    "choices": ["Lastverteilung, Entwässerung und elastische Lagerung", "Lastverteilung, Entwässerung und Spurhaltung", "Lastverteilung, Frostschutz und Spurhaltung", "Entwässerung, Spurhaltung und Schallschutz"],
+    "grund": "„Unkrautschutz, Wärmedämmung“ war leicht auszuschließen; jetzt sehr ähnliche Kombinationen."
+  },
+  "t1q6": {
+    "choices": ["Planum", "Bettung", "Kleineisen", "Zwischenlage"],
+    "grund": "„Schiene“ war als Ablenker zu offensichtlich; Zwischenlage gehört als Befestigungsteil zum Oberbau."
+  },
+  "grundlagen-g1": {
+    "choices": ["Bettungsstärke", "Schotterbettbreite", "Bauhöhe des Oberbaus", "Planumsneigung"],
+    "grund": "Erfundener Begriff „Gleisrosthöhe“ ersetzt durch echten Begriff (Bauhöhe = SO bis Planum)."
+  },
+  "grundlagen-g2": {
+    "choices": ["Basalt oder Granit (Hartgestein)", "Kalkstein (Sedimentgestein)", "Sandstein (Sedimentgestein)", "Rundkies (Flussablagerung)"],
+    "grund": "Marmor ersetzt durch den typischen Irrtum Rundkies."
+  },
+  "grundlagen-g6": {
+    "choices": ["Um Lagestabilität und Dauerhaftigkeit des Gleises zu sichern", "Um die spätere Bettungsreinigung überflüssig zu machen", "Damit die Spurweite unter Last gehalten wird", "Damit das Gleis elastischer und weicher wird"],
+    "grund": "„Weniger Schotter“ und „Wasser fließt langsamer“ ersetzt."
+  },
+  "grundlagen-g7": {
+    "question": "Warum darf Gleisschotter keine lehmigen Beimengungen enthalten?",
+    "choices": ["Lehm hält Wasser und mindert Reibung und Tragfähigkeit", "Lehm macht den Schotter zu hart zum Stopfen", "Lehm greift den Beton der Schwellen chemisch an", "Lehm erhöht den Bettungswiderstand zu stark"],
+    "explanation": "Lehm und Erde binden Wasser, schmieren die Kornkontakte und füllen die Hohlräume. Der Schotter entwässert dann schlecht, die Reibung zwischen den Körnern sinkt und die Gleislage wird schneller schlecht. Deshalb muss Schotter frei von Lehm und Erde sein.",
+    "source": "Trackopedia: Schotter; DIN EN 13450",
+    "grund": "Alte Ablenker („wasserdicht“, „mit Bindemittel verklebt“) waren offensichtlich falsch."
+  },
+  "grundlagen-g8": {
+    "choices": ["Lasten aus dem Oberbau in den Untergrund ableiten", "Schienen und Schwellen in ihrer Lage halten", "Das Gleis elastisch lagern und Stöße dämpfen", "Den Schotter von Feinteilen sauber halten"],
+    "grund": "„Fahrstrom zurückleiten“ ersetzt durch Aufgabe des Schotterbetts."
+  },
+  "grundlagen-g10": {
+    "choices": ["Dämme, Einschnitte und Kunstbauwerke", "Dämme, Einschnitte und Schotterbett", "Planum, Bettung und Kunstbauwerke", "Dämme, Bahnsteige und Signalfundamente"],
+    "grund": "Ablenker waren klar andere Bereiche (Weichen, Stellwerke, Kleineisen); jetzt ist in jedem ein Oberbauteil oder Ausrüstungsteil versteckt."
+  },
+  "grundlagen-g11": {
+    "choices": ["Beton- oder Asphalttragschicht statt Schotterbett", "Schotterbett, das mit Kunstharz verklebt ist", "Schotterbett auf einer Betonbrücke", "Schotterbett mit Unterschottermatte auf Beton"],
+    "grund": "„Holzschwellen auf Kies“ war leicht auszuschließen."
+  },
+  "grundlagen-g12": {
+    "choices": ["Sie schützen den Unterbau vor Wasser und Frost", "Sie schützen den Schotter vor Verschmutzung von oben", "Sie ersetzen auf Brücken das Schotterbett", "Sie erhöhen die Elastizität unter den Schwellen"],
+    "explanation": "Schutzschichten wie Planumsschutzschicht und Frostschutzschicht liegen zwischen Schotterbett und Unterbau bzw. Untergrund. Sie verteilen die Lasten, leiten eingesickertes Wasser seitlich ab, verhindern Frostschäden und halten Feinteile aus dem Schotter fern.",
+    "grund": "FACHFEHLER in der Erklärung („Schutzdecken über der Bettung“) korrigiert; Ablenker „Pflanzenwuchs“ und „elektrisch isolieren“ ersetzt."
+  },
+  "grundlagen-g13": {
+    "choices": ["Schotter aussieben und von Feinteilen befreien", "Schotter seitlich abräumen und neu profilieren", "Frischen Schotter nachschütten und verdichten", "Schotter mit Wasser abspritzen und trocknen"],
+    "grund": "„Pflanzen entfernen“ ersetzt."
+  },
+  "grundlagen-g16": {
+    "choices": ["Sie verbinden Schiene und Schwelle und halten die Lage", "Sie verteilen die Last der Schwelle auf den Schotter", "Sie sichern das Gleis gegen Querverschieben im Schotter", "Sie halten die Schwellen auf gleichem Abstand"],
+    "grund": "„Rückstrom leiten“ ersetzt."
+  },
+  "grundlagen-g18": {
+    "choices": ["Gleichmäßig dick und verdichtet: Das bestimmt die Gleislage", "Viel Schotter zählt, verdichten tut der Zugverkehr", "Locker eingebaut, damit das Gleis elastisch bleibt", "In der Schwellenmitte fest, unter den Schienen locker"],
+    "grund": "Richtige Antwort war die längste, Ablenker („Verdichtung egal“) offensichtlich falsch."
+  },
+  "grundlagen-g20": {
+    "question": "Zu welchem Teil des Fahrwegs zählen Weichen und Kreuzungen?",
+    "grund": "Frage war unklar formuliert („Welche Bedeutung haben …“)."
+  }
+}

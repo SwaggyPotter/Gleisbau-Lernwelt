@@ -31,7 +31,7 @@
           <img [src]="runde.maschine.bildUrl" [alt]="runde.antwort ? runde.maschine.name : 'Baumaschine'" class="maschine-bild"
                [class.unsichtbar]="!bildGeladen" (load)="bildOk()" (error)="bildKaputt()"/>
         </ng-container>
-        <div class="bild-status" *ngIf="!bildGeladen && !bildFehler"><ion-spinner name="crescent"></ion-spinner></div>
+        <div class="bild-status" *ngIf="!bildGeladen && !bildFehler"><app-lade></app-lade></div>
         <div class="bild-status" *ngIf="bildFehler">
           <p>Bild konnte nicht geladen werden.</p>
           <ion-button size="small" (click)="neueRunde()">Anderes Bild</ion-button>

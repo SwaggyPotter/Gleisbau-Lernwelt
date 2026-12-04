@@ -1,0 +1,32 @@
+{
+  "LF11-Q3": {
+    "question": "Der Radius wird verdoppelt, die Sehne bleibt gleich. Wie ändert sich die Pfeilhöhe?",
+    "choices": ["Sie halbiert sich", "Sie verdoppelt sich", "Sie wird ein Viertel so groß", "Sie bleibt gleich"],
+    "explanation": "hf = ls² / (8 · r): Der Radius steht im Nenner und nicht im Quadrat. Doppelter Radius bedeutet also halbe Pfeilhöhe. Ein Viertel ergäbe sich bei halber Sehnenlänge.",
+    "grund": "„Sie wird negativ“ war leicht auszuschließen; jetzt muss man die Formel anwenden."
+  },
+  "LF11-Q11": {
+    "choices": ["Nach außen", "Nach innen", "Nach oben aus dem Schotter", "In Längsrichtung zum Bogenanfang"],
+    "grund": "„Er bewegt sich nicht“ ersetzt."
+  },
+  "LF11-Q16": {
+    "choices": ["Er wird nach innen gedrückt (Überhöhungsüberschuss)", "Er wird stark nach außen gedrückt", "Die Außenschiene wird stärker belastet", "Nichts, langsame Züge sind immer ausgeglichen"],
+    "grund": "„Spurweite wird kleiner“ ersetzt."
+  },
+  "LF11-Q19": {
+    "choices": ["Wenn der Krümmungssprung klein genug ist", "Wenn der Bogen kürzer als 100 m ist", "Nie, ein Übergangsbogen ist Pflicht", "Nur bei Radien unter 300 m"],
+    "grund": "Richtige Antwort war die längste und enthielt als einzige eine Formel."
+  },
+  "LF11-Q21": {
+    "choices": ["Weil frisch gestopftes Gleis bei Hitze verwerfen kann", "Weil sich die Schienen bei Hitze nicht anheben lassen", "Weil der Schotter bei Kälte zu hart zum Stopfen ist", "Weil die Messanlage der Maschine bei Hitze ungenau ist"],
+    "grund": "„Stopfmaschine springt nicht an“ ersetzt."
+  },
+  "LF11-Q22": {
+    "choices": ["Keine Spurerweiterung nach EBO, Grundmaß 1435 mm", "Spurerweiterung um 15 mm vorgeschrieben", "Spurerweiterung um 5 mm vorgeschrieben", "Spurverengung um 5 mm vorgeschrieben"],
+    "grund": "„Spurweite hängt nur von der Überhöhung ab“ ersetzt."
+  },
+  "LF11-Q23": {
+    "choices": ["Querbeschleunigung nach außen, mehr Verschleiß außen", "Querbeschleunigung nach innen, mehr Verschleiß innen", "Querbeschleunigung nach außen, mehr Verschleiß innen", "Querbeschleunigung nach innen, mehr Verschleiß außen"],
+    "grund": "„Spurweite wird automatisch größer“ und „nichts passiert“ ersetzt; jetzt alle Kombinationen."
+  }
+}

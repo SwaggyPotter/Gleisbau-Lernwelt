@@ -1,0 +1,440 @@
+{
+  "tp-q1": {
+    "question": "Was zeigt ein Trassenplan?",
+    "choices": [
+      "Verlauf der Strecke in Lage und Höhe",
+      "Nur die Standorte aller Weichen",
+      "Nur die Fahrzeiten zwischen Bahnhöfen",
+      "Nur die Kabeltrassen der Signaltechnik"
+    ],
+    "grund": "Ablenker („Schotterkörnung“, „Zugfahrten pro Tag“) ersetzt, Umlaute ergänzt."
+  },
+  "tp-q2": {
+    "question": "Was versteht man unter Kilometrierung?",
+    "choices": [
+      "Fortlaufende Streckenangabe in km zur genauen Ortsangabe",
+      "Messung der Spurweite alle 1000 Meter",
+      "Zählung der Weichen je Streckenkilometer",
+      "Angabe der Höchstgeschwindigkeit je Abschnitt"
+    ],
+    "grund": "Längen angeglichen, Umlaute ergänzt."
+  },
+  "tp-q3": {
+    "question": "Was zeigt der Längsschnitt (Höhenplan) einer Trasse?",
+    "choices": [
+      "Höhenverlauf und Neigungen der Strecke",
+      "Verlauf der Strecke in der Draufsicht",
+      "Querschnitt durch Damm und Schotterbett",
+      "Lage der Signale und Weichen"
+    ],
+    "grund": "„Farbe der Signalanlagen“ ersetzt; Ablenker jetzt andere Planarten (Lageplan, Querschnitt, Spurplan)."
+  },
+  "tp-q4": {
+    "question": "Wozu dienen Kilometersteine bzw. km-Angaben in der Praxis?",
+    "choices": [
+      "Zur genauen Ortsangabe, z. B. bei Störungen",
+      "Zur Anzeige der zulässigen Zuglänge",
+      "Zur Anzeige der zulässigen Geschwindigkeit",
+      "Zur Kennzeichnung des Streckeneigentümers"
+    ],
+    "grund": "„Kennzeichnung des Schotterlieferanten“ ersetzt."
+  },
+  "tp-q5": {
+    "question": "Was wird im Lageplan einer Trasse dargestellt?",
+    "choices": [
+      "Der Streckenverlauf in der Draufsicht mit Bögen und Geraden",
+      "Die Höhenlage der Schienenoberkante entlang der Strecke",
+      "Der Querschnitt durch Gleis, Bettung und Unterbau",
+      "Die Belastbarkeit der Schwellen je Abschnitt"
+    ],
+    "grund": "„Temperaturverteilung“ ersetzt; Ablenker jetzt andere Planarten."
+  },
+  "tp-q6": {
+    "question": "Welche Anlagen werden in einem Trassenplan typischerweise gekennzeichnet?",
+    "choices": [
+      "Brücken, Tunnel, Bahnübergänge und Weichen",
+      "Fahrpläne, Zugnummern und Haltezeiten",
+      "Kabel, Stromkreise und Relais",
+      "Lokführer, Zugbegleiter und Fahrgäste"
+    ],
+    "grund": "Witz-Ablenker („Farbe der Waggons“) ersetzt."
+  },
+  "tp-q7": {
+    "question": "Warum ist die Längsneigung einer Trasse für den Gleisbauer wichtig?",
+    "choices": [
+      "Sie beeinflusst Entwässerung, Bau und Fahrdynamik",
+      "Sie legt die zulässige Spurweite fest",
+      "Sie bestimmt die Art der Schwellen",
+      "Sie bestimmt die Farbe der Signale"
+    ],
+    "grund": "„Hat keinen Einfluss“ ersetzt, Längen angeglichen."
+  },
+  "trassenplan-g1": {
+    "question": "Wofür stehen im Trassenplan die Abkürzungen BA und BE?",
+    "choices": [
+      "Bogenanfang und Bogenende",
+      "Bauabschnitt Anfang und Ende",
+      "Baustellenanfang und Baustellenende",
+      "Bahnachse und Bahnende"
+    ],
+    "explanation": "BA = Bogenanfang, BE = Bogenende (Kreisbogen). Übergangsbögen beginnen bei ÜA und enden bei ÜE.",
+    "grund": "Richtliniennummer aus einer Software-Anleitung (885.1102) ließ sich nicht sicher bestätigen – durch Planlese-Frage ersetzt."
+  },
+  "trassenplan-g2": {
+    "choices": [
+      "Trassierung in Grund- und Aufriss plus Vermarkungspunkte",
+      "Nur eine Vermessung vor Ort ohne Planungsdaten",
+      "Nur ein Luftbild mit eingezeichneten Gleisen",
+      "Nur die Angaben aus dem Fahrplan der Strecke"
+    ],
+    "grund": "Richtige Antwort war doppelt so lang – angeglichen."
+  },
+  "trassenplan-g3": {
+    "choices": [
+      "Der Streckenverlauf von oben (Draufsicht)",
+      "Der Höhenverlauf entlang der Strecke",
+      "Der Schnitt quer zur Gleisachse",
+      "Die Ansicht eines Bauwerks von vorn"
+    ],
+    "grund": "Ein Ablenker war in sich widersprüchlich („vertikaler Schnitt in Draufsicht“) – ersetzt."
+  },
+  "trassenplan-g4": {
+    "choices": [
+      "Der Höhenverlauf entlang der Strecke (Längsschnitt)",
+      "Der Streckenverlauf von oben (Draufsicht)",
+      "Der Schnitt quer zur Gleisachse (Querprofil)",
+      "Die Übersicht aller Weichen (Spurplan)"
+    ],
+    "grund": "Richtige Antwort war doppelt so lang; Ablenker jetzt die anderen Planansichten."
+  },
+  "trassenplan-g5": {
+    "choices": [
+      "Längsneigung und Bogenradius",
+      "Spurweite und Schwellenabstand",
+      "Schienenprofil und Schienenlänge",
+      "Bettungsdicke und Planumsneigung"
+    ],
+    "grund": "„Überhöhung und Pfeilhöhe“ ersetzt (Überhöhung ist auch ein Trassierungselement – war missverständlich)."
+  },
+  "trassenplan-g6": {
+    "question": "Was steht in einer Absteckliste?",
+    "choices": [
+      "Maße bzw. Koordinaten der abzusteckenden Punkte",
+      "Die Kosten je Meter Gleis",
+      "Die Namen der eingesetzten Vermesser",
+      "Die Fahrzeiten der Züge im Abschnitt"
+    ],
+    "grund": "Richtige Antwort war unklar („vollständige Trassierungsdokumentation“) – präzisiert."
+  },
+  "trassenplan-g7": {
+    "question": "Wie sieht ein Übergangsbogen im Krümmungsband aus?",
+    "choices": [
+      "Als schräg ansteigende Linie",
+      "Als waagerechte Linie",
+      "Als senkrechter Sprung",
+      "Als Wellenlinie"
+    ],
+    "explanation": "Im Krümmungsband ist die Gerade eine Linie auf null, der Kreisbogen eine waagerechte Linie (gleiche Krümmung), der Übergangsbogen eine schräge Linie dazwischen (Krümmung ändert sich gleichmäßig).",
+    "grund": "Historien-Frage („früher manuell erzeugt“) durch Planlese-Frage ersetzt."
+  },
+  "trassenplan-g8": {
+    "choices": [
+      "DIN EN ISO 5457",
+      "DIN 824",
+      "DIN EN ISO 128",
+      "DIN EN ISO 7200"
+    ],
+    "explanation": "ISO 5457: Blattgrößen und Zeichenflächen. DIN 824: Faltung. ISO 128: Darstellung und Linien. ISO 7200: Schriftfeld.",
+    "grund": "Ablenker jetzt echte Zeichnungsnormen."
+  },
+  "trassenplan-g9": {
+    "choices": [
+      "DIN 824",
+      "DIN EN ISO 5457",
+      "DIN EN ISO 128",
+      "DIN EN ISO 7200"
+    ],
+    "grund": "Ablenker jetzt echte Zeichnungsnormen."
+  },
+  "trassenplan-g10": {
+    "question": "Welcher Maßstab wird im Lageplan für den bautechnischen Entwurf meist verwendet?",
+    "choices": [
+      "1:1000",
+      "1:500",
+      "1:2500",
+      "1:5000"
+    ],
+    "grund": "Grammatik der Frage korrigiert."
+  },
+  "trassenplan-g11": {
+    "choices": [
+      "Fester Vermessungspunkt neben dem Gleis zum Abstecken",
+      "Markierung, an der Schienen verschweißt werden",
+      "Farbmarkierung an einer schadhaften Schwelle",
+      "Punkt mit erhöhtem Verschleiß der Schiene"
+    ],
+    "grund": "Richtige Antwort präzisiert und gekürzt."
+  },
+  "trassenplan-g12": {
+    "choices": [
+      "Neigungen der Strecke und Bauwerke wie Brücken",
+      "Die Lage aller Weichen in der Draufsicht",
+      "Die Spurweite in den einzelnen Abschnitten",
+      "Die Schienenart in den einzelnen Abschnitten"
+    ],
+    "grund": "Längen angeglichen."
+  },
+  "trassenplan-g13": {
+    "question": "Wie wird die Längsneigung im Höhenplan angegeben?",
+    "choices": [
+      "In Promille (‰)",
+      "In Grad (°)",
+      "In Millimetern je Schwelle",
+      "In Prozent der Zuglänge"
+    ],
+    "grund": "Begriff „Neigungsmastab“ (Tippfehler, unklare Bedeutung) durch klare Frage ersetzt."
+  },
+  "trassenplan-g14": {
+    "question": "Warum wird der Höhenplan meist überhöht gezeichnet (Höhen größer als Längen)?",
+    "choices": [
+      "Damit kleine Höhenunterschiede sichtbar werden",
+      "Damit der Plan auf ein kleineres Blatt passt",
+      "Weil Höhen genauer gemessen werden als Längen",
+      "Damit die Überhöhung eingezeichnet werden kann"
+    ],
+    "explanation": "Neigungen von wenigen Promille wären im gleichen Maßstab wie die Längen nicht zu erkennen. Deshalb werden die Höhen z. B. 10-fach größer dargestellt als die Längen.",
+    "grund": "Quelle zum „Profilmaßstab“ war laut eigener Angabe „nicht sicher ermittelt“ – durch Verständnisfrage ersetzt."
+  },
+  "trassenplan-g15": {
+    "choices": [
+      "Brücken, Tunnel, Bahnübergänge, Weichen und Signale",
+      "Fahrpläne, Zugnummern und Halteorte",
+      "Kabeltrassen, Stromkreise und Relais",
+      "Baufirmen, Bauleiter und Arbeitszeiten"
+    ],
+    "grund": "„Fahrbahnmarkierungen“ aus der richtigen Antwort entfernt; Ablenker nicht mehr alle mit „Nur …“."
+  },
+  "trassenplan-g16": {
+    "question": "Wofür stehen im Trassenplan die Abkürzungen ÜA und ÜE?",
+    "choices": [
+      "Übergangsbogenanfang und -ende",
+      "Überhöhungsanfang und -ende",
+      "Überleitstelle Anfang und Ende",
+      "Überwachungsabschnitt Anfang und Ende"
+    ],
+    "grund": "Unklare Frage zum „Absteck- und Festpunktverzeichnis“ durch Planlese-Frage ersetzt."
+  },
+  "trassenplan-n1": {
+    "question": "Welche Farbe kennzeichnet in EBA-Planfeststellungsunterlagen den Bestand?",
+    "choices": [
+      "Grau",
+      "Rot",
+      "Gelb",
+      "Blau"
+    ],
+    "grund": "Frage gekürzt, Werte unverändert."
+  },
+  "trassenplan-n2": {
+    "question": "Welche Farbe kennzeichnet in EBA-Planfeststellungsunterlagen Neubau oder Änderung?",
+    "choices": [
+      "Rot",
+      "Grau",
+      "Gelb",
+      "Grün"
+    ],
+    "grund": "Blau durch Gelb (= Rückbau) ersetzt – echte Verwechslungsgefahr."
+  },
+  "trassenplan-n3": {
+    "question": "Was ist ein Neigungswechsel (NW)?",
+    "choices": [
+      "Punkt, an dem sich die Längsneigung ändert",
+      "Punkt, an dem sich die Überhöhung ändert",
+      "Punkt, an dem sich der Bogenradius ändert",
+      "Punkt, an dem eine Weiche beginnt"
+    ],
+    "grund": "Trivia-Frage („Bahnsteigneigungsplan gibt es nicht“) durch Planlese-Frage ersetzt."
+  },
+  "trassenplan-n4": {
+    "question": "Wofür steht „SO“ bei Höhenangaben im Gleisbau?",
+    "choices": [
+      "Schienenoberkante",
+      "Schwellenoberkante",
+      "Schotteroberfläche",
+      "Sohle Oberbau"
+    ],
+    "grund": "Verweis auf Ril 885.01 im Legendenheft ist kein Prüfungswissen – durch Grundbegriff ersetzt."
+  },
+  "trassenplan-n5": {
+    "question": "Was liegt im Höhenplan an einem Neigungswechsel?",
+    "choices": [
+      "Eine Ausrundung",
+      "Ein Übergangsbogen",
+      "Eine Überhöhungsrampe",
+      "Eine Gleisverziehung"
+    ],
+    "grund": "Alte Frage verriet die Antwort („Wanne … Ausrundung“ steckte schon in der Frage)."
+  },
+  "trassenplan-n6": {
+    "question": "Was bedeutet die Angabe „r = 600“ an einem Bogen im Lageplan?",
+    "choices": [
+      "Bogenradius 600 m",
+      "Rampenlänge 600 m",
+      "Richtungswinkel 600 gon",
+      "Radsatzlast 600 kN"
+    ],
+    "grund": "Sehr spezielle Kürzel-Frage („hTS“) durch Grundwissen ersetzt."
+  },
+  "trassenplan-n7": {
+    "choices": [
+      "Von links nach rechts",
+      "Von rechts nach links",
+      "Immer in Richtung Norden",
+      "Immer zum nächsten großen Bahnhof"
+    ],
+    "grund": "„Es gibt keine feste Konvention“ ersetzt."
+  },
+  "trassenplan-n8": {
+    "question": "Wie liest man die Angabe „km 12,345“?",
+    "choices": [
+      "12 km und 345 m ab Streckenanfang",
+      "12 km und 34,5 m ab Streckenanfang",
+      "12,345 m ab dem letzten Bahnhof",
+      "1234,5 m ab Streckenanfang"
+    ],
+    "grund": "Zeichen-Detail einer Hochschul-Unterlage (Schraffur 5 mm) durch Praxis-Frage ersetzt."
+  },
+  "trassenplan-n9": {
+    "choices": [
+      "Topologisch ohne Maßstab, topografisch maßstäblich (1:1000)",
+      "Topologisch maßstäblich, topografisch ohne Maßstab",
+      "Topologisch nur Signale, topografisch nur Gleise",
+      "Beide sind gleich, nur anders benannt"
+    ],
+    "grund": "Vertauschte Version als Ablenker ergänzt."
+  },
+  "trassenplan-n10": {
+    "question": "Welche Krümmung hat eine Gerade im Krümmungsband?",
+    "choices": [
+      "Krümmung null",
+      "Krümmung unendlich",
+      "Krümmung eins",
+      "Krümmung wie der folgende Bogen"
+    ],
+    "grund": "Zeichen-Konvention einer Hochschul-Unterlage durch Verständnisfrage ersetzt."
+  },
+  "trassenplan-n11": {
+    "choices": [
+      "Einfache Weiche, Profil 60, Radius 300 m, Neigung 1:9",
+      "Einfache Weiche, 60 km/h, Länge 300 m, Neigung 1:9",
+      "Einfache Weiche, Profil 60, Länge 300 m, Winkel 9°",
+      "Einfache Weiche, Profil 60, Radius 300 m, 9 Schwellen"
+    ],
+    "grund": "Alle Antworten im gleichen Aufbau, nur ein Teil ist jeweils falsch."
+  },
+  "trassenplan-n12": {
+    "choices": [
+      "300 m",
+      "180 m",
+      "250 m",
+      "500 m"
+    ],
+    "grund": "150 m durch 250 m ersetzt."
+  },
+  "trassenplan-n13": {
+    "choices": [
+      "500 m",
+      "300 m",
+      "750 m",
+      "1000 m"
+    ],
+    "grund": "150 m durch 750 m ersetzt (näher dran)."
+  },
+  "trassenplan-n14": {
+    "question": "Was ist eine Zwischengerade in der Trassierung?",
+    "choices": [
+      "Eine Gerade zwischen zwei Bögen",
+      "Eine Gerade entlang eines Bahnsteigs",
+      "Eine Gerade vor einem Tunnel",
+      "Ein gerades Stück im Übergangsbogen"
+    ],
+    "grund": "Formel aus einem Software-Leitfaden (l = 0,15·v) ließ sich nicht sicher bestätigen – durch Begriffsfrage ersetzt."
+  },
+  "trassenplan-n15": {
+    "question": "Was sind Gegenbögen?",
+    "choices": [
+      "Aufeinanderfolgende Bögen mit entgegengesetzter Krümmung",
+      "Gleichgerichtete Bögen mit verschiedenem Radius",
+      "Bögen in zwei parallelen Gleisen",
+      "Bögen mit Überhöhung zur Bogenaußenseite"
+    ],
+    "grund": "Tabellen-Fundstelle der TSI („Anlage I, Tabelle 43“) durch Begriffsfrage ersetzt."
+  },
+  "trassenplan-n16": {
+    "question": "Was ist ein Korbbogen?",
+    "choices": [
+      "Zwei gleichgerichtete Kreisbögen mit verschiedenem Radius",
+      "Zwei Bögen mit entgegengesetzter Krümmung",
+      "Ein Bogen mit stetig veränderlichem Radius",
+      "Ein Bogen mit Spurerweiterung in einer Weiche"
+    ],
+    "grund": "Sonderfall-Wert („4 m bei 40 km/h“) durch Begriffsfrage ersetzt."
+  },
+  "trassenplan-n17": {
+    "choices": [
+      "Bestand, Neubau/Änderung, Rückbau",
+      "Alt, Neu, Geplant",
+      "Fertig, Im Bau, Ausstehend",
+      "Genehmigt, Beantragt, Abgelehnt"
+    ],
+    "grund": "„Storniert“ ersetzt."
+  },
+  "trassenplan-n18": {
+    "question": "Welche Planart behandelt speziell Kreuzungen der Bahn mit Straßen?",
+    "choices": [
+      "Kreuzungsplan Straßenplanung",
+      "Grunderwerbsplan",
+      "Höhenplan",
+      "Bauwerksplan"
+    ],
+    "grund": "Übersichtskarte durch Bauwerksplan ersetzt."
+  },
+  "trassenplan-n19": {
+    "question": "Welche Farbe kennzeichnet in EBA-Planfeststellungsunterlagen den Rückbau?",
+    "choices": [
+      "Gelb bzw. Orange",
+      "Rot",
+      "Grau",
+      "Blau"
+    ],
+    "grund": "Projekt-Trivia (Fehmarnbelt: „nicht realisierte Planung in Lila“) durch allgemeine Farbregel ersetzt."
+  },
+  "trassenplan-n20": {
+    "choices": [
+      "Alle bestehenden, geplanten und geänderten Anlagen",
+      "Alle am Bau beteiligten Baufirmen mit Adresse",
+      "Die Kostenaufstellung aller Brücken und Tunnel",
+      "Alle betroffenen Grundstückseigentümer"
+    ],
+    "grund": "„Öffnungszeiten der Baustelle“ ersetzt; Grunderwerbsverzeichnis als Verwechslung."
+  },
+  "trassenplan-n21": {
+    "question": "Wie heißt die Mittellinie, die bei eingleisigen Bahnen in Gleismitte und bei zweigleisigen zwischen den Gleisen liegt?",
+    "choices": [
+      "Bahnachse",
+      "Gleisachse",
+      "Fahrkante",
+      "Spurmitte"
+    ],
+    "explanation": "Die Bahnachse (Trassenmittellinie) liegt bei eingleisigen Strecken in der Gleismitte, bei zweigleisigen Strecken in der Mitte zwischen den beiden Gleisen.",
+    "grund": "FACHFEHLER behoben: Die Frage hatte ein- und zweigleisig vertauscht."
+  },
+  "trassenplan-n22": {
+    "choices": [
+      "Längsneigung (Steigung und Gefälle)",
+      "Unausgeglichene Seitenbeschleunigung",
+      "Wankwinkelbeschleunigung",
+      "Vertikalruck"
+    ],
+    "grund": "Unverändert gut, nur neu gemischt."
+  }
+}

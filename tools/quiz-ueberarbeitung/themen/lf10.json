@@ -1,0 +1,321 @@
+{
+  "LF10-Q1": {
+    "question": "In welcher Reihenfolge entsteht ein neues Schottergleis?",
+    "choices": [
+      "Planum, Schutzschicht, Unterschotter, Gleisrost, Einschottern, Stopfen",
+      "Planum, Gleisrost, Schutzschicht, Unterschotter, Stopfen, Einschottern",
+      "Schutzschicht, Planum, Gleisrost, Unterschotter, Einschottern, Stopfen",
+      "Planum, Unterschotter, Schutzschicht, Gleisrost, Stopfen, Einschottern"
+    ],
+    "explanation": "Zuerst wird das Planum hergestellt, darauf die Planumsschutzschicht und der Unterschotter. Dann wird der Gleisrost (Schwellen + Schienen) verlegt, eingeschottert und gestopft.",
+    "source": "Trackopedia: Gleisbau / Oberbau",
+    "sourceUrl": "",
+    "grund": "LF10 neu geschrieben (Kachel „Gleisanlagen neu bauen“ – alte Fragen betrafen allgemeine Betonsanierung und waren doppelt)."
+  },
+  "LF10-Q2": {
+    "question": "Wozu dient der Unterschotter beim Gleisneubau?",
+    "choices": [
+      "Ebene, tragfähige Auflage für die Schwellen",
+      "Füllung der Schwellenfächer nach dem Verlegen",
+      "Ersatz für die Planumsschutzschicht",
+      "Seitliche Abstützung vor den Schwellenköpfen"
+    ],
+    "explanation": "Der Unterschotter wird vor dem Verlegen der Schwellen eingebaut und abgezogen. Er gibt den Schwellen eine ebene, tragfähige Auflage. Schwellenfächer und Vorkopf werden erst beim Einschottern gefüllt.",
+    "source": "Trackopedia: Schotterbett",
+    "sourceUrl": "",
+    "grund": "LF10 neu geschrieben."
+  },
+  "LF10-Q3": {
+    "question": "In welcher Standardlänge liefert die DB Langschienen für den Neubau meist an?",
+    "choices": [
+      "120 m",
+      "18 m",
+      "30 m",
+      "300 m"
+    ],
+    "explanation": "Langschienen werden meist in 120 m Länge mit Langschienentransportzügen angeliefert und vor Ort zum lückenlosen Gleis verschweißt.",
+    "source": "Trackopedia: Langschienen",
+    "sourceUrl": "",
+    "grund": "LF10 neu geschrieben."
+  },
+  "LF10-Q4": {
+    "question": "Wie funktioniert das Abbrennstumpfschweißen?",
+    "choices": [
+      "Strom erhitzt die Enden, dann werden sie zusammengestaucht",
+      "Flüssiger Stahl wird in eine Form um den Stoß gegossen",
+      "Eine Elektrode füllt die Lücke Lage für Lage auf",
+      "Die Enden werden mit Gasbrennern verschmolzen"
+    ],
+    "explanation": "Beim Abbrennstumpfschweißen fließt Strom über die Schienenenden, sie erhitzen sich bis zum Schmelzen und werden dann mit großer Kraft zusammengestaucht. Das Gießen in eine Form ist das Thermitschweißen.",
+    "source": "Trackopedia: Schweißverfahren",
+    "sourceUrl": "",
+    "grund": "LF10 neu geschrieben."
+  },
+  "LF10-Q5": {
+    "question": "Was ist das Thermitschweißen (aluminothermisches Schweißen)?",
+    "choices": [
+      "Flüssiger Stahl aus einer Reaktion wird in eine Form gegossen",
+      "Strom erhitzt die Enden, dann werden sie gestaucht",
+      "Die Lücke wird mit einer Elektrode aufgefüllt",
+      "Die Enden werden mit Druck kalt verpresst"
+    ],
+    "explanation": "Beim Thermitschweißen reagiert Aluminium mit Eisenoxid. Dabei entsteht flüssiger Stahl, der in eine Form um den Schienenstoß läuft und die Enden verbindet – das Standardverfahren auf der Baustelle.",
+    "source": "Trackopedia: Schweißverfahren",
+    "sourceUrl": "",
+    "grund": "LF10 neu geschrieben, Bild entfernt (passte nicht).",
+    "imageKey": null
+  },
+  "LF10-Q6": {
+    "question": "Warum wird der Lückenschluss bei Neutraltemperatur gemacht?",
+    "choices": [
+      "Damit im Sommer und Winter keine zu großen Spannungen entstehen",
+      "Damit die frische Schweißung schneller abkühlen kann",
+      "Damit sich der Schotter danach besser verdichten lässt",
+      "Damit beim Schweißen die Spurweite genau stimmt"
+    ],
+    "explanation": "Bei Neutraltemperatur ist die Schiene spannungsfrei. Wird dabei verschweißt, entstehen im Sommer nur mäßige Druck- und im Winter nur mäßige Zugspannungen. Ist die Schiene kälter, wird sie mit dem Spanngerät auf die richtige Länge gezogen.",
+    "source": "Trackopedia: Neutralisation",
+    "sourceUrl": "",
+    "grund": "LF10 neu geschrieben, Bild entfernt (passte nicht).",
+    "imageKey": null
+  },
+  "LF10-Q7": {
+    "question": "Was macht ein Gleisumbauzug?",
+    "choices": [
+      "Er tauscht Schwellen und Schienen fortlaufend aus",
+      "Er reinigt den Schotter unter dem Gleis",
+      "Er misst die Gleislage auf langen Strecken",
+      "Er stopft und richtet das Gleis"
+    ],
+    "explanation": "Der Gleisumbauzug nimmt alte Schwellen (und Schienen) auf und legt im selben Arbeitsgang neue ein – fortlaufend wie eine Fabrik auf Schienen.",
+    "source": "Trackopedia: Gleisumbau",
+    "sourceUrl": "",
+    "grund": "LF10 neu geschrieben."
+  },
+  "LF10-Q8": {
+    "question": "Warum wird ein neues Gleis mehrmals gestopft?",
+    "choices": [
+      "Weil sich der Schotter setzt und die Lage schrittweise erreicht wird",
+      "Weil die Stopfmaschine pro Durchgang nur ein Gleis schafft",
+      "Weil die Schienen erst nach dem dritten Mal verschweißt werden",
+      "Weil jede Stopfung eine andere Schwellenart betrifft"
+    ],
+    "explanation": "Frischer Schotter setzt sich. Das Gleis wird deshalb in mehreren Stopfgängen schrittweise angehoben und gerichtet, bis die Sollage erreicht und stabil ist.",
+    "source": "Trackopedia: Stopfen",
+    "sourceUrl": "",
+    "grund": "LF10 neu geschrieben."
+  },
+  "LF10-Q9": {
+    "question": "Wozu setzt man nach dem Stopfen den Dynamischen Gleisstabilisator (DGS) ein?",
+    "choices": [
+      "Um Setzungen vorwegzunehmen und den Querverschiebewiderstand zu erhöhen",
+      "Um den Schotter zu sieben und Feinteile zu entfernen",
+      "Um die Schienen auf Neutraltemperatur zu bringen",
+      "Um überschüssigen Schotter von den Schwellen zu kehren"
+    ],
+    "explanation": "Der DGS rüttelt das Gleis waagerecht unter Auflast. Dadurch werden Setzungen vorweggenommen und der Querverschiebewiderstand steigt – das Gleis kann früher schneller befahren werden.",
+    "source": "Plasser & Theurer: Dynamische Gleisstabilisation",
+    "sourceUrl": "",
+    "grund": "LF10 neu geschrieben."
+  },
+  "LF10-Q10": {
+    "question": "Warum legt man Langschienen beim Neutralisieren auf Rollen?",
+    "choices": [
+      "Damit sie sich gleichmäßig dehnen können",
+      "Damit der Schotter sauber bleibt",
+      "Damit sie beim Schweißen nicht verrutschen",
+      "Damit Züge sie leichter überfahren können"
+    ],
+    "explanation": "Auf Rollen kann sich die Schiene ohne Reibung an den Schwellen über die ganze Länge gleichmäßig bewegen. So wird die Spannung wirklich überall abgebaut, bevor wieder befestigt wird.",
+    "source": "Trackopedia: Neutralisation",
+    "sourceUrl": "",
+    "grund": "LF10 neu geschrieben."
+  },
+  "LF10-Q11": {
+    "question": "Welche Schwelle wird im Neubau von Hauptgleisen bei der DB meist verwendet?",
+    "choices": [
+      "Spannbetonschwelle B70",
+      "Imprägnierte Buchenholzschwelle",
+      "Y-Stahlschwelle",
+      "Kunststoffschwelle"
+    ],
+    "explanation": "Im Hauptgleis ist die Spannbetonschwelle B70 Standard. Holz kommt z. B. noch in Weichen oder auf Brücken vor, Y-Stahlschwellen in engen Bögen mit wenig Bauhöhe.",
+    "source": "Trackopedia: Betonschwelle",
+    "sourceUrl": "",
+    "grund": "LF10 neu geschrieben."
+  },
+  "LF10-Q12": {
+    "question": "Was geschieht beim Profilieren des Schotters nach dem Stopfen?",
+    "choices": [
+      "Regelprofil herstellen, Schwellen abkehren",
+      "Schotter sieben und Feinteile entfernen",
+      "Gleis anheben und in Sollage richten",
+      "Schienen auf die richtige Länge schneiden"
+    ],
+    "explanation": "Die Schotterplaniermaschine stellt Schulter und Vorkopf nach Regelprofil her und kehrt den Schotter von den Schwellen.",
+    "source": "Trackopedia: Schotterplaniermaschine",
+    "sourceUrl": "",
+    "grund": "LF10 neu geschrieben."
+  },
+  "LF10-Q13": {
+    "question": "Was wird bei der Abnahme eines neuen Gleises unter anderem geprüft?",
+    "choices": [
+      "Gleislage, Spurweite und Überhöhung nach Toleranzen",
+      "Nur die Anzahl der verlegten Schwellen",
+      "Nur das Gewicht des eingebauten Schotters",
+      "Nur die Farbe der Warnmarkierungen"
+    ],
+    "explanation": "Bei der Abnahme werden Gleisgeometrie (Höhe, Richtung, Spurweite, Überhöhung, Verwindung) und Ausführung gegen die Toleranzen geprüft (z. B. DIN EN 13231-1).",
+    "source": "DIN EN 13231-1",
+    "sourceUrl": "",
+    "grund": "LF10 neu geschrieben."
+  },
+  "LF10-Q14": {
+    "question": "Was gehört in das Protokoll einer Schienenschweißung?",
+    "choices": [
+      "Ort, Datum, Schienentemperatur und Schweißer",
+      "Nur die Uhrzeit des Arbeitsbeginns",
+      "Nur der Name des Bauleiters",
+      "Nur die Anzahl der verbrauchten Portionen"
+    ],
+    "explanation": "Jede Schweißung wird dokumentiert – u. a. Ort (km, Schiene), Datum, Schienentemperatur, Verfahren und Schweißer. So ist später nachvollziehbar, wann und wie geschweißt wurde.",
+    "source": "Ril 824 (Schweißen), Trackopedia",
+    "sourceUrl": "",
+    "grund": "LF10 neu geschrieben."
+  },
+  "LF10-Q15": {
+    "question": "Was versteht man unter einem Lückenschluss?",
+    "choices": [
+      "Das Verschweißen der letzten Lücke zwischen zwei Langschienen",
+      "Das Auffüllen der Schwellenfächer mit Schotter",
+      "Das Schließen einer Gleissperrung nach Bauende",
+      "Das Verlegen der letzten Schwelle vor dem Prellbock"
+    ],
+    "explanation": "Beim Lückenschluss wird die letzte Lücke zwischen den Langschienen verschweißt – bei Neutraltemperatur bzw. mit Spanngerät auf die passende Länge gezogen.",
+    "source": "Trackopedia: Lückenloses Gleis",
+    "sourceUrl": "",
+    "grund": "LF10 neu geschrieben, Bild entfernt (passte nicht).",
+    "imageKey": null
+  },
+  "LF10-Q16": {
+    "question": "Warum werden die Schienenenden beim Thermitschweißen vorgewärmt?",
+    "choices": [
+      "Damit der flüssige Stahl gut mit der Schiene verschmilzt",
+      "Damit sich die Schiene auf Neutraltemperatur dehnt",
+      "Damit die Form besser an der Schiene klebt",
+      "Damit der Schotter neben dem Stoß trocknet"
+    ],
+    "explanation": "Die Schienenenden werden mit Brennern auf Temperatur gebracht. Nur dann verbindet sich der eingegossene Stahl fehlerfrei mit der Schiene.",
+    "source": "Trackopedia: Thermitschweißen",
+    "sourceUrl": "",
+    "grund": "LF10 neu geschrieben."
+  },
+  "LF10-Q17": {
+    "question": "Was muss vor dem Schweißen am Schienenstoß stimmen?",
+    "choices": [
+      "Höhen- und Seitenlage der Schienenenden",
+      "Die Farbe der Schweißportion",
+      "Die Uhrzeit des nächsten Zuges",
+      "Der Abstand zum nächsten Kilometerstein"
+    ],
+    "explanation": "Die Schienenenden werden vor dem Schweißen genau ausgerichtet (Höhe und Seite, oft leicht überhöht wegen des Schrumpfens). Sonst entsteht ein Knick an der Schweißstelle.",
+    "source": "Trackopedia: Schweißen",
+    "sourceUrl": "",
+    "grund": "LF10 neu geschrieben."
+  },
+  "LF10-Q18": {
+    "question": "Womit werden Langschienen zur Baustelle gebracht?",
+    "choices": [
+      "Mit Langschienentransportzügen",
+      "Mit Sattelzügen über die Straße",
+      "Mit Zweiwegebaggern einzeln",
+      "Mit dem Gleisumbauzug von Hand"
+    ],
+    "explanation": "120-m-Schienen passen auf keinen Lkw. Sie werden mit Langschienentransportzügen angeliefert und neben oder im Gleis ausgelegt.",
+    "source": "Trackopedia: Schienentransport",
+    "sourceUrl": "",
+    "grund": "LF10 neu geschrieben."
+  },
+  "LF10-Q19": {
+    "question": "Was wird am Planum vor dem Einbau der Schutzschicht geprüft?",
+    "choices": [
+      "Tragfähigkeit und Höhenlage",
+      "Farbe und Geruch des Bodens",
+      "Anzahl der Steine pro Quadratmeter",
+      "Temperatur des Bodens am Morgen"
+    ],
+    "explanation": "Vor dem Einbau der Schutzschicht wird das Planum auf Tragfähigkeit (z. B. Plattendruckversuch) sowie auf Höhe und Querneigung geprüft.",
+    "source": "Ril 836 (Erdbauwerke)",
+    "sourceUrl": "",
+    "grund": "LF10 neu geschrieben, Bild entfernt (passte nicht).",
+    "imageKey": null
+  },
+  "LF10-Q20": {
+    "question": "Was gilt für ausgebaute alte Holzschwellen?",
+    "choices": [
+      "Sie sind gefährlicher Abfall und gesondert zu entsorgen",
+      "Sie dürfen als Brennholz abgegeben werden",
+      "Sie dürfen im Garten als Beeteinfassung dienen",
+      "Sie dürfen neben dem Gleis liegen bleiben"
+    ],
+    "explanation": "Alte Holzschwellen sind mit Teeröl getränkt und gelten als gefährlicher Abfall. Sie müssen getrennt gesammelt und fachgerecht entsorgt werden – Abgabe an Privatleute ist verboten.",
+    "source": "Kreislaufwirtschaftsgesetz; Altholzverordnung",
+    "sourceUrl": "",
+    "grund": "LF10 neu geschrieben (allgemeine Abfall-Frage auf Gleisbau bezogen)."
+  },
+  "LF10-Q21": {
+    "question": "Warum ist nach Abschluss der Gleisbauarbeiten eine Kontrolle nötig, bevor das Gleis freigegeben wird?",
+    "choices": [
+      "Damit bestätigt ist, dass das Gleis sicher befahrbar ist",
+      "Weil sie nur bei Betonarbeiten vorgeschrieben ist",
+      "Damit Fotos für die Abrechnung entstehen",
+      "Weil der Bautrupp sonst keinen Feierabend hat"
+    ],
+    "explanation": "Ohne Abschlusskontrolle sind Funktion und Sicherheit nicht nachgewiesen. Erst danach darf das Gleis wieder für den Betrieb freigegeben werden.",
+    "source": "DGUV – Gleisbauarbeiten",
+    "sourceUrl": "",
+    "grund": "Witz-Ablenker ersetzt, Längen angeglichen."
+  },
+  "LF10-Q22": {
+    "question": "Was bedeutet Einschottern?",
+    "choices": [
+      "Schotter einbringen, bis Fächer und Vorkopf gefüllt sind",
+      "Schotter unter die Schwellen stopfen und verdichten",
+      "Schotter aussieben und Feinteile entfernen",
+      "Schotter auf dem Lagerplatz zwischenlagern"
+    ],
+    "explanation": "Beim Einschottern wird Schotter aus Schotterwagen in das Gleis gebracht, bis Schwellenfächer und Vorkopf gefüllt sind. Danach wird gestopft.",
+    "source": "Trackopedia: Schotterbett",
+    "sourceUrl": "",
+    "grund": "LF10 neu geschrieben, Bild entfernt (passte nicht).",
+    "imageKey": null
+  },
+  "LF10-Q23": {
+    "question": "Was ist beim Arbeiten neben einem Nachbargleis unter Betrieb Pflicht?",
+    "choices": [
+      "Eine Sicherung nach Sicherungsplan",
+      "Nur das Tragen von Warnkleidung",
+      "Nur ein Blick nach links und rechts",
+      "Nur eine Absprache im Trupp"
+    ],
+    "explanation": "Fährt im Nachbargleis Betrieb, muss die Arbeitsstelle nach Sicherungsplan gesichert sein (z. B. Fremdsicherung, feste Absperrung). Warnkleidung allein reicht nicht.",
+    "source": "DGUV Regel 101-024",
+    "sourceUrl": "",
+    "grund": "LF10 neu geschrieben, Bild entfernt (passte nicht).",
+    "imageKey": null
+  },
+  "LF10-Q24": {
+    "question": "Wann darf ein neu gebautes Gleis mit voller Geschwindigkeit befahren werden?",
+    "choices": [
+      "Erst nach Stabilisierung, vorher langsam",
+      "Sofort nach dem ersten Stopfgang",
+      "Sobald die letzte Schweißung kalt ist",
+      "Sobald das Gleis eingeschottert ist"
+    ],
+    "explanation": "Ein frisch gestopftes Gleis hat noch wenig Querverschiebewiderstand. Bis es stabilisiert ist (DGS oder Verkehrsbelastung), wird es mit einer Langsamfahrstelle befahren.",
+    "source": "Trackopedia: Stabilisierung",
+    "sourceUrl": "",
+    "grund": "LF10 neu geschrieben, Bild entfernt (passte nicht).",
+    "imageKey": null
+  }
+}

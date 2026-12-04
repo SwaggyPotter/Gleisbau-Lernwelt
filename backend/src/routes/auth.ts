@@ -119,6 +119,14 @@ const updateMeSchema = z.object({
   newPassword: z.string().min(8, 'Passwort muss mindestens 8 Zeichen haben').optional(),
 });
 
+/** Zustimmung zu den Datenschutzhinweisen am Konto vermerken (Zustimmungsfenster für schon angemeldete Nutzer). */
+const datenschutzSchema = z.object({ version: z.string().min(1).max(20) });
+authRouter.post('/datenschutz', requireAuth, asyncHandler(async (req, res) => {
+  const { version } = datenschutzSchema.parse(req.body);
+  await pool.query('UPDATE users SET datenschutz_am = now(), datenschutz_version = $2 WHERE id = $1', [req.user!.id, version]);
+  res.status(204).end();
+}));
+
 authRouter.patch('/me', requireAuth, asyncHandler(async (req, res) => {
   const { fullName, email, newPassword } = updateMeSchema.parse(req.body);
   if (!fullName && !email && !newPassword) {

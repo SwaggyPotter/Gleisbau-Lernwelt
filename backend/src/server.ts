@@ -21,6 +21,17 @@ export const createServer = () => {
     pinoHttp({
       logger,
       customAttributeKeys: { reqId: 'requestId' },
+      // Anmeldeschlüssel und Passwort-Prüfwerte nicht ins Protokoll schreiben (Datenschutz, 2026-11-23)
+      redact: {
+        paths: [
+          'req.headers.authorization',
+          'req.headers.cookie',
+          'req.headers["x-glw-gate"]',
+          'req.headers["x-forum-key"]',
+          'res.headers["set-cookie"]',
+        ],
+        censor: '[entfernt]',
+      },
     }),
   );
   app.use(helmet());
@@ -28,7 +39,7 @@ export const createServer = () => {
     cors({
       origin: corsOrigins,
       methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS'],
-      allowedHeaders: ['Content-Type', 'Authorization'],
+      allowedHeaders: ['Content-Type', 'Authorization', 'x-glw-gate', 'x-forum-key', 'x-forum-name'],
       maxAge: 600,
     }),
   );
@@ -49,7 +60,7 @@ export const createServer = () => {
       standardHeaders: true,
       legacyHeaders: false,
       // Quiz-Show: Bühne fragt zweimal pro Sekunde nach dem Stand, Bilder werden oft geladen
-      skip: req => req.method === 'GET' && (req.path.startsWith('/api/quizshow/sitzung/') || req.path.startsWith('/api/quizshow/bilder/')),
+      skip: req => req.method === 'GET' && (req.path.startsWith('/api/quizshow/sitzung/') || req.path.startsWith('/api/quizshow/bilder/') || req.path.startsWith('/api/duelle/')),
     }),
   );
 

@@ -11,6 +11,12 @@ export interface NeueErrungenschaft {
   icon: string;
 }
 
+/** Welche Frage beantwortet wurde (optional) – der Admin sieht damit je Azubi, wo es hakt. */
+export interface FrageInfo {
+  id: string;
+  text?: string;
+}
+
 export interface LokaleModulStat {
   correct: number;
   wrong: number;
@@ -20,23 +26,39 @@ export interface LokaleModulStat {
 
 @Injectable({ providedIn: 'root' })
 export class ProfilSyncService {
+  /** Für Code ohne Angular-DI (Tycoon-Engine, Quiz-Duell …), damit auch dort ans Konto gemeldet wird. */
+  private static instanz: ProfilSyncService | null = null;
+
   constructor(
     private readonly http: HttpClient,
     private readonly auth: AuthService,
-  ) {}
+  ) {
+    ProfilSyncService.instanz = this;
+  }
 
   /**
-   * Meldet einen einzelnen Aufgaben-Versuch ans Server-Profil, falls eingeloggt.
-   * No-op ohne Login -- die App funktioniert weiterhin komplett anonym per localStorage,
-   * dieser Aufruf ist rein additiv und blockiert die UI nie.
+   * Meldet einen einzelnen Aufgaben-Versuch: lokal (Lernfortschritt-Seite), ans Konto (Sterne, XP,
+   * Errungenschaften – nur eingeloggt, auch Gastkonto) und als Ereignis „glw-antwort“ für den
+   * Belohnungseffekt. Blockiert die UI nie.
    */
-  melde(moduleKey: string, correct: boolean): void {
-    ProfilSyncService.lokalZaehlen(moduleKey, correct);
+  melde(moduleKey: string, correct: boolean, frage?: FrageInfo): void {
+    ProfilSyncService.lokalZaehlen(moduleKey, correct, frage);
+  }
+
+  private anKontoMelden(moduleKey: string, correct: boolean, frage?: FrageInfo): void {
     if (!this.auth.isLoggedIn) return;
 
-    this.http.post<{ neueErrungenschaften: NeueErrungenschaft[] }>(`${API_BASE_URL}/stats/sync`, { moduleKey, correct })
+    const body: Record<string, unknown> = { moduleKey, correct };
+    if (frage?.id) {
+      body['frageId'] = String(frage.id).slice(0, 120);
+      if (frage.text) body['frage'] = String(frage.text).replace(/\s+/g, ' ').trim().slice(0, 300);
+    }
+    this.http.post<{ neueErrungenschaften: NeueErrungenschaft[]; xp?: number }>(`${API_BASE_URL}/stats/sync`, body)
       .pipe(catchError(() => of(null)))
       .subscribe(res => {
+        if (typeof res?.xp === 'number') {
+          window.dispatchEvent(new CustomEvent('glw-xp-stand', { detail: { xp: res.xp } }));
+        }
         if (res?.neueErrungenschaften?.length) {
           this.zeigeErrungenschaften(res.neueErrungenschaften);
         }
@@ -56,8 +78,17 @@ export class ProfilSyncService {
     }
   }
 
-  /** Nur lokal zählen (für Code ohne Angular-DI, z. B. die Tycoon-Engine). Grundlage der Sterne auf der Startseite. */
-  static lokalZaehlen(moduleKey: string, correct: boolean): void {
+  /**
+   * Zählen ohne Angular-DI (z. B. Tycoon-Engine). Trotz des Namens seit 2026-11-19 nicht mehr nur lokal:
+   * meldet auch ans Konto (Sterne/XP je Konto) und löst „glw-antwort“ aus.
+   */
+  static lokalZaehlen(moduleKey: string, correct: boolean, frage?: FrageInfo): void {
+    ProfilSyncService.instanz?.anKontoMelden(moduleKey, correct, frage);
+    try {
+      window.dispatchEvent(new CustomEvent('glw-antwort', { detail: { moduleKey, correct } }));
+    } catch {
+      // ohne CustomEvent (sehr alte Browser) kein Effekt – Zählen geht trotzdem
+    }
     try {
       const alle = ProfilSyncService.lokaleStatistik();
       const s = alle[moduleKey] ?? { correct: 0, wrong: 0, streak: 0, bestStreak: 0 };

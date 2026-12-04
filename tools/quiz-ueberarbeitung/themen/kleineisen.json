@@ -1,0 +1,135 @@
+{
+  "ke-q1": {
+    "question": "Was versteht man im Gleisbau unter „Kleineisen“?",
+    "choices": ["Sammelbegriff für die Befestigungsteile der Schiene", "Sammelbegriff für alle Bauteile einer Weiche", "Sammelbegriff für kurze Reststücke von Schienen", "Sammelbegriff für Handwerkzeuge zum Schienenheben"],
+    "explanation": "Kleineisen ist der Sammelbegriff für alle kleinteiligen Bauteile, mit denen die Schiene auf der Schwelle befestigt wird: Spannklemmen, Rippen- und Winkelführungsplatten, Schrauben, Federringe, Dübel und Zwischenlagen.",
+    "grund": "Richtige Antwort war doppelt so lang, Umlaute ergänzt."
+  },
+  "ke-q2": {
+    "question": "Welche Aufgabe hat die Spannklemme (z. B. Skl 14)?",
+    "choices": ["Sie drückt den Schienenfuß federnd auf die Unterlage", "Sie verbindet zwei Schienenenden am Stoß", "Sie hält die Rippenplatte auf der Schwelle fest", "Sie dämpft die Schwingungen unter der Schiene"],
+    "explanation": "Die elastische Spannklemme drückt den Schienenfuß federnd auf die Unterlage und hält die Schiene gegen Kippen und Wandern fest.",
+    "grund": "„Sie misst die Spurweite“ ersetzt; Ablenker jetzt Aufgaben von Lasche, Schwellenschraube und Zwischenlage."
+  },
+  "ke-q3": {
+    "question": "Welche Aufgabe hat die Zwischenlage unter der Schiene?",
+    "choices": ["Sie dämpft Stöße und isoliert elektrisch", "Sie hält die Schiene seitlich in der Spur", "Sie erhöht die Klemmkraft der Spannklemme", "Sie schützt den Schienenfuß vor Rost"],
+    "explanation": "Die elastische Zwischenlage federt Stöße ab, verringert Verschleiß und Lärm und isoliert die Schiene elektrisch von der Schwelle – wichtig für Gleisstromkreise.",
+    "grund": "Witz-Ablenker („Erhöhung der Schienentemperatur“) ersetzt, Umlaute ergänzt."
+  },
+  "ke-q4": {
+    "choices": ["Gerippte Unterlagsplatte auf der Holzschwelle", "Gerippte Führungsplatte aus Kunststoff auf Beton", "Gerippte Lasche zum Verbinden zweier Schienen", "Geriffelte Gleitplatte unter der Weichenzunge"],
+    "explanation": "Die Rippenplatte liegt zwischen Schiene und Holzschwelle, verteilt die Last großflächig und gibt die Schienenneigung 1 : 40 vor. Auf Betonschwellen übernimmt die Winkelführungsplatte die seitliche Führung.",
+    "grund": "„Werkzeug zum Trennen“ ersetzt; Ablenker jetzt verwandte Platten (Winkelführungsplatte, Lasche, Gleitstuhlplatte)."
+  },
+  "ke-q5": {
+    "question": "Wozu dienen Dübel in Betonschwellen?",
+    "choices": ["Sie nehmen die Schwellenschrauben auf", "Sie verankern die Schwelle im Schotter", "Sie halten die Spannstähle in der Schwelle", "Sie führen die Schiene seitlich"],
+    "grund": "Ablenker „Messung der Spurweite“ ersetzt, richtige Antwort gekürzt."
+  },
+  "ke-q6": {
+    "question": "Warum muss die Zwischenlage elastisch sein und nicht starr?",
+    "choices": ["Um Stöße zu dämpfen und den Verschleiß zu senken", "Damit sich die Schiene stärker ausdehnen kann", "Damit sich die Spurweite anpassen kann", "Damit sich die Schiene leichter tauschen lässt"],
+    "grund": "„Um Gewicht einzusparen“ ersetzt, Längen angeglichen."
+  },
+  "ke-q7": {
+    "question": "Welchen Vorteil hat eine elastische Schienenbefestigung gegenüber einer starren?",
+    "choices": ["Weniger Verschleiß, bessere Lastverteilung, leiser", "Billiger in der Herstellung und im Einbau", "Wartungsfrei über die ganze Lebensdauer", "Größere zulässige Spurweite im Bogen"],
+    "grund": "Umlaute ergänzt, Längen angeglichen."
+  },
+  "kleineisen-g1": {
+    "question": "Wie heißt der Oberbau mit Rippenplatte, Klemmplatte und Hakenschraube auf Holzschwellen?",
+    "choices": ["Oberbau K", "Oberbau W", "Oberbau FF", "Oberbau S49"],
+    "explanation": "K steht für Klemmplatten-Oberbau: Die Rippenplatte wird mit Schwellenschrauben auf der Holzschwelle befestigt, die Schiene mit Klemmplatte bzw. Spannklemme (Ks) und Hakenschraube. Der Oberbau W mit Winkelführungsplatte ist typisch für Betonschwellen.",
+    "grund": "Alte Frage war missverständlich („welche Komponente … Kleineisen“) – durch Bauart-Frage ersetzt."
+  },
+  "kleineisen-g2": {
+    "choices": ["Federstahl", "Grauguss", "Baustahl S235", "Aluminiumguss"],
+    "grund": "Ablenker jetzt Werkstoffe aus dem Oberbau statt Kupfer/Zink."
+  },
+  "kleineisen-g3": {
+    "question": "Wie wird die Spannklemme im Oberbau Ks verspannt?",
+    "choices": ["Mit Hakenschraube und Mutter an der Rippenplatte", "Ohne Federweg direkt auf die Schwelle geschraubt", "Mit Klebstoff auf die Unterlage geklebt", "Mit Keilen in die Rippenplatte geschlagen"],
+    "grund": "Richtige Antwort war doppelt so lang – angeglichen."
+  },
+  "kleineisen-g4": {
+    "question": "Wofür steht die Abkürzung „Skl“ in Oberbau-Teilelisten?",
+    "choices": ["Spannklemme", "Schienenkeil", "Schwellenklammer", "Stoßklemme"],
+    "explanation": "Skl = Spannklemme (z. B. Skl 14 im Oberbau W 14). Weitere Kürzel: Ss = Schwellenschraube, Hs = Hakenschraube, Rp = Rippenplatte, Wfp = Winkelführungsplatte, Zw = Zwischenlage.",
+    "grund": "Herstellerwert „12 kN je Klemme“ ließ sich nicht sicher bestätigen – durch praxisnahe Kürzel-Frage ersetzt."
+  },
+  "kleineisen-g5": {
+    "question": "Welches Teil führt bei der W-Befestigung auf Betonschwellen die Schiene seitlich?",
+    "choices": ["Winkelführungsplatte", "Rippenplatte", "Zwischenlage", "Federring"],
+    "explanation": "Die Winkelführungsplatte (Wfp) aus Kunststoff liegt in der Aussparung der Betonschwelle, führt die Schiene seitlich, leitet Seitenkräfte in die Schwelle und isoliert elektrisch.",
+    "grund": "Norm-Kategorien „A bis E nach EN 13481“ sind kein Ausbildungswissen – durch Bauteil-Frage ersetzt."
+  },
+  "kleineisen-g6": {
+    "question": "Welche Schraube hält im Oberbau K/Ks die Klemme an der Rippenplatte?",
+    "choices": ["Hakenschraube", "Schwellenschraube", "Laschenschraube", "Dübelschraube"],
+    "explanation": "Die Hakenschraube hakt mit ihrem Kopf in die Rippenplatte ein und spannt mit Mutter die Klemmplatte bzw. Spannklemme. Die Rippenplatte selbst wird mit Schwellenschrauben auf der Holzschwelle befestigt.",
+    "grund": "Detailmaß „Hs 24 = 40 mm“ ließ sich nicht sicher bestätigen – durch Zuordnungsfrage ersetzt."
+  },
+  "kleineisen-g7": {
+    "question": "Womit wird die Rippenplatte auf der Holzschwelle befestigt?",
+    "choices": ["Mit Schwellenschrauben", "Mit Hakenschrauben", "Mit Spannklemmen", "Mit Laschenschrauben"],
+    "grund": "Detailmaß „Hs 32 = 55 mm“ ließ sich nicht sicher bestätigen – durch Zuordnungsfrage ersetzt."
+  },
+  "kleineisen-g8": {
+    "question": "Mit welcher Neigung zur Gleismitte werden Schienen in Deutschland eingebaut?",
+    "choices": ["1 : 40", "1 : 20", "1 : 100", "1 : 400"],
+    "explanation": "Die Schienen stehen mit 1 : 40 zur Gleismitte geneigt. Die Neigung kommt von der Rippenplatte (Holzschwelle) bzw. der Schienenauflage der Betonschwelle. 1 : 400 wäre dagegen eine Rampenneigung.",
+    "source": "Trackopedia: Schienenneigung",
+    "grund": "Drehmoment-Angabe „180–220 Nm“ ließ sich nicht sicher bestätigen – durch Grundwissen-Frage ersetzt."
+  },
+  "kleineisen-g9": {
+    "question": "Warum werden die Schienen zur Gleismitte geneigt eingebaut?",
+    "choices": ["Damit das kegelige Rad mittig auf dem Kopf läuft", "Damit Regenwasser vom Schienenkopf abläuft", "Damit die Spurweite im Bogen größer wird", "Damit die Schiene beim Bremsen nicht wandert"],
+    "explanation": "Die Radlaufflächen sind kegelig. Durch die Neigung 1 : 40 trifft das Rad die Schiene etwa in Kopfmitte – das gibt einen ruhigen Lauf und weniger Verschleiß.",
+    "grund": "Detailmaß „Ss 5 = 150 mm“ durch Verständnisfrage ersetzt."
+  },
+  "kleineisen-g10": {
+    "question": "Wofür steht die Abkürzung „Zw“ in Oberbau-Teilelisten?",
+    "choices": ["Zwischenlage", "Zwischenschwelle", "Zugwinkel", "Zahnwelle"],
+    "grund": "Detailmaß „Ss 7 = 180 mm“ durch Kürzel-Frage ersetzt."
+  },
+  "kleineisen-g11": {
+    "choices": ["Das Gewinde presst sich fest in das Holz", "Regenwasser läuft nicht ins Bohrloch", "Die Schraube lässt sich leichter lösen", "Der Kopf reißt beim Anziehen nicht ab"],
+    "grund": "„Zur optischen Gestaltung“ ersetzt, Tippfehler behoben, Längen angeglichen."
+  },
+  "kleineisen-g12": {
+    "choices": ["Damit sie federn und ca. 1 mm Spiel bleibt", "Damit man sie nicht verkehrt einbauen kann", "Damit sie sich beim Anziehen nicht verdrehen", "Damit Regenwasser besser abläuft"],
+    "grund": "„Zur optischen Unterscheidung“ ersetzt, Längen angeglichen."
+  },
+  "kleineisen-g13": {
+    "question": "Welche Befestigung ist für die Betonschwelle B70 typisch?",
+    "choices": ["W 14 mit Spannklemme Skl 14", "K mit Rippenplatte und Hakenschraube", "Laschenbefestigung mit Federring", "Keilbefestigung mit Eichenkeilen"],
+    "explanation": "Auf der B70 sitzt meist die Befestigung W 14: Winkelführungsplatten, Spannklemme Skl 14, Schwellenschraube mit Dübel und Zwischenlage. Der Oberbau K mit Rippenplatte gehört zur Holzschwelle.",
+    "grund": "Sehr spezielle Frage zur „Kpo 3“ in Zungenvorrichtungen durch Grundwissen-Frage ersetzt."
+  },
+  "kleineisen-g14": {
+    "question": "Welche Kräfte muss die Befestigung im lückenlosen Gleis besonders aufnehmen?",
+    "choices": ["Längskräfte aus Temperatur und Bremsen", "Nur die senkrechten Radlasten", "Die Zugkraft der Oberleitung", "Die Fliehkraft der Fahrgäste"],
+    "explanation": "Im verschweißten Gleis entstehen große Längskräfte durch Temperaturänderungen und Brems-/Anfahrkräfte. Die Befestigung muss die Schiene gegen Durchschieben (Wandern) auf der Schwelle halten.",
+    "grund": "Doppelte Frage zu ke-q7 durch neue Frage zum Durchschubwiderstand ersetzt."
+  },
+  "kleineisen-g15": {
+    "choices": ["Damit die Federarme nicht überlastet werden", "Damit die Schiene frei in Längsrichtung gleitet", "Damit man die Klemme leichter lösen kann", "Damit Regenwasser unter der Klemme abläuft"],
+    "grund": "Witz-Ablenker („keine normative Vorgabe“) ersetzt, Längen angeglichen."
+  },
+  "kleineisen-g16": {
+    "question": "Wie nennt man Schienen, Schwellen und Befestigung zusammen (ohne Schotter)?",
+    "choices": ["Gleisrost", "Gleisbett", "Gleiskörper", "Unterbau"],
+    "explanation": "Schienen, Schwellen und Befestigungsmittel bilden zusammen den Gleisrost. Mit dem Schotterbett zusammen spricht man vom Oberbau.",
+    "grund": "Werkstoff-Frage zu Klemmplatten (Sphäroguss GJS …) ist zu speziell – durch Grundbegriff ersetzt."
+  },
+  "kleineisen-g17": {
+    "question": "Welche Teile braucht ein verlaschter Schienenstoß?",
+    "choices": ["Laschen und Laschenschrauben", "Rippenplatten und Hakenschrauben", "Spannklemmen und Dübel", "Winkelführungsplatten und Zwischenlagen"],
+    "grund": "Liste der lieferbaren Klemmen-Typen (Skl 2, 3, 12, 14) ist kein Prüfungswissen – durch Stoß-Frage ersetzt."
+  },
+  "kleineisen-g18": {
+    "choices": ["Je nach Umgebung, z. B. im Tunnel oder am Bahnübergang", "Weil Korrosionsschutz die Klemmkraft verringert", "Weil verzinkte Klemmen Gleisstromkreise stören", "Weil Korrosionsschutz nur optisch wirkt"],
+    "grund": "Richtige Antwort war allgemein, Ablenker unsinnig („Gewicht einsparen“)."
+  }
+}

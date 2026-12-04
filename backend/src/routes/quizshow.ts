@@ -185,7 +185,7 @@ async function buehnenSicht(s: Sitzung) {
   const { titel, liste, alle } = await fragenListe(s);
   const fr = s.phase === 'frage' ? liste[s.index] : undefined;
   return {
-    code: s.code, rev: s.rev, phase: s.phase, runde: s.runde, index: s.index, schritt: s.schritt, ton: s.ton,
+    code: s.code, quizId: s.quizId, rev: s.rev, phase: s.phase, runde: s.runde, index: s.index, schritt: s.schritt, ton: s.ton,
     gruppen: s.gruppen, punkteSichtbar: s.punkteSichtbar, hintergrund: s.hintergrund, siegerNr: s.siegerNr,
     timer: s.timer && s.timer.ende > Date.now() ? { id: s.timer.id, restMs: s.timer.ende - Date.now() } : null,
     titel, anzahl: liste.length, finalAnzahl: alle.filter(x => x.final).length,

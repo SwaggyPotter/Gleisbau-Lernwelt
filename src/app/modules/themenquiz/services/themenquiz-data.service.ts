@@ -62,7 +62,7 @@ export class ThemenquizDataService {
     }
   }
 
-  recordResult(topicId: string, questionId: string, correct: boolean): ThemenquizProgress {
+  recordResult(topicId: string, questionId: string, correct: boolean, frage?: string): ThemenquizProgress {
     const state = this.loadProgress(topicId);
     const prev = state.quizStats[questionId] ?? { correct: 0, wrong: 0 };
     const next: ThemenquizProgress = {
@@ -75,7 +75,7 @@ export class ThemenquizDataService {
       },
     };
     localStorage.setItem(STORAGE_PREFIX + topicId, JSON.stringify(next));
-    this.profilSync.melde(`themenquiz:${topicId}`, correct);
+    this.profilSync.melde(`themenquiz:${topicId}`, correct, { id: questionId, text: frage });
     return next;
   }
 }

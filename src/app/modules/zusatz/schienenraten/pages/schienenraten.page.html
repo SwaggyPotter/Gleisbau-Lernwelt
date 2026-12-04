@@ -124,6 +124,15 @@
         <div class="stat"><span>Richtig</span><strong>{{ punkte.werte.richtig }} / {{ punkte.werte.versuche }}</strong></div>
       </div>
 
+      <div class="werte-auswahl" role="group" aria-label="Welche Profile">
+        <button type="button" [class.on]="werteAuswahl === 'gleisbau'" (click)="setWerteAuswahl('gleisbau')">
+          Gleisbau-Profile <small>40 E1 · 49 E5 · 54 E4 · 60 E2 · R 65</small>
+        </button>
+        <button type="button" [class.on]="werteAuswahl === 'alle'" (click)="setWerteAuswahl('alle')">
+          Alle Profile <small>ganze Tabelle</small>
+        </button>
+      </div>
+
       <div class="werkbank">
         <div class="panel schiene-panel">
           <p class="panel-label">{{ profilLabel(werteProfil) }} &middot; {{ kategorieName(werteProfil.kategorie) }}</p>
@@ -133,7 +142,7 @@
         <div class="panel antwort-panel">
           <p class="panel-label">Masse eintragen (mm)</p>
 
-          <div class="werte-formular">
+          <div class="werte-formular" *ngFor="let _r of [werteRunde]">
             <label>
               <span>Hoehe</span>
               <input type="text" inputmode="decimal" [disabled]="werteAusgewertet"
@@ -169,7 +178,7 @@
           <div class="feedback" *ngIf="werteAusgewertet">
             <p [class.ok]="werteAlleRichtig" [class.warn]="!werteAlleRichtig">
               <ng-container *ngIf="werteAlleRichtig">Alle Masse richtig getroffen!</ng-container>
-              <ng-container *ngIf="!werteAlleRichtig">Nicht alles im Toleranzbereich (&plusmn;8&percnt;, mind. 2&nbsp;mm).</ng-container>
+              <ng-container *ngIf="!werteAlleRichtig">Nicht alles richtig &ndash; die Ma&szlig;e m&uuml;ssen genau stimmen (rot = falsch).</ng-container>
             </p>
             <dl class="masse">
               <div><dt>Hoehe</dt><dd>{{ werteProfil.hoeheMm }} mm</dd></div>

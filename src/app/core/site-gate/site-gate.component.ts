@@ -4,13 +4,17 @@ import { firstValueFrom } from 'rxjs';
 import { AuthService } from '../auth/services/auth.service';
 import { SiteGateStateService } from './site-gate-state.service';
 import { API_BASE_URL } from '../api-config';
+import { DATENSCHUTZ_VERSION, datenschutzMerken, datenschutzZugestimmt } from '../../shared/datenschutz/datenschutz';
 
 const STORAGE_KEY = 'glw-site-auth';
 const SITE_USER = 'gleisbau';
 // SHA-256 des Seiten-Passworts (nicht das Klartext-Passwort selbst), damit es
 // nicht 1:1 im Bundle steht. Reines Soft-Gate (siehe Ki Datenspeicher) --
 // verhindert nur den zufaelligen Aufruf, keine belastbare Zugriffskontrolle.
-const SITE_PASSWORD_SHA256 = '4f98efa857fd05c24205fd6efae29a93ed6e2c2f57fbc7939815be8cde26527d';
+const SITE_PASSWORD_SHA256 = '97a285ca31e5a4ada98bfc9ec392f7c9c17f3c6ccd2d772abaa7dc2a1470b962';
+// Fruehere Seiten-Passwoerter: gelten nur noch fuer bereits gespeicherte Anmeldungen (niemand wird beim
+// Passwortwechsel abgemeldet, Tim 2026-11-23). Neue Anmeldungen ueber die Maske brauchen das aktuelle Passwort.
+const SITE_PASSWORD_SHA256_FRUEHER = ['4f98efa857fd05c24205fd6efae29a93ed6e2c2f57fbc7939815be8cde26527d'];
 
 // Cookie, das Caddy auf dem Server prueft (deploy/Caddyfile, Matcher "daten"): Der Wert ist
 // SHA-256(Passwort + COOKIE_SALT) -- ohne das Passwort nicht aus dem Bundle ableitbar (im Bundle
@@ -79,7 +83,8 @@ export async function syncGateCookie(): Promise<void> {
     if (!password) return;
     // Veraltetes gespeichertes Passwort (nach einer Passwortaenderung): Cookie waere falsch und
     // jede /assets/-Datei bekaeme 401 -- Login verwerfen, damit die Login-Maske wieder erscheint.
-    if ((await sha256Hex(password)) !== SITE_PASSWORD_SHA256) {
+    const hash = await sha256Hex(password);
+    if (hash !== SITE_PASSWORD_SHA256 && !SITE_PASSWORD_SHA256_FRUEHER.includes(hash)) {
       localStorage.removeItem(STORAGE_KEY);
       location.reload();
       return;
@@ -156,6 +161,10 @@ export class SiteGateComponent {
   error: string | null = null;
   busy = false;
 
+  /** Datenschutz: Häkchen „gelesen und zugestimmt“ (Pflicht für beide Anmeldewege), Fenster mit dem Text */
+  zustimmung = datenschutzZugestimmt();
+  datenschutzOffen = false;
+
   /** Reiter oben: normales Login oder Gastzugang */
   modus: 'konto' | 'gast' = 'konto';
 
@@ -181,11 +190,16 @@ export class SiteGateComponent {
   /** Mit Gast-Passwort (von Tim) + Namen anmelden: legt ein Kurzzeitkonto an. */
   async gastSubmit(): Promise<void> {
     this.gastFehler = null;
+    if (!this.zustimmung) {
+      this.gastFehler = 'Bitte zuerst den Datenschutzhinweisen zustimmen.';
+      return;
+    }
     this.gastBusy = true;
     try {
-      const res = await firstValueFrom(this.auth.gastAnmelden(this.gastCode.trim(), this.gastName.trim()));
+      const res = await firstValueFrom(this.auth.gastAnmelden(this.gastCode.trim(), this.gastName.trim(), DATENSCHUTZ_VERSION));
       const bis = res.user.gastBis ?? new Date(Date.now() + 7 * 864e5).toISOString();
       setzeGastCookie(res.token, bis);
+      datenschutzMerken();
       try {
         localStorage.setItem(STORAGE_KEY, JSON.stringify({ gast: true, name: this.gastName.trim(), bis }));
       } catch {
@@ -204,6 +218,10 @@ export class SiteGateComponent {
 
   async submit(): Promise<void> {
     this.error = null;
+    if (!this.zustimmung) {
+      this.error = 'Bitte zuerst den Datenschutzhinweisen zustimmen.';
+      return;
+    }
     this.busy = true;
     const digest = await sha256Hex(this.password);
     this.busy = false;
@@ -214,20 +232,15 @@ export class SiteGateComponent {
     }
 
     await setGateCookie(this.password);
+    datenschutzMerken();
     try {
       localStorage.setItem(STORAGE_KEY, JSON.stringify({ user: this.user.trim(), password: this.password }));
     } catch {
       // localStorage nicht verfuegbar (z.B. privater Modus) -- Gate bleibt
       // dann bei jedem Aufruf erneut sichtbar, aber der Login selbst klappt.
     }
-    // Gleiche Zugangsdaten auch fuer das Admin-Konto versuchen: klappt es, ist man sofort als
-    // Admin angemeldet (Token bleibt im Browser). Klappt es nicht (z. B. Admin-Passwort weicht
-    // ab), bleibt es still beim normalen Gate-Login.
-    try {
-      await firstValueFrom(this.auth.login(this.user.trim(), this.password));
-    } catch {
-      // kein Admin-Konto mit diesen Daten -- unkritisch
-    }
+    // Kein automatischer Admin-Login mehr über das gemeinsame Seiten-Passwort (2026-11-15):
+    // Admin nur noch über /konto/anmelden mit eigenem Passwort.
     this.unlocked.emit();
     // Der Router loest bei einem frischen Seitenaufruf (noch ohne Login)
     // bereits vor der Anmeldung still auf '/oeffentlich' auf (siteGateGuard

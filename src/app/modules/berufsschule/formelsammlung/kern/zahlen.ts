@@ -14,6 +14,15 @@ export function zl(value: number, nk: number): string {
   return rest !== undefined ? `${g}{,}${rest}` : g;
 }
 
+/**
+ * Wie viele Nachkommastellen braucht eine Zahl im Lösungsweg (0–3)? So wird 61,2 nicht als „61“ angezeigt,
+ * 60 aber auch nicht als „60,0“. (Durchrechnung 2026-11-15)
+ */
+export function stellen(value: number, max = 3): number {
+  for (let nk = 0; nk < max; nk++) if (Math.abs(value - roundTo(value, nk)) < 1e-9) return nk;
+  return max;
+}
+
 /** Deutsches Format mit Tausenderpunkt ab 10.000 (z. B. 10.240), feste Nachkommastellen. */
 export function fmt(value: number, nk: number): string {
   const neg = value < 0;

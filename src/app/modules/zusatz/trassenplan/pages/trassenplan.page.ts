@@ -186,7 +186,7 @@ export class TrassenplanPage implements AfterViewInit, OnDestroy {
     });
   }
 
-  quizAnswered(p: { id: string; correct: boolean }): void {
-    this.quizProgress = this.quizData.recordResult('trassenplan', p.id, p.correct);
+  quizAnswered(p: { id: string; correct: boolean; frage?: string }): void {
+    this.quizProgress = this.quizData.recordResult('trassenplan', p.id, p.correct, p.frage);
   }
 }

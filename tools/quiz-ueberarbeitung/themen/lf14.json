@@ -1,0 +1,323 @@
+{
+  "LF14-Q1": {
+    "question": "Wozu baut man auf langen Brücken Schienenauszugsvorrichtungen ein?",
+    "choices": [
+      "Sie gleichen die Längenänderung zwischen Brücke und Gleis aus",
+      "Sie verhindern, dass Fahrzeuge von der Brücke fallen",
+      "Sie verbinden die Brücke elektrisch mit dem Gleis",
+      "Sie leiten das Regenwasser von der Brücke ab"
+    ],
+    "explanation": "Brücke und lückenloses Gleis dehnen sich bei Temperaturänderungen unterschiedlich. Die Schienenauszugsvorrichtung lässt eine begrenzte Längsbewegung zu, ohne dass zu große Kräfte entstehen.",
+    "source": "Trackopedia: Schienenauszugsvorrichtung",
+    "sourceUrl": "",
+    "grund": "LF14 neu geschrieben (alte Fragen waren Allgemeinplätze wie „Sonderbauformen sind …“), Bild passt (Brücke)."
+  },
+  "LF14-Q2": {
+    "question": "Warum wird in langen Tunneln oft Feste Fahrbahn gebaut?",
+    "choices": [
+      "Wenig Instandhaltung in schwer zugänglichem Bereich",
+      "Weil Schotter im Tunnel verboten ist",
+      "Weil Feste Fahrbahn billiger ist als Schotter",
+      "Weil im Tunnel keine Weichen liegen dürfen"
+    ],
+    "explanation": "Im Tunnel ist Platz knapp und jede Instandhaltung aufwendig. Die Feste Fahrbahn hält die Gleislage lange und braucht kaum Stopfarbeiten – dafür ist sie teurer im Bau.",
+    "source": "Trackopedia: Feste Fahrbahn",
+    "sourceUrl": "",
+    "grund": "LF14 neu geschrieben, Bild passt (Tunnel)."
+  },
+  "LF14-Q3": {
+    "question": "Was ist eine Gleiskreuzung?",
+    "choices": [
+      "Zwei Gleise kreuzen sich, ohne dass man abzweigen kann",
+      "Zwei Gleise kreuzen sich mit Abzweigmöglichkeit",
+      "Ein Gleis kreuzt eine Straße",
+      "Zwei Weichen liegen direkt hintereinander"
+    ],
+    "explanation": "An einer Gleiskreuzung kreuzen sich zwei Gleise – man kann aber nicht von einem ins andere wechseln. Mit Zungen eingebaut wird daraus eine Kreuzungsweiche.",
+    "source": "Trackopedia: Kreuzungen",
+    "sourceUrl": "",
+    "grund": "LF14 neu geschrieben, Bild entfernt (Sinnbild passte nicht).",
+    "imageKey": null
+  },
+  "LF14-Q4": {
+    "question": "Was muss vor Arbeiten im Tunnel jeder Beschäftigte kennen?",
+    "choices": [
+      "Fluchtwege und Rettungskonzept",
+      "Die Baujahre des Tunnels",
+      "Die Namen aller Tunnelportale",
+      "Die Länge des längsten Zuges"
+    ],
+    "explanation": "Im Tunnel gibt es kaum Ausweichraum, Rauch und Abgase sind gefährlich. Fluchtwege, Notausgänge und das Rettungskonzept müssen vorher bekannt sein.",
+    "source": "DGUV Information 201-021",
+    "sourceUrl": "",
+    "grund": "LF14 neu geschrieben, Bild passt (Tunnel)."
+  },
+  "LF14-Q5": {
+    "question": "Was liegt bei Schotterbrücken zwischen Schotterbett und Tragwerk oft zusätzlich?",
+    "choices": [
+      "Schutzschicht bzw. Unterschottermatte",
+      "Eine zweite Lage Betonschwellen",
+      "Eine Ausgleichslage aus Sand",
+      "Eine elektrische Frostheizung"
+    ],
+    "explanation": "Das Brückentragwerk hat eine Abdichtung. Darüber schützt eine Schutzschicht bzw. Unterschottermatte die Abdichtung vor dem scharfkantigen Schotter und dämpft Schwingungen.",
+    "source": "Trackopedia: Gleis auf Brücken",
+    "sourceUrl": "",
+    "grund": "LF14 neu geschrieben, Bild passt (Brücke)."
+  },
+  "LF14-Q6": {
+    "question": "Wozu dienen Leitschienen (Führungsschienen) auf manchen Brücken?",
+    "choices": [
+      "Sie halten entgleiste Fahrzeuge auf der Brücke",
+      "Sie führen die Räder in engen Bögen",
+      "Sie leiten den Rückstrom über die Brücke",
+      "Sie sind Laufschienen für die Brückeninspektion"
+    ],
+    "explanation": "Brückenleitschienen liegen innen neben den Fahrschienen. Entgleist ein Fahrzeug, führen sie die Räder weiter, damit es nicht gegen das Geländer prallt oder abstürzt.",
+    "source": "Trackopedia: Leitschienen",
+    "sourceUrl": "",
+    "grund": "LF14 neu geschrieben, Bild passt (Brücke)."
+  },
+  "LF14-Q7": {
+    "question": "Wie ist die Feste Fahrbahn Bauart Rheda aufgebaut?",
+    "choices": [
+      "Zweiblockschwellen werden in Ortbeton eingegossen",
+      "Fertigteilplatten werden auf Asphalt verlegt",
+      "Betonschwellen liegen in verklebtem Schotter",
+      "Schienen liegen in Gummi direkt auf Stahl"
+    ],
+    "explanation": "Bei Rheda (z. B. Rheda 2000) werden Zweiblockschwellen mit Gitterträgern ausgerichtet und in eine Betontragplatte (Ortbeton) eingegossen.",
+    "source": "Trackopedia: Feste Fahrbahn Rheda",
+    "sourceUrl": "",
+    "grund": "LF14 neu geschrieben, Bild entfernt (Signalfoto passte nicht).",
+    "imageKey": null
+  },
+  "LF14-Q8": {
+    "question": "Wodurch kennzeichnet sich die Feste Fahrbahn Bauart Bögl?",
+    "choices": [
+      "Vorgefertigte Betonplatten werden verlegt und vergossen",
+      "Zweiblockschwellen werden in Ortbeton eingegossen",
+      "Holzschwellen werden auf Asphalt geschraubt",
+      "Schotter wird mit Kunstharz verklebt"
+    ],
+    "explanation": "Bei Bögl werden im Werk gefertigte Gleistragplatten verlegt, genau ausgerichtet und mit Mörtel untergossen.",
+    "source": "Trackopedia: Feste Fahrbahn Bögl",
+    "sourceUrl": "",
+    "grund": "LF14 neu geschrieben, Bild entfernt (Signalfoto passte nicht).",
+    "imageKey": null
+  },
+  "LF14-Q9": {
+    "question": "Was ist ein Nachteil der Festen Fahrbahn gegenüber Schotter?",
+    "choices": [
+      "Höhere Baukosten, schwer zu korrigieren",
+      "Viel häufigeres Stopfen nötig",
+      "Nur für langsame Strecken geeignet",
+      "Kein Einbau in Tunneln möglich"
+    ],
+    "explanation": "Feste Fahrbahn ist teurer im Bau. Setzt sich der Untergrund, lässt sie sich nicht einfach stopfen – Korrekturen sind nur begrenzt über die Befestigung möglich.",
+    "source": "Trackopedia: Feste Fahrbahn",
+    "sourceUrl": "",
+    "grund": "LF14 neu geschrieben, Bild entfernt (Signalfoto passte nicht).",
+    "imageKey": null
+  },
+  "LF14-Q10": {
+    "question": "Was ist eine offene Fahrbahn auf einer Stahlbrücke?",
+    "choices": [
+      "Schwellen liegen ohne Schotter direkt auf dem Tragwerk",
+      "Das Gleis liegt im Schotter auf einer Betonplatte",
+      "Die Brücke hat kein Geländer",
+      "Die Schienen liegen in einer Rillenschiene"
+    ],
+    "explanation": "Bei der offenen Fahrbahn liegen Brückenbalken (Schwellen) direkt auf den Längsträgern der Stahlbrücke – ohne Schotterbett.",
+    "source": "Trackopedia: Gleis auf Brücken",
+    "sourceUrl": "",
+    "grund": "LF14 neu geschrieben, Bild passt (Brücke)."
+  },
+  "LF14-Q11": {
+    "question": "Wozu dienen die Platten im Gleis eines Bahnübergangs?",
+    "choices": [
+      "Sie bilden die Fahrbahn für den Straßenverkehr",
+      "Sie ersetzen die Schwellen im Bahnübergang",
+      "Sie isolieren die Schienen elektrisch",
+      "Sie halten den Schotter unter dem Gleis"
+    ],
+    "explanation": "Gleistragplatten bzw. BÜ-Beläge liegen zwischen und neben den Schienen, damit Autos, Räder und Fußgänger queren können. Die Spurrille für den Spurkranz bleibt frei.",
+    "source": "Trackopedia: Bahnübergang",
+    "sourceUrl": "",
+    "grund": "LF14 neu geschrieben, Bild passt (Bahnübergang)."
+  },
+  "LF14-Q12": {
+    "question": "Wie wird bei der Festen Fahrbahn die Höhe des Gleises nachreguliert?",
+    "choices": [
+      "Über Höhenausgleich in der Schienenbefestigung",
+      "Durch Stopfen mit der Stopfmaschine",
+      "Durch Nachschütten von Schotter",
+      "Durch Abschleifen der Betonplatte"
+    ],
+    "explanation": "Die Befestigungen der Festen Fahrbahn erlauben einen begrenzten Höhen- und Seitenausgleich (z. B. über Ausgleichsplatten). Stopfen geht nicht, weil kein Schotter da ist.",
+    "source": "Trackopedia: Feste Fahrbahn",
+    "sourceUrl": "",
+    "grund": "LF14 neu geschrieben."
+  },
+  "LF14-Q13": {
+    "question": "Warum ist die Entwässerung im Tunnel besonders wichtig?",
+    "choices": [
+      "Eindringendes Bergwasser muss abfließen",
+      "Im Tunnel regnet es besonders häufig",
+      "Das Wasser kühlt die Fahrleitung",
+      "Der Tunnel würde sonst zu warm"
+    ],
+    "explanation": "In Tunnel dringt Bergwasser ein. Es wird über Drainagen und Rinnen abgeleitet – sonst weicht der Untergrund auf und im Winter bildet sich Eis.",
+    "source": "Trackopedia: Tunnel",
+    "sourceUrl": "",
+    "grund": "LF14 neu geschrieben, Bild passt (Tunnel)."
+  },
+  "LF14-Q14": {
+    "question": "Was ist eine einfache Kreuzungsweiche (EKW)?",
+    "choices": [
+      "Kreuzung, an der in einer Richtung abgezweigt werden kann",
+      "Kreuzung, an der in beide Richtungen abgezweigt werden kann",
+      "Kreuzung ohne jede Abzweigmöglichkeit",
+      "Zwei Weichen mit gemeinsamem Herzstück"
+    ],
+    "explanation": "Die EKW ist eine Kreuzung mit einer Verbindungsmöglichkeit (drei Fahrwege). Bei der DKW kann in beide Richtungen abgezweigt werden (vier Fahrwege).",
+    "source": "Trackopedia: Kreuzungsweichen",
+    "sourceUrl": "",
+    "grund": "LF14 neu geschrieben, Bild entfernt (Sinnbild passte nicht).",
+    "imageKey": null
+  },
+  "LF14-Q15": {
+    "question": "Was ist für Anschluss- und Industriegleise typisch?",
+    "choices": [
+      "Enge Bögen und niedrige Geschwindigkeiten",
+      "Hohe Geschwindigkeiten über 200 km/h",
+      "Immer Feste Fahrbahn statt Schotter",
+      "Keine Weichen und keine Kreuzungen"
+    ],
+    "explanation": "Industriegleise haben oft enge Radien, niedrige Geschwindigkeiten und teils schwere Lasten. Sie liegen manchmal auch in Hallen oder in Straßen (Rillenschienen).",
+    "source": "Trackopedia: Anschlussgleise",
+    "sourceUrl": "",
+    "grund": "LF14 neu geschrieben."
+  },
+  "LF14-Q16": {
+    "question": "Wo werden Rillenschienen eingesetzt?",
+    "choices": [
+      "In Straßen und gepflasterten Flächen",
+      "Auf Hochgeschwindigkeitsstrecken",
+      "In Weichen großer Fernbahnhöfe",
+      "Auf Brücken mit offener Fahrbahn"
+    ],
+    "explanation": "Die Rillenschiene hat eine eingeformte Rille für den Spurkranz. So kann sie bündig in Straße oder Pflaster liegen – typisch für Straßenbahnen und Industriegleise in Verkehrsflächen.",
+    "source": "Trackopedia: Rillenschiene",
+    "sourceUrl": "",
+    "grund": "LF14 neu geschrieben, Bild entfernt (Sinnbild passte nicht).",
+    "imageKey": null
+  },
+  "LF14-Q17": {
+    "question": "Welche Aufgabe hat ein Prellbock?",
+    "choices": [
+      "Er hält Fahrzeuge am Gleisende auf",
+      "Er verhindert das Abrollen in ein Hauptgleis",
+      "Er sichert die Weiche gegen Umstellen",
+      "Er trennt zwei Gleisstromkreise"
+    ],
+    "explanation": "Der Prellbock bildet den Abschluss eines Stumpfgleises und fängt Fahrzeuge auf, die nicht rechtzeitig halten. Das Abrollen ins Hauptgleis verhindert dagegen die Gleissperre.",
+    "source": "Trackopedia: Prellbock",
+    "sourceUrl": "",
+    "grund": "LF14 neu geschrieben, Bild entfernt (Signalfoto passte nicht).",
+    "imageKey": null
+  },
+  "LF14-Q18": {
+    "question": "Wozu dient eine Gleissperre?",
+    "choices": [
+      "Sie verhindert, dass Fahrzeuge ins Hauptgleis rollen",
+      "Sie hält Fahrzeuge am Gleisende auf",
+      "Sie sperrt das Gleis für Bauarbeiten im Fahrplan",
+      "Sie trennt zwei Gleise elektrisch"
+    ],
+    "explanation": "Die Gleissperre (eine Art Entgleisungsvorrichtung) liegt z. B. am Ende eines Nebengleises. Rollt ein Fahrzeug unbeabsichtigt los, wird es abgeleitet, bevor es ins Hauptgleis gelangt.",
+    "source": "Trackopedia: Gleissperre",
+    "sourceUrl": "",
+    "grund": "LF14 neu geschrieben."
+  },
+  "LF14-Q19": {
+    "question": "Wozu dient eine Schutzweiche?",
+    "choices": [
+      "Sie hält Fahrzeuge vom Fahrweg fern",
+      "Sie schützt Weichen vor Schnee und Eis",
+      "Sie schützt Arbeiter vor Zugfahrten",
+      "Sie schützt das Herzstück vor Verschleiß"
+    ],
+    "explanation": "Schutzweichen werden so gestellt, dass Fahrzeuge aus Nachbargleisen nicht in den Fahrweg eines Zuges gelangen können (Flankenschutz).",
+    "source": "Trackopedia: Flankenschutz",
+    "sourceUrl": "",
+    "grund": "LF14 neu geschrieben, Bild entfernt (Signalfoto passte nicht).",
+    "imageKey": null
+  },
+  "LF14-Q20": {
+    "question": "Was ist ein Isolierstoß?",
+    "choices": [
+      "Stoß, der Gleisabschnitte elektrisch trennt",
+      "Stoß mit besonders breiter Dehnlücke",
+      "Stoß zwischen Holz- und Betonschwellen",
+      "Stoß, der gegen Kälte gedämmt ist"
+    ],
+    "explanation": "Isolierstöße trennen die Schienen elektrisch (isolierende Laschen und Zwischenlagen). Sie begrenzen Gleisstromkreise bzw. Freimeldeabschnitte.",
+    "source": "Trackopedia: Isolierstoß",
+    "sourceUrl": "",
+    "grund": "LF14 neu geschrieben."
+  },
+  "LF14-Q21": {
+    "question": "Was ist am Gleis auf beweglichen Brücken (Klapp-, Dreh-, Hubbrücke) besonders?",
+    "choices": [
+      "Die Schienen müssen an den Brückenenden getrennt und gesichert sein",
+      "Das Gleis muss immer als Feste Fahrbahn gebaut sein",
+      "Auf der Brücke dürfen keine Schwellen liegen",
+      "Die Brücke darf nur nachts befahren werden"
+    ],
+    "explanation": "Damit die Brücke sich öffnen kann, sind die Schienen an den Enden getrennt. Beim Schließen müssen sie genau ausgerichtet und verriegelt sein – das ist mit der Signaltechnik abhängig gemacht.",
+    "source": "Trackopedia: Bewegliche Brücken",
+    "sourceUrl": "",
+    "grund": "LF14 neu geschrieben, Bild passt (bewegliche Brücke)."
+  },
+  "LF14-Q22": {
+    "question": "Was ist bei Gleisarbeiten an einem Bahnübergang zusätzlich zu beachten?",
+    "choices": [
+      "Die Absicherung des Straßenverkehrs",
+      "Die Kilometrierung der Nachbarstrecke",
+      "Der Fahrplan der Straßenbahn",
+      "Die Farbe der Bahnübergangsplatten"
+    ],
+    "explanation": "Am Bahnübergang wird auch in den Straßenverkehr eingegriffen. Dafür braucht es eine verkehrsrechtliche Anordnung und Verkehrssicherung (Schilder, Absperrungen, Umleitung).",
+    "source": "StVO § 45; RSA",
+    "sourceUrl": "",
+    "grund": "LF14 neu geschrieben, Bild passt (Bahnübergang)."
+  },
+  "LF14-Q23": {
+    "question": "Warum entstehen am Übergang vom Damm auf eine Brücke oft Lagefehler?",
+    "choices": [
+      "Weil die Steifigkeit des Untergrunds sprunghaft wechselt",
+      "Weil auf der Brücke andere Schienen liegen",
+      "Weil Brücken immer überhöht sind",
+      "Weil dort die Kilometrierung wechselt"
+    ],
+    "explanation": "Die Brücke ist steif, der Damm gibt nach. An diesem Steifigkeitssprung entstehen Setzungen und Lagefehler. Abhilfe: Übergangsbereiche (Hinterfüllung, besohlte Schwellen, Übergangsplatten).",
+    "source": "Trackopedia: Übergangsbereiche",
+    "sourceUrl": "",
+    "grund": "LF14 neu geschrieben, Bild passt (Brücke)."
+  },
+  "LF14-Q24": {
+    "question": "Wozu werden Unterschottermatten eingebaut?",
+    "choices": [
+      "Zur Dämpfung von Erschütterungen und Körperschall",
+      "Zur Entwässerung des Schotterbetts",
+      "Zur elektrischen Isolierung der Schienen",
+      "Zur Erhöhung des Querverschiebewiderstands"
+    ],
+    "explanation": "Unterschottermatten liegen unter dem Schotter. Sie dämpfen Erschütterungen und Körperschall (z. B. neben Wohnhäusern, in Tunneln) und schonen den Schotter auf steifem Untergrund.",
+    "source": "Trackopedia: Unterschottermatten",
+    "sourceUrl": "",
+    "grund": "LF14 neu geschrieben, Bild entfernt (Sinnbild passte nicht).",
+    "imageKey": null
+  }
+}

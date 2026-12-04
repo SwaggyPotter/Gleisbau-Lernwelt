@@ -24,9 +24,13 @@
         <form (ngSubmit)="submit()">
           <ion-input
             class="field"
-            label="E-Mail"
+            label="E-Mail oder Nutzername"
             labelPlacement="stacked"
-            type="email"
+            type="text"
+            inputmode="email"
+            autocapitalize="off"
+            autocorrect="off"
+            spellcheck="false"
             [(ngModel)]="email"
             name="email"
             required
@@ -41,9 +45,10 @@
             name="password"
             required
             autocomplete="current-password"
-          ></ion-input>
+          ><ion-input-password-toggle slot="end"></ion-input-password-toggle></ion-input>
 
           <p class="fehler" *ngIf="fehler">{{ fehler }}</p>
+          <p class="hinweis" *ngIf="fehler">Tipp: Mit dem Auge-Symbol siehst du das Passwort. Der Browser trägt hier manchmal das Seiten-Passwort ein – für den Admin-Zugang gilt ein eigenes Passwort.</p>
 
           <ion-button expand="block" type="submit" [disabled]="busy">{{ busy ? 'Bitte warten…' : 'Anmelden' }}</ion-button>
         </form>

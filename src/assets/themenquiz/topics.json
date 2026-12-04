@@ -21,7 +21,7 @@
     "topicId": "schwellen",
     "title": "Schwellen",
     "description": "Aufgabe, Arten, Lastverteilung und Spurhaltung",
-    "questionCount": 22
+    "questionCount": 34
   },
   {
     "topicId": "bettung",
@@ -33,7 +33,7 @@
     "topicId": "kleineisen",
     "title": "Schienenbefestigung und Kleineisen",
     "description": "Bestandteile, Spannklemme, Zwischenlage, Rippenplatte",
-    "questionCount": 25
+    "questionCount": 39
   },
   {
     "topicId": "handwerkzeuge",

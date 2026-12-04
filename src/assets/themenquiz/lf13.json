@@ -4,343 +4,341 @@
   "questions": [
     {
       "id": "LF13-Q1",
-      "question": "Wozu dient eine Weiche?",
+      "question": "Was ist bei Arbeiten an der Zungenvorrichtung besonders gefährlich?",
       "choices": [
-        "Zum Wechseln der Fahrtrichtung zwischen Gleisen",
-        "Zur Entwaesserung",
-        "Zur Bremsung",
-        "Zur Stromversorgung"
+        "Quetschen zwischen Zunge und Backenschiene beim Umstellen",
+        "Stromschlag durch die Weichenheizung bei Regen",
+        "Verbrennung an der Schiene im Sommer",
+        "Ausrutschen auf gefetteten Gleitstühlen"
       ],
       "correctIndex": 0,
-      "explanation": "Weichen verbinden Gleise und ermoeglichen das sichere Abzweigen von Fahrzeugen.",
-      "source": "Weiche (Wikipedia)",
-      "sourceUrl": "https://de.wikipedia.org/wiki/Weiche_(Schienenverkehr)"
+      "explanation": "Stellt die Weiche um, schlägt die Zunge mit großer Kraft an die Backenschiene. Hände, Füße oder Werkzeug dazwischen werden gequetscht. Deshalb muss die Weiche vor Arbeiten gegen Umstellen gesichert sein.",
+      "source": "DGUV Information 201-021",
+      "sourceUrl": ""
     },
     {
       "id": "LF13-Q2",
-      "question": "Wodurch unterscheiden sich Weichenarten hauptsaechlich?",
+      "question": "Was muss vor Arbeiten an einer Weiche im Betriebsgleis geschehen?",
       "choices": [
-        "Bauform und Abzweigwinkel",
-        "Farbe",
-        "Schienenlaenge",
-        "Schotterart"
+        "Den Fahrdienstleiter nur telefonisch informieren",
+        "Weiche sperren und gegen Umstellen sichern",
+        "Weiche in Grundstellung bringen, dann arbeiten",
+        "Den Weichenantrieb komplett ausbauen"
       ],
-      "correctIndex": 0,
-      "explanation": "Bauform und Geometrie bestimmen Funktion und Einsatzbereich der Weiche.",
-      "source": "Weichenarten :: Trackopedia",
-      "sourceUrl": "https://www.trackopedia.com/lexikon/infrastruktur/weiche/weichenarten"
+      "correctIndex": 1,
+      "explanation": "Vor Arbeiten wird die Weiche in Abstimmung mit dem Fahrdienstleiter gesperrt und gegen Umstellen gesichert, damit sie weder befahren noch umgestellt werden kann.",
+      "source": "Ril 132.0118; DGUV Regel 101-024",
+      "sourceUrl": ""
     },
     {
       "id": "LF13-Q3",
-      "question": "Welche Teile einer Weiche sind beweglich?",
+      "question": "Warum verschleißt das starre Herzstück besonders stark?",
       "choices": [
-        "Zungen",
-        "Herzstueck",
-        "Backenschienen",
-        "Schwellen"
+        "Weil dort die Zungen dauernd anschlagen",
+        "Weil dort die Züge im Abzweig bremsen",
+        "Weil die Räder über die Lücke rollen und schlagen",
+        "Weil die Weichenheizung den Stahl erweicht"
       ],
-      "correctIndex": 0,
-      "explanation": "Die Zungen sind beweglich und legen den Fahrweg fest.",
-      "source": "Weiche (Wikipedia)",
-      "sourceUrl": "https://de.wikipedia.org/wiki/Weiche_(Schienenverkehr)"
+      "correctIndex": 2,
+      "explanation": "An der führungslosen Stelle springt das Rad von der Flügelschiene auf die Herzstückspitze. Diese Radstöße verursachen Verschleiß, Grate und Ausbrüche.",
+      "source": "Trackopedia: Herzstück",
+      "sourceUrl": "",
+      "imageKey": "foto:F013"
     },
     {
       "id": "LF13-Q4",
-      "question": "Warum muessen Zungen vollstaendig anliegen?",
+      "question": "Wie werden verschlissene Herzstücke häufig instand gesetzt?",
       "choices": [
-        "Sonst besteht Entgleisungsgefahr",
-        "Nur wegen Geraeusch",
-        "Nur wegen Optik",
-        "Das ist egal"
+        "Durch Unterlegen dickerer Zwischenlagen",
+        "Durch Verschieben der Herzstückspitze",
+        "Durch Einbau eines Radlenkers mit Übermaß",
+        "Durch Auftragschweißen und Schleifen"
       ],
-      "correctIndex": 0,
-      "explanation": "Fehlende Zungenanlage fuehrt zu einer sicherheitskritischen Fehlleitung des Radsatzes.",
-      "source": "Weichenstörungen",
-      "sourceUrl": "https://www.gartenbahn-toffeholz.ch/weichenstoerungen.html"
+      "correctIndex": 3,
+      "explanation": "Abgefahrene Bereiche werden durch Auftragschweißen wieder aufgebaut und anschließend auf Profil geschliffen. Ist der Verschleiß zu groß, wird das Herzstück getauscht.",
+      "source": "Trackopedia: Weicheninstandhaltung",
+      "sourceUrl": ""
     },
     {
       "id": "LF13-Q5",
-      "question": "Was erfolgt nach dem Stopfen einer Weiche?",
+      "question": "Was macht die Weichenheizung?",
       "choices": [
-        "Vermessen und Einstellen",
-        "Ausbau",
-        "Asphaltieren",
-        "Lackieren"
+        "Sie hält Zungen und Verschlüsse frei von Eis und Schnee",
+        "Sie bringt die Schienen auf Neutraltemperatur",
+        "Sie trocknet den Schotter unter der Weiche",
+        "Sie wärmt die Herzstückspitze für das Schweißen vor"
       ],
       "correctIndex": 0,
-      "explanation": "Nach dem Stopfen folgt die geometrische Kontrolle und die korrekte Einstellung.",
-      "source": "Instandhaltung Gleisen/Weichen",
-      "sourceUrl": "https://aktiv-gleisbau.de/instandhaltung-von-gleisen-und-weichen/"
+      "explanation": "Die Weichenheizung (meist elektrisch) wärmt Backenschienen und Gleitstühle, damit die Zungen bei Schnee und Eis sicher umstellen und anliegen.",
+      "source": "Trackopedia: Weichenheizung",
+      "sourceUrl": ""
     },
     {
       "id": "LF13-Q6",
-      "question": "Warum sind Weichen wartungsintensiver als Regelgleise?",
+      "question": "Warum müssen die Gleitstühle sauber und gängig sein?",
       "choices": [
-        "Viele bewegliche und stark belastete Teile",
-        "Wegen ihrer Laenge",
-        "Wegen der Schotterfarbe",
-        "Wegen ihrer Lage"
+        "Sonst wird die Spurweite in der Weiche zu groß",
+        "Sonst erreicht die Zunge die Endlage nicht",
+        "Sonst rosten die Zungen an der Backenschiene fest",
+        "Sonst verschleißt das Herzstück schneller"
       ],
-      "correctIndex": 0,
-      "explanation": "Mechanik und konzentrierte Lasten erzeugen mehr Verschleiss und mehr Einstellbedarf.",
-      "source": "Bewegliche Herzstücke stark belastet durch Züge, regelmäßige Wartung notwendig für sich…",
-      "sourceUrl": "https://de.wikipedia.org/wiki/Weiche_(Schienenverkehr)"
+      "correctIndex": 1,
+      "explanation": "Verschmutzte oder trockene Gleitstühle erhöhen die Reibung. Der Antrieb braucht mehr Kraft, die Zunge läuft eventuell nicht ganz an – die Weiche meldet eine Störung.",
+      "source": "Trackopedia: Zungenvorrichtung",
+      "sourceUrl": "",
+      "imageKey": "foto:F037"
     },
     {
       "id": "LF13-Q7",
-      "question": "Was ist ein besonders gefaehrlicher Weichenfehler?",
+      "question": "Was versteht man unter einer Stellprobe nach Arbeiten an einer Weiche?",
       "choices": [
-        "Nicht anliegende Zunge",
-        "Saubere Schwellen",
-        "Neue Schrauben",
-        "Korrekte Lage"
+        "Das Messen der Spurweite vor der Weiche",
+        "Das probeweise Befahren mit einem Bauzug",
+        "Probeweises Umstellen und Prüfen der Endlagen",
+        "Das Prüfen der Leitweite am Herzstück"
       ],
-      "correctIndex": 0,
-      "explanation": "Eine nicht anliegende Zunge kann unmittelbar zur Entgleisung fuehren.",
-      "source": "swetzel.ch, Fachartikel Weichenfehler (eigene Zusammenfassung)",
-      "sourceUrl": "https://www.swetzel.ch/fahrztech/schiewei/schiewei.html"
+      "correctIndex": 2,
+      "explanation": "Bei der Stellprobe wird die Weiche in beide Lagen umgestellt. Es wird geprüft, ob die Zungen sauber anliegen, der Verschluss greift und das Stellwerk die Endlage meldet.",
+      "source": "Trackopedia: Weicheninstandhaltung",
+      "sourceUrl": ""
     },
     {
       "id": "LF13-Q8",
-      "question": "Warum sind Weichenarbeiten besonders gefaehrlich?",
+      "question": "Was hat eine Weichenstopfmaschine, was einer reinen Streckenstopfmaschine fehlt?",
       "choices": [
-        "Bewegliche Teile und hohe Sicherheitsrelevanz",
-        "Wegen der Farbe",
-        "Wegen der Laenge",
-        "Wegen des Schotters"
+        "Einen Pflug zum Profilieren",
+        "Eine Siebanlage für den Schotter",
+        "Ein Messsystem für die Höhenlage",
+        "Schwenkbare Aggregate und Zusatzhebung"
       ],
-      "correctIndex": 0,
-      "explanation": "Stellbewegungen, Quetschstellen und betriebliche Wirkung machen Weichenarbeiten besonders kritisch.",
-      "source": "Bewegliche Teile erfordern besondere Aufmerksamkeit wegen hoher Sicherheitsrelevanz",
-      "sourceUrl": "https://de.wikipedia.org/wiki/Weiche_(Schienenverkehr)"
+      "correctIndex": 3,
+      "explanation": "Weichenstopfmaschinen (Universalstopfmaschinen) haben seitlich verschiebbare und schwenkbare Stopfaggregate, um auch an schrägen Schwellen und im Zweiggleis zu stopfen, und eine Zusatzhebeeinrichtung für das Zweiggleis. Ein Messsystem für die Gleislage haben auch Streckenstopfmaschinen.",
+      "source": "Plasser & Theurer: Weichenstopfmaschinen",
+      "sourceUrl": ""
     },
     {
       "id": "LF13-Q9",
-      "question": "Was wird bei der Weichenpruefung kontrolliert?",
+      "question": "Warum wird beim Stopfen einer Weiche das Zweiggleis mit angehoben?",
       "choices": [
-        "Zungenlage, Spurweite und Herzstueckbereich",
-        "Nur Farbe",
-        "Nur Schotter",
-        "Nur Schwellen"
+        "Weil die langen Schwellen beide Gleise tragen",
+        "Weil das Zweiggleis immer überhöht ist",
+        "Weil das Zweiggleis höher liegen muss",
+        "Weil das Zweiggleis schneller befahren wird"
       ],
       "correctIndex": 0,
-      "explanation": "Diese Pruefpunkte gehoeren zu den zentralen sicherheitsrelevanten Kontrollen.",
-      "source": "Zungenlage, Spurweite und Herzstueckbereich sind zentrale Prüfpunkte",
-      "sourceUrl": "https://bharatforge.eu/artikel/aufbau-einer-weiche-praezision-und-sicherheit-in-jedem-bauteil/"
+      "explanation": "Die langen Weichenschwellen tragen Stamm- und Zweiggleis. Hebt man nur das Stammgleis an, verwinden sich die Schwellen und im Zweiggleis entstehen Höhenfehler.",
+      "source": "Plasser & Theurer: Weichenstopfen",
+      "sourceUrl": ""
     },
     {
       "id": "LF13-Q10",
-      "question": "Welche Aussage ueber Weichen ist korrekt?",
+      "question": "In der Endlage ist zwischen Zunge und Backenschiene ein Spalt. Was gilt?",
       "choices": [
-        "Weichen ermoeglichen Richtungswechsel",
-        "Weichen dienen nur der Entwaesserung",
-        "Weichen bremsen Zuege",
-        "Weichen ersetzen Signale"
+        "Normal – der Spalt schließt sich beim Überfahren",
+        "Fehler – die Weiche darf so nicht befahren werden",
+        "Normal – der Spalt dient der Entwässerung",
+        "Fehler – aber nur bei Schnee gefährlich"
       ],
-      "correctIndex": 0,
-      "explanation": "Die Hauptfunktion ist das sichere Fuehren in unterschiedliche Fahrwege.",
-      "source": "Weichen ermöglichen Richtungswechsel vom Haupt- auf das Nebengleis",
-      "sourceUrl": "https://www.trackopedia.com/lexikon/infrastruktur/weiche/weichenfahrbahn"
+      "correctIndex": 1,
+      "explanation": "Die anliegende Zunge muss dicht an der Backenschiene liegen. Ein Spalt kann z. B. durch Schotter, Eis oder falsche Einstellung entstehen – Entgleisungsgefahr.",
+      "source": "Trackopedia: Zungenvorrichtung",
+      "sourceUrl": ""
     },
     {
       "id": "LF13-Q11",
-      "question": "Welche Aussage zu Zungen stimmt?",
+      "question": "Was ist eine häufige Ursache, wenn eine Zunge nicht anliegt?",
       "choices": [
-        "Zungen sind bewegliche Teile",
-        "Zungen sind fest verschweisst",
-        "Zungen ersetzen das Herzstueck",
-        "Zungen sind nur Deko"
+        "Eine zu niedrige Schienentemperatur",
+        "Ein zu großer Schwellenabstand",
+        "Fremdkörper wie Schotter oder Eis",
+        "Eine zu weite Spur im Herzstück"
       ],
-      "correctIndex": 0,
-      "explanation": "Zungen bewegen sich in Endlagen und bestimmen den gewaehlten Fahrweg.",
-      "source": "Weiche-Aufbau",
-      "sourceUrl": "https://de.wikipedia.org/wiki/Weiche_(Schienenverkehr)"
+      "correctIndex": 2,
+      "explanation": "Schottersteine, Eis oder Gegenstände zwischen Zunge und Backenschiene verhindern die Anlage. Deshalb wird die Zungenvorrichtung regelmäßig gesäubert.",
+      "source": "Trackopedia: Weichenstörungen",
+      "sourceUrl": ""
     },
     {
       "id": "LF13-Q12",
-      "question": "Warum sind Herzstuecke ein Fokus der Instandhaltung?",
+      "question": "Was kann passieren, wenn der Radlenker stark verschlissen ist?",
       "choices": [
-        "Sie sind stark verschleissbelastet",
-        "Sie sind immer unbenutzt",
-        "Sie tragen keine Last",
-        "Sie haben nur optische Funktion"
+        "Die Zunge kann nicht mehr umgestellt werden",
+        "Die Flügelschiene bricht unter der Radlast",
+        "Die Spurweite vor der Weiche wird zu klein",
+        "Der Spurkranz kann gegen die Herzstückspitze laufen"
       ],
-      "correctIndex": 0,
-      "explanation": "Im Herzstueckbereich wirken hohe dynamische Lasten und Kontaktbeanspruchungen.",
-      "source": "Weichenkomponenten",
-      "sourceUrl": "https://www.vossloh.com/de/produkte/weichenkomponenten"
+      "correctIndex": 3,
+      "explanation": "Der Radlenker führt den Radsatz an der führungslosen Stelle. Ist er verschlissen, ist die Führung ungenau – der Spurkranz kann die Spitze treffen oder die falsche Rille nehmen.",
+      "source": "Trackopedia: Herzstück",
+      "sourceUrl": ""
     },
     {
       "id": "LF13-Q13",
-      "question": "Welche Abweichung ist akut gefaehrlich?",
+      "question": "Welche Maße prüft man am Herzstück?",
       "choices": [
-        "Nicht anliegende Zungen",
-        "Neue Kleineisen",
-        "Saubere Schienen",
-        "Frischer Schotter"
+        "Rillenweiten und Leitweite",
+        "Zungenaufschlag und Spaltweite",
+        "Spurweite und Pfeilhöhe",
+        "Schwellenabstand und Bettungsdicke"
       ],
       "correctIndex": 0,
-      "explanation": "Nicht anliegende Zungen sind ein klassischer Entgleisungsgrund.",
-      "source": "Weiche-Aufbau",
-      "sourceUrl": "https://de.wikipedia.org/wiki/Weiche_(Schienenverkehr)"
+      "explanation": "Am Herzstück werden die Rillenweiten (Herzstück, Radlenker) und die Leitweite geprüft. Sie stellen sicher, dass der Radsatz sicher geführt wird.",
+      "source": "Ril 820; Trackopedia",
+      "sourceUrl": ""
     },
     {
       "id": "LF13-Q14",
-      "question": "Welche Aussage zur Weichenwartung trifft zu?",
+      "question": "Wozu dient das Leitmaß bzw. die Leitweite am Herzstück?",
       "choices": [
-        "Weichen haben hoeheren Wartungsaufwand",
-        "Weichen sind wartungsfrei",
-        "Nur Schotter wird gewartet",
-        "Wartung ist nur bei Neubau noetig"
+        "Damit die Weiche schneller umgestellt werden kann",
+        "Damit der Radsatz an der Lücke sicher geführt wird",
+        "Damit die Zunge vollständig an der Backe anliegt",
+        "Damit die Spurweite im Zweiggleis stimmt"
       ],
-      "correctIndex": 0,
-      "explanation": "Bewegliche Teile und Lastwechsel erfordern engmaschige Pflege.",
-      "source": "Instandhaltung-Weichen",
-      "sourceUrl": "https://www.dzsf.bund.de/SharedDocs/Standardartikel/DZSF/Projekte/Projekt_174_Weichen.html"
+      "correctIndex": 1,
+      "explanation": "Das Leitmaß beschreibt den Abstand zwischen Radlenker und Herzstückspitze. Stimmt es, wird das Rad auf der Gegenseite so geführt, dass der Spurkranz die Spitze nicht trifft.",
+      "source": "Trackopedia: Herzstück",
+      "sourceUrl": ""
     },
     {
       "id": "LF13-Q15",
-      "question": "Welche Aufgabe hat die Stellvorrichtung?",
+      "question": "Welche Aufgabe hat der Weichenantrieb?",
       "choices": [
-        "Sie bewegt die Zungen",
-        "Sie ersetzt das Herzstueck",
-        "Sie misst nur die Spurweite",
-        "Sie dient nur der Beleuchtung"
+        "Er hält nur die Zunge in der Endlage fest",
+        "Er meldet die Endlage, umgestellt wird von Hand",
+        "Er stellt die Zungen in die gewünschte Lage um",
+        "Er hebt die Zunge beim Umstellen an"
       ],
-      "correctIndex": 0,
-      "explanation": "Die Stellvorrichtung stellt die Endlage her und fixiert den Fahrweg.",
-      "source": "Weiche-Aufbau",
-      "sourceUrl": "https://de.wikipedia.org/wiki/Weiche_(Schienenverkehr)"
+      "correctIndex": 2,
+      "explanation": "Der Weichenantrieb (meist elektrisch, vom Stellwerk gesteuert) bewegt die Zungen in die gewünschte Endlage und meldet sie zurück.",
+      "source": "Trackopedia: Weichenantrieb",
+      "sourceUrl": ""
     },
     {
       "id": "LF13-Q16",
-      "question": "Was bewirkt Stopfen im Weichenbereich?",
+      "question": "Was bedeutet es, wenn eine Weiche „aufgefahren“ wird?",
       "choices": [
-        "Die Weichenlage wird eingestellt",
-        "Nur die Farbe wird verbessert",
-        "Die Zungen werden ersetzt",
-        "Der Betrieb wird beschleunigt"
+        "Nach Arbeiten zum ersten Mal wieder befahren",
+        "Mit zu hoher Geschwindigkeit befahren",
+        "Von einem schweren Bauzug langsam befahren",
+        "Vom Herzstück her gegen falsch liegende Zungen befahren"
       ],
-      "correctIndex": 0,
-      "explanation": "Stopfarbeiten stabilisieren Tragverhalten und Geometrie der Weiche.",
-      "source": "Wikipedia - Stopfen Gleisbau (2024)",
-      "sourceUrl": "https://de.wikipedia.org/wiki/Stopfen_(Gleisbau)"
+      "correctIndex": 3,
+      "explanation": "Beim Auffahren fährt ein Fahrzeug vom Herzstück her in die Weiche, obwohl die Zungen für den anderen Fahrweg liegen. Die Räder drücken die Zungen auf – Antrieb und Verschluss können beschädigt werden.",
+      "source": "Trackopedia: Weichen",
+      "sourceUrl": ""
     },
     {
       "id": "LF13-Q17",
-      "question": "Welche Folge koennen Weichenfehler haben?",
+      "question": "Was ist nach dem Auffahren einer Weiche zu tun?",
       "choices": [
-        "Sie gefaehrden den Betrieb",
-        "Sie verbessern den Fahrkomfort",
-        "Sie reduzieren immer Wartung",
-        "Sie sind rein optisch"
+        "Nicht mehr befahren, melden und prüfen lassen",
+        "Weiche einfach zurückstellen und weiterfahren",
+        "Langsam weiterfahren und später melden",
+        "Nichts, moderne Weichen sind auffahrbar"
       ],
       "correctIndex": 0,
-      "explanation": "Fehler an Weichen haben direkte Auswirkung auf Betriebssicherheit und Verfuegbarkeit.",
-      "source": "BEU - Bundesstelle für Eisenbahnunfalluntersuchung (2026)",
-      "sourceUrl": "https://www.eisenbahn-unfalluntersuchung.de/"
+      "explanation": "Eine aufgefahrene Weiche kann beschädigt sein (Antrieb, Verschluss, Zungen). Sie darf erst wieder befahren werden, wenn sie geprüft und freigegeben ist.",
+      "source": "Ril 408; Trackopedia",
+      "sourceUrl": ""
     },
     {
       "id": "LF13-Q18",
-      "question": "Welche Aussage zu Sicherungsmassnahmen ist richtig?",
+      "question": "Warum werden Weichen geschliffen?",
       "choices": [
-        "Sicherung gegen Zugverkehr ist Pflicht",
-        "Sicherung ist optional",
-        "Nur nachts sichern",
-        "Nur bei Regen sichern"
+        "Um die Zungen dünner und beweglicher zu machen",
+        "Um das Profil wiederherzustellen und Grate zu entfernen",
+        "Um Rost für die Gleisstromkreise zu entfernen",
+        "Um die Spurweite in der Weiche nachzustellen"
       ],
-      "correctIndex": 0,
-      "explanation": "Arbeiten an Weichen duerfen nur mit wirksamer Sicherung ausgefuehrt werden.",
-      "source": "DGUV - Regelwerk Gleisbau (2026)",
-      "sourceUrl": "https://www.dguv.de/fb-bauwesen/sachgebiete/gleisbauarbeiten/regelwerk_gleisbau/index.jsp"
+      "correctIndex": 1,
+      "explanation": "Durch Schleifen werden Riffeln, Grate und Profilfehler an Zungen, Herzstück und Schienen beseitigt. Das verlängert die Lebensdauer und verbessert den Lauf.",
+      "source": "Trackopedia: Schienenschleifen",
+      "sourceUrl": ""
     },
     {
       "id": "LF13-Q19",
-      "question": "Welche Rolle hat die Dokumentation?",
+      "question": "Was ist ein Grat an Zunge oder Herzstück?",
       "choices": [
-        "Sie ist sicherheitsrelevant",
-        "Sie ist nur freiwillig",
-        "Sie ersetzt die Pruefung",
-        "Sie hat keine Wirkung"
+        "Ein Riss quer durch den Schienenkopf",
+        "Eine Rostschicht an der Fahrkante",
+        "Überwalzter Stahl, der seitlich übersteht",
+        "Ein Ausbruch aus der Fahrfläche"
       ],
-      "correctIndex": 0,
-      "explanation": "Messwerte und Protokolle sichern Nachweis, Rueckverfolgbarkeit und Abnahme.",
-      "source": "DGUV - Arbeiten im Bereich von Gleisen (2026)",
-      "sourceUrl": "https://www.dguv.de/fb-bauwesen/sachgebiete/gleisbauarbeiten/index.jsp"
+      "correctIndex": 2,
+      "explanation": "Unter den Rädern wird Stahl zur Seite gewalzt und steht als Grat über. Grate können die Zungenanlage stören und abplatzen – sie werden abgeschliffen.",
+      "source": "Trackopedia: Weicheninstandhaltung",
+      "sourceUrl": ""
     },
     {
       "id": "LF13-Q20",
-      "question": "Wozu dienen Radlenker?",
+      "question": "Wie ist eine stark abgefahrene Zungenspitze zu bewerten?",
       "choices": [
-        "Sie sichern den Radsatzlauf",
-        "Sie bremsen den Zug",
-        "Sie ersetzen Schotter",
-        "Sie bewegen die Zungen"
+        "Unkritisch, solange die Weiche umstellt",
+        "Ein Schönheitsfehler ohne Folgen",
+        "Unkritisch, weil der Radlenker führt",
+        "Gefährlich – bearbeiten oder tauschen"
       ],
-      "correctIndex": 0,
-      "explanation": "Radlenker fuehren die Radsatzlage im kritischen Bereich der Weiche.",
-      "source": "Wikipedia - Weichen-Radlenker Funktion (2026)",
-      "sourceUrl": "https://de.wikipedia.org/wiki/Weiche_(Schienenverkehr)"
+      "correctIndex": 3,
+      "explanation": "Ist die Zungenspitze abgefahren, kann der Spurkranz auf die Zunge auflaufen. Wird das Grenzmaß erreicht, muss die Zunge bearbeitet oder getauscht werden.",
+      "source": "Ril 821; Trackopedia",
+      "sourceUrl": ""
     },
     {
       "id": "LF13-Q21",
-      "question": "Warum sind lose Kleineisen kritisch?",
+      "question": "Warum sind lose Kleineisen in einer Weiche besonders kritisch?",
       "choices": [
-        "Sie beeintraechtigen die sichere Spurhaltung",
-        "Sie verbessern die Lage",
-        "Sie haben keinen Einfluss",
-        "Sie sind gewollt"
+        "Spurweite und Lage können sich verändern",
+        "Die Weiche lässt sich nicht mehr stopfen",
+        "Die Weichenheizung verliert den Kontakt",
+        "Die Weiche wird schwerer umstellbar"
       ],
       "correctIndex": 0,
-      "explanation": "Lockere Befestigungen koennen Lagefehler und weitere Schaeden verursachen.",
-      "source": "lueke-gleisbau.de",
-      "sourceUrl": "https://www.lueke-gleisbau.de/",
-      "imageKey": "q-lf13-railway-signals-and-switches-in-cianjur"
+      "explanation": "Lose Befestigungen lassen Schienen und Zungen arbeiten – Spurweite und Lage verändern sich, die Zungenanlage kann gestört werden.",
+      "source": "Trackopedia: Weicheninstandhaltung",
+      "sourceUrl": ""
     },
     {
       "id": "LF13-Q22",
-      "question": "Was ist nach dem Einbau einer Weiche erforderlich?",
+      "question": "Was ist nach dem Einbau oder Umbau einer Weiche erforderlich?",
       "choices": [
-        "Vermessen und pruefen",
-        "Nur reinigen",
-        "Ohne Kontrolle freigeben",
-        "Nur fotografieren"
+        "Eine Probefahrt mit dem Bauzug genügt",
+        "Prüfung, Stellprobe und Dokumentation",
+        "Stopfen genügt, geprüft wird später",
+        "Die Freigabe durch den Bauleiter genügt"
       ],
-      "correctIndex": 0,
-      "explanation": "Ohne geometrische und funktionale Pruefung ist keine sichere Inbetriebnahme moeglich.",
-      "source": "petersrail.eu – weicheninspektion",
-      "sourceUrl": "https://www.petersrail.eu/weicheninspektion/",
-      "imageKey": "q-lf13-railway-signals-and-switches-in-cianjur"
+      "correctIndex": 1,
+      "explanation": "Vor der Freigabe werden Maße, Lage und Stellfunktion geprüft, eine Stellprobe gemacht und alles dokumentiert.",
+      "source": "Ril 820; Trackopedia",
+      "sourceUrl": ""
     },
     {
       "id": "LF13-Q23",
       "question": "Wie sind Arbeiten unter Betrieb im Weichenbereich einzuordnen?",
       "choices": [
-        "Sie sind risikoreich",
-        "Sie sind immer ungefaehrlich",
-        "Sie brauchen keine Abstimmung",
-        "Sie sind nur Theorie"
+        "Ungefährlich, weil Weichen langsam befahren werden",
+        "Gefährlich nur im abzweigenden Strang",
+        "Sehr gefährlich – nur mit festgelegter Sicherung",
+        "Mit Selbstsicherung immer ausreichend gesichert"
       ],
-      "correctIndex": 0,
-      "explanation": "Betrieb, Zeitdruck und Bewegungen der Weiche erhoehen das Risiko deutlich.",
-      "source": "dguv.de – index",
-      "sourceUrl": "https://www.dguv.de/fb-bauwesen/sachgebiete/gleisbauarbeiten/faq/index.jsp",
-      "imageKey": "q-lf13-railway-signals-and-switches-in-cianjur"
+      "correctIndex": 2,
+      "explanation": "Im Weichenbereich kreuzen Fahrwege, Fahrzeuge kommen aus mehreren Richtungen, Zungen können umstellen. Arbeiten gehen nur mit Sicherung nach Sicherungsplan.",
+      "source": "DGUV Information 201-021",
+      "sourceUrl": ""
     },
     {
       "id": "LF13-Q24",
-      "question": "Welcher Grundsatz gilt immer bei Weichenarbeiten?",
+      "question": "Was ist eine Doppelweiche (DW)?",
       "choices": [
-        "Sicherheit geht vor Geschwindigkeit",
-        "Geschwindigkeit geht vor Sicherheit",
-        "Hauptsache schnell fertig",
-        "Dokumentation ist verzichtbar"
+        "Zwei einfache Weichen mit Zwischengerade dazwischen",
+        "Eine Kreuzung mit vier Fahrwegen",
+        "Eine Weiche mit zwei Antrieben",
+        "Zwei Weichen, deren Zungenvorrichtungen ineinander liegen"
       ],
-      "correctIndex": 0,
-      "explanation": "Sicherheitsregeln haben Vorrang vor Zeitdruck und Produktionszielen.",
-      "source": "bharatforge.eu – aufbau einer weiche praezision und sicherheit in jedem bauteil",
-      "sourceUrl": "https://bharatforge.eu/artikel/aufbau-einer-weiche-praezision-und-sicherheit-in-jedem-bauteil/",
-      "imageKey": "q-lf13-railway-switches"
+      "correctIndex": 3,
+      "explanation": "Bei der Doppelweiche sind zwei Weichen so ineinander geschoben, dass ihre Zungenvorrichtungen hintereinander liegen. So entstehen drei Fahrwege auf kurzer Länge.",
+      "source": "Trackopedia: Weichenbauformen",
+      "sourceUrl": ""
     }
   ]
 }

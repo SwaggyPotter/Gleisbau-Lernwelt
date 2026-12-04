@@ -1,4 +1,5 @@
 import { pool } from './db/pool';
+import { lerntageLaden } from './lerntage';
 
 export interface AchievementDef {
   key: string;
@@ -20,6 +21,15 @@ export const ACHIEVEMENTS: AchievementDef[] = [
   { key: 'pruefung-bestanden', title: 'Bestanden', description: 'Die Prüfungssimulation mit mindestens 50 % abgeschlossen.', icon: 'checkmark-circle-outline' },
   { key: 'pruefung-90', title: 'Musterschüler', description: 'Die Prüfungssimulation mit mindestens 90 % abgeschlossen.', icon: 'star-outline' },
   { key: 'fehlerfrei-20', title: 'Fehlerfrei', description: '20 Aufgaben in einem Modul ohne einen einzigen Fehler.', icon: 'shield-checkmark-outline' },
+  // Abzeichen 2026-11-24 (Tim): Themen-Abzeichen und Tages-Serien
+  { key: 'oberbau-50', title: 'Oberbau-Kenner', description: '50 Fragen zum Oberbau richtig (Schiene, Schwellen, Kleineisen, Bettung, Spurweite).', icon: 'git-commit-outline' },
+  { key: 'kleineisen-profi', title: 'Kleineisen-Profi', description: '30 richtige Antworten bei Kleineisen (Quiz und Zusammenstellen).', icon: 'build-outline' },
+  { key: 'tage-3', title: 'Dranbleiber', description: '3 Tage am Stück gelernt.', icon: 'calendar-outline' },
+  { key: 'tage-7', title: 'Wochenserie', description: '7 Tage am Stück gelernt.', icon: 'bonfire-outline' },
+  { key: 'tage-30', title: 'Eiserne Schiene', description: '30 Tage am Stück gelernt.', icon: 'diamond-outline' },
+  // Duellmodus (2026-11-24)
+  { key: 'duell-sieg-1', title: 'Erster Duellsieg', description: 'Ein Duell gegen einen anderen Azubi gewonnen.', icon: 'flash-outline' },
+  { key: 'duell-sieg-10', title: 'Duell-Meister', description: '10 Duelle gewonnen.', icon: 'trophy-outline' },
   { key: 'baumaschinen-kenner', title: 'Baumaschinen-Kenner', description: 'Alle Baumaschinen im Bilderquiz mindestens einmal richtig erkannt.', icon: 'construct-outline' },
 ];
 
@@ -37,6 +47,8 @@ const RECHENTRAINER_KEYS = [
 ];
 const THEMENQUIZ_TOPIC_COUNT = 25;
 const BAUMASCHINEN_COUNT = 5;
+const OBERBAU_KEYS = ['themenquiz:schiene', 'themenquiz:schwellen', 'themenquiz:kleineisen', 'themenquiz:bettung', 'themenquiz:spurweite'];
+const KLEINEISEN_KEYS = ['themenquiz:kleineisen', 'zusatz:kleineisen'];
 
 export const seedAchievements = async (): Promise<void> => {
   for (const a of ACHIEVEMENTS) {
@@ -78,6 +90,14 @@ export const checkAndUnlockAchievements = async (userId: string): Promise<Achiev
     : 0;
   const baumaschinenModul = statRows.find(r => r.module_key === 'zusatz:baumaschinen');
   const baumaschinenAlle = (baumaschinenModul?.correct ?? 0) >= BAUMASCHINEN_COUNT;
+  const richtigIn = (keys: string[]) => statRows.filter(r => keys.includes(r.module_key)).reduce((s, r) => s + r.correct, 0);
+  const tage = await lerntageLaden(userId);
+  const tageSerie = Math.max(tage.serie, tage.besteSerie);
+  const { rows: duellRows } = await pool.query(
+    "SELECT count(*)::int AS n FROM duelle WHERE status = 'fertig' AND sieger = $1",
+    [userId],
+  );
+  const duellSiege = duellRows[0]?.n ?? 0;
 
   const qualifiesFor: Record<string, boolean> = {
     'erste-schritte': totalAttempts >= 1,
@@ -93,6 +113,13 @@ export const checkAndUnlockAchievements = async (userId: string): Promise<Achiev
     'pruefung-90': pruefungProzent >= 90,
     'fehlerfrei-20': perfektModul,
     'baumaschinen-kenner': baumaschinenAlle,
+    'oberbau-50': richtigIn(OBERBAU_KEYS) >= 50,
+    'kleineisen-profi': richtigIn(KLEINEISEN_KEYS) >= 30,
+    'tage-3': tageSerie >= 3,
+    'tage-7': tageSerie >= 7,
+    'tage-30': tageSerie >= 30,
+    'duell-sieg-1': duellSiege >= 1,
+    'duell-sieg-10': duellSiege >= 10,
   };
 
   const neuFreigeschaltet: AchievementDef[] = [];

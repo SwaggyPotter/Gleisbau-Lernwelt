@@ -12,12 +12,13 @@ const registrationSchema = z.object({
   password: z.string().min(8, 'Passwort muss mindestens 8 Zeichen haben'),
   // optional fallback to stay backward compatible with older clients
   fullName: z.string().min(3).max(120).optional(),
+  datenschutzVersion: z.string().max(20).optional(),
 });
 
 export const registrationRouter = Router();
 
 registrationRouter.post('/', asyncHandler(async (req, res) => {
-  const { email, key, password } = registrationSchema.parse(req.body);
+  const { email, key, password, datenschutzVersion } = registrationSchema.parse(req.body);
 
   const client = await pool.connect();
   try {
@@ -40,10 +41,10 @@ registrationRouter.post('/', asyncHandler(async (req, res) => {
     const passwordHash = await bcrypt.hash(password, 10);
 
     const { rows: userRows } = await client.query(
-      `INSERT INTO users (full_name, email, password_hash, role, year, key_used)
-       VALUES ($1, $2, $3, 'user', $4, $5)
+      `INSERT INTO users (full_name, email, password_hash, role, year, key_used, datenschutz_am, datenschutz_version)
+       VALUES ($1, $2, $3, 'user', $4, $5, CASE WHEN $6::text IS NULL THEN NULL ELSE now() END, $6)
        RETURNING id, full_name, email, role, year, key_used, created_at`,
-      [registrationKey.full_name, email, passwordHash, registrationKey.year, registrationKey.key],
+      [registrationKey.full_name, email, passwordHash, registrationKey.year, registrationKey.key, datenschutzVersion ?? null],
     );
 
     await client.query('UPDATE registration_keys SET uses = uses + 1 WHERE key = $1', [registrationKey.key]);

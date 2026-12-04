@@ -5,9 +5,10 @@ import { IonicModule } from '@ionic/angular';
 import { RouterModule } from '@angular/router';
 import { NIVELLIERLATTE_ROUTES } from './nivellierlatte.routes';
 import { NivellierlattePage } from './pages/nivellierlatte.page';
+import { MessRadComponent } from './components/mess-rad.component';
 
 @NgModule({
-  declarations: [NivellierlattePage],
+  declarations: [NivellierlattePage, MessRadComponent],
   imports: [
     CommonModule,
     FormsModule,

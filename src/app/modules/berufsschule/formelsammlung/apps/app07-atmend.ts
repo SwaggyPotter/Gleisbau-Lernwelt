@@ -12,7 +12,7 @@ const E_TEX = '2{,}1 \\cdot 10^{5}';
 const PROFILE = FORMELSAMMLUNG.profile.filter(p => p.status !== 'unklar');
 
 function bettung(): { p: number; text: string } {
-  return chance(0.5) ? { p: 100, text: 'frisch und stark verdichtet' } : { p: 70, text: 'nur locker verdichtet' };
+  return chance(0.5) ? { p: 100, text: 'eingefahren und stark verdichtet' } : { p: 70, text: 'nur locker verdichtet' };
 }
 
 function zaehler(a: number, t: number): number {

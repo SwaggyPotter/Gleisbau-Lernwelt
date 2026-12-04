@@ -4,359 +4,340 @@
   "questions": [
     {
       "id": "LF14-Q1",
-      "question": "Sonderbauformen sind ...",
+      "question": "Wozu baut man auf langen Brücken Schienenauszugsvorrichtungen ein?",
       "choices": [
-        "Gleisanlagen ausserhalb des Standardoberbaus",
-        "nur alte Gleise",
-        "nur Provisorien",
-        "stillgelegte Strecken"
+        "Sie gleichen die Längenänderung zwischen Brücke und Gleis aus",
+        "Sie fangen die Bremskräfte des Zuges vollständig auf",
+        "Sie ersetzen die Dehnfugen im Brückentragwerk",
+        "Sie trennen Brücke und Gleis elektrisch voneinander"
       ],
       "correctIndex": 0,
-      "explanation": "Sonderbauformen weichen konstruktiv oder betrieblich vom Standardoberbau ab.",
-      "source": "Oberbauformen bei Sonderbau, Stand 2026",
-      "sourceUrl": "https://www.trackopedia.com/lexikon/infrastruktur/oberbau/oberbauformen/",
-      "imageKey": "q-lf14-schwentinebruecke-der-kiel-schoenberger-"
+      "explanation": "Brücke und lückenloses Gleis dehnen sich bei Temperaturänderungen unterschiedlich. Die Schienenauszugsvorrichtung lässt eine begrenzte Längsbewegung zu, ohne dass zu große Kräfte entstehen.",
+      "source": "Trackopedia: Schienenauszugsvorrichtung",
+      "sourceUrl": ""
     },
     {
       "id": "LF14-Q2",
-      "question": "Warum sind Bahnuebergaenge besonders wartungsintensiv?",
+      "question": "Warum wird in langen Tunneln oft Feste Fahrbahn gebaut?",
       "choices": [
-        "Verkehrsbelastung und unterschiedliche Nutzung",
-        "wegen der Farbe",
-        "wegen der Laenge",
-        "wegen des Schotters"
+        "Weil Feste Fahrbahn billiger ist als Schotter",
+        "Wenig Instandhaltung in schwer zugänglichem Bereich",
+        "Weil Schotter im Tunnel nicht verdichtet werden kann",
+        "Weil sie bei Bränden nicht beschädigt wird"
       ],
-      "correctIndex": 0,
-      "explanation": "Der Uebergang zwischen Schiene und Strasse ist hoch belastet und verschleisskritisch.",
-      "source": "Bahnübergänge, Stand 2026",
-      "sourceUrl": "https://de.wikipedia.org/wiki/Bahn%C3%BCbergang_(Deutschland)",
-      "imageKey": "q-lf14-main-lahn-bahn-eppsteiner-tunnel"
+      "correctIndex": 1,
+      "explanation": "Im Tunnel ist Platz knapp und jede Instandhaltung aufwendig. Die Feste Fahrbahn hält die Gleislage lange und braucht kaum Stopfarbeiten – dafür ist sie teurer im Bau.",
+      "source": "Trackopedia: Feste Fahrbahn",
+      "sourceUrl": ""
     },
     {
       "id": "LF14-Q3",
-      "question": "Was ist typisch fuer Gleiskreuzungen?",
+      "question": "Was ist eine Gleiskreuzung?",
       "choices": [
-        "Mehrere Herzstuecke und hohe Belastung",
-        "wenige Bauteile",
-        "einfache Bauweise",
-        "geringe Sicherheitsrelevanz"
+        "Zwei Gleise kreuzen sich mit Abzweigmöglichkeit",
+        "Ein Gleis kreuzt eine Straße",
+        "Zwei Gleise kreuzen sich, ohne dass man abzweigen kann",
+        "Zwei Weichen liegen direkt hintereinander"
       ],
-      "correctIndex": 0,
-      "explanation": "Kreuzungsbereiche haben viele verschleisskritische Fuehrungsteile und hohe Lasten.",
-      "source": "Gleiskreuzungen, Stand 2026",
-      "sourceUrl": "https://de.wikipedia.org/wiki/Kreuzung_(Bahn)",
-      "imageKey": "q-lf14-sinnbild-eisenbahn"
+      "correctIndex": 2,
+      "explanation": "An einer Gleiskreuzung kreuzen sich zwei Gleise – man kann aber nicht von einem ins andere wechseln. Mit Zungen eingebaut wird daraus eine Kreuzungsweiche.",
+      "source": "Trackopedia: Kreuzungen",
+      "sourceUrl": ""
     },
     {
       "id": "LF14-Q4",
-      "question": "Wo wird feste Fahrbahn haeufig eingesetzt?",
+      "question": "Was muss vor Arbeiten im Tunnel jeder Beschäftigte kennen?",
       "choices": [
-        "Tunnel und Bruecken",
-        "nur Nebenstrecken",
-        "Werkstattgleise",
-        "Rangierbahnhoefe"
+        "Den Fahrplan aller Züge im Tunnel",
+        "Tunnellänge und Längsneigung",
+        "Die Lage der Kabelschächte",
+        "Fluchtwege und Rettungskonzept"
       ],
-      "correctIndex": 0,
-      "explanation": "In Tunnel- und Brueckenlagen wird die hohe Lagebestaendigkeit der festen Fahrbahn genutzt.",
-      "source": "Feste Fahrbahn, Stand 2026",
-      "sourceUrl": "https://de.wikipedia.org/wiki/Feste_Fahrbahn",
-      "imageKey": "q-lf14-main-lahn-bahn-eppsteiner-tunnel"
+      "correctIndex": 3,
+      "explanation": "Im Tunnel gibt es kaum Ausweichraum, Rauch und Abgase sind gefährlich. Fluchtwege, Notausgänge und das Rettungskonzept müssen vorher bekannt sein.",
+      "source": "DGUV Information 201-021",
+      "sourceUrl": ""
     },
     {
       "id": "LF14-Q5",
-      "question": "Was ist typisch fuer Industriegleise?",
+      "question": "Was liegt bei Schotterbrücken zwischen Schotterbett und Tragwerk oft zusätzlich?",
       "choices": [
-        "Hohe Lasten bei niedriger Geschwindigkeit",
-        "Hochgeschwindigkeit",
-        "nur feste Fahrbahn",
-        "keine Wartung"
+        "Schutzschicht bzw. Unterschottermatte",
+        "Eine Planumsschutzschicht aus Kies",
+        "Eine Ausgleichslage aus Sand",
+        "Eine Asphalttragschicht wie bei der FF"
       ],
       "correctIndex": 0,
-      "explanation": "Industriegleise sind oft langsam befahren, aber durch hohe Achslasten stark beansprucht.",
-      "source": "Industriegleise, Stand 2026",
-      "sourceUrl": "https://eisenbahnwesens.de-academic.com/1422/Industriegleise",
-      "imageKey": "q-lf14-schwentinebruecke-der-kiel-schoenberger-"
+      "explanation": "Das Brückentragwerk hat eine Abdichtung. Darüber schützt eine Schutzschicht bzw. Unterschottermatte die Abdichtung vor dem scharfkantigen Schotter und dämpft Schwingungen.",
+      "source": "Trackopedia: Gleis auf Brücken",
+      "sourceUrl": ""
     },
     {
       "id": "LF14-Q6",
-      "question": "Warum sind Gleise in Tunneln besonders anspruchsvoll?",
+      "question": "Wozu dienen Leitschienen (Führungsschienen) auf manchen Brücken?",
       "choices": [
-        "Platzmangel und hohe Sicherheitsanforderungen",
-        "wegen Licht",
-        "wegen Schotter",
-        "wegen Schwellen"
+        "Sie führen die Räder in engen Bögen",
+        "Sie halten entgleiste Fahrzeuge auf der Brücke",
+        "Sie leiten den Rückstrom über die Brücke",
+        "Sie verhindern das Wandern der Fahrschiene"
       ],
-      "correctIndex": 0,
-      "explanation": "Begrenzter Arbeitsraum und erschwerte Rettungs- und Sicherungsbedingungen machen Tunnelanlagen anspruchsvoll.",
-      "source": "EBA-Ril-Tunnel",
-      "sourceUrl": "https://www.eba.bund.de/SharedDocs/Fachmitteilungen/DE/2024/13_2024_Richtlinie_Anforderungen_des_Sicherheitskonzeptes_an_den_Bau_und_den_Betrieb_von_Eisenbahntunneln_aktualisiert.html",
-      "imageKey": "q-lf14-schwentinebruecke-der-kiel-schoenberger-"
+      "correctIndex": 1,
+      "explanation": "Brückenleitschienen liegen innen neben den Fahrschienen. Entgleist ein Fahrzeug, führen sie die Räder weiter, damit es nicht gegen das Geländer prallt oder abstürzt.",
+      "source": "Trackopedia: Leitschienen",
+      "sourceUrl": ""
     },
     {
       "id": "LF14-Q7",
-      "question": "Warum gibt es fuer Sonderbauformen oft Sonderregelungen?",
+      "question": "Wie ist die Feste Fahrbahn Bauart Rheda aufgebaut?",
       "choices": [
-        "Weil Standardverfahren nicht ausreichen",
-        "wegen Optik",
-        "wegen Kosten",
-        "wegen Personal"
+        "Fertigteilplatten werden auf Asphalt verlegt",
+        "Betonschwellen liegen in verklebtem Schotter",
+        "Zweiblockschwellen werden in Ortbeton eingegossen",
+        "Werksgefertigte Gleistragplatten werden untergossen"
       ],
-      "correctIndex": 0,
-      "explanation": "Komplexe Bauformen erfordern oft anlagenspezifische oder herstellerspezifische Verfahren.",
-      "source": "BASt-Regelwerke",
-      "sourceUrl": "https://www.bast.de/DE/Publikationen/Regelwerke/Regelwerke_node.html",
-      "imageKey": "q-lf14-obb-abfertigungssignal-sonderbauform"
+      "correctIndex": 2,
+      "explanation": "Bei Rheda (z. B. Rheda 2000) werden Zweiblockschwellen mit Gitterträgern ausgerichtet und in eine Betontragplatte (Ortbeton) eingegossen.",
+      "source": "Trackopedia: Feste Fahrbahn Rheda",
+      "sourceUrl": ""
     },
     {
       "id": "LF14-Q8",
-      "question": "Was ist bei Sonderbauformen besonders wichtig?",
+      "question": "Wodurch kennzeichnet sich die Feste Fahrbahn Bauart Bögl?",
       "choices": [
-        "Erhoehte Aufmerksamkeit und Sicherung",
-        "schneller arbeiten",
-        "weniger Personal",
-        "improvisieren"
+        "Zweiblockschwellen werden in Ortbeton eingegossen",
+        "Betonschwellen werden direkt auf Asphalt gelegt",
+        "Die Schiene ist durchgehend in Elastomer eingebettet",
+        "Vorgefertigte Betonplatten werden verlegt und vergossen"
       ],
-      "correctIndex": 0,
-      "explanation": "Komplexitaet und Mischverkehr erfordern verstaerkte Sicherung und disziplinierte Kommunikation.",
-      "source": "DGUV 5143 Gleisbauarbeiten Tunneln",
-      "sourceUrl": "https://publikationen.dguv.de/widgets/pdf/download/article/5143",
-      "imageKey": "q-lf14-obb-abfertigungssignal-sonderbauform"
+      "correctIndex": 3,
+      "explanation": "Bei Bögl werden im Werk gefertigte Gleistragplatten verlegt, genau ausgerichtet und mit Mörtel untergossen.",
+      "source": "Trackopedia: Feste Fahrbahn Bögl",
+      "sourceUrl": ""
     },
     {
       "id": "LF14-Q9",
-      "question": "Warum ist Dokumentation bei Sonderbauformen wichtig?",
+      "question": "Was ist ein Nachteil der Festen Fahrbahn gegenüber Schotter?",
       "choices": [
-        "Sicherheit, Nachweis und Haftung",
-        "nur Buerokratie",
-        "optional",
-        "unwichtig"
+        "Höhere Baukosten, schwer zu korrigieren",
+        "Viel häufigeres Stopfen nötig",
+        "Nur für langsame Strecken geeignet",
+        "Mehr Setzungen durch hohe Elastizität"
       ],
       "correctIndex": 0,
-      "explanation": "Dokumentation ist Grundlage fuer Nachvollziehbarkeit, Betrieb und haftungsrelevante Nachweise.",
-      "source": "BASt Regelwerke",
-      "sourceUrl": "https://www.bast.de/DE/Publikationen/Regelwerke/Regelwerke_node.html",
-      "imageKey": "q-lf14-obb-abfertigungssignal-sonderbauform"
+      "explanation": "Feste Fahrbahn ist teurer im Bau. Setzt sich der Untergrund, lässt sie sich nicht einfach stopfen – Korrekturen sind nur begrenzt über die Befestigung möglich.",
+      "source": "Trackopedia: Feste Fahrbahn",
+      "sourceUrl": ""
     },
     {
       "id": "LF14-Q10",
-      "question": "Welche Aussage ist korrekt?",
+      "question": "Was ist eine offene Fahrbahn auf einer Stahlbrücke?",
       "choices": [
-        "Sonderbauformen weichen vom Standardoberbau ab",
-        "Sonderbauformen sind immer stillgelegt",
-        "Sonderbauformen haben nie Sicherheitsrelevanz",
-        "Sonderbauformen sind immer provisorisch"
+        "Das Gleis liegt im Schotter auf einer Betonplatte",
+        "Schwellen liegen ohne Schotter direkt auf dem Tragwerk",
+        "Die Schienen sind direkt auf den Stahl geschweißt",
+        "Das Gleis liegt in einem Betontrog mit Schotter"
       ],
-      "correctIndex": 0,
-      "explanation": "Die konstruktive und betriebliche Abweichung vom Standard ist das Kernmerkmal.",
-      "source": "DGUV Gleisbau-Regelwerk",
-      "sourceUrl": "https://www.dguv.de/fb-bauwesen/sachgebiete/gleisbauarbeiten/regelwerk_gleisbau/index.jsp",
-      "imageKey": "q-lf14-eisenbahn-schwingbrucke-oldenburg"
+      "correctIndex": 1,
+      "explanation": "Bei der offenen Fahrbahn liegen Brückenbalken (Schwellen) direkt auf den Längsträgern der Stahlbrücke – ohne Schotterbett.",
+      "source": "Trackopedia: Gleis auf Brücken",
+      "sourceUrl": ""
     },
     {
       "id": "LF14-Q11",
-      "question": "Wie sind Bahnuebergaenge einzuordnen?",
+      "question": "Wozu dienen die Platten im Gleis eines Bahnübergangs?",
       "choices": [
-        "Stark belastete Uebergangsbereiche",
-        "nur optische Bauwerke",
-        "wartungsfreie Anlagen",
-        "bereits stillgelegt"
+        "Sie ersetzen die Schwellen im Bahnübergang",
+        "Sie isolieren die Schienen elektrisch",
+        "Sie bilden die Fahrbahn für den Straßenverkehr",
+        "Sie halten den Schotter unter dem Gleis"
       ],
-      "correctIndex": 0,
-      "explanation": "Die Kombination aus Schiene und Strasse erzeugt hohe mechanische und betriebliche Beanspruchung.",
-      "source": "Bahnübergang (Wikipedia, abgerufen 24.8.2026)",
-      "sourceUrl": "https://de.wikipedia.org/wiki/Bahn%C3%BCbergang",
-      "imageKey": "q-lf14-bahnubergang-de"
+      "correctIndex": 2,
+      "explanation": "Gleistragplatten bzw. BÜ-Beläge liegen zwischen und neben den Schienen, damit Autos, Räder und Fußgänger queren können. Die Spurrille für den Spurkranz bleibt frei.",
+      "source": "Trackopedia: Bahnübergang",
+      "sourceUrl": ""
     },
     {
       "id": "LF14-Q12",
-      "question": "Was gilt fuer die feste Fahrbahn?",
+      "question": "Wie wird bei der Festen Fahrbahn die Höhe des Gleises nachreguliert?",
       "choices": [
-        "Sie ist schotterlos",
-        "Sie nutzt ausschliesslich Schotter",
-        "Sie ist nur fuer Rangiergleise",
-        "Sie ist provisorisch"
+        "Durch Stopfen mit der Stopfmaschine",
+        "Durch Nachschütten von Schotter",
+        "Durch Abschleifen der Betonplatte",
+        "Über Höhenausgleich in der Schienenbefestigung"
       ],
-      "correctIndex": 0,
-      "explanation": "Die feste Fahrbahn kommt ohne Schotterbett aus und nutzt einen starren Unterbau.",
-      "source": "Feste Fahrbahn (Wikipedia, abgerufen 24.8.2026)",
-      "sourceUrl": "https://de.wikipedia.org/wiki/Feste_Fahrbahn"
+      "correctIndex": 3,
+      "explanation": "Die Befestigungen der Festen Fahrbahn erlauben einen begrenzten Höhen- und Seitenausgleich (z. B. über Ausgleichsplatten). Stopfen geht nicht, weil kein Schotter da ist.",
+      "source": "Trackopedia: Feste Fahrbahn",
+      "sourceUrl": ""
     },
     {
       "id": "LF14-Q13",
-      "question": "Welche Aussage trifft fuer Tunnelanlagen zu?",
+      "question": "Warum ist die Entwässerung im Tunnel besonders wichtig?",
       "choices": [
-        "Sie brauchen besondere Sicherung",
-        "Sie sind immer leicht zugaenglich",
-        "Sie haben unbegrenzten Arbeitsraum",
-        "Sie sind nicht sicherheitskritisch"
+        "Eindringendes Bergwasser muss abfließen",
+        "Kondenswasser der Fahrleitung muss abfließen",
+        "Der Schotter im Tunnel muss gespült werden",
+        "Die Weichenheizung erzeugt Schmelzwasser"
       ],
       "correctIndex": 0,
-      "explanation": "Raumenge und Rettungswege machen besondere Sicherungskonzepte notwendig.",
-      "source": "EBA Richtlinie Eisenbahntunnel (EBA, abgerufen 24.8.2026)",
-      "sourceUrl": "https://www.eba.bund.de/SharedDocs/Fachmitteilungen/DE/2024/13_2024_Richtlinie_Anforderungen_des_Sicherheitskonzeptes_an_den_Bau_und_den_Betrieb_von_Eisenbahntunneln_aktualisiert.html",
-      "imageKey": "q-lf14-main-lahn-bahn-eppsteiner-tunnel"
+      "explanation": "In Tunnel dringt Bergwasser ein. Es wird über Drainagen und Rinnen abgeleitet – sonst weicht der Untergrund auf und im Winter bildet sich Eis.",
+      "source": "Trackopedia: Tunnel",
+      "sourceUrl": ""
     },
     {
       "id": "LF14-Q14",
-      "question": "Was ist typisch fuer Kreuzungen und Kreuzungsweichen?",
+      "question": "Was ist eine einfache Kreuzungsweiche (EKW)?",
       "choices": [
-        "Viele Herzstuecke",
-        "nur wenige Bauteile",
-        "keine Radlenker",
-        "geringer Wartungsbedarf"
+        "Kreuzung, an der in beide Richtungen abgezweigt werden kann",
+        "Kreuzung, an der in einer Richtung abgezweigt werden kann",
+        "Kreuzung ohne jede Abzweigmöglichkeit",
+        "Zwei Weichen mit gemeinsamem Herzstück"
       ],
-      "correctIndex": 0,
-      "explanation": "Kreuzungsbereiche enthalten mehrere Fuehrungs- und Kreuzungselemente.",
-      "source": "Weiche (Wikipedia, abgerufen 24.8.2026)",
-      "sourceUrl": "https://de.wikipedia.org/wiki/Weiche_(Schienenverkehr)",
-      "imageKey": "q-lf14-sinnbild-eisenbahn"
+      "correctIndex": 1,
+      "explanation": "Die EKW ist eine Kreuzung mit einer Verbindungsmöglichkeit (drei Fahrwege). Bei der DKW kann in beide Richtungen abgezweigt werden (vier Fahrwege).",
+      "source": "Trackopedia: Kreuzungsweichen",
+      "sourceUrl": ""
     },
     {
       "id": "LF14-Q15",
-      "question": "Welche Belastung ist bei Industriegleisen haeufig?",
+      "question": "Was ist für Anschluss- und Industriegleise typisch?",
       "choices": [
-        "Hohe Achslasten",
-        "nur leichte Fahrzeuge",
-        "keine Lastspitzen",
-        "nur Personenverkehr"
+        "Große Radien und Schnellfahrweichen",
+        "Immer Feste Fahrbahn statt Schotter",
+        "Enge Bögen und niedrige Geschwindigkeiten",
+        "Grundsätzlich ohne Spurerweiterung"
       ],
-      "correctIndex": 0,
-      "explanation": "Insbesondere Gueterverkehr in Anschlussgleisen erzeugt hohe Lasten.",
-      "source": "Wikipedia \"Streckenklasse\" (Radsatzlast bis 40t, Abruf 24.8.2026)",
-      "sourceUrl": "https://de.wikipedia.org/wiki/Streckenklasse"
+      "correctIndex": 2,
+      "explanation": "Industriegleise haben oft enge Radien, niedrige Geschwindigkeiten und teils schwere Lasten. Sie liegen manchmal auch in Hallen oder in Straßen (Rillenschienen).",
+      "source": "Trackopedia: Anschlussgleise",
+      "sourceUrl": ""
     },
     {
       "id": "LF14-Q16",
-      "question": "LF14 steht vor allem fuer ...",
+      "question": "Wo werden Rillenschienen eingesetzt?",
       "choices": [
-        "Spezialwissen im Gleisbau",
-        "nur Standardoberbau",
-        "ausschliesslich Neubau im Regelgleis",
-        "nur Theorie ohne Praxisbezug"
+        "Auf Hochgeschwindigkeitsstrecken",
+        "In Weichen großer Fernbahnhöfe",
+        "Auf Brücken mit offener Fahrbahn",
+        "In Straßen und gepflasterten Flächen"
       ],
-      "correctIndex": 0,
-      "explanation": "LF14 behandelt die komplexen Sonderformen ausserhalb des Standardgleises.",
-      "source": "LF14=Leitfaden Spezialwissen Gleisbau, Autor Claude vom 24.08.2026",
-      "sourceUrl": "https://de.wikipedia.org/wiki/Liste_von_Abk%C3%BCrzungen_im_Eisenbahnwesen",
-      "imageKey": "q-lf14-sinnbild-eisenbahn"
+      "correctIndex": 3,
+      "explanation": "Die Rillenschiene hat eine eingeformte Rille für den Spurkranz. So kann sie bündig in Straße oder Pflaster liegen – typisch für Straßenbahnen und Industriegleise in Verkehrsflächen.",
+      "source": "Trackopedia: Rillenschiene",
+      "sourceUrl": ""
     },
     {
       "id": "LF14-Q17",
-      "question": "Warum gelten bei Sonderbauformen oft Sondervorgaben?",
+      "question": "Welche Aufgabe hat ein Prellbock?",
       "choices": [
-        "Standardverfahren reichen nicht immer aus",
-        "nur wegen Dokumentenformat",
-        "nur wegen Personalplanung",
-        "es gibt keine technischen Gruende"
+        "Er hält Fahrzeuge am Gleisende auf",
+        "Er verhindert das Abrollen in ein Hauptgleis",
+        "Er sichert die Weiche gegen Umstellen",
+        "Er trennt zwei Gleisstromkreise"
       ],
       "correctIndex": 0,
-      "explanation": "Konstruktion und Umfeld verlangen oft anlagenspezifische Vorgehensweisen.",
-      "source": "Sonderbauformen erfordern eigene Arbeitsanweisungen wegen spezieller Anforderungen, Aut…",
-      "sourceUrl": "https://www.deutschebahn.com/de/geschaefte/infrastruktur/informationen-fuer-planer-und-bauunternehmer/arbeitsanweisungen-und-leitfaeden-12685116",
-      "imageKey": "q-lf14-obb-abfertigungssignal-sonderbauform"
+      "explanation": "Der Prellbock bildet den Abschluss eines Stumpfgleises und fängt Fahrzeuge auf, die nicht rechtzeitig halten. Das Abrollen ins Hauptgleis verhindert dagegen die Gleissperre.",
+      "source": "Trackopedia: Prellbock",
+      "sourceUrl": ""
     },
     {
       "id": "LF14-Q18",
-      "question": "Welche Bauteilzonen sind besonders fehleranfaellig?",
+      "question": "Wozu dient eine Gleissperre?",
       "choices": [
-        "Uebergangsbereiche",
-        "nur neue Schienen",
-        "nur frisch gereinigte Teile",
-        "grundsaetzlich keine"
+        "Sie hält Fahrzeuge am Gleisende auf",
+        "Sie verhindert, dass Fahrzeuge ins Hauptgleis rollen",
+        "Sie sperrt das Gleis für Bauarbeiten im Fahrplan",
+        "Sie trennt zwei Gleise elektrisch"
       ],
-      "correctIndex": 0,
-      "explanation": "Uebergaenge zwischen Systemen sind mechanisch und betrieblich besonders belastet.",
-      "source": "Uebergangsbereiche sind sensible Übergänge mit steifigkeitsänderungen, Autor Claude vom…",
-      "sourceUrl": "https://www.getzner.com/media/333/download/Brosch%C3%BCre_%C3%9Cberg%C3%A4nge_DE.pdf?v=1"
+      "correctIndex": 1,
+      "explanation": "Die Gleissperre (eine Art Entgleisungsvorrichtung) liegt z. B. am Ende eines Nebengleises. Rollt ein Fahrzeug unbeabsichtigt los, wird es abgeleitet, bevor es ins Hauptgleis gelangt.",
+      "source": "Trackopedia: Gleissperre",
+      "sourceUrl": ""
     },
     {
       "id": "LF14-Q19",
-      "question": "Welcher Grundsatz gilt bei Sonderbauformen?",
+      "question": "Wozu dient eine Schutzweiche?",
       "choices": [
-        "Sicherheit steht ueber Bauzeit",
-        "Zeitdruck geht immer vor",
-        "Sicherung ist optional",
-        "Dokumentation kann entfallen"
+        "Sie schützt Arbeiter vor Zugfahrten",
+        "Sie leitet Züge bei Störung ins Ausweichgleis",
+        "Sie hält Fahrzeuge vom Fahrweg fern",
+        "Sie verhindert das Auffahren der Nachbarweiche"
       ],
-      "correctIndex": 0,
-      "explanation": "Komplexe Anlagen verlangen konsequente Priorisierung der Sicherheit.",
-      "source": "Sicherheit hat Vorrang bei Sonderbauformen, DGUV Regelwerk, Autor Claude vom 24.08.2026",
-      "sourceUrl": "https://www.dguv.de/fb-bauwesen/sachgebiete/gleisbauarbeiten/regelwerk_gleisbau/index.jsp",
-      "imageKey": "q-lf14-obb-abfertigungssignal-sonderbauform"
+      "correctIndex": 2,
+      "explanation": "Schutzweichen werden so gestellt, dass Fahrzeuge aus Nachbargleisen nicht in den Fahrweg eines Zuges gelangen können (Flankenschutz).",
+      "source": "Trackopedia: Flankenschutz",
+      "sourceUrl": ""
     },
     {
       "id": "LF14-Q20",
-      "question": "Warum ist Dokumentation haftungsrelevant?",
+      "question": "Was ist ein Isolierstoß?",
       "choices": [
-        "Sie liefert nachvollziehbare Nachweise",
-        "Sie ist nur optional",
-        "Sie ersetzt technische Pruefung",
-        "Sie hat keinen Einfluss"
+        "Stoß mit besonders breiter Dehnlücke",
+        "Stoß zwischen Holz- und Betonschwellen",
+        "Stoß mit Schweißung statt Laschen",
+        "Stoß, der Gleisabschnitte elektrisch trennt"
       ],
-      "correctIndex": 0,
-      "explanation": "Pruefprotokolle und Messwerte sichern Nachvollziehbarkeit bei Betrieb und Ereignissen.",
-      "source": "Dokumentation ist nachweisspflichtig laut Ausbildungsordnung, Autor Claude vom 24.08.2026",
-      "sourceUrl": "https://www.bibb.de/dienst/publikationen/de/download/20262"
+      "correctIndex": 3,
+      "explanation": "Isolierstöße trennen die Schienen elektrisch (isolierende Laschen und Zwischenlagen). Sie begrenzen Gleisstromkreise bzw. Freimeldeabschnitte.",
+      "source": "Trackopedia: Isolierstoß",
+      "sourceUrl": "",
+      "imageKey": "foto:F002"
     },
     {
       "id": "LF14-Q21",
-      "question": "Welche Aussage stimmt?",
+      "question": "Was ist am Gleis auf beweglichen Brücken (Klapp-, Dreh-, Hubbrücke) besonders?",
       "choices": [
-        "Nicht jeder Oberbau ist gleich aufgebaut",
-        "Alle Oberbauarten sind identisch",
-        "Sonderbauformen gibt es nicht",
-        "Nur Schotteroberbau ist zulassungsfaehig"
+        "Schienen an den Enden getrennt, beim Schließen verriegelt",
+        "Das Gleis muss immer als Feste Fahrbahn gebaut sein",
+        "Auf der Brücke dürfen keine Schwellen liegen",
+        "Auf der Brücke darf nicht gebremst werden"
       ],
       "correctIndex": 0,
-      "explanation": "Oberbauformen unterscheiden sich je nach Einsatzfall und Randbedingungen.",
-      "source": "de.wikipedia.org – Oberbau (Eisenbahn)",
-      "sourceUrl": "https://de.wikipedia.org/wiki/Oberbau_(Eisenbahn)",
-      "imageKey": "q-lf14-eisenbahn-schwingbrucke-oldenburg"
+      "explanation": "Damit die Brücke sich öffnen kann, sind die Schienen an den Enden getrennt. Beim Schließen müssen sie genau ausgerichtet und verriegelt sein – das ist mit der Signaltechnik abhängig gemacht.",
+      "source": "Trackopedia: Bewegliche Brücken",
+      "sourceUrl": ""
     },
     {
       "id": "LF14-Q22",
-      "question": "Was ist fuer Sonderbauformen haeufig zutreffend?",
+      "question": "Was ist bei Gleisarbeiten an einem Bahnübergang zusätzlich zu beachten?",
       "choices": [
-        "Hoeherer Planungsaufwand",
-        "weniger Abstimmung als Standardgleis",
-        "kein Pruefbedarf",
-        "keine Betriebsrelevanz"
+        "Die Zustimmung der Anwohner",
+        "Die Absicherung des Straßenverkehrs",
+        "Nur das Andreaskreuz abdecken",
+        "Der Fahrplan der Straßenbahn"
       ],
-      "correctIndex": 0,
-      "explanation": "Komplexe Randbedingungen erzeugen meist hoeheren Planungs- und Koordinationsbedarf.",
-      "source": "plassertheurer.com – Eurail ETR 2023 003 ETR 003 23 40 45",
-      "sourceUrl": "https://www.plassertheurer.com/fileadmin/user_upload/Mediathek/Publikationen/Eurail_ETR_2023_003_ETR_003_23_40-45.pdf",
-      "imageKey": "q-lf14-bahnubergang-de"
+      "correctIndex": 1,
+      "explanation": "Am Bahnübergang wird auch in den Straßenverkehr eingegriffen. Dafür braucht es eine verkehrsrechtliche Anordnung und Verkehrssicherung (Schilder, Absperrungen, Umleitung).",
+      "source": "StVO § 45; RSA",
+      "sourceUrl": ""
     },
     {
       "id": "LF14-Q23",
-      "question": "Wie sind Arbeiten im Strassenraum zu bewerten?",
+      "question": "Warum entstehen am Übergang vom Damm auf eine Brücke oft Lagefehler?",
       "choices": [
-        "Sie sind besonders gefaehrlich",
-        "Sie sind immer einfach",
-        "Sie brauchen keine Sicherung",
-        "Sie haben keine Verkehrseinfluesse"
+        "Weil sich die Brücke bei Wärme stärker dehnt als das Gleis",
+        "Weil auf Brücken kein Schotter gestopft werden darf",
+        "Weil die Steifigkeit des Unterbaus sprunghaft wechselt",
+        "Weil dort die Isolierstöße zur Brücke liegen"
       ],
-      "correctIndex": 0,
-      "explanation": "Mischverkehr und begrenzter Raum erhoehen das Unfall- und Fehlerrisiko.",
-      "source": "dguv.de – index",
-      "sourceUrl": "https://www.dguv.de/fb-bauwesen/sachgebiete/gleisbauarbeiten/faq/index.jsp",
-      "imageKey": "q-lf14-eisenbahn-schwingbrucke-oldenburg"
+      "correctIndex": 2,
+      "explanation": "Die Brücke ist steif, der Damm gibt nach. An diesem Steifigkeitssprung entstehen Setzungen und Lagefehler. Abhilfe: Übergangsbereiche (Hinterfüllung, besohlte Schwellen, Übergangsplatten).",
+      "source": "Trackopedia: Übergangsbereiche",
+      "sourceUrl": ""
     },
     {
       "id": "LF14-Q24",
-      "question": "Welche Aussage beschreibt LF14 am besten?",
+      "question": "Wozu werden Unterschottermatten eingebaut?",
       "choices": [
-        "LF14 schliesst die Ausbildung fachlich mit Spezialthemen ab",
-        "LF14 behandelt nur Grundlagen wie LF1",
-        "LF14 ist ohne Sicherheitsbezug",
-        "LF14 ist fuer den Betrieb nicht relevant"
+        "Zur Entwässerung des Schotterbetts",
+        "Zur elektrischen Isolierung der Schienen",
+        "Zur Erhöhung des Querverschiebewiderstands",
+        "Zur Dämpfung von Erschütterungen und Körperschall"
       ],
-      "correctIndex": 0,
-      "explanation": "LF14 vertieft Sonderbauformen und komplexe Betriebs- und Instandhaltungssituationen.",
-      "source": "bahnbaugruppe.de – Qualifizierung Gleisbau",
-      "sourceUrl": "https://www.bahnbaugruppe.de/bahnbaugruppe-de/Qualifizierungsangebote/Qualifizierung_Gleisbau",
-      "imageKey": "q-lf14-sinnbild-eisenbahn"
+      "correctIndex": 3,
+      "explanation": "Unterschottermatten liegen unter dem Schotter. Sie dämpfen Erschütterungen und Körperschall (z. B. neben Wohnhäusern, in Tunneln) und schonen den Schotter auf steifem Untergrund.",
+      "source": "Trackopedia: Unterschottermatten",
+      "sourceUrl": ""
     }
   ]
 }

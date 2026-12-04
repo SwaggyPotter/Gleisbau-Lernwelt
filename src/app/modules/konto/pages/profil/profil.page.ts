@@ -7,6 +7,7 @@ import { ProfilApiService } from '../../services/profil-api.service';
 import { Einstellungen, Errungenschaft, ModulStat, StatsUebersicht } from '../../models/profil.models';
 import { modulLabel } from '../../module-labels';
 import { ThemeService } from '../../../../core/theme/theme.service';
+import { DuellApiService, DuellKurz, DuellLobby } from '../../../zusatz/quizduell/services/duell-api.service';
 
 type Ansicht = 'uebersicht' | 'statistiken' | 'einstellungen' | 'errungenschaften';
 
@@ -47,15 +48,31 @@ export class ProfilPage implements OnInit {
   streakChart: ChartConfiguration<'bar'> | null = null;
 
   readonly modulLabel = modulLabel;
+  duelle: DuellLobby | null = null;
 
   constructor(
     private readonly auth: AuthService,
     private readonly api: ProfilApiService,
     private readonly router: Router,
     private readonly theme: ThemeService,
+    private readonly duellApi: DuellApiService,
   ) {}
 
+  get letzteDuelle(): DuellKurz[] {
+    return (this.duelle?.meine ?? []).filter(d => d.status === 'fertig').slice(0, 5);
+  }
+
+  get siegquote(): number {
+    const b = this.duelle?.bilanz;
+    return b && b.gespielt ? Math.round((b.siege / b.gespielt) * 100) : 0;
+  }
+
   ngOnInit(): void {
+    // z. B. aus dem Profil-Fenster: /konto/profil?ansicht=errungenschaften
+    const gewuenscht = new URLSearchParams(location.search).get('ansicht');
+    if (gewuenscht === 'errungenschaften' || gewuenscht === 'einstellungen' || gewuenscht === 'uebersicht') {
+      this.ansicht = gewuenscht as Ansicht;
+    }
     forkJoin({
       stats: this.api.meineStatistiken(),
       alle: this.api.alleErrungenschaften(),
@@ -63,6 +80,7 @@ export class ProfilPage implements OnInit {
       einst: this.api.meineEinstellungen(),
     }).subscribe({
       next: ({ stats, alle, meine, einst }) => {
+        this.duellApi.lobby().subscribe({ next: l => (this.duelle = l), error: () => {} });
         this.stats = stats;
         this.alleErrungenschaften = alle.achievements;
         this.freigeschaltetKeys = new Set(meine.freigeschaltet.map(f => f.key));

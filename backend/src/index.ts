@@ -6,6 +6,8 @@ import { pool } from './db/pool';
 import { purgeDueDeletedUsers } from './user-deletion';
 import { starteTycoonBots } from './tycoon-bots';
 import { seedAchievements } from './achievements';
+import { duellTabellenAnlegen } from './routes/duelle';
+import { kleineisenBilderTabelleAnlegen } from './routes/kleineisen-bilder';
 import { quizshowTabellen } from './routes/quizshow';
 import { guruTabellen, starteGuruArbeiter, starteGuruNachtschicht } from './routes/guru';
 
@@ -28,6 +30,8 @@ const runStartupMigrations = async () => {
     // Gastzugang (2026-11-05): Gast-Passwoerter + Kurzzeitkonten, Meldungen zu Fragen
     await pool.query('ALTER TABLE users ADD COLUMN IF NOT EXISTS expires_at timestamptz');
     await pool.query('ALTER TABLE users ADD COLUMN IF NOT EXISTS gast_code text');
+    // Profilbild (2026-11-19): kleine Data-URL (256×256), nur fürs eigene Profil
+    await pool.query('ALTER TABLE users ADD COLUMN IF NOT EXISTS avatar_bild text');
     await pool.query(`CREATE TABLE IF NOT EXISTS gast_codes (
       code text PRIMARY KEY,
       bezeichnung text NOT NULL,
@@ -60,6 +64,13 @@ const runStartupMigrations = async () => {
       tile_id text PRIMARY KEY,
       status text NOT NULL DEFAULT 'ungeprueft',
       sichtbarkeit text NOT NULL DEFAULT 'azubis',
+      updated_at timestamptz NOT NULL DEFAULT now(),
+      updated_by uuid REFERENCES users(id) ON DELETE SET NULL
+    )`);
+    // Eigene Ordner-Aufteilung der Startseite (Tim 2026-11-15), eine Zeile mit id = 1
+    await pool.query(`CREATE TABLE IF NOT EXISTS startseite_layout (
+      id integer PRIMARY KEY,
+      layout jsonb NOT NULL,
       updated_at timestamptz NOT NULL DEFAULT now(),
       updated_by uuid REFERENCES users(id) ON DELETE SET NULL
     )`);
@@ -118,7 +129,19 @@ const runStartupMigrations = async () => {
     // Gleisbau-Guru (2026-11-13): Admin-Chatbot mit eigenem Markdown-Gedaechtnis
     await guruTabellen();
 
+    // Hat sich das Admin-Passwort in .env geändert, alle alten Admin-Sitzungen beenden
+    // (2026-11-15: Admin-Passwort vom gemeinsamen Seiten-Passwort getrennt – alte Tokens in
+    // Azubi-Browsern dürfen danach nicht weiter als Admin gelten).
+    const bisherAdmin = await pool.query<{ id: string; password_hash: string }>(
+      'SELECT id, password_hash FROM users WHERE email = $1', [config.adminEmail],
+    );
+    const altesHash = bisherAdmin.rows[0]?.password_hash;
+    const passwortGeaendert = !!altesHash && !(await bcrypt.compare(config.adminPassword, altesHash));
     const adminPasswordHash = await bcrypt.hash(config.adminPassword, 10);
+    if (passwortGeaendert) {
+      await pool.query('DELETE FROM sessions WHERE user_id = $1', [bisherAdmin.rows[0].id]);
+      logger.warn('Admin-Passwort geändert – alle Admin-Sitzungen beendet');
+    }
     await pool.query(
       `INSERT INTO users (full_name, email, password_hash, role, key_used)
        VALUES ('Administrator', $1, $2, 'admin', NULL)
@@ -256,6 +279,48 @@ const runStartupMigrations = async () => {
       client_id text PRIMARY KEY,
       last_seen timestamptz NOT NULL DEFAULT now()
     )`);
+    // Live-Anzeige für den Admin (2026-11-23): Konto, aktuelle Seite, Beginn des Besuchs
+    await pool.query(`ALTER TABLE presence ADD COLUMN IF NOT EXISTS user_id uuid REFERENCES users(id) ON DELETE SET NULL`);
+    await pool.query(`ALTER TABLE presence ADD COLUMN IF NOT EXISTS pfad text`);
+    await pool.query(`ALTER TABLE presence ADD COLUMN IF NOT EXISTS seit timestamptz`);
+    // Datenschutz-Zustimmung je Konto (2026-11-23)
+    await pool.query('ALTER TABLE users ADD COLUMN IF NOT EXISTS datenschutz_am timestamptz');
+    await pool.query('ALTER TABLE users ADD COLUMN IF NOT EXISTS datenschutz_version text');
+    // Daumen hoch/runter je Quizfrage (2026-11-23)
+    await pool.query(`CREATE TABLE IF NOT EXISTS frage_bewertungen (
+      frage text NOT NULL,
+      waehler text NOT NULL,
+      user_id uuid REFERENCES users(id) ON DELETE CASCADE,
+      wert smallint NOT NULL CHECK (wert IN (-1, 1)),
+      erstellt timestamptz NOT NULL DEFAULT now(),
+      aktualisiert timestamptz NOT NULL DEFAULT now(),
+      PRIMARY KEY (frage, waehler)
+    )`);
+    // Tages-Serie: an welchen Tagen hat ein Konto gelernt (2026-11-24); einmalig aus module_stats vorbefüllt
+    await pool.query(`CREATE TABLE IF NOT EXISTS lern_tage (
+      user_id uuid NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+      tag date NOT NULL,
+      PRIMARY KEY (user_id, tag)
+    )`);
+    await pool.query(`INSERT INTO lern_tage (user_id, tag)
+      SELECT DISTINCT user_id, (updated_at AT TIME ZONE 'Europe/Berlin')::date FROM module_stats
+      WHERE updated_at IS NOT NULL ON CONFLICT DO NOTHING`);
+    // Falsch beantwortete Fragen je Konto (Tim, 2026-12-04): Admin sieht pro Azubi, wo es hakt
+    await pool.query(`CREATE TABLE IF NOT EXISTS frage_versuche (
+      user_id uuid NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+      module_key text NOT NULL,
+      frage_id text NOT NULL,
+      frage text,
+      richtig integer NOT NULL DEFAULT 0,
+      falsch integer NOT NULL DEFAULT 0,
+      zuletzt_richtig boolean NOT NULL DEFAULT false,
+      zuletzt timestamptz NOT NULL DEFAULT now(),
+      PRIMARY KEY (user_id, module_key, frage_id)
+    )`);
+    // Duellmodus (2026-11-24)
+    await duellTabellenAnlegen();
+    // Kleineisen-Bildvorschlaege zum Abhaken (2026-11-24)
+    await kleineisenBilderTabelleAnlegen();
     await pool.query(`CREATE TABLE IF NOT EXISTS forum_threads (
       id serial PRIMARY KEY,
       title text NOT NULL,
@@ -271,6 +336,11 @@ const runStartupMigrations = async () => {
       created_at timestamptz NOT NULL DEFAULT now()
     )`);
     await pool.query('CREATE INDEX IF NOT EXISTS idx_forum_posts_thread ON forum_posts(thread_id, created_at)');
+    // Forum für alle mit Seiten-Login (2026-11-15): Autor ohne Konto = Gast-Name + Geräte-Schlüssel (Hash), Kategorien
+    await pool.query('ALTER TABLE forum_threads ALTER COLUMN author_id DROP NOT NULL');
+    await pool.query('ALTER TABLE forum_posts ALTER COLUMN author_id DROP NOT NULL');
+    await pool.query("ALTER TABLE forum_threads ADD COLUMN IF NOT EXISTS gast_name text, ADD COLUMN IF NOT EXISTS gast_key text, ADD COLUMN IF NOT EXISTS kategorie text NOT NULL DEFAULT 'allgemein'");
+    await pool.query('ALTER TABLE forum_posts ADD COLUMN IF NOT EXISTS gast_name text, ADD COLUMN IF NOT EXISTS gast_key text');
 
     await pool.query(`CREATE TABLE IF NOT EXISTS chat_messages (
       id serial PRIMARY KEY,

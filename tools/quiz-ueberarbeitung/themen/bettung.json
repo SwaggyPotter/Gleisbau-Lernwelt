@@ -1,0 +1,402 @@
+{
+  "t5q1": {
+    "choices": [
+      "Lastverteilung, Entwässerung und Elastizität",
+      "Lastverteilung, Spurhaltung und Schallschutz",
+      "Entwässerung, Rostschutz und Stromrückleitung",
+      "Elastizität, Frostschutz und Schienenführung"
+    ],
+    "grund": "Ablenker vorher Einzelwörter („Rostschutz“), jetzt jeweils drei Aufgaben mit einem richtigen Teil."
+  },
+  "t5q2": {
+    "choices": [
+      "Granit oder Basalt",
+      "Kalkstein oder Dolomit",
+      "Sandstein oder Tonstein",
+      "Marmor oder Schiefer"
+    ],
+    "grund": "Alle Antworten als Gesteinspaar."
+  },
+  "t5q3": {
+    "question": "Welche Schotterkörnung ist für Hauptgleise Standard?",
+    "choices": [
+      "31,5/63 mm",
+      "50/70 mm",
+      "16/32 mm",
+      "63/90 mm"
+    ],
+    "explanation": "Standard für Hauptgleise ist Gleisschotter der Körnung 31,5/63 mm (DIN EN 13450, DB-Lieferbedingungen).",
+    "source": "DIN EN 13450; DB TL 918061",
+    "grund": "FACHFEHLER behoben: Als richtig galt „50/70 mm nach DIN EN 13450“ – Standard ist 31,5/63 mm."
+  },
+  "t5q4": {
+    "question": "Was ist der Vorkopfschotter?",
+    "choices": [
+      "Der Schotter vor den Schwellenköpfen",
+      "Der Schotter zwischen den Schwellen",
+      "Der Schotter unter den Schwellen",
+      "Der Schotter zwischen zwei Gleisen"
+    ],
+    "explanation": "Vorkopfschotter liegt seitlich vor den Schwellenköpfen. Er stützt das Gleis seitlich und sorgt für den Querverschiebewiderstand. Zwischen den Schwellen liegt der Schwellenfachschotter.",
+    "source": "Trackopedia: Schotterbett",
+    "grund": "„Schotterdecke“ ist kein gängiger Fachbegriff, Ablenker waren Unsinn („Dach über dem Gleis“) – durch Frage zum Vorkopfschotter ersetzt."
+  },
+  "t5q5": {
+    "choices": [
+      "Sie stützt das Gleis seitlich ab",
+      "Sie hält die Spurweite zwischen den Schienen",
+      "Sie leitet das Wasser vom Planum weg",
+      "Sie schützt die Schwellenköpfe vor Frost"
+    ],
+    "explanation": "Die Schotterschulter (Vorkopfschotter) stützt das Gleis seitlich ab und erhöht den Querverschiebewiderstand – wichtig gegen Gleisverwerfungen. Die Spurweite halten Schwellen und Befestigung.",
+    "grund": "Richtige Antwort korrigiert („Spurhaltung“ macht die Schwelle, nicht die Schulter); Witz-Ablenker („Dekoration“) ersetzt."
+  },
+  "t5q6": {
+    "choices": [
+      "Schotter unter die Schwellen drücken und verdichten",
+      "Schotter aussieben und Feinteile entfernen",
+      "Schotter vor den Schwellenköpfen anhäufen",
+      "Lücken zwischen den Schwellen mit Sand füllen"
+    ],
+    "explanation": "Beim Stopfen wird das Gleis angehoben und gerichtet, die Stopfpickel drücken den Schotter unter die Schwellen und verdichten ihn. So wird die Gleislage korrigiert.",
+    "grund": "Richtige Antwort präzisiert (nicht „nachtragen“); Witz-Ablenker („Schwellen bemalen“) durch andere echte Arbeiten ersetzt."
+  },
+  "t5q7": {
+    "choices": [
+      "Stauwasser weicht den Untergrund auf, das Gleis sackt ab",
+      "Nasse Schwellen dehnen sich und verschieben die Spur",
+      "Wasser spült die Spannklemmen aus der Schwelle",
+      "Nasser Schotter lässt sich nicht mehr stopfen"
+    ],
+    "grund": "Witz-Ablenker ersetzt; alle Antworten als Ursache → Folge."
+  },
+  "t5q8": {
+    "choices": [
+      "Die verdichtete Oberfläche des Unterbaus",
+      "Die abgezogene Oberfläche des Schotterbetts",
+      "Die Auflagefläche unter den Schwellen",
+      "Der gewachsene Boden unter dem Bahndamm"
+    ],
+    "grund": "Ablenker jetzt Nachbarschichten (Schotter, Schwelle, Untergrund)."
+  },
+  "t5q9": {
+    "question": "Was bewirkt die Planumsschutzschicht?",
+    "choices": [
+      "Sie trennt Schotter und Boden und hält Feinteile unten",
+      "Sie ersetzt bei Neubauten das Schotterbett",
+      "Sie hält die Schwellen in der richtigen Lage",
+      "Sie leitet den Rückstrom in die Erde ab"
+    ],
+    "grund": "Grammatik („der“ → „die“), richtige Antwort gekürzt, Witz-Ablenker ersetzt."
+  },
+  "t5q10": {
+    "choices": [
+      "Schotter ausbauen, sieben und gereinigt wieder einbauen",
+      "Die Schienenoberfläche schleifen und reinigen",
+      "Pflanzen mit Spritzmitteln aus dem Gleis entfernen",
+      "Den Schotter mit Wasser unter Hochdruck abspritzen"
+    ],
+    "grund": "„Fegen des Bahnhofs“ u. ä. ersetzt durch echte andere Instandhaltungsarbeiten."
+  },
+  "bettung-g1": {
+    "choices": [
+      "30 cm",
+      "20 cm",
+      "25 cm",
+      "40 cm"
+    ],
+    "grund": "35 cm durch 40 cm ersetzt (sonst zu nah an der Grenze)."
+  },
+  "bettung-g2": {
+    "question": "Welche Querneigung braucht das Planum, damit Wasser abläuft?",
+    "choices": [
+      "4 bis 5 % (1:25 bis 1:20)",
+      "1 bis 2 % (1:100 bis 1:50)",
+      "8 bis 10 % (1:12 bis 1:10)",
+      "0 % – das Planum ist waagerecht"
+    ],
+    "grund": "Ablenker „3 bis 4 %“ überschnitt sich mit der richtigen Antwort – ersetzt."
+  },
+  "bettung-g3": {
+    "question": "Was macht die Schotterplaniermaschine?",
+    "choices": [
+      "Sie verteilt den Schotter und formt das Profil",
+      "Sie reinigt den Schotter durch Sieben und Rütteln",
+      "Sie stopft den Schotter unter die Schwellen",
+      "Sie verdichtet das Gleis durch Schwingungen"
+    ],
+    "explanation": "Die Schotterplaniermaschine (Schotterpflug) verteilt den Schotter, formt Schulter und Vorkopf und kehrt überschüssigen Schotter von den Schwellen. Stopfen, Reinigen und Stabilisieren machen andere Maschinen.",
+    "grund": "Messwert aus einer Einzelstudie („20° bei 22 cm Schotter“) ist kein Prüfungswissen – durch Maschinenfrage ersetzt."
+  },
+  "bettung-g4": {
+    "choices": [
+      "Hartgesteine wie Basalt, Diabas oder Granit",
+      "Weichgesteine wie Kalk, Dolomit oder Kreide",
+      "Sedimentgesteine wie Sandstein oder Tonstein",
+      "Recyclingschotter aus Bauschutt und Beton"
+    ],
+    "grund": "Alle Antworten im gleichen Aufbau (Gruppe + Beispiele)."
+  },
+  "bettung-g5": {
+    "question": "Was bewirken ungleichmäßig verdichtete, harte Stellen im Schotterbett?",
+    "choices": [
+      "Die Gleislage wird schneller schlecht",
+      "Das Gleis wird steifer und hält länger",
+      "Die Schiene verschleißt gleichmäßiger",
+      "Keine Folgen, solange die Dicke stimmt"
+    ],
+    "explanation": "Harte Stellen führen zu größeren Kräften im Schotter. Die Körner verschieben sich schneller, die Gleislage verschlechtert sich und es sind häufiger Stopfeinsätze nötig. Ziel ist eine gleichmäßige Lastausbreitung.",
+    "source": "Plasser & Theurer: Lastausbreitung im Schotterbett",
+    "grund": "Prozent-Messwert („65 % direkt unter der Schwelle“) ist kein Prüfungswissen – durch Verständnisfrage ersetzt."
+  },
+  "bettung-g6": {
+    "question": "Welche Kornform muss Gleisschotter haben?",
+    "choices": [
+      "Scharfkantig, damit sich die Körner verzahnen",
+      "Rund, damit er sich leicht verdichten lässt",
+      "Plattig, damit er flach unter der Schwelle liegt",
+      "Glatt, damit Wasser schneller abläuft"
+    ],
+    "explanation": "Gebrochener, scharfkantiger Schotter verzahnt sich – das gibt dem Bett Stabilität und Querverschiebewiderstand. Runder Kies würde unter Last wegrollen.",
+    "source": "DIN EN 13450; Trackopedia: Schotter",
+    "grund": "Messwert aus Einzelstudie („17° bei 32 cm“) durch Grundwissen-Frage ersetzt."
+  },
+  "bettung-g7": {
+    "choices": [
+      "Alte Lagefehler aus dem Planum kehren nach dem Stopfen zurück",
+      "Schienen nehmen nach Hitze wieder ihre alte Länge an",
+      "Schwellen speichern Wärme und geben sie nachts ab",
+      "Das Messfahrzeug vergleicht neue mit alten Messwerten"
+    ],
+    "grund": "Richtige Antwort verständlicher formuliert, Ablenker plausibler."
+  },
+  "bettung-g8": {
+    "choices": [
+      "Reibung sinkt, Lastausbreitung schlechter, mehr Druck aufs Planum",
+      "Reibung steigt, Lastausbreitung besser, weniger Druck aufs Planum",
+      "Keine Folgen, solange die Bettungsdicke stimmt",
+      "Schotter wird elastischer, das Gleis stabiler"
+    ],
+    "grund": "Längen angeglichen, Gegenteil als Ablenker."
+  },
+  "bettung-g9": {
+    "choices": [
+      "Die Gleislage bleibt stabil und dauerhaft",
+      "Beim Einbau wird weniger Schotter gebraucht",
+      "Späteres Stopfen wird überflüssig",
+      "Pflanzen können im Gleis nicht wachsen"
+    ],
+    "grund": "„Nur aus optischen Gründen“ ersetzt."
+  },
+  "bettung-g10": {
+    "choices": [
+      "Für einen hohen Querverschiebewiderstand des Gleises",
+      "Damit die Schwellen beim Stopfen nicht brechen",
+      "Damit Regenwasser schneller abläuft",
+      "Damit die Spurweite erhalten bleibt"
+    ],
+    "grund": "Richtige Antwort war ein langer Satz – gekürzt; „optisch verbessern“ ersetzt."
+  },
+  "bettung-g11": {
+    "question": "Was bedeutet die Angabe „31,5/63“ beim Gleisschotter?",
+    "choices": [
+      "Kleinstes und größtes Korn in mm (Körnung)",
+      "Druckfestigkeit 31,5 bis 63 N/mm²",
+      "Schotterdicke 31,5 bis 63 cm",
+      "31,5 % plattige und 63 % kantige Körner"
+    ],
+    "explanation": "31,5/63 ist die Körnung: Die Körner liegen zwischen 31,5 mm und 63 mm (Siebgrößen). Kleine Anteile dürfen nach Norm darüber oder darunter liegen.",
+    "source": "DIN EN 13450",
+    "grund": "Alte Frage zum Siebdurchgang war fachlich unsinnig (100 % Durchgang bei 50 mm stimmt für 31,5/63 nicht) – durch Grundverständnis-Frage ersetzt."
+  },
+  "bettung-g12": {
+    "choices": [
+      "Anforderungen an Gleisschotter aus gebrochenem Gestein",
+      "Abnahme von Gleisarbeiten im Schotteroberbau",
+      "Anforderungen an Spannbetonschwellen",
+      "Profile und Werkstoffe von Vignolschienen"
+    ],
+    "grund": "Ablenker jetzt echte Nachbarnormen (EN 13231, EN 13230, EN 13674)."
+  },
+  "bettung-g13": {
+    "question": "Woraus besteht die Planumsschutzschicht bei der DB in der Regel?",
+    "choices": [
+      "Mineralstoffgemisch mit festgelegter Sieblinie",
+      "Gleisschotter der Körnung 31,5/63 mm",
+      "Beton der Festigkeitsklasse C 50/60",
+      "Gut verdichteter Ton oder Lehmboden"
+    ],
+    "explanation": "Die PSS besteht bei der DB meist aus einem Korngemisch (KG 1 oder KG 2) mit festgelegter Sieblinie. Es ist tragfähig, filterstabil und frostsicher.",
+    "grund": "Doppelte Frage zur PSS-Funktion (siehe t5q9) durch Materialfrage ersetzt."
+  },
+  "bettung-g14": {
+    "question": "Was passiert, wenn das Schotterbett zu dünn ist?",
+    "choices": [
+      "Das Planum wird zu hoch belastet und das Gleis setzt sich",
+      "Die Spurweite wird unter Last größer",
+      "Das Gleis lässt sich nicht mehr verschweißen",
+      "Die Spannklemmen rosten schneller"
+    ],
+    "grund": "Alte „richtige“ Antwort war inhaltsleer („muss den Anforderungen entsprechen“) – durch klare Ursache-Folge-Frage ersetzt."
+  },
+  "bettung-g15": {
+    "question": "Was macht die Räumkette einer Bettungsreinigungsmaschine?",
+    "choices": [
+      "Sie hebt den Schotter unter dem Gleis aus",
+      "Sie verdichtet den gereinigten Schotter",
+      "Sie hebt das Gleis auf Sollhöhe an",
+      "Sie verteilt neuen Schotter vor den Köpfen"
+    ],
+    "explanation": "Die Räumkette läuft unter dem angehobenen Gleis durch, hebt den Schotter aus und fördert ihn zur Siebanlage. Dabei formt sie auch das neue Planum bzw. die Schotterunterkante.",
+    "grund": "Frage war unklar formuliert, richtige Antwort ein ganzer Absatz – jetzt eindeutig."
+  },
+  "bettung-g16": {
+    "question": "Welche Maschine stopft das Gleis?",
+    "choices": [
+      "Stopfmaschine",
+      "Schotterplaniermaschine",
+      "Bettungsreinigungsmaschine",
+      "Dynamischer Gleisstabilisator"
+    ],
+    "grund": "Alte „richtige“ Antwort wiederholte nur die Frage („gute Lastausbreitung anstreben“) – durch Maschinenfrage ersetzt."
+  },
+  "bettung-g17": {
+    "choices": [
+      "Verschmutzter Schotter entwässert schlecht und verliert Elastizität",
+      "Verschmutzter Schotter isoliert die Schienen zu stark",
+      "Feinteile machen den Schotter zu schwer für das Planum",
+      "Verschmutzter Schotter friert im Winter zu Beton"
+    ],
+    "grund": "Witz-Ablenker („gesetzlich ohne technische Begründung“) ersetzt, Längen angeglichen."
+  },
+  "bettung-g18": {
+    "question": "Was wird beim Stopfen außer dem Verdichten noch erreicht?",
+    "choices": [
+      "Das Gleis wird gehoben und gerichtet",
+      "Der Schotter wird gereinigt und gesiebt",
+      "Die Schienen werden dabei geschliffen",
+      "Die alten Schwellen werden getauscht"
+    ],
+    "grund": "Doppelte Frage zu t5q6 – jetzt mit anderem Schwerpunkt (Heben und Richten)."
+  },
+  "bettung-g19": {
+    "question": "Welche Eigenschaften muss Gestein für Gleisschotter haben?",
+    "choices": [
+      "Wetterbeständig, druckfest und frei von Lehm",
+      "Weich, damit es sich gut verdichten lässt",
+      "Leicht, damit es sich gut transportieren lässt",
+      "Porös, damit es Wasser speichern kann"
+    ],
+    "grund": "Richtige Antwort gekürzt (Kornform jetzt eigene Frage bettung-g6)."
+  },
+  "bettung-g20": {
+    "question": "Wie verdichtet der Dynamische Gleisstabilisator (DGS) das Gleis?",
+    "choices": [
+      "Durch waagerechte Schwingungen und Auflast",
+      "Durch Stopfpickel, die unter die Schwellen fahren",
+      "Durch Walzen, die über den Schotter fahren",
+      "Durch Einspülen von Wasser in den Schotter"
+    ],
+    "grund": "Richtige Antwort war ein langer Satz ohne klare Aussage – jetzt eindeutige Wirkungsweise."
+  },
+  "bettung-u1": {
+    "choices": [
+      "Schiene und Schwelle, Schotterbett, Planumsschutzschicht, Untergrund",
+      "Schiene und Schwelle, Planumsschutzschicht, Schotterbett, Untergrund",
+      "Schotterbett, Schiene und Schwelle, Planumsschutzschicht, Untergrund",
+      "Planumsschutzschicht, Schotterbett, Schiene und Schwelle, Untergrund"
+    ],
+    "grund": "Alle Antworten jetzt mit denselben vier Schichten, nur die Reihenfolge ist anders – man muss den Aufbau wirklich kennen."
+  },
+  "bettung-u2": {
+    "choices": [
+      "Schienen, Befestigung, Schwellen und Schotterbett",
+      "Schienen, Schwellen, Planum und Untergrund",
+      "Schotterbett, Damm, Einschnitt und Graben",
+      "Schienen, Befestigung, Schwellen und Damm"
+    ],
+    "grund": "„Nur die Schienen“ ersetzt; jede Antwort hat vier Teile, falsche enthalten Unterbau-Teile."
+  },
+  "bettung-u3": {
+    "choices": [
+      "Der natürlich gewachsene Boden unter dem Unterbau",
+      "Das Schotterbett unter den Schwellen",
+      "Die Planumsschutzschicht unter dem Schotter",
+      "Der aufgeschüttete Bahndamm"
+    ],
+    "grund": "Bahndamm (= Unterbau) als Verwechslung; Längen angeglichen."
+  },
+  "bettung-u4": {
+    "choices": [
+      "Der hergestellte Erdkörper unter dem Oberbau",
+      "Der natürlich gewachsene Boden unter dem Damm",
+      "Der Schotter zwischen und unter den Schwellen",
+      "Die besohlte Unterseite der Betonschwellen"
+    ],
+    "grund": "Untergrund als naheliegende Verwechslung ergänzt."
+  },
+  "bettung-u5": {
+    "choices": [
+      "Eine Stelle, an der Wasser und Feinteile Schlamm hochdrücken",
+      "Ein frisch gestopfter, noch lockerer Abschnitt",
+      "Eine Pfütze im Graben neben dem Gleis",
+      "Eine Stelle, an der Züge Sand gestreut haben"
+    ],
+    "grund": "Richtige Antwort war doppelt so lang; Ablenker plausibler."
+  },
+  "bettung-u6": {
+    "choices": [
+      "Sickerwasser über Dränleitungen ableiten",
+      "Regenwasser nur über offene Gräben ableiten",
+      "Baugruben mit Pumpen trocken halten",
+      "Grundwasser mit Brunnen dauerhaft absenken"
+    ],
+    "grund": "„Grünflächen bewässern“ ersetzt, Längen angeglichen."
+  },
+  "bettung-u7": {
+    "choices": [
+      "Oberfläche: über Gefälle in Gräben – Tiefe: über Dränleitungen",
+      "Oberfläche: über Dränleitungen – Tiefe: über Gefälle in Gräben",
+      "Oberfläche: nur bei Weichen – Tiefe: nur im Tunnel",
+      "Oberfläche: im Sommer – Tiefe: im Winter"
+    ],
+    "grund": "Richtige Antwort war über doppelt so lang; jetzt alle im gleichen Muster, vertauschte Version als Falle."
+  },
+  "bettung-u8": {
+    "choices": [
+      "Um die Dränleitungen zu kontrollieren und zu spülen",
+      "Um Schotter für Nacharbeiten zu lagern",
+      "Um Oberleitungsmasten zu verankern",
+      "Um Kabel der Signaltechnik zu verlegen"
+    ],
+    "grund": "Kabelschacht als echte Verwechslung; Längen angeglichen."
+  },
+  "bettung-u9": {
+    "choices": [
+      "Wasser kommt hinein, Feinteile bleiben draußen",
+      "Das Rohr kann im Boden nicht aufschwimmen",
+      "Das Rohr ist im Winter vor Frost geschützt",
+      "Es gelangt kein Wasser von oben ins Rohr"
+    ],
+    "grund": "„Damit das Rohr schöner aussieht“ ersetzt.",
+    "question": "Warum wird ein Dränrohr in Filterkies gebettet?"
+  },
+  "bettung-u10": {
+    "choices": [
+      "Er prüft die Tragfähigkeit (Verformungsmodul)",
+      "Er prüft die Wasserdurchlässigkeit des Bodens",
+      "Er bestimmt die Körnung des Schotters",
+      "Er misst die Querneigung des Planums"
+    ],
+    "grund": "Ablenker jetzt andere echte Bodenprüfungen."
+  },
+  "bettung-u11": {
+    "choices": [
+      "Damit sich kein Eis bildet, das das Gleis anhebt",
+      "Damit sie im Winter mehr Wärme speichert",
+      "Damit der Schotter darauf besser haftet",
+      "Damit sie mehr Wasser aufnehmen kann"
+    ],
+    "grund": "„leichter einzufärben“ ersetzt, Längen angeglichen."
+  }
+}

@@ -1,0 +1,151 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-button routerLink="/zusatz/quizduell" fill="clear" aria-label="Zur Lobby">
+        <ion-icon slot="icon-only" name="arrow-back-outline"></ion-icon>
+      </ion-button>
+    </ion-buttons>
+    <ion-title>{{ stand?.kategorieTitel ?? 'Duell' }}</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="game-content">
+  <div class="page-shell spiel">
+    @switch (phase) {
+      @case ('laden') {
+        <app-lade text="Duell wird geladen"></app-lade>
+      }
+      @case ('fehler') {
+        <div class="karte mitte">
+          <p>{{ fehlerText }}</p>
+          <ion-button routerLink="/zusatz/quizduell">Zur Lobby</ion-button>
+        </div>
+      }
+      @default {
+        @if (stand) {
+          <!-- Zwei Gleise: du und dein Gegner -->
+          <section class="duell-kopf">
+            <div class="spieler-zeile">
+              <span class="avatar ich">
+                @if (stand.ich.bild) { <img [src]="stand.ich.bild" alt=""> } @else { {{ initialen(stand.ich.name) }} }
+              </span>
+              <span class="sp-name">Du</span>
+              <span class="sp-punkte">{{ stand.ich.richtig }}</span>
+            </div>
+            <app-gleis-fortschritt [gesamt]="gesamt" [position]="meinePosition" [ergebnisse]="meineErgebnisse"></app-gleis-fortschritt>
+            <div class="spieler-zeile">
+              <span class="avatar gegner">
+                @if (stand.gegner?.bild) { <img [src]="stand.gegner?.bild" alt=""> } @else { {{ initialen(stand.gegner?.name) }} }
+              </span>
+              <span class="sp-name">{{ gegnerName }}</span>
+              <span class="sp-stand">{{ stand.gegnerAntworten.length }}/{{ gesamt }}</span>
+            </div>
+            <app-gleis-fortschritt class="gegner-gleis" [gesamt]="gesamt" [position]="gegnerPosition" [ergebnisse]="gegnerErgebnisse"></app-gleis-fortschritt>
+          </section>
+        }
+
+        @if (phase === 'bereit' && stand) {
+          <div class="karte mitte bereit">
+            <div class="gegen">
+              <span>Du</span><strong>⚔️</strong><span>{{ gegnerName }}</span>
+            </div>
+            <h2>{{ stand.kategorieTitel }}</h2>
+            @if (!stand.gegner) {
+              <p class="unter">Noch hat niemand angenommen. Du kannst schon vorlegen – dein Gegner spielt später dieselben Fragen.</p>
+            } @else {
+              <p class="unter">10 Fragen, je 20 Sekunden. Richtig zählt, bei Gleichstand die Zeit.</p>
+            }
+            <ion-button size="large" (click)="starten()">
+              {{ nr > 0 ? 'Weiter mit Frage ' + (nr + 1) : "Los geht’s" }}
+            </ion-button>
+          </div>
+        }
+
+        @if (phase === 'frage') {
+          <div class="zeit" aria-hidden="true">
+            <div class="zeit-balken" [style.width.%]="restAnteil * 100" [class.knapp]="restSek <= 5"></div>
+          </div>
+          <div class="frage-kopf">
+            <span>Frage {{ nr + 1 }} von {{ gesamt }}</span>
+            <span class="sek" [class.knapp]="restSek <= 5">{{ restSek }} s</span>
+          </div>
+          <ion-card class="quiz-card">
+            <ion-card-header>
+              <ion-card-title>{{ frage?.question ?? 'Diese Frage gibt es nicht mehr.' }}</ion-card-title>
+            </ion-card-header>
+            <ion-card-content>
+              <ion-list lines="none">
+                @for (i of reihenfolge; track i) {
+                  <ion-item button [detail]="false" [class]="klasse(i)" [disabled]="gesperrt && richtigIndex === null && gewaehlt !== i"
+                            (click)="antworten(i)">
+                    <ion-label class="ion-text-wrap">{{ frage?.choices?.[i] }}</ion-label>
+                  </ion-item>
+                }
+              </ion-list>
+              @if (richtigIndex !== null && gewaehlt === null) {
+                <p class="zeit-um">Zeit abgelaufen!</p>
+              }
+            </ion-card-content>
+          </ion-card>
+        }
+
+        @if (phase === 'warten' && stand) {
+          <div class="karte mitte">
+            @if (!stand.gegner) {
+              <h2>Vorgelegt: {{ stand.ich.richtig }} von {{ gesamt }}</h2>
+              <p class="unter">Sobald jemand dein Duell annimmt und fertig gespielt hat, siehst du den Sieger in der Lobby und auf deinem Profil.</p>
+            } @else {
+              <h2>Du hast {{ stand.ich.richtig }} von {{ gesamt }} richtig</h2>
+              <app-lade [text]="'Warte auf ' + gegnerName + ' (' + stand.gegnerAntworten.length + '/' + gesamt + ')'"></app-lade>
+              <p class="unter">Du kannst die Seite auch verlassen – das Ergebnis steht später in der Lobby und auf deinem Profil.</p>
+            }
+            <ion-button fill="outline" routerLink="/zusatz/quizduell">Zur Lobby</ion-button>
+          </div>
+        }
+
+        @if (phase === 'ergebnis' && stand) {
+          <div class="karte ergebnis" [class]="'karte ergebnis ' + (stand.ergebnis ?? '')">
+            <div class="pokal" aria-hidden="true">{{ stand.ergebnis === 'sieg' ? '🏆' : stand.ergebnis === 'niederlage' ? '🚂' : '🤝' }}</div>
+            <h1>{{ titel }}</h1>
+            <p class="unter">{{ untertitel }}</p>
+            <div class="punkte">
+              <div class="pk">
+                <strong>{{ stand.ich.richtig }}</strong><span>Du</span><small>{{ sekunden(stand.ich.zeitMs) }}</small>
+              </div>
+              <span class="doppelpunkt">:</span>
+              <div class="pk">
+                <strong>{{ stand.gegner?.richtig ?? 0 }}</strong><span>{{ gegnerName }}</span><small>{{ sekunden(stand.gegner?.zeitMs) }}</small>
+              </div>
+            </div>
+            <div class="knoepfe">
+              <ion-button (click)="revanche()">
+                <ion-icon slot="start" name="refresh-outline"></ion-icon>Revanche suchen
+              </ion-button>
+              <ion-button fill="outline" routerLink="/zusatz/quizduell">Zur Lobby</ion-button>
+            </div>
+          </div>
+
+          <section class="karte">
+            <h2>Frage für Frage</h2>
+            <ol class="vergleich">
+              @for (f of stand.fragen; track $index; let n = $index) {
+                <li>
+                  <p class="v-frage">{{ fragen[n]?.question ?? '(Frage entfernt)' }}</p>
+                  <p class="v-loesung">Richtig: {{ antwortText(n, f.k) }}</p>
+                  <div class="v-zeile">
+                    <span [class.ok]="stand.meineAntworten[n]?.richtig" [class.nein]="!stand.meineAntworten[n]?.richtig">
+                      Du: {{ stand.meineAntworten[n]?.richtig ? '✓' : '✗' }} {{ sekunden(stand.meineAntworten[n]?.zeitMs) }}
+                    </span>
+                    <span [class.ok]="gegnerAntwort(n)?.richtig" [class.nein]="!gegnerAntwort(n)?.richtig">
+                      {{ gegnerName }}: {{ gegnerAntwort(n)?.richtig ? '✓' : '✗' }} {{ sekunden(gegnerAntwort(n)?.zeitMs) }}
+                    </span>
+                  </div>
+                </li>
+              }
+            </ol>
+          </section>
+        }
+      }
+    }
+  </div>
+</ion-content>

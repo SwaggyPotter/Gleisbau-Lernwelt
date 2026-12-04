@@ -31,16 +31,6 @@ export const GAST_STANDARD_IDS = ['quiz-schotterbett', 'spiel-nivellierlatte'];
 
 export const RECHENTRAINER_TILES: QuizTile[] = [
   {
-    id: 'quiz-nivellieren',
-    title: 'Nivellieren im Gleisbau',
-    description: 'Wissen zum Nivellieren im Gleisbau abfragen — Aufbau, Messen und Kontrolle.',
-    tag: 'Quiz',
-    icon: 'trending-up-outline',
-    link: '/zusatz/nivellieren',
-    image: 'assets/bilder/nivellieren-diagramm.svg',
-    imageCredit: 'Eigene Grafik',
-  },
-  {
     id: 'quiz-volumen',
     title: 'Volumen berechnen',
     description: 'Volumen und Gewicht mit 3D-Modellen und Schmierblatt: Trapez mit Schotter, Quader, Zylinder, Kegel, Pyramide und mehr. Dazu das Quiz mit 10 Fragen.',
@@ -58,16 +48,6 @@ export const RECHENTRAINER_TILES: QuizTile[] = [
     icon: 'calculator-outline',
     link: '/zusatz/prozentrechnung',
     image: 'assets/bilder/prozentrechnung-diagramm.svg',
-    imageCredit: 'Eigene Grafik',
-  },
-  {
-    id: 'quiz-gesamtquiz',
-    title: 'Gesamtquiz alle Module',
-    description: 'Ein grosses Quiz mit allen Fragen aus den Zusatzmodulen.',
-    icon: 'trophy-outline',
-    tag: 'Quiz',
-    link: '/zusatz/gesamtquiz',
-    image: 'assets/bilder/gesamtquiz-diagramm.svg',
     imageCredit: 'Eigene Grafik',
   },
   {
@@ -112,16 +92,6 @@ export const RECHENTRAINER_TILES: QuizTile[] = [
     imageCredit: 'Eigene Grafik',
   },
   {
-    id: 'quiz-pruefungssimulation',
-    title: 'Prüfungssimulation',
-    description: 'Gemischtes Quiz über alle Lernfelder mit Timer, kein Sofort-Feedback — wie in einer echten Prüfung.',
-    icon: 'timer-outline',
-    tag: 'Quiz',
-    link: '/zusatz/pruefungssimulation',
-    image: 'assets/bilder/pruefungssimulation-diagramm.svg',
-    imageCredit: 'Eigene Grafik',
-  },
-  {
     id: 'quiz-lernfortschritt',
     title: 'Lernfortschritt',
     description: 'Alle Module auf einen Blick — beantwortete Fragen, Trefferquote und Bestwerte.',
@@ -142,14 +112,12 @@ export const RECHENTRAINER_TILES: QuizTile[] = [
     imageCredit: 'Eigene Grafik',
   },
   {
-    id: 'quiz-offline',
-    title: 'Offline-Modus',
-    description: 'Fragen, Rechentrainer-Daten und Bilder einmal herunterladen — funktioniert danach ohne Internet.',
-    icon: 'cloud-download-outline',
+    id: 'app-bibliothek',
+    title: 'Gleisbau-Bibliothek',
+    description: 'Die Suchmaschine nur für Gleisbau: Glossar, Quiz-Wissen, Formeln, Kleineisen und Recherche-Funde mit Quelle durchsuchen.',
+    icon: 'library-outline',
     tag: 'Uebersicht',
-    link: '/offline',
-    image: 'assets/bilder/offline-diagramm.svg',
-    imageCredit: 'Eigene Grafik',
+    link: '/bibliothek',
   },
 ];
 
@@ -186,6 +154,16 @@ export const SPIELE_TILES: QuizTile[] = [
     imageCredit: 'Falk2, CC BY-SA 3.0, via Wikimedia Commons',
   },
   {
+    id: 'spiel-kleineisen',
+    title: 'Kleineisen zusammenstellen',
+    description: 'Rippenplatte, Schwellenschraube, Hakenschraube und Co.: Kleineisen je Schwelle selbst zusammenstellen, Stückliste nachschlagen und Bedarf berechnen.',
+    tag: 'Spiel',
+    icon: 'construct-outline',
+    link: '/zusatz/kleineisen',
+    image: 'assets/bilder/kleineisen-diagramm.svg',
+    imageCredit: 'Eigene Grafik',
+  },
+  {
     id: 'spiel-tycoon',
     title: 'Gleisbau Tycoon',
     description: 'Baue dein Streckennetz, vermiete Züge, behebe Störungen mit Fachwissen — mit Rangliste und Netz-Ansicht.',
@@ -198,7 +176,7 @@ export const SPIELE_TILES: QuizTile[] = [
   {
     id: 'spiel-quizduell',
     title: 'Quiz-Duell',
-    description: 'Gegeneinander antreten: wer beantwortet die Fragen richtiger und schneller?',
+    description: 'Duellmodus: sieh, wer gerade in welcher Kategorie sucht, und tritt gegen andere Azubis an – gleiche Fragen, Sieger landet im Profil.',
     tag: 'Spiel',
     icon: 'people-outline',
     link: '/zusatz/quizduell',
@@ -271,7 +249,7 @@ export const WISSENSTEST_TILES: QuizTile[] = [
       icon: 'reorder-four-outline',
       link: '/themenquiz/schwellen',
       topicId: 'schwellen',
-      questionCount: 22,
+      questionCount: 34,
       image: 'https://commons.wikimedia.org/wiki/Special:FilePath/R%C3%A1kosrendez%C5%91_train_station%2C_sleepers%2C_2020_Zugl%C3%B3.jpg?width=900',
       imageCredit: 'Globetrotter19, CC BY-SA 3.0, via Wikimedia Commons',
     },
@@ -295,7 +273,7 @@ export const WISSENSTEST_TILES: QuizTile[] = [
       icon: 'construct-outline',
       link: '/themenquiz/kleineisen',
       topicId: 'kleineisen',
-      questionCount: 25,
+      questionCount: 39,
       image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Clamp_4401.jpg?width=900',
       imageCredit: 'Chris Light, CC BY-SA 4.0, via Wikimedia Commons',
     },
@@ -334,18 +312,6 @@ export const WISSENSTEST_TILES: QuizTile[] = [
       questionCount: 21,
       image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Measurement_Trolley_832.jpg?width=900',
       imageCredit: 'Chen Melling, CC BY-SA 4.0, via Wikimedia Commons',
-    },
-    {
-      id: 'themenquiz-trassenplan',
-      title: 'Trassenplan',
-      description: 'Plan-Generator, Pfeilhöhen und Überhöhungen rechnen und im Plan eintragen, Quiz und Zuordnen.',
-      tag: 'Planung',
-      icon: 'map-outline',
-      link: '/zusatz/trassenplan',
-      topicId: 'trassenplan',
-      questionCount: 23,
-      image: 'assets/bilder/trassenplan-diagramm.svg',
-      imageCredit: 'Eigene Grafik',
     },
     {
       id: 'themenquiz-arbeitssicherheit',
@@ -426,6 +392,60 @@ export const GLEISBAU_LERNFELD_TILES: QuizTile[] = [
 ];
 
 /** Allgemeines Lernfeld 1 (Baustelle, Sicherheit) -- fuer alle Bauberufe gleich. */
+/** Weitere Multiple-Choice-Apps (aus „Rechner & Trainer“ / „Spiele“ hierher verschoben, Tim 2026-11-15). IDs unverändert (Status/Sterne). */
+export const MC_ZUSATZ_TILES: QuizTile[] = [
+  {
+    id: 'quiz-nivellieren',
+    title: 'Nivellieren im Gleisbau',
+    description: 'Wissen zum Nivellieren im Gleisbau abfragen — Aufbau, Messen und Kontrolle.',
+    tag: 'Quiz',
+    icon: 'trending-up-outline',
+    link: '/zusatz/nivellieren',
+    image: 'assets/bilder/nivellieren-diagramm.svg',
+    imageCredit: 'Eigene Grafik',
+  },
+  {
+    id: 'quiz-gesamtquiz',
+    title: 'Gesamtquiz alle Module',
+    description: 'Alle Gleisbau-Fragen gemischt: Themen, Lernfelder 10–14 und Nivellieren.',
+    icon: 'trophy-outline',
+    tag: 'Quiz',
+    link: '/zusatz/gesamtquiz',
+    image: 'assets/bilder/gesamtquiz-diagramm.svg',
+    imageCredit: 'Eigene Grafik',
+  },
+  {
+    id: 'quiz-pruefungssimulation',
+    title: 'Prüfungssimulation',
+    description: 'Gemischtes Quiz über alle Lernfelder mit Timer, kein Sofort-Feedback — wie in einer echten Prüfung.',
+    icon: 'timer-outline',
+    tag: 'Quiz',
+    link: '/zusatz/pruefungssimulation',
+    image: 'assets/bilder/pruefungssimulation-diagramm.svg',
+    imageCredit: 'Eigene Grafik',
+  },
+];
+
+/** Startseiten-Ordner „Multiple Choice Gleisbau“ (Tim 2026-11-15): alle Quiz-/Multiple-Choice-Apps zum Gleisbau. */
+export const MULTIPLE_CHOICE_TILES: QuizTile[] = [...WISSENSTEST_TILES, ...GLEISBAU_LERNFELD_TILES, ...MC_ZUSATZ_TILES];
+
+/** Startseiten-Ordner „Trassenplan“ (Tim 2026-11-15: eigene Gruppe). ID unverändert. */
+export const TRASSENPLAN_TILES: QuizTile[] = [
+    {
+      id: 'themenquiz-trassenplan',
+      title: 'Trassenplan',
+      description: 'Plan-Generator, Pfeilhöhen und Überhöhungen rechnen und im Plan eintragen, Quiz und Zuordnen.',
+      tag: 'Planung',
+      icon: 'map-outline',
+      link: '/zusatz/trassenplan',
+      topicId: 'trassenplan',
+      questionCount: 23,
+      image: 'assets/bilder/trassenplan-diagramm.svg',
+      imageCredit: 'Eigene Grafik',
+    },
+];
+
+/** LF01–09: seit 2026-11-15 ausgeblendet (Tim: „erstmal raus“) – Daten bleiben, keine Kachel mehr. */
 export const BAUBERUFE_TILES: QuizTile[] = [
     {
       id: 'lernfeld-lf01',
@@ -450,6 +470,7 @@ export const BERUFSSCHULE_TILES: QuizTile[] = [
     tag: 'Formelsammlung',
     icon: 'book-outline',
     link: '/berufsschule/formelsammlung/formelquiz',
+    geprueft: true, // Freigabe 2026-11-15 nach Durchrechnung aller Apps/Modi/Stufen (docs/formelsammlung-freigabe)
   },
   {
     id: 'formelsammlung-pruefung',
@@ -458,6 +479,7 @@ export const BERUFSSCHULE_TILES: QuizTile[] = [
     tag: 'Formelsammlung',
     icon: 'timer-outline',
     link: '/berufsschule/formelsammlung/pruefung',
+    geprueft: true, // Freigabe 2026-11-15 nach Durchrechnung aller Apps/Modi/Stufen (docs/formelsammlung-freigabe)
   },
   {
     id: 'formelsammlung-nachschlagen',
@@ -466,6 +488,7 @@ export const BERUFSSCHULE_TILES: QuizTile[] = [
     tag: 'Formelsammlung',
     icon: 'library-outline',
     link: '/berufsschule/formelsammlung/nachschlagen',
+    geprueft: true, // Freigabe 2026-11-15 nach Durchrechnung aller Apps/Modi/Stufen (docs/formelsammlung-freigabe)
   },
   {
     id: 'formelsammlung-pfeilhoehe',
@@ -474,6 +497,7 @@ export const BERUFSSCHULE_TILES: QuizTile[] = [
     tag: 'Kapitel 01',
     icon: 'analytics-outline',
     link: '/berufsschule/formelsammlung/pfeilhoehe',
+    geprueft: true, // Freigabe 2026-11-15 nach Durchrechnung aller Apps/Modi/Stufen (docs/formelsammlung-freigabe)
   },
   {
     id: 'formelsammlung-kreisbogen',
@@ -482,6 +506,7 @@ export const BERUFSSCHULE_TILES: QuizTile[] = [
     tag: 'Kapitel 02',
     icon: 'radio-button-off-outline',
     link: '/berufsschule/formelsammlung/kreisbogen',
+    geprueft: true, // Freigabe 2026-11-15 nach Durchrechnung aller Apps/Modi/Stufen (docs/formelsammlung-freigabe)
   },
   {
     id: 'formelsammlung-uebergangsbogen',
@@ -490,6 +515,7 @@ export const BERUFSSCHULE_TILES: QuizTile[] = [
     tag: 'Kapitel 03',
     icon: 'trending-up-outline',
     link: '/berufsschule/formelsammlung/uebergangsbogen',
+    geprueft: true, // Freigabe 2026-11-15 nach Durchrechnung aller Apps/Modi/Stufen (docs/formelsammlung-freigabe)
   },
   {
     id: 'formelsammlung-ausrundung',
@@ -498,6 +524,7 @@ export const BERUFSSCHULE_TILES: QuizTile[] = [
     tag: 'Kapitel 04',
     icon: 'git-commit-outline',
     link: '/berufsschule/formelsammlung/ausrundung',
+    geprueft: true, // Freigabe 2026-11-15 nach Durchrechnung aller Apps/Modi/Stufen (docs/formelsammlung-freigabe)
   },
   {
     id: 'formelsammlung-gleisverziehung',
@@ -506,6 +533,7 @@ export const BERUFSSCHULE_TILES: QuizTile[] = [
     tag: 'Kapitel 05',
     icon: 'swap-horizontal-outline',
     link: '/berufsschule/formelsammlung/gleisverziehung',
+    geprueft: true, // Freigabe 2026-11-15 nach Durchrechnung aller Apps/Modi/Stufen (docs/formelsammlung-freigabe)
   },
   {
     id: 'formelsammlung-temperatur',
@@ -514,6 +542,7 @@ export const BERUFSSCHULE_TILES: QuizTile[] = [
     tag: 'Kapitel 06',
     icon: 'thermometer-outline',
     link: '/berufsschule/formelsammlung/temperatur',
+    geprueft: true, // Freigabe 2026-11-15 nach Durchrechnung aller Apps/Modi/Stufen (docs/formelsammlung-freigabe)
   },
   {
     id: 'formelsammlung-atmend',
@@ -522,6 +551,7 @@ export const BERUFSSCHULE_TILES: QuizTile[] = [
     tag: 'Kapitel 06',
     icon: 'pulse-outline',
     link: '/berufsschule/formelsammlung/atmend',
+    geprueft: true, // Freigabe 2026-11-15 nach Durchrechnung aller Apps/Modi/Stufen (docs/formelsammlung-freigabe)
   },
   {
     id: 'formelsammlung-fahrzeugkraefte',
@@ -530,6 +560,7 @@ export const BERUFSSCHULE_TILES: QuizTile[] = [
     tag: 'Kapitel 07-09',
     icon: 'speedometer-outline',
     link: '/berufsschule/formelsammlung/fahrzeugkraefte',
+    geprueft: true, // Freigabe 2026-11-15 nach Durchrechnung aller Apps/Modi/Stufen (docs/formelsammlung-freigabe)
   },
   {
     id: 'formelsammlung-querbeschleunigung',
@@ -538,6 +569,7 @@ export const BERUFSSCHULE_TILES: QuizTile[] = [
     tag: 'Kapitel 10',
     icon: 'navigate-outline',
     link: '/berufsschule/formelsammlung/querbeschleunigung',
+    geprueft: true, // Freigabe 2026-11-15 nach Durchrechnung aller Apps/Modi/Stufen (docs/formelsammlung-freigabe)
   },
   {
     id: 'formelsammlung-weichen',
@@ -546,6 +578,7 @@ export const BERUFSSCHULE_TILES: QuizTile[] = [
     tag: 'Kapitel 11-12',
     icon: 'git-branch-outline',
     link: '/berufsschule/formelsammlung/weichen',
+    geprueft: true, // Freigabe 2026-11-15 nach Durchrechnung aller Apps/Modi/Stufen (docs/formelsammlung-freigabe)
   },
   {
     id: 'formelsammlung-ueberhoehung',
@@ -554,6 +587,7 @@ export const BERUFSSCHULE_TILES: QuizTile[] = [
     tag: 'Kapitel 13-15',
     icon: 'reorder-three-outline',
     link: '/berufsschule/formelsammlung/ueberhoehung',
+    geprueft: true, // Freigabe 2026-11-15 nach Durchrechnung aller Apps/Modi/Stufen (docs/formelsammlung-freigabe)
   },
   {
     id: 'formelsammlung-rampen',
@@ -562,6 +596,7 @@ export const BERUFSSCHULE_TILES: QuizTile[] = [
     tag: 'Kapitel 16-17',
     icon: 'trending-up-outline',
     link: '/berufsschule/formelsammlung/rampen',
+    geprueft: true, // Freigabe 2026-11-15 nach Durchrechnung aller Apps/Modi/Stufen (docs/formelsammlung-freigabe)
   },
   {
     id: 'formelsammlung-rampenverlauf',
@@ -570,6 +605,7 @@ export const BERUFSSCHULE_TILES: QuizTile[] = [
     tag: 'Kapitel 18',
     icon: 'stats-chart-outline',
     link: '/berufsschule/formelsammlung/rampenverlauf',
+    geprueft: true, // Freigabe 2026-11-15 nach Durchrechnung aller Apps/Modi/Stufen (docs/formelsammlung-freigabe)
   },
   {
     id: 'formelsammlung-kruemmung',
@@ -578,6 +614,7 @@ export const BERUFSSCHULE_TILES: QuizTile[] = [
     tag: 'Kapitel 19-20',
     icon: 'help-circle-outline',
     link: '/berufsschule/formelsammlung/kruemmung',
+    geprueft: true, // Freigabe 2026-11-15 nach Durchrechnung aller Apps/Modi/Stufen (docs/formelsammlung-freigabe)
   },
   {
     id: 'formelsammlung-uebergangslaenge',
@@ -586,6 +623,7 @@ export const BERUFSSCHULE_TILES: QuizTile[] = [
     tag: 'Kapitel 21',
     icon: 'bar-chart-outline',
     link: '/berufsschule/formelsammlung/uebergangslaenge',
+    geprueft: true, // Freigabe 2026-11-15 nach Durchrechnung aller Apps/Modi/Stufen (docs/formelsammlung-freigabe)
   },
   {
     id: 'formelsammlung-zweiggleis',
@@ -594,6 +632,7 @@ export const BERUFSSCHULE_TILES: QuizTile[] = [
     tag: 'Kapitel 22-23',
     icon: 'git-network-outline',
     link: '/berufsschule/formelsammlung/zweiggleis',
+    geprueft: true, // Freigabe 2026-11-15 nach Durchrechnung aller Apps/Modi/Stufen (docs/formelsammlung-freigabe)
   },
   {
     id: 'formelsammlung-rampenvolumen',
@@ -602,6 +641,7 @@ export const BERUFSSCHULE_TILES: QuizTile[] = [
     tag: 'Kapitel A',
     icon: 'cube-outline',
     link: '/berufsschule/formelsammlung/rampenvolumen',
+    geprueft: true, // Freigabe 2026-11-15 nach Durchrechnung aller Apps/Modi/Stufen (docs/formelsammlung-freigabe)
   },
 ];
 
@@ -612,6 +652,8 @@ const ALLE_KATALOG_TILES: QuizTile[] = [
   ...GLEISBAU_LERNFELD_TILES,
   ...BAUBERUFE_TILES,
   ...BERUFSSCHULE_TILES,
+  ...MC_ZUSATZ_TILES,
+  ...TRASSENPLAN_TILES,
 ];
 
 /** Alle lokal gehosteten Kachel-Bilder (assets/...), fuer den Offline-Download. */
@@ -632,5 +674,5 @@ export const FORUM_TILE: QuizTile = { id: 'app-forum', title: 'Forum', descripti
 
 /** Alle Kacheln der Startseite (für Status/Sichtbarkeit und die Gast-Sperre). */
 export function alleAppTiles(): QuizTile[] {
-  return [...SPIELE_TILES, ...RECHENTRAINER_TILES, ...BERUFSSCHULE_TILES, ...GLEISBAU_LERNFELD_TILES, ...BAUBERUFE_TILES, ...WISSENSTEST_TILES, FORUM_TILE, ...MEHR_TILES];
+  return [...SPIELE_TILES, ...RECHENTRAINER_TILES, ...BERUFSSCHULE_TILES, ...MULTIPLE_CHOICE_TILES, ...TRASSENPLAN_TILES, FORUM_TILE, ...MEHR_TILES];
 }

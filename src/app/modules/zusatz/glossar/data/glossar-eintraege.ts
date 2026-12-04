@@ -23,6 +23,12 @@ const ebo = (paragraf: number, titel: string): GlossarQuelle => ({
   titel: `EBO § ${paragraf} ${titel} (gesetze-im-internet.de)`,
   url: `https://www.gesetze-im-internet.de/ebo/__${paragraf}.html`,
 });
+/** BSI-Schwellenbroschüre (Verband der Betonschwellenindustrie mit DB InfraGO), ergänzt 2026-11-24 */
+const bsi = (stelle: string): GlossarQuelle => ({
+  titel: 'BSI-Schwellenbroschüre „Betonschwellen, Feste Fahrbahn & Komponenten im Netz der DB AG“, 3. Aufl. 2025 (Nachdruck 2026)',
+  url: 'https://betonschwellenindustrie.de/fileadmin/user_upload/4_informationen-downloads/BSI-26001_Schwellenbroschuere_2026_lay3.pdf',
+  stelle,
+});
 const dguv201021 = (kapitel: number, titel: string): GlossarQuelle => ({
   titel: `DGUV Information 201-021 „Sicherheitshinweise für Arbeiten im Gleisbereich von Eisenbahnen“, Kap. ${kapitel} ${titel} (BG BAU)`,
   url: `https://www.bgbau-medien.de/handlungshilfen_gb/daten/dguv/201_021/${kapitel}.htm`,
@@ -258,6 +264,58 @@ export const GLOSSAR_EINTRAEGE: GlossarEintrag[] = [
     begriff: 'Federring', kategorie: 'kleineisen',
     definition: 'Hochspannender Ring aus Federstahl, z. B. der Fe 6 unter der Mutter der Hakenschraube beim Oberbau K. Hält die Schienenbefestigung elastisch verspannt – gut verspannt ist sie, wenn zwischen den Wölbungen noch etwa 1 mm Spiel bleibt.',
     quellen: [{ ...TP_KLEINEISEN, stelle: 'Abschnitte Federringe und Hakenschrauben' }],
+  },
+
+  // ---- ergänzt aus der BSI-Schwellenbroschüre (2026-11-24) ----
+  {
+    begriff: 'Winkelführungsplatte (Wfp)', kategorie: 'kleineisen',
+    definition: 'Führt beim Oberbau W den Schienenfuß seitlich auf der Betonschwelle; die Spannklemme liegt mit ihrer Mittelschleife in der Ausnehmung der Wfp. Es gibt sie aus Stahl („WS“, dann mit Isoliereinlagen) und aus Kunststoff („WK“), z. B. Wfp 3b, Wfp 14K oder Wfp 21.',
+    quellen: [bsi('Kap. A1 (S. 6–7) und A5 W-Oberbau (S. 36, 42)')],
+  },
+  {
+    begriff: 'Schwellenschraube (Ss)', kategorie: 'kleineisen',
+    definition: 'Schraube, die beim Oberbau W Winkelführungsplatte und Spannklemme in den Dübel der Betonschwelle spannt, beim Oberbau K die Rippenplatte auf der Schwelle hält. Heute üblich: Ss 35 mit Rundgewinde und Unterlegscheibe Uls 7; ältere Dübel haben die Ss 25 mit Spitzgewinde.',
+    quellen: [bsi('Kap. A5 (S. 36) und C3 Dübel (S. 83)')],
+  },
+  {
+    begriff: 'Kunststoffdübel (Sdü)', kategorie: 'kleineisen',
+    definition: 'In die Betonschwelle einbetonierter Schraubdübel, in den die Schwellenschraube greift. Bis 1966 gab es Wellendübel aus Hartholz, danach Sdü 9, 9a, 20, 21/22; seit 2002 die Rundgewindedübel Sdü 25 (Schotteroberbau, mit Ss 35) und Sdü 26 (Feste Fahrbahn, mit Ss 36), seit 2016 den Sdü S3.',
+    quellen: [bsi('Kap. C3 Dübel bei Spannbetonschwellen (S. 81–83)')],
+  },
+  {
+    begriff: 'Isoliereinlage (Ei)', kategorie: 'kleineisen',
+    definition: 'Isolierende Einlage an Winkelführungsplatten aus Stahl beim Oberbau W, z. B. Ei 31 innen und Ei 32 außen. Bei Kunststoff-Winkelführungsplatten nicht nötig.',
+    quellen: [bsi('Kap. A5 W-Oberbau (S. 36)')],
+  },
+  {
+    begriff: 'Klemmplatte', kategorie: 'kleineisen',
+    definition: 'Stahlplatte, die den Schienenfuß niederdrückt. Beim Oberbau K die Kpo 6 auf der Hakenschraube mit Federring; ältere Bauarten haben z. B. Kp 328 oder Kp 342a. Beim Oberbau Ks ersetzt die Spannklemme Skl 12 die Klemmplatte.',
+    quellen: [bsi('Kap. A5 K-, KS-, Leistenplatten- und Klemmplatten-Oberbau (S. 37–38)')],
+  },
+  {
+    begriff: 'Leistenplatte (Lp)', kategorie: 'kleineisen',
+    definition: 'Ältere Unterlagsplatte für Betonschwellen, z. B. Lp 1a auf der B 53. Beim Leistenplatten-Oberbau wird die Schiene mit Klemmplatten Kp 342a, Federringen Fe 19 und Bundschwellenschrauben Bss 6 befestigt; als Variante L/Skl auch mit Spannklemme.',
+    quellen: [bsi('Kap. A5 Leistenplatten-Oberbau (S. 37), A1.2 (S. 21), C2 Drehmomente (S. 78–81)')],
+  },
+  {
+    begriff: 'Bundschwellenschraube (Bss)', kategorie: 'kleineisen',
+    definition: 'Schwellenschraube mit Bund, die bei älteren Oberbauarten in einen Wellendübel aus Hartholz geschraubt wird, z. B. Bss 6 beim Leistenplatten-Oberbau oder Bss 4a beim Klemmplatten-Oberbau.',
+    quellen: [bsi('Kap. A5 Leistenplatten- und Klemmplatten-Oberbau (S. 37–38)')],
+  },
+  {
+    begriff: 'Durchsteckverschraubung (DV)', kategorie: 'kleineisen',
+    definition: 'Befestigung der Weichen-Rippenplatten (URp, SRp) auf Spannbeton-Weichenschwellen mit Sechskantschraube M 27, die durch eine Kunststoffhülse in der Schwelle gesteckt wird. Anzugsmoment 300 ± 50 Nm, bei Radlenkerstützen 550 ± 50 Nm.',
+    quellen: [bsi('Kap. A5 Durchsteckverschraubung (S. 39, 41–42)')],
+  },
+  {
+    begriff: 'Spannbetonschwelle', kategorie: 'oberbau',
+    definition: 'Vorgespannte Betonschwelle, heute Standardbauweise im Schottergleis der DB, z. B. B 70 (2600 mm lang, ca. 304 kg vormontiert), B 90 oder B 07. Die Bezeichnung nennt Bauform und Befestigung, etwa B 70 W-60 = W-Oberbau für Schienen 60 E2.',
+    quellen: [bsi('Vorwort (S. 5) und Kap. A1 Gleisschwellen (S. 6–10)')],
+  },
+  {
+    begriff: 'Besohlte Schwelle (Sohlenschwelle)', kategorie: 'oberbau',
+    definition: 'Betonschwelle mit elastischer Besohlung an der Unterseite, erkennbar am „So“ in der Bezeichnung (z. B. B 70 So W) und an der Prägung „SO“; der Sohlentyp ist farbig gekennzeichnet.',
+    quellen: [bsi('Kap. A1 (S. 6–9) und A3 Besohlung (S. 31)')],
   },
 
   // ---------------- Werkzeuge & Maschinen ----------------

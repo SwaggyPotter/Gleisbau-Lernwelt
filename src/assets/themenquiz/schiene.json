@@ -7,135 +7,126 @@
       "question": "Aus welchen drei Teilen besteht ein Schienenquerschnitt?",
       "choices": [
         "Schienenkopf, Schienensteg, Schienenfuß",
-        "Schienenrand, Schienenmittel, Schienenbasis",
-        "Oberkante, Unterkante, Mittelteil",
-        "Kopf, Hals, Fuß"
+        "Schienenkopf, Schienenhals, Schienenfuß",
+        "Fahrfläche, Schienensteg, Schienenfuß",
+        "Schienenkopf, Laschenkammer, Schienenfuß"
       ],
       "correctIndex": 0,
       "explanation": "Die Schiene besteht aus dem Schienenkopf (mit der Fahrkante), dem Schienensteg (Verbindungsteil) und dem Schienenfuß (Befestigungsbasis auf der Schwelle).",
       "source": "Schienenprofil (Datum: 24.8.2026)",
-      "sourceUrl": "https://de.wikipedia.org/wiki/Schiene_(Bahn)",
-      "imageKey": "q-schiene-rad-schiene-profil"
+      "sourceUrl": "https://de.wikipedia.org/wiki/Schiene_(Bahn)"
     },
     {
       "id": "t3q2",
       "question": "Welche Aufgabe hat der Schienenkopf?",
       "choices": [
-        "Er trägt die Radlast und bildet die Fahrkante",
-        "Er verbindet Schiene mit Schwelle",
-        "Er verteilt die Last auf das Bettungsmaterial",
-        "Er hält die Spurweite stabil"
+        "Er überträgt die Kräfte auf die Rippenplatte",
+        "Er trägt die Radlast und führt das Rad",
+        "Er leitet die Kräfte zum Schienenfuß weiter",
+        "Er nimmt den Großteil der Biegezugspannung auf"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Der Schienenkopf bildet die Fahrkante, auf der die Räder laufen. Er muss verschleißfest sein und die Radlasten aufnehmen.",
       "source": "CDP Railsystems \"Eisenbahnschienen Profile\" (Datum: 24.8.2026)",
-      "sourceUrl": "https://bharatforge.eu/artikel/eisenbahnschienen-profile-wegweiser-fuer-sicherheit-und-stabilitaet-im-gleisbau/",
-      "imageKey": "q-schiene-gleis-foto"
+      "sourceUrl": "https://bharatforge.eu/artikel/eisenbahnschienen-profile-wegweiser-fuer-sicherheit-und-stabilitaet-im-gleisbau/"
     },
     {
       "id": "t3q3",
-      "question": "Warum dehnen sich Schienen bei Wärme aus?",
+      "question": "Wovon hängt die Längenänderung einer losen Schiene bei Erwärmung NICHT ab?",
       "choices": [
-        "Stahl hat einen positiven thermischen Ausdehnungskoeffizienten",
-        "Schienen sind aus Aluminium gefertigt",
-        "Nur die Klemmen dehnen sich aus",
-        "Schienen reagieren nicht auf Temperatur"
+        "Von der Ausgangslänge der Schiene",
+        "Von der Temperaturänderung",
+        "Vom Schienenprofil (Querschnitt)",
+        "Vom Ausdehnungskoeffizienten des Stahls"
       ],
-      "correctIndex": 0,
-      "explanation": "Stahl dehnt sich bei Temperaturerhöhung aus. Dieser Effekt muss beim Gleisbau berücksichtigt werden, z. B. durch lückenlos verschweißte Gleise mit Spannungsstaat.",
-      "source": "Metal Zenith \"Stahl Wärmeausdehnung Rechner\" (Datum: 24.8.2026)",
-      "sourceUrl": "https://metalzenith.com/de/pages/thermal-expansion-of-steel-calculator",
-      "imageKey": "q-schiene-rad-schiene-profil"
+      "correctIndex": 2,
+      "explanation": "Für die freie Längenänderung gilt Δl = α · l₀ · ΔT. Der Querschnitt kommt darin nicht vor. Er spielt erst im verschweißten Gleis eine Rolle, wo die Temperaturkraft F = E · A · α · ΔT vom Querschnitt A abhängt.",
+      "source": "Formelsammlung Gleisbau, Kap. Temperatur",
+      "sourceUrl": "https://metalzenith.com/de/pages/thermal-expansion-of-steel-calculator"
     },
     {
       "id": "t3q4",
       "question": "Was ist ein lückenlos verschweißtes Gleis?",
       "choices": [
-        "Ein Gleis, bei dem die Schienenabschnitte zu langen Strecken verschweißt sind",
-        "Ein Gleis ohne Schwellen",
-        "Ein Gleis mit Kupferschweißung an den Klemmen",
-        "Ein Gleis aus einem einzigen Stahlblock"
+        "Schienen in 120-m-Längen, an den Stößen mit Dehnungslücken",
+        "Schienen verschweißt, an jeder Schwelle mit Dehnfuge",
+        "Schienen mit Isolierstößen verklebt und verlascht",
+        "Schienen zu langen Strängen verschweißt, ohne Dehnungslücken"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "Bei lückenlos verschweißtem Gleis werden einzelne Schienenabschnitte zu sehr langen Strecken verschweißt, um ein gleichmäßiges Fahrverhalten zu erreichen.",
       "source": "RAILING \"Lückenloses Gleis\" (Datum: 24.8.2026)",
-      "sourceUrl": "https://railing.de/8840-2/",
-      "imageKey": "q-schiene-gleis-foto"
+      "sourceUrl": "https://railing.de/8840-2/"
     },
     {
       "id": "t3q5",
       "question": "Was bedeutet »Schienenverschleiß an der Fahrkante«?",
       "choices": [
-        "Die Fahrkante wird durch Radkontakt abgenutzt",
-        "Die Schiene rostet von außen",
-        "Der Schienenfuß wird dünner",
-        "Der Schienensteg bricht ab"
+        "Abnutzung des Schienenkopfs durch anlaufende Spurkränze",
+        "Abnutzung der Fahrfläche durch abrollende Räder",
+        "Ausbrüche an der Fahrkante durch Rollkontaktermüdung",
+        "Einbrand in der Fahrfläche durch schleudernde Räder"
       ],
       "correctIndex": 0,
       "explanation": "Schienenverschleiß an der Fahrkante entsteht durch den ständigen Kontakt der Räder. Er muss regelmäßig gemessen und bei Grenzwerten saniert oder ersetzt werden.",
       "source": "Trackopedia \"Verschleiß und Schienenfehler\" (Datum: 24.8.2026)",
-      "sourceUrl": "https://www.trackopedia.com/lexikon/infrastruktur/oberbau/schienen/verschleiss-und-schienenfehler",
-      "imageKey": "q-schiene-rad-schiene-profil"
+      "sourceUrl": "https://www.trackopedia.com/lexikon/infrastruktur/oberbau/schienen/verschleiss-und-schienenfehler"
     },
     {
       "id": "schiene-g1",
-      "question": "Wie groß ist das Querschnittsgewicht der breiten Schiene nach DIN EN 13674-1 (UIC 60)?",
+      "question": "Welche Masse je Meter hat die Schiene 60E1 (früher UIC 60)?",
       "choices": [
-        "52,0 kg/m",
+        "49,43 kg/m",
         "60,21 kg/m",
-        "68,5 kg/m",
-        "75,0 kg/m"
+        "54,77 kg/m",
+        "64,72 kg/m"
       ],
       "correctIndex": 1,
       "explanation": "Die UIC 60 Breitschiene (auch 60E1 genannt) hat ein Querschnittsgewicht von 60,21 kg pro Meter Länge.",
       "source": "UIC 60 Railprofile 60E1 nach DIN EN 13674-1, Masse 60,21 kg/m (29.06.2026)",
-      "sourceUrl": "https://rails.arcelormittal.com/profiles/transport-rails/european-standards/rail-uic60-60e1/",
-      "imageKey": "q-schiene-gleis-foto"
+      "sourceUrl": "https://rails.arcelormittal.com/profiles/transport-rails/european-standards/rail-uic60-60e1/"
     },
     {
       "id": "schiene-g2",
-      "question": "Welcher Schienenbereich bildet die Fahrkante und trägt direkt die Radlast?",
+      "question": "Wie heißt die innere obere Kante des Schienenkopfs, an der der Spurkranz anläuft?",
       "choices": [
-        "Der Schienensteg (Web)",
-        "Der Schienenfuß (Foot)",
-        "Der Schienenkopf (Head/Tread)",
-        "Die Fahrnase"
+        "Fahrfläche",
+        "Kopfflanke außen",
+        "Fahrkante",
+        "Laschenkammer"
       ],
       "correctIndex": 2,
-      "explanation": "Der Schienenkopf ist der obere Teil, der die Radlast trägt und die geometrische Fahrkante für den Zug bildet.",
-      "source": "Schienenprofil UIC 60, Kopf bildet Fahrkante und trägt Radlast (29.06.2026)",
-      "sourceUrl": "https://de.wikipedia.org/wiki/Schiene_(Bahn)",
-      "imageKey": "q-schiene-rad-schiene-profil"
+      "explanation": "Die Fahrkante ist die innere obere Kante des Schienenkopfs. Dort läuft der Spurkranz an, dort wird die Spurweite gemessen und dort entsteht der Seitenverschleiß. Die Fahrfläche ist die Oberseite, auf der das Rad rollt.",
+      "source": "Trackopedia: Schiene",
+      "sourceUrl": "https://de.wikipedia.org/wiki/Schiene_(Bahn)"
     },
     {
       "id": "schiene-g3",
-      "question": "Welcher thermische Längenausdehnungskoeffizient gilt für Schienenstahl im Bereich von 20°C bis 100°C?",
+      "question": "Mit welchem Wärmeausdehnungskoeffizienten α rechnet man im Gleisbau für Schienenstahl?",
       "choices": [
-        "8 µm/(m·K)",
-        "10,5 µm/(m·K)",
-        "11 µm/(m·K)",
-        "14 µm/(m·K)"
+        "0,115 mm je m und K",
+        "1,15 mm je m und K",
+        "0,023 mm je m und K",
+        "0,0115 mm je m und K"
       ],
-      "correctIndex": 2,
-      "explanation": "Stahl hat einen thermischen Längenausdehnungskoeffizienten von etwa 11 Mikrometer pro Meter und Kelvin im Temperaturbereich von 20°C bis 100°C.",
-      "source": "Carbon Steel α = 11,7 µm/(m·K) im Bereich 20°C–100°C (29.06.2026)",
-      "sourceUrl": "https://metalzenith.com/de/pages/thermal-expansion-of-steel-calculator",
-      "imageKey": "q-schiene-gleis-foto"
+      "correctIndex": 3,
+      "explanation": "α = 11,5 · 10⁻⁶ 1/K = 0,0115 mm je Meter und Kelvin. Eine 60-m-Schiene wird also bei 10 K Erwärmung um 60 · 10 · 0,0115 ≈ 6,9 mm länger. (0,023 mm wäre etwa Aluminium.)",
+      "source": "Formelsammlung Gleisbau, Kap. Temperatur",
+      "sourceUrl": "https://metalzenith.com/de/pages/thermal-expansion-of-steel-calculator"
     },
     {
       "id": "schiene-g4",
-      "question": "Wie berechnet sich die Längenausdehnung einer Schiene mit der Formel für lineare thermische Ausdehnung?",
+      "question": "Mit welcher Formel berechnet man die Längenänderung einer losen Schiene?",
       "choices": [
-        "ΔL = α · A · ΔT (Flächenausdehnung)",
-        "ΔL = α · l₀ · ΔT (Längenausdehnung)",
-        "ΔL = β · V · ΔT (Volumenausdehnung)",
-        "ΔL = ρ · m · ΔT (Dichtebestimmung)"
+        "Δl = α · l₀ · ΔT",
+        "Δl = α · ΔT / l₀",
+        "Δl = l₀ · ΔT / α",
+        "Δl = α · l₀² · ΔT"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanation": "Die Längenausdehnung berechnet sich aus dem Ausdehnungskoeffizienten α, der Ausgangslänge l₀ und der Temperaturänderung ΔT.",
       "source": "Formel ΔL = α · l₀ · ΔT für lineare thermische Ausdehnung bestätigt (29.06.2026)",
-      "sourceUrl": "https://rechner-tools.de/63-laengenausdehnungsrechner.php",
-      "imageKey": "q-schiene-rad-schiene-profil"
+      "sourceUrl": "https://rechner-tools.de/63-laengenausdehnungsrechner.php"
     },
     {
       "id": "schiene-g5",
@@ -143,229 +134,214 @@
       "choices": [
         "DIN EN 13674-2",
         "DIN EN 13674-1",
-        "DIN EN 14798",
-        "DIN 55603"
+        "DIN EN 13674-3",
+        "DIN EN 13674-4"
       ],
       "correctIndex": 1,
-      "explanation": "Die Norm EN 13674-1 regelt die technischen Anforderungen an Breitschienen einschließlich des Profilquerschnitts.",
+      "explanation": "EN 13674-1: Vignolschienen ab 46 kg/m. Teil 2: Schienen für Weichen und Kreuzungen, Teil 3: Radlenkerschienen, Teil 4: Vignolschienen von 27 bis unter 46 kg/m.",
       "source": "DIN EN 13674-1:2017 enthält Festlegungen für Vignolschienen ab 46 kg/m (29.06.2026)",
-      "sourceUrl": "https://webstore.ansi.org/standards/din/dinen136742017de",
-      "imageKey": "q-schiene-gleis-foto"
+      "sourceUrl": "https://webstore.ansi.org/standards/din/dinen136742017de"
     },
     {
       "id": "schiene-g6",
       "question": "Welche Aufgabe hat der Schienensteg im Schienenprofil?",
       "choices": [
-        "Sie geben dem Schienenkopf die gewünschte Krümmung (Railhead profile)",
-        "Sie leiten Biegespannungen von Kopf nach Fuß weiter",
-        "Sie bilden den Auflagebereich für das Schienenschweißgerät",
-        "Sie bestimmen die Neutralachse des Querschnitts"
+        "Er bildet die Fahrkante für den Spurkranz",
+        "Er überträgt die Last flächig auf die Unterlage",
+        "Er verbindet Kopf und Fuß und leitet die Kräfte weiter",
+        "Er nimmt die Spannklemmen der Befestigung auf"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanation": "Der schmale Steg verbindet Kopffläche und Fußfläche und leitet Biegemomente zwischen Kopf (Druckzone) und Fuß (Zugzone) weiter.",
       "source": "Schienensteg verbindet Kopf mit Fuß und leitet Biegespannungen weiter (2024)",
-      "sourceUrl": "https://de.wikipedia.org/wiki/Schiene_(Bahn)",
-      "imageKey": "q-schiene-rad-schiene-profil"
+      "sourceUrl": "https://de.wikipedia.org/wiki/Schiene_(Bahn)"
     },
     {
       "id": "schiene-g7",
-      "question": "Welcher Querschnittsmodul bezieht sich auf die Schienenkopffläche X-X und dient der Bemessung gegen Biegen?",
+      "question": "Wo nutzt sich die bogenäußere Schiene in engen Bögen am stärksten ab?",
       "choices": [
-        "Wx-Kopf = 333,6 cm³ bei UIC 60",
-        "Wy-Seite = 68,3 cm³ für UIC 60",
-        "Iz-Trägheit = 512,3 cm⁴ (X-X)",
-        "Wx-Basis = 375,5 cm³ für den Schienenfuß"
+        "In der Mitte der Fahrfläche (Höhenverschleiß)",
+        "An der äußeren Kopfflanke",
+        "Auf der Fahrfläche als Riffeln",
+        "An der Fahrkante (Seitenverschleiß)"
       ],
-      "correctIndex": 0,
-      "explanation": "Der Querschnittsmodul X-X für den Kopf der UIC 60 Schiene beträgt 333,6 cm³ und ist entscheidend für die Biegebeanspruchung.",
-      "source": "UIC 60 Profil-Datenblatt, Wx-x = 333,6 cm³ (2024)",
-      "sourceUrl": "https://www.voestalpine.com/highperformancemetals/argentina/app/uploads/sites/264/2024/09/voestalpine-60E1.pdf",
-      "imageKey": "q-schiene-gleis-foto"
+      "correctIndex": 3,
+      "explanation": "In engen Bögen läuft der Spurkranz an der Fahrkante der Außenschiene an – dort entsteht der Seitenverschleiß. Er wird mit dem Verschleißmesser geprüft.",
+      "source": "Trackopedia: Schienenverschleiß",
+      "sourceUrl": "https://www.voestalpine.com/highperformancemetals/argentina/app/uploads/sites/264/2024/09/voestalpine-60E1.pdf"
     },
     {
       "id": "schiene-g8",
-      "question": "Wie stark dehnt sich ein 25 Meter langer Schienenabschnitt aus, wenn sich die Schiene um 5 °C erwärmt (α = 11 µm/(m·K))?",
+      "question": "Um wie viel dehnt sich eine lose, 25 m lange Schiene bei 5 K Erwärmung aus (α = 11 µm/(m·K))?",
       "choices": [
-        "Ausdehnung = 13,75 mm",
-        "Ausdehnung = 1,375 mm",
-        "Ausdehnung = 0,1375 mm",
-        "Ausdehnung = 137,5 mm"
+        "1,375 mm",
+        "13,75 mm",
+        "0,1375 mm",
+        "137,5 mm"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanation": "ΔL = α · l₀ · ΔT = 11·10⁻⁶/m·K × 25 m × 5 K = 1,375 mm. Dieser Wert zeigt die thermische Ausdehnung an.",
       "source": "Längenausdehnungsrechner mit Formel ΔL = L₀·α·ΔT (2024)",
-      "sourceUrl": "https://www.calchub-app.com/thermodynamik/laengenausdehnung-berechnen",
-      "imageKey": "q-schiene-rad-schiene-profil"
+      "sourceUrl": "https://www.calchub-app.com/thermodynamik/laengenausdehnung-berechnen"
     },
     {
       "id": "schiene-g9",
       "question": "Was ist ein Vorteil von lückenlos verschweißten Gleisen (CWR) gegenüber gelenkigen Schienenabschnitten?",
       "choices": [
-        "Geringerer Instandhaltungsaufwand durch Wegfall der Schienenstöße (Laschen) und ruhigerer, verschleißärmerer Lauf",
-        "Höhere Flexibilität bei Erdbeben",
-        "Einfachere Lagerung im Depot",
-        "Geringeres Gewicht der Gesamtschiene"
+        "Keine Längskräfte durch Temperatur im Gleis",
+        "Keine Stöße: ruhigerer Lauf und weniger Instandhaltung",
+        "Keine Gefahr von Gleisverwerfungen bei Hitze",
+        "Geringere Anforderungen an das Schotterbett"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Ohne Schienenstöße entfallen Stoßlücken und Laschenverbindungen — das bedeutet weniger Verschleiß an Rad und Schiene, ruhigeren Lauf und geringeren Instandhaltungsaufwand.",
       "source": "CWR eliminiert Stoßgaps, weniger Wartung, ruhiger Lauf (2023)",
-      "sourceUrl": "https://railwaynews.net/wiki/the-infinite-track-continuous-welded-rail-cwr-explained",
-      "imageKey": "q-schiene-gleis-foto"
+      "sourceUrl": "https://railwaynews.net/wiki/the-infinite-track-continuous-welded-rail-cwr-explained"
     },
     {
       "id": "schiene-g10",
-      "question": "Welche Größe ist für die Stabilität des Schienenprofils unter seitlicher Last entscheidend?",
+      "question": "Welche Querschnittsgröße bestimmt, wie steif die Schiene gegen seitliches Ausbiegen ist?",
       "choices": [
-        "Querschnittsfläche (76,7 cm²)",
-        "Trägheitsmoment X-X (3038,3 cm⁴)",
-        "Trägheitsmoment Y-Y (512,3 cm⁴) – für seitliche Steifigkeit wichtig",
-        "Querschnittsmodul Z (68,3 cm³) für Biegung senkrecht zur Fahrbahn"
+        "Trägheitsmoment um die waagerechte Achse (Ix)",
+        "Die Querschnittsfläche A",
+        "Trägheitsmoment um die senkrechte Achse (Iy)",
+        "Die Masse je Meter"
       ],
       "correctIndex": 2,
       "explanation": "Das Trägheitsmoment Y-Y ist mit 512,3 cm⁴ entscheidend für die seitliche Stabilität und Verformung der Schiene unter Querlast.",
       "source": "Definition und Bedeutung des Trägheitsmoments für seitliche Biegesteifigkeit (2024)",
-      "sourceUrl": "https://de.wikipedia.org/wiki/Trägheitsmoment",
-      "imageKey": "q-schiene-rad-schiene-profil"
+      "sourceUrl": "https://de.wikipedia.org/wiki/Trägheitsmoment"
     },
     {
       "id": "schiene-g11",
       "question": "Welche Bedeutung hat die Neutraltemperatur (NRT) bei CWR-Gleisen?",
       "choices": [
-        "Sie gibt die Temperatur an, bei der das Gleis knickt",
-        "Sie ist die Temperatur, bei der keine axiale thermische Spannung im Schienenprofil vorhanden ist",
-        "Sie markiert den Übergang von Stahl zu Eisen",
-        "Sie ist die höchste Temperatur, die eine Schiene ohne Knicken aushält"
+        "Die mittlere Jahrestemperatur der Schiene vor Ort",
+        "Die höchste Temperatur, bei der das Gleis nicht verwirft",
+        "Die Temperatur, bei der die Zugspannung am größten ist",
+        "Die Temperatur, bei der die Schiene spannungsfrei ist"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanation": "Die Neutraltemperatur ist die spannungsfreie Temperatur. Liegt die Schienentemperatur darüber, entsteht Druckspannung; liegt sie darunter, entsteht Zugspannung.",
       "source": "Neutraltemperatur als spannungsfreie Temperatur (Datum: 2026)",
-      "sourceUrl": "https://www.rail4future.com/en/dam/jcr:9c00fbc1-69f5-4990-9c20-25f1b6b2e6d3/D2.3.1%20Report%20on%20the%20currently%20available%20test%20methods%20and%20test%20systems.pdf",
-      "imageKey": "q-schiene-gleis-foto"
+      "sourceUrl": "https://www.rail4future.com/en/dam/jcr:9c00fbc1-69f5-4990-9c20-25f1b6b2e6d3/D2.3.1%20Report%20on%20the%20currently%20available%20test%20methods%20and%20test%20systems.pdf"
     },
     {
       "id": "schiene-g12",
       "question": "Wie wirkt sich das Trägheitsmoment X-X des Schienenprofils auf das Gleisverhalten aus?",
       "choices": [
-        "Es bestimmt, wie stark das Profil unter Biegebelastung senkrecht zur Fahrbahn widersteht",
-        "Es beeinflusst den Seitenschub bei der Durchfahrt durch Kurven",
-        "Es hat keinen Einfluss auf die Dynamik des Schienensystems",
-        "Es dient als Maß für die thermische Ausdehnungsrate"
+        "Den Widerstand gegen senkrechtes Durchbiegen unter Radlast",
+        "Den Widerstand gegen seitliches Ausbiegen im Bogen",
+        "Die Größe der Wärmedehnung der Schiene",
+        "Die Verschleißfestigkeit der Fahrfläche"
       ],
       "correctIndex": 0,
       "explanation": "Das große Trägheitsmoment X-X (3038,3 cm⁴) sorgt dafür, dass das Profil unter der Vertikallast stabil bleibt und Biegeverformungen klein bleiben.",
       "source": "Trägheitsmoment als Widerstand gegen Biegung (Datum: 2026)",
-      "sourceUrl": "https://de.wikipedia.org/wiki/Tr%C3%A4gheitsmoment",
-      "imageKey": "q-schiene-rad-schiene-profil"
+      "sourceUrl": "https://de.wikipedia.org/wiki/Tr%C3%A4gheitsmoment"
     },
     {
       "id": "schiene-g13",
       "question": "Warum wird beim CWR-Gleis oft von einem »Neutraltemperaturbereich« gesprochen, statt von einer festen NRT-Wert?",
       "choices": [
-        "Weil die Temperaturmessung nur auf Millisekunden genau sein muss",
-        "Weil sich die tatsächliche Neutraltemperatur im Betrieb verschiebt (z. B. durch Schweißungen, Gleisarbeiten und Setzungen)",
-        "Weil es mehrere Normen gibt, die unterschiedliche NRT definieren",
-        "Weil die Neutraltemperatur nicht messbar ist"
+        "Weil sie vom Schienenprofil (49E1, 60E1) abhängt",
+        "Weil sie sich durch Gleisarbeiten und Setzungen verschiebt",
+        "Weil sie sich im Tagesverlauf mit der Sonne ändert",
+        "Weil sie sich nur auf ±10 K genau messen lässt"
       ],
       "correctIndex": 1,
       "explanation": "Durch Schweißstellen, Gleisarbeiten und Temperaturbeanspruchung im Betrieb verschiebt sich die tatsächliche Neutraltemperatur, daher wird ein Bereich betrachtet.",
       "source": "Neutraltemperatur variiert durch Schweißungen/Setzungen (Datum: 2026)",
-      "sourceUrl": "https://www.elektro-thermit.de/fileadmin/et/user_upload/PDF/Publikationen/ppt_Innotrans2010_Neutraltemperatur.pdf",
-      "imageKey": "q-schiene-gleis-foto"
+      "sourceUrl": "https://www.elektro-thermit.de/fileadmin/et/user_upload/PDF/Publikationen/ppt_Innotrans2010_Neutraltemperatur.pdf"
     },
     {
       "id": "schiene-g14",
       "question": "Was ist eine Konsequenz von zu niedriger Neutraltemperatur bei einem CWR-Gleis im Sommer?",
       "choices": [
-        "Das Gleis neigt zum Knicken (Buckling) aufgrund thermischer Druckspannung",
-        "Die Schiene zieht sich stark zusammen und knarzt",
-        "Der Schienenkopf wird an der Fahrkante abgenutzt",
-        "Die Trägheitsmoment X-X erhöht sich"
+        "Das Gleis neigt durch Zugspannung zu Schienenbrüchen",
+        "Die Schweißstöße reißen durch Zugspannung auf",
+        "Das Gleis kann durch Druckspannung verwerfen",
+        "Die Schiene zieht sich zusammen, Lücken öffnen sich"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "Liegt die Betriebstemperatur deutlich über der NRT, entstehen thermische Druckspannungen, die zum Gleisknicken (Buckling) führen können.",
       "source": "Buckling bei zu niedriger NRT im Sommer (Datum: 2026)",
-      "sourceUrl": "https://www.elektro-thermit.de/fileadmin/et/user_upload/PDF/Publikationen/38_43_Wegner.pdf",
-      "imageKey": "q-schiene-rad-schiene-profil"
+      "sourceUrl": "https://www.elektro-thermit.de/fileadmin/et/user_upload/PDF/Publikationen/38_43_Wegner.pdf"
     },
     {
       "id": "schiene-f1",
-      "question": "Welcher Schienenfehler ist auf dem Bild zu sehen?",
+      "question": "Welcher Schienenfehler zeigt sich als regelmäßig wiederkehrende, wellenförmige Vertiefungen auf der Fahrfläche?",
       "choices": [
-        "Riffeln (wellenförmiger Verschleiß der Schienenoberfläche)",
-        "Flachstelle (Radschaden)",
-        "Head Checks (Risse an der Fahrkante)",
-        "Schienenbruch"
+        "Schleuderstelle",
+        "Head Checks",
+        "Squat",
+        "Riffeln"
       ],
-      "correctIndex": 0,
-      "explanation": "Riffeln sind regelmäßig wiederkehrende Wellen auf der Fahrfläche. Das Bild zeigt Riffeln an der Bogeninnenschiene eines Normalspurgleises, verursacht durch Schlupf. Eine Flachstelle ist dagegen ein Radschaden.",
-      "source": "Wikimedia Commons: Riffelbildung Bogeninnenschiene Detail (Janhajk, CC BY-SA 4.0)",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Riffelbildung_Bogeninnenschiene_Detail.jpg",
-      "difficulty": "mittel",
-      "imageKey": "q-schiene-riffeln"
+      "correctIndex": 3,
+      "explanation": "Riffeln sind regelmäßig wiederkehrende Wellen auf der Fahrfläche, oft an der Bogeninnenschiene, verursacht durch Schlupf zwischen Rad und Schiene. Sie werden durch Schienenschleifen beseitigt. Eine Flachstelle ist dagegen ein Radschaden.",
+      "source": "Trackopedia: Schienenfehler",
+      "sourceUrl": "https://www.trackopedia.com/",
+      "difficulty": "mittel"
     },
     {
       "id": "schiene-f2",
-      "question": "Welcher Schienenfehler ist auf dem Bild zu sehen?",
+      "question": "Welcher Schienenfehler zeigt sich als Reihe feiner, schräger Risse an der Fahrkante, typisch an der bogenäußeren Schiene?",
       "choices": [
-        "Head Checks (Gauge Corner Cracking, Risse an der Fahrkante)",
+        "Head Checks",
         "Riffeln",
-        "Flachstelle (Radschaden)",
-        "Spurkranzverschleiß"
+        "Schleuderstelle",
+        "Squat"
       ],
       "correctIndex": 0,
-      "explanation": "Head Checks sind eine Reihe von Rissen an der Fahrkante des Schienenkopfs, typisch an der bogenäußeren Schiene. Sie entstehen durch Rollkontaktermüdung (Rolling Contact Fatigue).",
-      "source": "Wikimedia Commons: Gauge Corner Cracking (USDOT, Public Domain)",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gauge_Corner_Cracking.png",
-      "difficulty": "schwer",
-      "imageKey": "q-schiene-head-checks"
+      "explanation": "Head Checks sind eine Reihe von Rissen an der Fahrkante des Schienenkopfs, typisch an der bogenäußeren Schiene. Sie entstehen durch Rollkontaktermüdung (Rolling Contact Fatigue) und werden durch Schleifen oder Fräsen entfernt.",
+      "source": "Trackopedia: Schienenfehler",
+      "sourceUrl": "https://www.trackopedia.com/",
+      "difficulty": "schwer"
     },
     {
       "id": "schiene-f3",
-      "question": "Welcher Schienenfehler ist auf dem Bild zu sehen: eine dunkle Stelle auf der Schienenoberfläche?",
+      "question": "Welcher Schienenfehler zeigt sich als dunkle, eingedrückte Stelle auf der Fahrfläche, unter der sich Risse bilden?",
       "choices": [
-        "Squat (Ermüdungsschaden im Schienenkopf)",
         "Riffeln",
+        "Squat",
         "Head Checks",
-        "Flachstelle (Radschaden)"
+        "Schleuderstelle"
       ],
-      "correctIndex": 0,
-      "explanation": "Ein Squat zeigt sich als dunkle Stelle auf der Fahrfläche und ist ein Rollkontaktermüdungsschaden unter der Oberfläche. Eine Flachstelle ist dagegen ein Schaden am Rad, nicht an der Schiene.",
-      "source": "Wikimedia Commons: Rail squat (USDOT, Public Domain)",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rail_squat.png",
-      "difficulty": "profi",
-      "imageKey": "q-schiene-squat"
+      "correctIndex": 1,
+      "explanation": "Ein Squat zeigt sich als dunkle, leicht eingedrückte Stelle auf der Fahrfläche. Darunter wachsen Risse in den Schienenkopf – ein Rollkontaktermüdungsschaden. Eine Flachstelle ist dagegen ein Schaden am Rad, nicht an der Schiene.",
+      "source": "Trackopedia: Schienenfehler",
+      "sourceUrl": "https://www.trackopedia.com/",
+      "difficulty": "profi"
     },
     {
       "id": "schiene-f4",
-      "question": "Wo treten Riffeln im Gleis typischerweise besonders häufig auf?",
+      "question": "Woran erkennt man Riffeln auf der Fahrfläche?",
       "choices": [
-        "In Bögen, besonders an der Bogeninnenschiene",
-        "Nur in Tunneln",
-        "Nur an Weichenherzstücken",
-        "Nur auf neu verlegten Schienen"
+        "Einzelne dunkle Mulde mit Rissnetz unter der Oberfläche",
+        "Feine, schräg verlaufende Risse an der Fahrkante",
+        "Regelmäßige Wellen in kurzen Abständen von wenigen Zentimetern",
+        "Eingebrannte Stelle durch durchdrehende Räder"
       ],
-      "correctIndex": 0,
-      "explanation": "Riffeln findet man auf geraden und gekrümmten Gleisen. Das Foto der Wikimedia-Commons-Datei zeigt sie an der Innenschiene eines Bogens, verursacht durch den Schlupf der Räder.",
+      "correctIndex": 2,
+      "explanation": "Riffeln sind periodische Wellen auf der Fahrfläche mit kurzer Wellenlänge (wenige Zentimeter). Eine dunkle Mulde mit Rissnetz ist ein Squat, schräge Risse an der Fahrkante sind Head Checks, eine Brandstelle durch durchdrehende Räder ist eine Schleuderstelle.",
       "source": "Wikimedia Commons: Riffelbildung Bogeninnenschiene Detail",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Riffelbildung_Bogeninnenschiene_Detail.jpg",
-      "difficulty": "mittel",
-      "imageKey": "q-schiene-riffeln"
+      "difficulty": "mittel"
     },
     {
       "id": "schiene-f5",
       "question": "Wodurch entstehen Head Checks und Squats vor allem?",
       "choices": [
-        "Durch Rollkontaktermüdung (Rolling Contact Fatigue) im Rad-Schiene-Kontakt",
-        "Durch zu geringen Schotterdruck",
-        "Durch zu niedrige Schienentemperatur beim Verlegen",
-        "Durch Flachstellen am Radsatz"
+        "Durch schleudernde Räder beim Anfahren",
+        "Durch zu hohe Temperatur beim Verschweißen",
+        "Durch Korrosion bei dauernder Feuchtigkeit",
+        "Durch Rollkontaktermüdung im Rad-Schiene-Kontakt"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "Beide Schäden gehören zur Gruppe der Rollkontaktermüdungsschäden: wiederholte hohe Kontaktspannungen erzeugen Risse im Schienenkopf.",
       "source": "Wikimedia Commons: Gauge Corner Cracking (Abbildung aus Rolling Contact Fatigue: A Comprehensive Review)",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gauge_Corner_Cracking.png",
-      "difficulty": "profi",
-      "imageKey": "q-schiene-head-checks"
+      "difficulty": "profi"
     }
   ]
 }

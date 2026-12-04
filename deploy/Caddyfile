@@ -45,6 +45,8 @@
   @daten {
     path /assets/*
     not path /assets/fonts/* /assets/icon/*
+    # aktuelles Seiten-Passwort (seit 2026-11-23) und das frühere (bleibt gültig, damit niemand abgemeldet wird)
+    not header Cookie *glw_gate=4889303d4866ba4eb79fea762d367b6f63190d3c6470853dd09168521d96c1d4*
     not header Cookie *glw_gate=eca3dbf650628f397ba910a9382de9595488fe9996a4d1887fd36ca36493ad1c*
   }
   forward_auth @daten api:3000 {

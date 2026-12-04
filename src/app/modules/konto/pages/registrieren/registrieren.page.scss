@@ -5,3 +5,24 @@
 }
 
 @include theme.page-base;
+
+.ds-zustimmung {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  margin: 14px 0 6px;
+  font-size: 0.9rem;
+  line-height: 1.45;
+  cursor: pointer;
+
+  input {
+    flex: 0 0 auto;
+    width: 20px;
+    height: 20px;
+    margin: 1px 0 0;
+  }
+
+  a {
+    color: var(--sp-accent, var(--ion-color-primary));
+  }
+}

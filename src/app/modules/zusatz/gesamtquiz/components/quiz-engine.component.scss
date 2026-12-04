@@ -188,3 +188,6 @@ ion-button {
   color: var(--sp-text);
   margin: 0 0 10px;
 }
+
+/* „x/y beantwortet“ war auf dunklem Design kaum lesbar (2026-12-04) */
+.nav-row ion-chip { color: var(--sp-text-muted, #9aa3ad); font-size: 13px; }

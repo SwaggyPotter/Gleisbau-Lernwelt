@@ -1,4 +1,5 @@
-import { Routes } from '@angular/router';
+import { inject } from '@angular/core';
+import { Router, Routes } from '@angular/router';
 import { AnmeldenPage } from './pages/anmelden/anmelden.page';
 import { RegistrierenPage } from './pages/registrieren/registrieren.page';
 import { ProfilPage } from './pages/profil/profil.page';
@@ -19,6 +20,7 @@ export const KONTO_ROUTES: Routes = [
   { path: 'aktivitaet', component: AktivitaetPage, canActivate: [authGuard, adminGuard] },
   { path: 'benennen', redirectTo: 'bilder', pathMatch: 'full' }, // „Benennen“ war doppelt zu „Bilder“ (Tim 2026-11-12)
   { path: 'bilder', component: BilderVerwaltungPage, canActivate: [authGuard, adminGuard] },
+  { path: 'kleineisen-bilder', redirectTo: () => inject(Router).parseUrl('/konto/bilder?quelle=kleineisen'), pathMatch: 'full' }, // jetzt Teil der Bilder-Verwaltung (2026-11-24)
   { path: 'fragen', component: FragenUebersichtPage, canActivate: [authGuard, adminGuard] },
   { path: 'fragen-bearbeiten/:topicId', component: FragenBearbeitenPage, canActivate: [authGuard, adminGuard] },
   { path: 'fragen-bearbeiten', redirectTo: 'fragen-bearbeiten/grundlagen', pathMatch: 'full' },

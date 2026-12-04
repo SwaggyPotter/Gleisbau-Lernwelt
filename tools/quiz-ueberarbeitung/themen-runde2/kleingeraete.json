@@ -1,0 +1,130 @@
+{
+  "kg-q3": {
+    "choices": [
+      "Gesichtsschutz und Gehörschutz",
+      "Schutzhelm und Gehörschutz",
+      "Schutzbrille und Knieschoner",
+      "Atemschutz und Auffanggurt"
+    ],
+    "grund": "„Warnweste und Regenjacke“ war leicht auszuschließen."
+  },
+  "kg-q4": {
+    "choices": [
+      "Funkenflug und Rückschlag der Trennscheibe",
+      "Stromschlag durch die Fahrleitung",
+      "Verbrennung am heißen Auspuff",
+      "Einzug der Kleidung in den Keilriemen"
+    ],
+    "grund": "„Absturz aus großer Höhe“ und „Abgase im Freien“ ersetzt."
+  },
+  "kg-q5": {
+    "choices": [
+      "Sichtprüfung von Kabel, Schutzhaube und Werkzeugaufnahme",
+      "Füllstände prüfen, Schutzeinrichtungen sind geprüft",
+      "Prüfsiegel ansehen, dann entfällt die Sichtprüfung",
+      "Probelauf unter Last direkt an der Schiene"
+    ],
+    "grund": "„Nichts, wenn neu“ und drei „Nur …“-Ablenker ersetzt; jetzt beschreibt jede Antwort eine Prüfung, aber nur eine reicht aus."
+  },
+  "kg-q6": {
+    "question": "Wie wird ein Schienentrennschleifer beim Trennen einer Schiene sicher geführt?",
+    "choices": [
+      "In einer Führungsvorrichtung an der Schiene",
+      "Frei von Hand, ohne Halterung",
+      "Auf einem Rollwagen quer über das Gleis",
+      "Am Kranarm eines Zweiwegebaggers"
+    ],
+    "explanation": "Für einen rechtwinkligen, sauberen Schnitt wird der Trennschleifer in eine Führungsvorrichtung eingesetzt, die an der Schiene festgeklemmt ist. Das verhindert Verkanten und damit Rückschlag der Scheibe.",
+    "source": "Trackopedia: Trennmaschinen",
+    "grund": "Alte Frage war trivial (drei Ablenker mit „nur zur Beleuchtung“ u. Ä.)."
+  },
+  "kleingeraete-g1": {
+    "choices": [
+      "Nur im Schienensteg",
+      "Im Schienenkopf",
+      "Im Schienenfuß",
+      "Im Fuß, außerhalb der Befestigung"
+    ],
+    "grund": "„Überall, wenn entgratet wird“ ersetzt."
+  },
+  "kleingeraete-g2": {
+    "choices": [
+      "Damit Bohrer und Schiene nicht überhitzen",
+      "Damit sich kein Grat am Lochrand bildet",
+      "Damit sich der Steg nicht durchbiegt",
+      "Damit die Bohrung später nicht rostet"
+    ],
+    "explanation": "Beim Bohren in harten Schienenstahl entsteht viel Reibungswärme. Kühlschmierung schützt den Bohrer vor dem Ausglühen und verhindert, dass sich das Gefüge der Schiene am Lochrand durch Überhitzung verändert.",
+    "source": "Trackopedia: Schienenbohrmaschine",
+    "grund": "Witz-Ablenker („Späne werden magnetisch“) ersetzt; Erklärung beantwortete die Frage nicht."
+  },
+  "kleingeraete-g3": {
+    "choices": [
+      "Damit von den Kanten keine Risse ausgehen",
+      "Damit die Lasche plan am Steg anliegt",
+      "Damit die Schraube leichter hineingeht",
+      "Damit die Schraube nicht ausreißt"
+    ],
+    "grund": "„Regenwasser“ und „kein Strom“ ersetzt."
+  },
+  "kleingeraete-g4": {
+    "choices": [
+      "Sie muss mindestens so hoch sein wie die der Maschine",
+      "Sie darf bis 10 % unter der der Maschine liegen",
+      "Sie muss genau der Leerlaufdrehzahl entsprechen",
+      "Sie spielt bei Metalltrennscheiben keine Rolle"
+    ],
+    "source": "DGUV Regel 112-212; Herstellerangaben Trennscheiben",
+    "grund": "„Genau halb so hoch“ ersetzt; Quelle (Bohrgerät) passte nicht."
+  },
+  "kleingeraete-g6": {
+    "question": "Was stellt man an der Schwellenschraubmaschine vor dem Eindrehen ein?",
+    "choices": [
+      "Das Anzugsmoment",
+      "Die Bohrtiefe",
+      "Die Schlagzahl",
+      "Die Drehzahl der Trennscheibe"
+    ],
+    "explanation": "Die Schwellenschraubmaschine dreht Schwellenschrauben ein und aus. Damit alle Schrauben gleich fest sitzen, wird das Anzugsmoment eingestellt; die Maschine kuppelt beim Erreichen aus.",
+    "source": "Trackopedia: Schwellenschraubmaschine",
+    "grund": "Alte Frage war trivial (Antwort „Schwellenschraubmaschine“ stand schon in der Frage); Erklärung gehörte zum Bohrgerät."
+  },
+  "kleingeraete-g7": {
+    "choices": [
+      "Um die Schweißstelle auf Profil zu schleifen",
+      "Um die Schiene vor dem Schweißen zu trennen",
+      "Um die Stirnflächen vor dem Schweißen zu planen",
+      "Um Riffeln über lange Strecken abzuschleifen"
+    ],
+    "grund": "„Rost am Schienenfuß“ ersetzt."
+  },
+  "kleingeraete-g8": {
+    "choices": [
+      "Brandgefahr – Löschmittel bereithalten",
+      "Funken nur bei Holzschwellen beachten",
+      "Haube drehen, damit Funken nach oben fliegen",
+      "Funken sind kalt, wenn sie den Boden erreichen"
+    ],
+    "grund": "„Nur bei Regen schneiden“ und „Stahl brennt nicht“ ersetzt."
+  },
+  "kleingeraete-g9": {
+    "choices": [
+      "Sie müssen rechtzeitig aus dem Gefahrenbereich geräumt werden",
+      "Sie dürfen bleiben, wenn sie außerhalb des Lichtraums liegen",
+      "Sie dürfen im Nachbargleis abgelegt werden",
+      "Sie müssen nur ausgeschaltet werden"
+    ],
+    "grund": "Jetzt muss man den Unterschied Gefahrenbereich/Lichtraum kennen."
+  },
+  "kleingeraete-g13": {
+    "choices": [
+      "Weil Verbrennungsmotoren giftige Abgase erzeugen",
+      "Weil Akkugeräte grundsätzlich stärker sind",
+      "Weil Elektrogeräte keinen Gehörschutz erfordern",
+      "Weil Funkenflug im Tunnel verboten ist"
+    ],
+    "explanation": "In Tunneln und geschlossenen Räumen sammeln sich Abgase (Kohlenmonoxid). Deshalb setzt man dort Akku- oder Elektrogeräte ein oder sorgt für ausreichende Belüftung.",
+    "source": "DGUV Information 201-021",
+    "grund": "Erklärung warb für ein Produkt; „Benzinmotor springt nicht an“ ersetzt."
+  }
+}

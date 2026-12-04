@@ -35,6 +35,9 @@ ion-title {
 .page-shell {
   max-width: 1080px;
   margin: 0 auto;
+  /* Rand + Platz unten für die schwebenden Knöpfe (Tablet/Handy, 2026-12-04) */
+  padding: 16px 18px 110px;
+  box-sizing: border-box;
 }
 
 .hero {
@@ -408,3 +411,28 @@ ion-button {
 .sz-pfeil { fill: #b9c9d3; }
 .sz-text { fill: #eaf2f5; font-family: 'Segoe UI', system-ui, sans-serif; font-weight: 600; dominant-baseline: auto; }
 .sz-text-hoehe { fill: #ffc94d; font-weight: 800; }
+
+.werte-auswahl {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 0 0 12px;
+
+  button {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+    padding: 8px 14px;
+    border-radius: 6px;
+    border: 1px solid var(--sp-border);
+    background: var(--sp-surface-2);
+    color: var(--sp-text);
+    font-weight: 600;
+    cursor: pointer;
+
+    small { font-weight: 400; font-size: 12px; color: var(--sp-text-muted); }
+
+    &.on { border-color: var(--sp-accent); box-shadow: inset 0 0 0 1px var(--sp-accent); }
+  }
+}

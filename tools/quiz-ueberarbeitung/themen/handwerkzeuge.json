@@ -1,0 +1,221 @@
+{
+  "hw-q1": {
+    "question": "Wofür wird eine Gleiswinde eingesetzt?",
+    "choices": [
+      "Zum Anheben und seitlichen Verschieben des Gleises",
+      "Zum Spannen der Schiene vor dem Schweißen",
+      "Zum Anziehen der Schwellenschrauben",
+      "Zum Herausziehen alter Schwellen"
+    ],
+    "explanation": "Mit der Gleiswinde (Gleishebewinde) werden Schiene bzw. Gleisrost angehoben und seitlich gerückt, z. B. zum Unterstopfen oder Richten.",
+    "grund": "Ablenker jetzt echte andere Arbeiten am Gleis, Umlaute ergänzt."
+  },
+  "hw-q2": {
+    "question": "Was ist eine Schottergabel?",
+    "choices": [
+      "Gabel mit verstärkten Zinken zum Bewegen von Schotter",
+      "Gabel zum Anheben der Schienen am Fuß",
+      "Gabelschlüssel für Laschenschrauben",
+      "Messlehre für die Höhe des Schotterbetts"
+    ],
+    "grund": "„Bezeichnung für den Schienenkopf“ ersetzt; alle Antworten beschreiben ein Werkzeug."
+  },
+  "hw-q3": {
+    "question": "Wozu dient ein Schienenheber?",
+    "choices": [
+      "Zum leichten Anheben der Schiene, z. B. für Zwischenlagen",
+      "Zum Anheben der ganzen Schwelle aus dem Schotter",
+      "Zum Tragen der Schiene durch mehrere Personen",
+      "Zum Biegen der Schiene im engen Bogen"
+    ],
+    "grund": "Ablenker jetzt verwandte Hebe-/Tragearbeiten (Schwellenheber, Tragzange, Biegepresse)."
+  },
+  "hw-q4": {
+    "question": "Womit zieht man Schwellenschrauben von Hand an?",
+    "choices": [
+      "Mit dem Schraubenschlüssel",
+      "Mit der Rohrzange",
+      "Mit Hammer und Durchtreiber",
+      "Mit dem Kuhfuß"
+    ],
+    "grund": "Ablenker jetzt Werkzeuge aus dem Gleisbau statt „Nivelliergerät“."
+  },
+  "hw-q5": {
+    "question": "Welche PSA ist beim Arbeiten mit Handwerkzeugen im Gleis grundsätzlich Pflicht?",
+    "choices": [
+      "Warnkleidung, Sicherheitsschuhe und Handschuhe",
+      "Warnkleidung, Gehörschutz und Atemschutz",
+      "Helm, Schutzbrille und Gehörschutz",
+      "Sicherheitsschuhe und Auffanggurt"
+    ],
+    "explanation": "Im Gleisbereich ist Warnkleidung immer Pflicht, dazu Sicherheitsschuhe und Handschuhe. Gehörschutz, Schutzbrille oder Atemschutz kommen je nach Tätigkeit hinzu (z. B. beim Trennschleifen).",
+    "grund": "„Keine, da ungefährlich“ ersetzt; Ablenker jetzt PSA-Kombinationen, die nur je nach Tätigkeit nötig sind."
+  },
+  "hw-q6": {
+    "question": "Warum ist bei Arbeiten mit Handwerkzeugen im Gleisbereich besondere Vorsicht geboten?",
+    "choices": [
+      "Wegen Zugverkehr und schwerer Lasten (Quetschgefahr)",
+      "Weil alle Werkzeuge unter Fahrstrom stehen",
+      "Weil beim Schlagen auf Stahl immer Funken fliegen",
+      "Weil Handwerkzeuge im Gleis nicht zugelassen sind"
+    ],
+    "grund": "Ablenker als Übertreibungen formuliert, Umlaute ergänzt."
+  },
+  "handwerkzeuge-g1": {
+    "choices": [
+      "DIN 7355",
+      "DIN 7350",
+      "DIN 7352",
+      "DIN 7354"
+    ],
+    "grund": "Unverändert, nur neu gemischt."
+  },
+  "handwerkzeuge-g2": {
+    "question": "Womit tragen zwei Arbeiter eine Holzschwelle?",
+    "choices": [
+      "Mit der Schwellenzange",
+      "Mit der Schienentragzange",
+      "Mit dem Kuhfuß",
+      "Mit der Schottergabel"
+    ],
+    "explanation": "Die Schwellenzange greift die Schwelle seitlich, zwei Personen tragen sie gemeinsam. Für Schienen gibt es eigene Schienentragzangen.",
+    "grund": "Herstellerdetail („Ausführung A mit seitlichen Streben“) durch Praxis-Frage ersetzt."
+  },
+  "handwerkzeuge-g3": {
+    "question": "Womit tragen mehrere Arbeiter eine Schiene von Hand?",
+    "choices": [
+      "Mit Schienentragzangen",
+      "Mit Schwellenzangen",
+      "Mit Gleiswinden",
+      "Mit Rohrzangen"
+    ],
+    "grund": "Herstellerempfehlung zu Ausführung A/B durch Praxis-Frage ersetzt."
+  },
+  "handwerkzeuge-g4": {
+    "choices": [
+      "Sie hält die Last in jeder Höhe sicher fest",
+      "Sie erhöht die Hubgeschwindigkeit",
+      "Sie senkt die Last automatisch ab",
+      "Sie verringert den Kraftaufwand beim Heben"
+    ],
+    "grund": "Ablenker umformuliert, gleiche Länge."
+  },
+  "handwerkzeuge-g5": {
+    "choices": [
+      "Die höchste zulässige Last beim Heben",
+      "Das Eigengewicht des Geräts",
+      "Die Last, ab der die Winde hält",
+      "Die größte Kraft an der Kurbel"
+    ],
+    "grund": "Längen angeglichen."
+  },
+  "handwerkzeuge-g6": {
+    "question": "Mit welchem Handwerkzeug stopft man Schotter unter eine Schwelle?",
+    "choices": [
+      "Mit der Stopfhacke",
+      "Mit der Schottergabel",
+      "Mit dem Dechsel",
+      "Mit dem Kuhfuß"
+    ],
+    "explanation": "Mit der Stopfhacke (Stopfpickel) wird der Schotter von Hand unter die Schwelle geschlagen und verdichtet. Die Schottergabel bewegt und verteilt Schotter nur.",
+    "grund": "Herstellerdetail („Eigengewicht 43 kg“) durch Praxis-Frage ersetzt."
+  },
+  "handwerkzeuge-g7": {
+    "choices": [
+      "Zum Anheben der Schwelle beim Einbau der Befestigung",
+      "Zum Kürzen von Holzschwellen auf Länge",
+      "Zum Ziehen alter Schwellen aus dem Schotter",
+      "Zum Verteilen von Schotter im Schwellenfach"
+    ],
+    "grund": "„Zum Reinigen der Weichen“ ersetzt, Längen angeglichen."
+  },
+  "handwerkzeuge-g8": {
+    "question": "Wofür benutzt man im Gleisbau einen Kuhfuß?",
+    "choices": [
+      "Zum Hebeln und zum Ziehen von Nägeln",
+      "Zum Messen der Pfeilhöhe im Bogen",
+      "Zum Schneiden von Zwischenlagen",
+      "Zum Verdichten des Vorkopfschotters"
+    ],
+    "grund": "Pflegehinweis für Weichenbesen („bei Kälte auf der kleinsten Seitenfläche ausklopfen“) durch Praxis-Frage ersetzt."
+  },
+  "handwerkzeuge-g9": {
+    "question": "Wofür braucht man den Weichenbesen?",
+    "choices": [
+      "Um Schnee und Schmutz aus den Weichenzungen zu kehren",
+      "Um Schotter auf den Schwellen zu verteilen",
+      "Um Schienenstöße vor dem Schweißen zu säubern",
+      "Um Fett auf die Gleitstühle aufzutragen"
+    ],
+    "grund": "Werkstofffrage zum Besenkörper durch Frage nach dem Zweck ersetzt."
+  },
+  "handwerkzeuge-g10": {
+    "question": "Warum muss ein Werkzeug mit gesplittertem Stiel aussortiert werden?",
+    "choices": [
+      "Weil der Stiel brechen und verletzen kann",
+      "Weil es den Schotter verschmutzt",
+      "Weil es Gleisstromkreise stören kann",
+      "Weil es dadurch zu schwer wird"
+    ],
+    "explanation": "Beschädigte Stiele können beim Schlagen brechen, Splitter verletzen die Hände. Werkzeuge vor Gebrauch prüfen und Schäden melden.",
+    "grund": "Frage zum Kunststoff des Weichenbesens bei Kälte durch allgemeine Arbeitssicherheits-Frage ersetzt."
+  },
+  "handwerkzeuge-g11": {
+    "question": "Wozu dient ein Hakenschraubenausstoßer?",
+    "choices": [
+      "Festsitzende Hakenschrauben herausstoßen",
+      "Schraubenlöcher im Holz reinigen",
+      "Muttern an der Rippenplatte anziehen",
+      "Abgerissene Schrauben ausbohren"
+    ],
+    "grund": "Rechtschreibung „Hackenschraube“ → „Hakenschraube“, Längen angeglichen."
+  },
+  "handwerkzeuge-g12": {
+    "choices": [
+      "Festgerostete Muttern abschlagen",
+      "Alte Holzschwellen spalten",
+      "Löcher in Stahlträger bohren",
+      "Schweißnähte glatt schleifen"
+    ],
+    "explanation": "Mit dem Kaltschrotmeißel (Kaltmeißel) lassen sich kalte Stahlteile abschlagen, z. B. festgerostete Muttern oder Schraubenköpfe, die sich nicht mehr lösen lassen.",
+    "grund": "Richtige Antwort präzisiert, Längen angeglichen."
+  },
+  "handwerkzeuge-g13": {
+    "choices": [
+      "Um Schraubenreste aus der Holzschwelle zu schlagen",
+      "Um Löcher für Schwellenschrauben vorzubohren",
+      "Um verrostete Laschen vom Steg zu lösen",
+      "Um Dübel in die Betonschwelle zu drücken"
+    ],
+    "grund": "Richtige Antwort war über doppelt so lang – gekürzt."
+  },
+  "handwerkzeuge-g14": {
+    "question": "Wofür wird eine Gleisschwungramme verwendet?",
+    "choices": [
+      "Gleis bei kleinen Richtungsfehlern seitlich rücken",
+      "Gleis bei Höhenfehlern von Hand anheben",
+      "Vorkopfschotter nach dem Stopfen verdichten",
+      "Fahrleitungsmasten in den Boden rammen"
+    ],
+    "grund": "Frage-Grammatik korrigiert, Längen angeglichen."
+  },
+  "handwerkzeuge-g15": {
+    "choices": [
+      "Schwelle unter der Rippenplatte eben abarbeiten",
+      "Schwellenschrauben in das Holz einschlagen",
+      "Holzschwellen auf die richtige Länge kürzen",
+      "Rost vom Schienenfuß vor dem Schweißen entfernen"
+    ],
+    "explanation": "Mit dem Dechsel wird die Holzschwelle an der Auflagefläche der Rippenplatte bearbeitet: Zerfasertes oder eingedrücktes Holz wird abgearbeitet, damit die Platte wieder eben aufliegt.",
+    "grund": "Längen angeglichen, „Lack abstreichen“ ersetzt."
+  },
+  "handwerkzeuge-g16": {
+    "choices": [
+      "Kleine Arbeiten in engen Bereichen der Weiche",
+      "Muttern an verlaschten Schienenstößen lösen",
+      "Ganze Weichenschwellen aus dem Schotter heben",
+      "Löcher für Schrauben in Holzschwellen bohren"
+    ],
+    "grund": "Richtige Antwort war doppelt so lang – gekürzt."
+  }
+}

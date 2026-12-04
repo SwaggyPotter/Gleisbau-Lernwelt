@@ -1,0 +1,49 @@
+// Gemeinsame Bausteine der Forum-Seiten (2026-11-15)
+@mixin forum-basis {
+  input,
+  textarea {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 8px;
+    padding: 10px 12px;
+    background: var(--sp-surface-2, var(--sp-surface));
+    color: var(--sp-text);
+    border: 1px solid var(--sp-border);
+    border-radius: 10px;
+    font: inherit;
+  }
+  textarea { resize: vertical; min-height: 96px; }
+
+  .knopf {
+    padding: 10px 16px;
+    border-radius: 10px;
+    border: 1px solid var(--sp-border);
+    background: var(--sp-surface);
+    color: var(--sp-text);
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+    &.haupt { background: var(--sp-accent, #f5b301); border-color: transparent; color: #1a1a1a; }
+    &:disabled { opacity: 0.5; cursor: default; }
+  }
+  .link { border: 0; background: none; color: var(--sp-accent, #f5b301); cursor: pointer; font: inherit; text-decoration: underline; padding: 0; }
+
+  .avatar {
+    flex: 0 0 auto;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-weight: 800;
+    font-size: 0.85rem;
+    letter-spacing: 0.02em;
+  }
+
+  .fehler { color: #e5534b; }
+  .hinweis { color: var(--sp-text-muted); font-size: 0.86rem; }
+}

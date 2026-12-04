@@ -3,6 +3,10 @@
     <ion-buttons slot="start"><a class="glw-home" routerLink="/dashboard" title="Zur Startseite" aria-label="Zur Startseite"><span class="glw-logo"></span></a></ion-buttons>
     <ion-title>Quiz-Duell</ion-title>
     <ion-buttons slot="end">
+      <ion-button routerLink="/zusatz/quizduell" fill="clear">
+        <ion-icon slot="start" name="people-outline"></ion-icon>
+        <span class="toolbar-action-label">Echte Duelle</span>
+      </ion-button>
       <ion-button routerLink="/zusatz/quizduell/statistik" fill="clear" *ngIf="istEingeloggt">
         <ion-icon slot="start" name="trophy-outline"></ion-icon>
         <span class="toolbar-action-label">Statistik</span>

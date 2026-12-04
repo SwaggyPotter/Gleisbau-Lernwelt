@@ -1,0 +1,301 @@
+{
+  "LF12-Q1": {
+    "question": "Aus welchen drei Hauptteilen besteht eine einfache Weiche?",
+    "choices": [
+      "Zungenvorrichtung, Zwischenschienen, Herzstück",
+      "Zungenvorrichtung, Gleiskreuzung, Gleissperre",
+      "Herzstück, Prellbock und Weichensignal",
+      "Backenschiene, Laschenstoß, Schienenauszug"
+    ],
+    "explanation": "Eine einfache Weiche besteht aus der Zungenvorrichtung (mit Backenschienen und Zungen), den Zwischenschienen und dem Herzstück mit den Radlenkern.",
+    "source": "Trackopedia: Weichen",
+    "sourceUrl": "",
+    "grund": "LF12 neu geschrieben (Kachel „Weichen montieren und einmessen“ – alte Fragen betrafen allgemeine Gleisinstandhaltung ohne Weichenbezug)."
+  },
+  "LF12-Q2": {
+    "question": "Was bedeutet die Bezeichnung „EW 60-500-1:12“?",
+    "choices": [
+      "Einfache Weiche, Schiene 60, Radius 500 m, Neigung 1:12",
+      "Einfache Weiche, 60 km/h, Länge 500 m, Neigung 1:12",
+      "Einfache Weiche, Schiene 60, Länge 500 m, 12 Schwellen",
+      "Einfache Weiche, 60 Schwellen, Radius 500 m, Winkel 12°"
+    ],
+    "explanation": "EW = einfache Weiche, 60 = Schienenprofil 60E1, 500 = Radius des Zweiggleises in m, 1:12 = Neigung am Herzstück.",
+    "source": "Trackopedia: Weichenbezeichnung",
+    "sourceUrl": "",
+    "grund": "LF12 neu geschrieben."
+  },
+  "LF12-Q3": {
+    "question": "Woran erkennt man, ob es eine Links- oder Rechtsweiche ist?",
+    "choices": [
+      "An der Abzweigrichtung, vom Weichenanfang aus gesehen",
+      "An der Abzweigrichtung, vom Herzstück aus gesehen",
+      "An der Seite, auf der der Antrieb steht",
+      "An der Kilometrierung der Strecke"
+    ],
+    "explanation": "Man steht am Weichenanfang (Zungenspitze) und schaut in die Weiche: Zweigt das Gleis nach links ab, ist es eine Linksweiche.",
+    "source": "Trackopedia: Weichen",
+    "sourceUrl": "",
+    "grund": "LF12 neu geschrieben."
+  },
+  "LF12-Q4": {
+    "question": "Was ist die Weichenmitte (Weichenmittelpunkt)?",
+    "choices": [
+      "Der Schnittpunkt der Gleisachsen von Stamm- und Zweiggleis",
+      "Die Mitte zwischen Zungenspitze und Herzstückspitze",
+      "Der Punkt, an dem der Weichenantrieb sitzt",
+      "Die halbe Länge der längsten Weichenschwelle"
+    ],
+    "explanation": "Die Weichenmitte ist der Schnittpunkt der Achsen (Tangenten) von Stamm- und Zweiggleis. Von ihr aus werden Tangentenlängen gemessen und die Weiche eingemessen.",
+    "source": "Trackopedia: Weichengeometrie",
+    "sourceUrl": "",
+    "grund": "LF12 neu geschrieben, Bild passt (Weiche)."
+  },
+  "LF12-Q5": {
+    "question": "Mit welcher Formel berechnet man die Tangentenlänge t einer Weiche?",
+    "choices": [
+      "t = r · tan(α/2)",
+      "t = r · sin(α)",
+      "t = r / tan(α)",
+      "t = 2 · r · α"
+    ],
+    "explanation": "t = r · tan(α/2), dabei ist α der Weichenwinkel (α = arctan(1/n)) und r der Radius der Grundform.",
+    "source": "Formelsammlung Gleisbau, Kap. 16 Zweiggleisradius",
+    "sourceUrl": "",
+    "grund": "LF12 neu geschrieben."
+  },
+  "LF12-Q6": {
+    "question": "Welcher Weichenwinkel gehört etwa zur Neigung 1:9?",
+    "choices": [
+      "Etwa 6,3°",
+      "Etwa 9,0°",
+      "Etwa 3,2°",
+      "Etwa 11,1°"
+    ],
+    "explanation": "α = arctan(1/9) ≈ 6,34°. Taschenrechner auf DEG stellen.",
+    "source": "Formelsammlung Gleisbau, Kap. 16",
+    "sourceUrl": "",
+    "grund": "LF12 neu geschrieben."
+  },
+  "LF12-Q7": {
+    "question": "Wie schnell darf eine nicht überhöhte Weiche mit 500 m Zweiggleisradius im Abzweig etwa befahren werden?",
+    "choices": [
+      "Etwa 65 km/h",
+      "Etwa 40 km/h",
+      "Etwa 100 km/h",
+      "Etwa 145 km/h"
+    ],
+    "explanation": "v = 2,91 · √r = 2,91 · √500 ≈ 65 km/h (bei 100 mm Überhöhungsfehlbetrag). Im Betrieb wird meist 60 km/h signalisiert.",
+    "source": "Formelsammlung Gleisbau, Kap. 10 Weichen",
+    "sourceUrl": "",
+    "grund": "LF12 neu geschrieben."
+  },
+  "LF12-Q8": {
+    "question": "Wozu dient der Radlenker gegenüber dem Herzstück?",
+    "choices": [
+      "Er führt den Radsatz an der führungslosen Stelle",
+      "Er hält die Zunge an der Backenschiene",
+      "Er verbindet Zungenvorrichtung und Herzstück",
+      "Er dämpft Schwingungen unter dem Herzstück"
+    ],
+    "explanation": "Am starren Herzstück gibt es eine führungslose Stelle. Der Radlenker führt dort das gegenüberliegende Rad, damit der Spurkranz nicht gegen die Herzstückspitze läuft oder in die falsche Rille.",
+    "source": "Trackopedia: Herzstück",
+    "sourceUrl": "",
+    "grund": "LF12 neu geschrieben."
+  },
+  "LF12-Q9": {
+    "question": "Warum werden auf Schnellfahrstrecken bewegliche Herzstückspitzen eingebaut?",
+    "choices": [
+      "Weil es dann keine führungslose Stelle gibt",
+      "Weil sie billiger sind als starre Herzstücke",
+      "Weil man dann keine Weichenheizung braucht",
+      "Weil sie ohne Weichenantrieb auskommen"
+    ],
+    "explanation": "Die bewegliche Spitze legt sich an die jeweilige Flügelschiene an. Es entsteht keine Lücke – das Rad läuft ruhiger, schneller und mit weniger Verschleiß.",
+    "source": "Trackopedia: Herzstück",
+    "sourceUrl": "",
+    "grund": "LF12 neu geschrieben."
+  },
+  "LF12-Q10": {
+    "question": "Wozu dienen die Gleitstühle in der Zungenvorrichtung?",
+    "choices": [
+      "Auf ihnen gleiten die Zungen beim Umstellen",
+      "Sie halten die Zunge in der Endlage fest",
+      "Sie führen den Radsatz am Herzstück",
+      "Sie verbinden Backenschiene und Schwelle starr"
+    ],
+    "explanation": "Die Zungen liegen auf Gleitstuhlplatten und gleiten darauf beim Umstellen hin und her. Gleitstühle müssen sauber und gängig sein (geschmiert oder schmierfrei beschichtet).",
+    "source": "Trackopedia: Zungenvorrichtung",
+    "sourceUrl": "",
+    "grund": "LF12 neu geschrieben."
+  },
+  "LF12-Q11": {
+    "question": "Welche Aufgabe hat der Weichenverschluss?",
+    "choices": [
+      "Er hält die anliegende Zunge sicher in der Endlage",
+      "Er schließt die Weiche gegen Schnee ab",
+      "Er verhindert das Wandern der Schienen",
+      "Er verriegelt die Weiche gegen Diebstahl"
+    ],
+    "explanation": "Der Weichenverschluss (z. B. Klammerspitzenverschluss) presst die anliegende Zunge an die Backenschiene und hält sie dort fest, solange der Zug darüber fährt.",
+    "source": "Trackopedia: Weichenverschluss",
+    "sourceUrl": "",
+    "grund": "LF12 neu geschrieben."
+  },
+  "LF12-Q12": {
+    "question": "Warum werden Weichen oft auf einem Montageplatz vormontiert?",
+    "choices": [
+      "Damit die Sperrpause im Gleis kurz bleibt",
+      "Weil Weichen im Gleis nicht verschraubt werden dürfen",
+      "Weil Weichen nur im Winter eingebaut werden",
+      "Damit die Weiche danach leichter wird"
+    ],
+    "explanation": "Auf dem Montageplatz kann die Weiche in Ruhe zusammengebaut und geprüft werden. Im Gleis werden dann nur noch die vormontierten Großteile eingesetzt – das spart Sperrzeit.",
+    "source": "Trackopedia: Weicheneinbau",
+    "sourceUrl": "",
+    "grund": "LF12 neu geschrieben."
+  },
+  "LF12-Q13": {
+    "question": "Womit werden vormontierte Weichenteile meist eingebaut?",
+    "choices": [
+      "Mit Gleisbaukran oder Weichentransportwagen",
+      "Mit Schienentragzangen von Hand",
+      "Mit dem Dynamischen Gleisstabilisator",
+      "Mit der Schotterplaniermaschine"
+    ],
+    "explanation": "Weichengroßteile sind schwer und lang. Sie werden mit Gleisbaukranen oder speziellen Weichentransport- und Verlegewagen eingesetzt.",
+    "source": "Trackopedia: Weicheneinbau",
+    "sourceUrl": "",
+    "grund": "LF12 neu geschrieben."
+  },
+  "LF12-Q14": {
+    "question": "Warum sind Weichenschwellen unterschiedlich lang?",
+    "choices": [
+      "Weil Stamm- und Zweiggleis auseinanderlaufen",
+      "Weil Holz- und Betonschwellen gemischt werden",
+      "Damit der Schotter besser hält",
+      "Damit der Weichenantrieb Platz hat"
+    ],
+    "explanation": "Hinter der Zungenvorrichtung laufen Stamm- und Zweiggleis auseinander. Die Schwellen müssen beide Gleise tragen und werden zum Herzstück hin immer länger.",
+    "source": "Trackopedia: Weichenschwellen",
+    "sourceUrl": "",
+    "grund": "LF12 neu geschrieben."
+  },
+  "LF12-Q15": {
+    "question": "Was prüft man nach dem Einbau einer Weiche unter anderem?",
+    "choices": [
+      "Spurweite, Zungenanlage und Rillenweiten",
+      "Nur die Farbe der Weichenlaterne",
+      "Nur die Anzahl der Schwellen",
+      "Nur das Gewicht der Zungen"
+    ],
+    "explanation": "Nach dem Einbau werden u. a. Spurweite, Lage, Zungenanlage, Rillen- und Leitmaße am Herzstück sowie die Stellfunktion geprüft und dokumentiert.",
+    "source": "Ril 820 (Weichen), Trackopedia",
+    "sourceUrl": "",
+    "grund": "LF12 neu geschrieben, Bild passt (Weiche)."
+  },
+  "LF12-Q16": {
+    "question": "Warum muss die Zunge vollständig an der Backenschiene anliegen?",
+    "choices": [
+      "Sonst kann der Spurkranz auflaufen – Entgleisungsgefahr",
+      "Sonst ist die Weiche lauter beim Überfahren",
+      "Sonst friert die Weiche im Winter ein",
+      "Sonst stimmt die Kilometrierung nicht"
+    ],
+    "explanation": "Liegt die Zunge nicht an, kann ein Spurkranz zwischen Zunge und Backenschiene geraten oder auf die Zunge auflaufen – das kann zur Entgleisung führen.",
+    "source": "Trackopedia: Zungenvorrichtung",
+    "sourceUrl": "",
+    "grund": "LF12 neu geschrieben."
+  },
+  "LF12-Q17": {
+    "question": "Was ist die Backenschiene?",
+    "choices": [
+      "Die feste Schiene, an der die Zunge anliegt",
+      "Die bewegliche Schiene an der Weichenspitze",
+      "Die Schiene neben der Herzstückspitze",
+      "Die Schiene zwischen Zunge und Herzstück"
+    ],
+    "explanation": "Die Backenschiene ist fest. An ihr liegt die bewegliche Zunge an. Neben der Herzstückspitze liegen die Flügelschienen, dazwischen die Zwischenschienen.",
+    "source": "Trackopedia: Zungenvorrichtung",
+    "sourceUrl": "",
+    "grund": "LF12 neu geschrieben, Bild passt (Weiche)."
+  },
+  "LF12-Q18": {
+    "question": "Was sind die Zwischenschienen einer Weiche?",
+    "choices": [
+      "Die Schienen zwischen Zungenvorrichtung und Herzstück",
+      "Die Schienen zwischen zwei Weichen",
+      "Die Schienen neben der Herzstückspitze",
+      "Die kurzen Schienen hinter dem Herzstück"
+    ],
+    "explanation": "Die Zwischenschienen verbinden Zungenvorrichtung und Herzstück – je eine gerade und eine gebogene für Stamm- und Zweiggleis.",
+    "source": "Trackopedia: Weichen",
+    "sourceUrl": "",
+    "grund": "LF12 neu geschrieben, Bild passt (Weiche)."
+  },
+  "LF12-Q19": {
+    "question": "Wozu dienen die Flügelschienen am Herzstück?",
+    "choices": [
+      "Sie tragen und führen das Rad über die Herzstücklücke",
+      "Sie halten die Zungen in der Endlage",
+      "Sie verbinden das Herzstück mit dem Antrieb",
+      "Sie leiten Regenwasser aus dem Herzstück"
+    ],
+    "explanation": "Die Flügelschienen liegen neben der Herzstückspitze. Das Rad rollt kurz auf der Flügelschiene, bevor es die Spitze erreicht – so wird die Lücke überbrückt.",
+    "source": "Trackopedia: Herzstück",
+    "sourceUrl": "",
+    "grund": "LF12 neu geschrieben, Bild passt (Weiche)."
+  },
+  "LF12-Q20": {
+    "question": "Wo liegt bei einem starren Herzstück die führungslose Stelle?",
+    "choices": [
+      "Zwischen Flügelschiene und Herzstückspitze",
+      "Zwischen Backenschiene und Zungenspitze",
+      "Am Stoß zwischen Weiche und Gleis",
+      "Unter dem Weichenantrieb"
+    ],
+    "explanation": "Zwischen der Kehle der Flügelschienen und der Herzstückspitze gibt es eine Lücke ohne Führung. Deshalb braucht man den Radlenker auf der Gegenseite.",
+    "source": "Trackopedia: Herzstück",
+    "sourceUrl": "",
+    "grund": "LF12 neu geschrieben, Bild passt (Weiche)."
+  },
+  "LF12-Q21": {
+    "question": "Was ist eine doppelte Kreuzungsweiche (DKW)?",
+    "choices": [
+      "Kreuzung, auf der in beide Richtungen abgezweigt werden kann",
+      "Zwei hintereinanderliegende einfache Weichen",
+      "Kreuzung zweier Gleise ohne Abzweigmöglichkeit",
+      "Weiche mit drei Abzweigrichtungen"
+    ],
+    "explanation": "Die DKW ist eine Gleiskreuzung mit eingebauten Zungen: Von jedem Gleis kann man geradeaus fahren oder abbiegen – vier Fahrwege auf kleinem Raum.",
+    "source": "Trackopedia: Kreuzungsweichen",
+    "sourceUrl": "",
+    "grund": "LF12 neu geschrieben, Bild passt (Weiche)."
+  },
+  "LF12-Q22": {
+    "question": "Was passiert mit dem Zweiggleisradius, wenn eine Weiche als Innenbogenweiche in einen Bogen eingebaut wird?",
+    "choices": [
+      "Er wird kleiner als der Radius der Grundform",
+      "Er wird größer als der Radius der Grundform",
+      "Er bleibt gleich wie die Grundform",
+      "Er wird unendlich groß (gerade)"
+    ],
+    "explanation": "Bei der Innenbogenweiche krümmen sich Stamm- und Zweiggleis in dieselbe Richtung – die Krümmungen addieren sich, das Zweiggleis wird enger: rz = (rG · rSt − t²)/(rG + rSt).",
+    "source": "Formelsammlung Gleisbau, Kap. 16",
+    "sourceUrl": "",
+    "grund": "LF12 neu geschrieben, Bild passt (Weiche)."
+  },
+  "LF12-Q23": {
+    "question": "Woraus wird ein starres Herzstück häufig hergestellt?",
+    "choices": [
+      "Aus Manganhartstahlguss",
+      "Aus Aluminiumguss",
+      "Aus Spannbeton",
+      "Aus Kunststoff"
+    ],
+    "explanation": "Starre Herzstücke werden oft aus Manganhartstahlguss gegossen – er verfestigt sich unter den Radstößen an der Oberfläche und ist sehr verschleißfest.",
+    "source": "Trackopedia: Herzstück",
+    "sourceUrl": "",
+    "grund": "LF12 neu geschrieben, Bild passt (Weiche)."
+  }
+}

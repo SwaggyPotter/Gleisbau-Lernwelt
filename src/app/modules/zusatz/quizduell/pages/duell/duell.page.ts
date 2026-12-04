@@ -59,7 +59,7 @@ export class DuellPage {
     private readonly auth: AuthService,
     private readonly quizduellData: QuizduellDataService,
   ) {
-    this.themenquiz.getTopics().subscribe((topics) => (this.topics = topics));
+    this.themenquiz.getTopics().subscribe((topics) => (this.topics = topics.filter((t) => t.topicId !== 'lf01'))); // LF01 ausgeblendet (2026-11-15)
     this.gastName = this.quizduellData.ladeGespeichertenGastNamen();
   }
 
@@ -174,7 +174,7 @@ export class DuellPage {
   onAntwort(event: DuellAntwortEvent): void {
     if (!this.match || !this.aktuelleRunde || !this.aktuelleFrage) return;
     const richtig = event.index !== null && event.index === this.aktuelleFrage.correctIndex;
-    ProfilSyncService.lokalZaehlen('zusatz:quizduell', richtig);
+    ProfilSyncService.lokalZaehlen('zusatz:quizduell', richtig, { id: this.aktuelleFrage.id, text: this.aktuelleFrage.question });
     this.aktuelleRunde.spielerAntworten.push({
       frageId: this.aktuelleFrage.id,
       gewaehlterIndex: event.index,

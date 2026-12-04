@@ -1,0 +1,184 @@
+{
+  "LF13-Q1": {
+    "choices": [
+      "Quetschen zwischen Zunge und Backenschiene beim Umstellen",
+      "Stromschlag durch die Weichenheizung bei Regen",
+      "Verbrennung an der Schiene im Sommer",
+      "Ausrutschen auf gefetteten Gleitstühlen"
+    ],
+    "grund": "„Lärm durch den Antrieb“ ersetzt."
+  },
+  "LF13-Q2": {
+    "choices": [
+      "Weiche sperren und gegen Umstellen sichern",
+      "Den Fahrdienstleiter nur telefonisch informieren",
+      "Weiche in Grundstellung bringen, dann arbeiten",
+      "Den Weichenantrieb komplett ausbauen"
+    ],
+    "grund": "„Heizung einschalten“ und „Laterne abdecken“ ersetzt."
+  },
+  "LF13-Q3": {
+    "choices": [
+      "Weil die Räder über die Lücke rollen und schlagen",
+      "Weil dort die Zungen dauernd anschlagen",
+      "Weil dort die Züge im Abzweig bremsen",
+      "Weil die Weichenheizung den Stahl erweicht"
+    ],
+    "grund": "„Weicher Stahl“ und „kein Schotter“ ersetzt."
+  },
+  "LF13-Q4": {
+    "choices": [
+      "Durch Auftragschweißen und Schleifen",
+      "Durch Unterlegen dickerer Zwischenlagen",
+      "Durch Verschieben der Herzstückspitze",
+      "Durch Einbau eines Radlenkers mit Übermaß"
+    ],
+    "grund": "„Rostschutzfarbe“ ersetzt."
+  },
+  "LF13-Q6": {
+    "choices": [
+      "Sonst erreicht die Zunge die Endlage nicht",
+      "Sonst wird die Spurweite in der Weiche zu groß",
+      "Sonst rosten die Zungen an der Backenschiene fest",
+      "Sonst verschleißt das Herzstück schneller"
+    ],
+    "grund": "„Weichenheizung funktioniert nicht“ ersetzt."
+  },
+  "LF13-Q7": {
+    "choices": [
+      "Probeweises Umstellen und Prüfen der Endlagen",
+      "Das Messen der Spurweite vor der Weiche",
+      "Das probeweise Befahren mit einem Bauzug",
+      "Das Prüfen der Leitweite am Herzstück"
+    ],
+    "grund": "„Heizung einstellen“ ersetzt."
+  },
+  "LF13-Q8": {
+    "question": "Was hat eine Weichenstopfmaschine, was einer reinen Streckenstopfmaschine fehlt?",
+    "choices": [
+      "Schwenkbare Aggregate und Zusatzhebung",
+      "Einen Pflug zum Profilieren",
+      "Eine Siebanlage für den Schotter",
+      "Ein Messsystem für die Höhenlage"
+    ],
+    "explanation": "Weichenstopfmaschinen (Universalstopfmaschinen) haben seitlich verschiebbare und schwenkbare Stopfaggregate, um auch an schrägen Schwellen und im Zweiggleis zu stopfen, und eine Zusatzhebeeinrichtung für das Zweiggleis. Ein Messsystem für die Gleislage haben auch Streckenstopfmaschinen.",
+    "grund": "Alte Frage war trivial („Womit werden Weichen gestopft?“ – „Weichenstopfmaschine“)."
+  },
+  "LF13-Q9": {
+    "choices": [
+      "Weil die langen Schwellen beide Gleise tragen",
+      "Weil das Zweiggleis immer überhöht ist",
+      "Weil das Zweiggleis höher liegen muss",
+      "Weil das Zweiggleis schneller befahren wird"
+    ],
+    "grund": "Witz-Ablenker („Weichenheizung reißt ab“) ersetzt."
+  },
+  "LF13-Q11": {
+    "choices": [
+      "Fremdkörper wie Schotter oder Eis",
+      "Eine zu niedrige Schienentemperatur",
+      "Ein zu großer Schwellenabstand",
+      "Eine zu weite Spur im Herzstück"
+    ],
+    "grund": "„Fehlende Weichenlaterne“ ersetzt."
+  },
+  "LF13-Q12": {
+    "choices": [
+      "Der Spurkranz kann gegen die Herzstückspitze laufen",
+      "Die Zunge kann nicht mehr umgestellt werden",
+      "Die Flügelschiene bricht unter der Radlast",
+      "Die Spurweite vor der Weiche wird zu klein"
+    ],
+    "grund": "„Weichenheizung fällt aus“ ersetzt."
+  },
+  "LF13-Q13": {
+    "choices": [
+      "Rillenweiten und Leitweite",
+      "Zungenaufschlag und Spaltweite",
+      "Spurweite und Pfeilhöhe",
+      "Schwellenabstand und Bettungsdicke"
+    ],
+    "grund": "„Neutraltemperatur und Rampenneigung“ ersetzt durch Maße der Zungenvorrichtung."
+  },
+  "LF13-Q14": {
+    "choices": [
+      "Damit der Radsatz an der Lücke sicher geführt wird",
+      "Damit die Weiche schneller umgestellt werden kann",
+      "Damit die Zunge vollständig an der Backe anliegt",
+      "Damit die Spurweite im Zweiggleis stimmt"
+    ],
+    "grund": "„Regenwasser“ und „Weichenheizung“ ersetzt."
+  },
+  "LF13-Q15": {
+    "choices": [
+      "Er stellt die Zungen in die gewünschte Lage um",
+      "Er hält nur die Zunge in der Endlage fest",
+      "Er meldet die Endlage, umgestellt wird von Hand",
+      "Er hebt die Zunge beim Umstellen an"
+    ],
+    "grund": "„Bremst Fahrzeuge“, „heizt“ und „misst Spurweite“ ersetzt."
+  },
+  "LF13-Q17": {
+    "choices": [
+      "Nicht mehr befahren, melden und prüfen lassen",
+      "Weiche einfach zurückstellen und weiterfahren",
+      "Langsam weiterfahren und später melden",
+      "Nichts, moderne Weichen sind auffahrbar"
+    ],
+    "grund": "„Nur Laterne kontrollieren“ ersetzt."
+  },
+  "LF13-Q18": {
+    "choices": [
+      "Um das Profil wiederherzustellen und Grate zu entfernen",
+      "Um die Zungen dünner und beweglicher zu machen",
+      "Um Rost für die Gleisstromkreise zu entfernen",
+      "Um die Spurweite in der Weiche nachzustellen"
+    ],
+    "grund": "„Weiche leichter machen“ und „Rost von Schwellen“ ersetzt."
+  },
+  "LF13-Q19": {
+    "choices": [
+      "Überwalzter Stahl, der seitlich übersteht",
+      "Ein Riss quer durch den Schienenkopf",
+      "Eine Rostschicht an der Fahrkante",
+      "Ein Ausbruch aus der Fahrfläche"
+    ],
+    "grund": "„Markierung für den Schleifzug“ ersetzt."
+  },
+  "LF13-Q21": {
+    "choices": [
+      "Spurweite und Lage können sich verändern",
+      "Die Weiche lässt sich nicht mehr stopfen",
+      "Die Weichenheizung verliert den Kontakt",
+      "Die Weiche wird schwerer umstellbar"
+    ],
+    "grund": "„Lauter“ und „mehr Strom“ ersetzt."
+  },
+  "LF13-Q22": {
+    "choices": [
+      "Prüfung, Stellprobe und Dokumentation",
+      "Eine Probefahrt mit dem Bauzug genügt",
+      "Stopfen genügt, geprüft wird später",
+      "Die Freigabe durch den Bauleiter genügt"
+    ],
+    "grund": "Witz-Ablenker (Foto, Anstrich, „nichts“) ersetzt."
+  },
+  "LF13-Q23": {
+    "choices": [
+      "Sehr gefährlich – nur mit festgelegter Sicherung",
+      "Ungefährlich, weil Weichen langsam befahren werden",
+      "Gefährlich nur im abzweigenden Strang",
+      "Mit Selbstsicherung immer ausreichend gesichert"
+    ],
+    "grund": "„Nur nachts gefährlich“ und „nur beim Schweißen“ ersetzt."
+  },
+  "LF13-Q20": {
+    "choices": [
+      "Gefährlich – bearbeiten oder tauschen",
+      "Unkritisch, solange die Weiche umstellt",
+      "Ein Schönheitsfehler ohne Folgen",
+      "Unkritisch, weil der Radlenker führt"
+    ],
+    "grund": "„Nur ein Schönheitsfehler“ umformuliert (kein „Nur …“-Muster)."
+  }
+}

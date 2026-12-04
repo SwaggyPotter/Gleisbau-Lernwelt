@@ -33,6 +33,7 @@ export const MODUL_LABELS: Record<string, string> = {
   'zusatz:pruefungssimulation': 'Prüfungssimulation',
   'zusatz:schienenmesser': 'Schienenkopf-Verschleissmesser',
   'zusatz:schienenraten': 'Schienen erkennen',
+  'zusatz:kleineisen': 'Kleineisen zusammenstellen',
   'zusatz:quizduell': 'Quiz-Duell',
   'zusatz:tycoon': 'Gleisbau Tycoon (Fachfragen)',
   'formelsammlung:finder': 'Formelsammlung: Formelquiz',

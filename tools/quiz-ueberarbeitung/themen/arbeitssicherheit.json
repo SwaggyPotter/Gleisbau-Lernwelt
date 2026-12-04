@@ -1,0 +1,186 @@
+{
+  "as-q1": {
+    "choices": [
+      "Von der Gefährdungssituation an der Arbeitsstelle",
+      "Von der Dauer der geplanten Arbeiten",
+      "Von der Anzahl der eingesetzten Beschäftigten",
+      "Von der Art der verwendeten Werkzeuge"
+    ],
+    "grund": "Ablenker („Wetter“, „Tageszeit“) durch naheliegendere, aber falsche Kriterien ersetzt."
+  },
+  "as-q2": {
+    "choices": [
+      "Selbstsicherung, Fremdsicherung, technische Sicherung",
+      "Einzelsicherung, Gruppensicherung, Kolonnensicherung",
+      "Tagsicherung, Nachtsicherung, Wochenendsicherung",
+      "Sichtsicherung, Funksicherung, Signalsicherung"
+    ],
+    "grund": "Alle Antworten im gleichen Muster (drei zusammengesetzte Begriffe)."
+  },
+  "as-q3": {
+    "choices": [
+      "Jeder beobachtet den Gleisbereich selbst und erkennt Fahrten rechtzeitig",
+      "Ein Warnsystem warnt alle Beschäftigten automatisch",
+      "Der Vorarbeiter beobachtet für die ganze Gruppe",
+      "Die Sicherungsaufsicht warnt jeden Einzelnen persönlich"
+    ],
+    "grund": "„Es wird gar keine Beobachtung benötigt“ ersetzt; Ablenker jetzt andere Sicherungsarten."
+  },
+  "as-q4": {
+    "question": "Welche Sicherheitsfrist gilt bei der klassischen Selbstsicherung mindestens?",
+    "choices": [
+      "20 Sekunden",
+      "10 Sekunden",
+      "45 Sekunden",
+      "2 Minuten"
+    ],
+    "grund": "Absurde Ablenker („2 Sekunden“, „keine Mindestfrist“) durch realistische Werte ersetzt."
+  },
+  "as-q5": {
+    "choices": [
+      "Eine eingeteilte Person, die beobachtet und rechtzeitig warnt",
+      "Der Bauleiter, der die Arbeitsstelle verantwortet",
+      "Ein automatisches Warnsystem ohne Personal",
+      "Der Fahrdienstleiter im Stellwerk"
+    ],
+    "grund": "Richtige Antwort war doppelt so lang, Ablenker jetzt echte andere Rollen."
+  },
+  "as-q6": {
+    "choices": [
+      "Eine eingeteilte Person beobachtet und warnt, nicht jeder selbst",
+      "Bei Fremdsicherung braucht man keine Warnkleidung",
+      "Fremdsicherung ist nur bei Dunkelheit erlaubt",
+      "Bei Fremdsicherung fahren die Züge langsamer"
+    ],
+    "grund": "„Es gibt keinen Unterschied“ ersetzt, Längen angeglichen."
+  },
+  "as-q7": {
+    "choices": [
+      "Die Zeit, um das Gleis mit Geräten ohne Hast zu räumen",
+      "Die Zeit, die ein Zug durch die Arbeitsstelle braucht",
+      "Die Zeit zwischen zwei angemeldeten Zugfahrten",
+      "Die Zeit für den Abbau der Baustelleneinrichtung"
+    ],
+    "grund": "Richtige Antwort war deutlich länger; Ablenker jetzt naheliegende Zeitbegriffe."
+  },
+  "as-q8": {
+    "choices": [
+      "Räumzeit plus Sicherheitszuschlag",
+      "Räumzeit ohne jeden Zuschlag",
+      "Räumzeit mal zwei",
+      "Sicherheitszuschlag minus Räumzeit"
+    ],
+    "grund": "Alle Antworten bauen auf Räumzeit/Zuschlag auf – man muss die Formel kennen."
+  },
+  "as-q9": {
+    "choices": [
+      "Bereich mit Gefahr durch Fahrzeuge, samt Oberleitung",
+      "Nur der Bereich zwischen den beiden Schienen",
+      "Nur der Bereich an den Bahnsteigkanten",
+      "Nur der Bereich direkt unter der Oberleitung"
+    ],
+    "grund": "Richtige Antwort gekürzt, Ablenker als zu enge Definitionen."
+  },
+  "as-q10": {
+    "choices": [
+      "Mindestens 2,0 Meter",
+      "Mindestens 1,0 Meter",
+      "Mindestens 1,5 Meter",
+      "Mindestens 3,0 Meter"
+    ],
+    "grund": "Absurde Ablenker („10 Meter“, „reicht nie“) durch Nachbarwerte ersetzt."
+  },
+  "as-q11": {
+    "choices": [
+      "Mindestens Klasse 2",
+      "Mindestens Klasse 1",
+      "Mindestens Klasse 3",
+      "Keine Klasse, nur orange Farbe"
+    ],
+    "grund": "Witz-Ablenker („nur bei Regen“) durch Klassen-Verwechslung ersetzt."
+  },
+  "as-q12": {
+    "choices": [
+      "An Kennzeichnung und Warnkleidung",
+      "An einem weißen Schutzhelm",
+      "An einem Funkgerät am Gürtel",
+      "An einer gelben Signalfahne"
+    ],
+    "grund": "„trägt keine besondere Kennzeichnung“ ersetzt; Ablenker jetzt plausible Erkennungszeichen."
+  },
+  "as-q13": {
+    "choices": [
+      "Wenn das Gleis gesichert ist und Freigabe vorliegt",
+      "Sobald alle Beschäftigten am Gleis eingetroffen sind",
+      "Sobald die letzte angekündigte Zugfahrt vorbei ist",
+      "Sobald der Bauleiter an der Arbeitsstelle ist"
+    ],
+    "grund": "Richtige Antwort war doppelt so lang; Ablenker jetzt typische Fehlannahmen."
+  },
+  "as-q14": {
+    "choices": [
+      "Das Gleis ist für Fahrten gesperrt, es wird ohne Zugbetrieb gearbeitet",
+      "Das Gleis ist nur für Güterzüge gesperrt",
+      "Die Züge fahren nur langsamer an der Baustelle vorbei",
+      "Um die Baustelle wird ein Bauzaun aufgestellt"
+    ],
+    "grund": "Längen angeglichen."
+  },
+  "as-q15": {
+    "question": "In welcher DB-Richtlinie ist das Arbeiten im Gleisbereich geregelt?",
+    "choices": [
+      "Ril 132.0118",
+      "Ril 408 (Züge fahren und Rangieren)",
+      "Ril 800 (Netzinfrastruktur Technik)",
+      "Ril 100 (Betriebsstellen)"
+    ],
+    "explanation": "Die Ril 132.0118 regelt das Arbeiten im Gleisbereich (Sicherungsmaßnahmen). „Züge fahren und Rangieren“ ist die Ril 408, technische Regeln für den Fahrweg stehen in der Ril 800.",
+    "grund": "FACHFEHLER behoben: Die alte richtige Antwort nannte „Ril 132 (Züge fahren und Rangieren)“ – das ist die Ril 408."
+  },
+  "as-q16": {
+    "choices": [
+      "DGUV Regel 101-024",
+      "DGUV Vorschrift 1",
+      "DGUV Vorschrift 38",
+      "DGUV Regel 112-189"
+    ],
+    "explanation": "DGUV Regel 101-024: Sicherungsmaßnahmen bei Arbeiten im Gleisbereich. DGUV Vorschrift 1: Grundsätze der Prävention, Vorschrift 38: Bauarbeiten, Regel 112-189: Schutzkleidung.",
+    "grund": "Ablenker „gibt es nicht“ und „DIN EN 13481“ durch echte andere DGUV-Regelwerke ersetzt."
+  },
+  "as-q17": {
+    "choices": [
+      "Ja, es muss bahntechnisch freigegeben sein",
+      "Nein, jedes geprüfte Gerät mit CE-Zeichen genügt",
+      "Nur bei Arbeiten in der Nacht",
+      "Nur auf Strecken über 160 km/h"
+    ],
+    "grund": "Ablenker plausibler (CE-Zeichen als Fehlannahme)."
+  },
+  "as-q18": {
+    "choices": [
+      "Im Sicherungsplan",
+      "Im Bautagebuch",
+      "In der Gefährdungsbeurteilung des Herstellers",
+      "Im Fahrplan der Strecke"
+    ],
+    "grund": "„nur mündlich“/„nicht vorgeschrieben“ ersetzt durch echte andere Baustellen-Dokumente."
+  },
+  "as-q19": {
+    "choices": [
+      "Die Benachrichtigung muss vor Zulassung der Fahrt bestätigt sein",
+      "Es reicht, wenn eine Person vor Ort Bescheid weiß",
+      "Die Benachrichtigung darf auch nach der Fahrt kommen",
+      "Es gilt nur für Rangierfahrten, nicht für Züge"
+    ],
+    "grund": "„grundsätzlich verboten“ ersetzt, Längen angeglichen."
+  },
+  "as-q20": {
+    "choices": [
+      "Damit Triebfahrzeugführer die Beschäftigten früh erkennen",
+      "Damit Beschäftigte bei Kälte besser geschützt sind",
+      "Damit die Arbeitsstelle keine Sicherung braucht",
+      "Damit Fahrgäste die Baustelle besser sehen"
+    ],
+    "grund": "„Nur aus modischen Gründen“ ersetzt."
+  }
+}

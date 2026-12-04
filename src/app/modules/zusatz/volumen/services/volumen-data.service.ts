@@ -44,7 +44,7 @@ export class VolumenDataService {
     return merged;
   }
 
-  recordQuizResult(questionId: string, correct: boolean): BlockProgress {
+  recordQuizResult(questionId: string, correct: boolean, frage?: string): BlockProgress {
     const state = this.loadProgress();
     const prev = state.quizStats[questionId] ?? { correct: 0, wrong: 0 };
     const quizStats = {
@@ -54,7 +54,7 @@ export class VolumenDataService {
         wrong: prev.wrong + (correct ? 0 : 1),
       },
     };
-    this.profilSync.melde('zusatz:volumen', correct);
+    this.profilSync.melde('zusatz:volumen', correct, { id: questionId, text: frage });
     return this.saveProgress({ quizStats });
   }
 }

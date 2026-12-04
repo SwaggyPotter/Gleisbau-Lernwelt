@@ -1,4 +1,4 @@
-<ion-content class="qs-buehne-inhalt" [fullscreen]="true">
+<ion-content class="qs-buehne-inhalt kein-touch-raster" [fullscreen]="true">
   <div class="qs-buehne" [class.final]="stand?.runde === 'final'">
     <div class="qs-licht"></div>
 
@@ -85,6 +85,12 @@
 
     <!-- Start: ein Klick schaltet den Ton frei (Browser-Regel) und geht in Vollbild -->
     <div class="qs-start" *ngIf="!gestartet">
+      <label class="qs-wahl" *ngIf="istAdmin && quizze.length > 0">
+        <span>Quiz wählen</span>
+        <select [ngModel]="stand?.quizId" (ngModelChange)="quizWaehlen($event)" aria-label="Quiz wählen">
+          <option *ngFor="let q of quizze" [ngValue]="q.id">{{ q.titel }} ({{ q.anzahl }} Fragen)</option>
+        </select>
+      </label>
       <button type="button" (click)="starten()">▶ Show starten</button>
       <p>Schaltet Ton und Vollbild ein. Danach läuft alles über das Tablet.</p>
       <nav class="qs-links">

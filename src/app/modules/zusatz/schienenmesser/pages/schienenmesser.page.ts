@@ -8,7 +8,7 @@ import { ProfilSyncService } from '../../../../core/auth/services/profil-sync.se
  * nur an die Komponente angebunden:
  *  - Element-Abfragen laufen über das Komponenten-Root (Ionic hält alte Seiten im DOM),
  *  - der Tastatur-Listener wird beim Verlassen der Seite entfernt.
- * Profilmaße (Höhe/Kopf/Fuß/Steg) 49E5 149/67/125/14, 54E4 159/70/140/16,
+ * Profilmaße (Höhe/Kopf/Fuß/Steg) 49E5 149/67/125/14, 54E4 154/67/125/16,
  * 60E2 172/72/150/16,5 mm; übrige Querschnittsmaße und Gerätebau sind vereinfacht.
  */
 
@@ -22,7 +22,7 @@ function initSkm1(root: HTMLElement): () => void {
   const U = { x: SQ, y: -SQ };               // Vorschubrichtung 45°-Fühler (zur Schiene hin)
   const PROF: Record<string, Prof> = {
     '49E5': { H: 149, B: 67, F: 125, w: 14, te: 10.5, hd: 35 },
-    '54E4': { H: 159, B: 70, F: 140, w: 16, te: 11, hd: 36 },
+    '54E4': { H: 154, B: 67, F: 125, w: 16, te: 11, hd: 36 },   // korrigiert 2026-11-26 (vorher Maße der 54 E1); Fuß 125 laut BSI-Broschüre
     '60E2': { H: 172, B: 72, F: 150, w: 16.5, te: 11.5, hd: 37.5 },
   };
   const ORDER = ['49E5', '54E4', '60E2'];

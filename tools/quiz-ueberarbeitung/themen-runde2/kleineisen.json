@@ -1,0 +1,80 @@
+{
+  "ke-q1": {
+    "choices": ["Sammelbegriff für die Befestigungsteile der Schiene", "Sammelbegriff für alle Bauteile einer Weiche", "Sammelbegriff für alle Eisenteile unter 1 kg", "Sammelbegriff für Schienen unter 49 kg/m"],
+    "grund": "„Handwerkzeuge“ und „Reststücke“ waren leicht auszuschließen."
+  },
+  "ke-q3": {
+    "choices": ["Sie dämpft Stöße und isoliert elektrisch", "Sie hält die Schiene seitlich in der Spur", "Sie erhöht die Klemmkraft der Spannklemme", "Sie gibt der Schiene die Neigung 1 : 40"],
+    "grund": "„Schützt vor Rost“ ersetzt durch Verwechslung mit Rippenplatte/Schwellenauflage."
+  },
+  "ke-q5": {
+    "choices": ["Sie nehmen die Schwellenschrauben auf", "Sie nehmen die Hakenschrauben auf", "Sie halten die Spannstähle in der Schwelle", "Sie isolieren die Spannklemme elektrisch"],
+    "grund": "„Verankern im Schotter“ und „führen die Schiene“ waren leicht auszuschließen; jetzt Verwechslung Schwellen- und Hakenschraube."
+  },
+  "ke-q6": {
+    "choices": ["Um Stöße zu dämpfen und den Verschleiß zu senken", "Damit die Schiene in Längsrichtung gleiten kann", "Damit die Klemmkraft der Spannklemme steigt", "Damit sich die Schiene stärker ausdehnen kann"],
+    "grund": "„Spurweite anpassen“ und „leichter tauschen“ ersetzt."
+  },
+  "ke-q7": {
+    "choices": ["Weniger Verschleiß, bessere Lastverteilung, leiser", "Billiger in der Herstellung und im Einbau", "Wartungsfrei über die ganze Lebensdauer", "Keine Zwischenlage unter der Schiene nötig"],
+    "grund": "„Größere Spurweite im Bogen“ war leicht auszuschließen."
+  },
+  "kleineisen-g2": {
+    "choices": ["Federstahl", "Sphäroguss (GJS)", "Baustahl S235", "Stahlguss"],
+    "grund": "Aluminiumguss/Grauguss ersetzt durch Werkstoffe, aus denen andere Kleineisen (z. B. Klemmplatten) tatsächlich bestehen."
+  },
+  "kleineisen-g3": {
+    "choices": ["Mit Hakenschraube und Mutter an der Rippenplatte", "Mit Schwellenschraube direkt in den Dübel", "Mit Schwellenschraube und Federring im Holz", "Mit Keilen in die Rippenplatte geschlagen"],
+    "grund": "„Klebstoff“ und „ohne Federweg“ waren leicht auszuschließen; jetzt Verwechslung mit Oberbau W."
+  },
+  "kleineisen-g7": {
+    "explanation": "Die Rippenplatte wird mit Schwellenschrauben (z. B. Ss 25) auf der Holzschwelle befestigt. Die Hakenschraube hält dagegen die Klemme an der Rippenplatte; sie hakt mit ihrem Kopf in die Rippenplatte ein.",
+    "grund": "Erklärung beschrieb nur die Hakenschraube und beantwortete die Frage nicht."
+  },
+  "kleineisen-g9": {
+    "choices": ["Damit das kegelige Rad mittig auf dem Kopf läuft", "Damit die Spurweite im Bogen größer wird", "Damit die Schiene beim Bremsen nicht wandert", "Damit die Fliehkraft im Bogen ausgeglichen wird"],
+    "source": "Trackopedia: Schienenneigung",
+    "grund": "„Regenwasser“ ersetzt durch Verwechslung mit der Überhöhung. Falsche Quelle (Schwellenschraube) ersetzt."
+  },
+  "kleineisen-g10": {
+    "choices": ["Zwischenlage", "Zwischenschiene", "Zwangsschiene", "Zwillingsschwelle"],
+    "explanation": "Zw steht für Zwischenlage, z. B. Zw 687 unter der Schiene. Zwischenschiene, Zwangsschiene und Zwillingsschwelle gibt es zwar auch, sie haben aber andere Kürzel.",
+    "source": "Trackopedia: Kleineisen",
+    "grund": "Erfundene Begriffe (Zahnwelle, Zugwinkel) durch echte Oberbau-Begriffe ersetzt; Erklärung passte nicht zur Frage."
+  },
+  "kleineisen-g11": {
+    "choices": ["Das Gewinde presst sich fest in das Holz", "Regenwasser läuft nicht ins Bohrloch", "Die Rippenplatte wird seitlich zentriert", "Der Kopf reißt beim Anziehen nicht ab"],
+    "grund": "„Lässt sich leichter lösen“ war leicht auszuschließen."
+  },
+  "kleineisen-g12": {
+    "choices": ["Damit sie federn und ca. 1 mm Spiel bleibt", "Damit sie sich beim Anziehen nicht verdrehen", "Damit sie die Schraube elektrisch isolieren", "Damit sie als Abstandhalter zur Platte dienen"],
+    "grund": "„Regenwasser“ und „nicht verkehrt einbauen“ waren leicht auszuschließen."
+  },
+  "kleineisen-g13": {
+    "choices": ["W 14 mit Spannklemme Skl 14", "Ks mit Spannklemme Skl 12 und Rippenplatte", "K mit Klemmplatte und Hakenschraube", "System 300 mit Spannklemme Skl 15"],
+    "source": "Trackopedia: Oberbau W; voestalpine: Schienenbefestigung W 14",
+    "grund": "Laschen- und Keilbefestigung waren leicht auszuschließen; jetzt alles echte Befestigungssysteme. Quelle passte nicht."
+  },
+  "kleineisen-g14": {
+    "choices": ["Längskräfte aus Temperatur und Bremsen", "Vor allem die senkrechten Radlasten", "Vor allem Querkräfte aus der Bogenfahrt", "Vor allem Schwingungen aus Schienenriffeln"],
+    "source": "Trackopedia: Lückenloses Gleis",
+    "grund": "Witz-Ablenker (Oberleitung, Fliehkraft der Fahrgäste) ersetzt."
+  },
+  "kleineisen-g15": {
+    "choices": ["Damit die Federarme nicht überlastet werden", "Damit die Schiene frei in Längsrichtung gleitet", "Damit man die Klemme leichter lösen kann", "Damit die Zwischenlage nicht zerdrückt wird"],
+    "grund": "„Regenwasser“ ersetzt."
+  },
+  "kleineisen-g16": {
+    "source": "Trackopedia: Gleisrost",
+    "grund": "Quelle passte nicht zur Frage."
+  },
+  "kleineisen-g17": {
+    "explanation": "Am verlaschten Stoß werden die beiden Schienenenden mit zwei Laschen (innen und außen) und Laschenschrauben verbunden. Die Laschen liegen in der Laschenkammer zwischen Kopf und Fuß.",
+    "source": "Trackopedia: Schienenstoß",
+    "grund": "Erklärung handelte von Spannklemmen und passte nicht zur Frage."
+  },
+  "kleineisen-g18": {
+    "choices": ["Je nach Umgebung, z. B. im Tunnel oder am Bahnübergang", "Weil Korrosionsschutz die Klemmkraft verringert", "Weil Klemmen im Tunnel ohnehin nicht rosten", "Weil verzinkte Klemmen nur auf Holz zugelassen sind"],
+    "grund": "„Nur optisch“ und „stört Gleisstromkreise“ ersetzt."
+  }
+}

@@ -4,345 +4,339 @@
   "questions": [
     {
       "id": "LF10-Q1",
-      "question": "Instandsetzung bedeutet ...",
+      "question": "In welcher Reihenfolge entsteht ein neues Schottergleis?",
       "choices": [
-        "vorhandene Schaeden beheben",
-        "Neubau",
-        "nur reinigen",
-        "nur dokumentieren"
+        "Planum, Schutzschicht, Unterschotter, Gleisrost, Einschottern, Stopfen",
+        "Planum, Gleisrost, Schutzschicht, Unterschotter, Stopfen, Einschottern",
+        "Schutzschicht, Planum, Gleisrost, Unterschotter, Einschottern, Stopfen",
+        "Planum, Unterschotter, Schutzschicht, Gleisrost, Stopfen, Einschottern"
       ],
       "correctIndex": 0,
-      "explanation": "Instandsetzung beseitigt bestehende Schaeden an Bauwerken oder Bauteilen.",
-      "source": "Die Instandsetzung beinhaltet alle Maßnahmen zur Beseitigung von Schäden an Produktions…",
-      "sourceUrl": "https://wirtschaftslexikon.gabler.de/definition/instandsetzung-39743"
+      "explanation": "Zuerst wird das Planum hergestellt, darauf die Planumsschutzschicht und der Unterschotter. Dann wird der Gleisrost (Schwellen + Schienen) verlegt, eingeschottert und gestopft.",
+      "source": "Trackopedia: Gleisbau / Oberbau",
+      "sourceUrl": ""
     },
     {
       "id": "LF10-Q2",
-      "question": "Was ist eine haeufige Ursache fuer Schaeden?",
+      "question": "Wozu dient der Unterschotter beim Gleisneubau?",
       "choices": [
-        "Wasser und Frost",
-        "Farbe",
-        "Sonnenschein",
-        "Markierungen"
+        "Füllung der Schwellenfächer nach dem Verlegen",
+        "Ebene, tragfähige Auflage für die Schwellen",
+        "Ersatz für die Planumsschutzschicht",
+        "Seitliche Abstützung vor den Schwellenköpfen"
       ],
-      "correctIndex": 0,
-      "explanation": "Wasser- und Frosteinwirkung gehoeren zu den haeufigsten Schadensausloesern.",
-      "source": "Frost entsteht, wenn Wasser bei Temperaturen unter 0°C gefriert und sich ausdehnt. Dies…",
-      "sourceUrl": "https://www.bauschadeninstitut.de/bausubstanz-winter-schuetzen-frostschaeden/"
+      "correctIndex": 1,
+      "explanation": "Der Unterschotter wird vor dem Verlegen der Schwellen eingebaut und abgezogen. Er gibt den Schwellen eine ebene, tragfähige Auflage. Schwellenfächer und Vorkopf werden erst beim Einschottern gefüllt.",
+      "source": "Trackopedia: Schotterbett",
+      "sourceUrl": ""
     },
     {
       "id": "LF10-Q3",
-      "question": "Warum sind Arbeiten im Bestand gefaehrlicher?",
+      "question": "In welcher Standardlänge liefert die DB Langschienen für den Neubau meist an?",
       "choices": [
-        "unbekannte Risiken und geschwaechte Bauteile",
-        "nur wegen weniger Platz",
-        "wegen mehr Werkzeug",
-        "weil es alt ist"
+        "18 m",
+        "30 m",
+        "120 m",
+        "300 m"
       ],
-      "correctIndex": 0,
-      "explanation": "Im Bestand sind Bauzustand, Leitungen und Lastreserven oft nicht voll bekannt.",
-      "source": "Bei Arbeiten im Bestande koennen unbekannte Risiken bestehen (z.B. Asbest), die Gesundh…",
-      "sourceUrl": "https://www.bgbau.de/service/angebote/medien-center-suche/medium/asbest-bauen-im-bestand-leitfaden-handwerksnahe-taetigkeiten"
+      "correctIndex": 2,
+      "explanation": "Langschienen werden meist in 120 m Länge mit Langschienentransportzügen angeliefert und vor Ort zum lückenlosen Gleis verschweißt.",
+      "source": "Trackopedia: Langschienen",
+      "sourceUrl": ""
     },
     {
       "id": "LF10-Q4",
-      "question": "Was ist der Unterschied zwischen Rueckbau und Abbruch?",
+      "question": "Wie funktioniert das Abbrennstumpfschweißen?",
       "choices": [
-        "Rueckbau gezielt, Abbruch vollstaendig",
-        "Rueckbau schneller",
-        "Abbruch nur per Hand",
-        "kein Unterschied"
+        "Flüssiger Stahl wird in eine Form um den Stoß gegossen",
+        "Eine Elektrode füllt die Lücke Lage für Lage auf",
+        "Die Enden werden mit Gasbrennern verschmolzen",
+        "Strom erhitzt die Enden, dann werden sie zusammengestaucht"
       ],
-      "correctIndex": 0,
-      "explanation": "Rueckbau entfernt gezielt Teile, Abbruch beseitigt das Bauwerk insgesamt.",
-      "source": "Abbruch: Das Bauwerk soll moeglichst effizient beseitigt werden. Rueckbau: Das Bauwerk…",
-      "sourceUrl": "https://architektenwelt.com/abbruch-oder-rueckbau-wo-liegt-eigentlich-der-unterschied/"
+      "correctIndex": 3,
+      "explanation": "Beim Abbrennstumpfschweißen fließt Strom über die Schienenenden, sie erhitzen sich bis zum Schmelzen und werden dann mit großer Kraft zusammengestaucht. Das Gießen in eine Form ist das Thermitschweißen.",
+      "source": "Trackopedia: Schweißverfahren",
+      "sourceUrl": ""
     },
     {
       "id": "LF10-Q5",
-      "question": "Warum muss der Untergrund vor Reparaturen geprueft werden?",
+      "question": "Was ist das Thermitschweißen (aluminothermisches Schweißen)?",
       "choices": [
-        "sonst haelt die Reparatur nicht dauerhaft",
-        "nur fuer Optik",
-        "spart Zeit",
-        "egal"
+        "Flüssiger Stahl aus einer Reaktion wird in eine Form gegossen",
+        "Strom erhitzt die Enden, dann werden sie gestaucht",
+        "Die Lücke wird mit einer Elektrode aufgefüllt",
+        "Die Enden werden mit Gasbrennern verschmolzen"
       ],
       "correctIndex": 0,
-      "explanation": "Die Tragfaehigkeit der Reparatur haengt von der Untergrundqualitaet ab.",
-      "source": "Eine ausreichende Tragfahigkeit des Untergrunds ist die Basis fuer den nachhaltigen und…",
-      "sourceUrl": "https://www.trackopedia.com/lexikon/gleisbau-und-instandhaltung/maschineller-gleisbau/untergrundsanierung"
+      "explanation": "Beim Thermitschweißen reagiert Aluminium mit Eisenoxid. Dabei entsteht flüssiger Stahl, der in eine Form um den Schienenstoß läuft und die Enden verbindet – das Standardverfahren auf der Baustelle.",
+      "source": "Trackopedia: Schweißverfahren",
+      "sourceUrl": ""
     },
     {
       "id": "LF10-Q6",
-      "question": "Warum ist freiliegende Bewehrung kritisch?",
+      "question": "Warum wird der Lückenschluss bei Neutraltemperatur gemacht?",
       "choices": [
-        "Korrosionsgefahr und Tragfaehigkeitsverlust",
-        "nur optisch",
-        "ungefaehrlich",
-        "normal"
+        "Damit die Schweißung keine Vorwärmung braucht",
+        "Damit Druck- und Zugspannungen im Jahr mäßig bleiben",
+        "Damit sich die Schiene danach frei dehnen kann",
+        "Damit im Sommer gar keine Spannung auftritt"
       ],
-      "correctIndex": 0,
-      "explanation": "Korrosion reduziert den wirksamen Stahlquerschnitt und kann Tragwirkung mindern.",
-      "source": "freiliegende Bewehrung gefaehrt die Statik [2024]",
-      "sourceUrl": "https://www.onlinebaugutachter.de/bewehrungsschaeden-im-fokus-warum-freiliegender-stahl-die-statik-gefaehrdet/",
-      "imageKey": "q-lf10-baustelle-doppersberg"
+      "correctIndex": 1,
+      "explanation": "Bei Neutraltemperatur ist die Schiene spannungsfrei. Wird dabei verschweißt, entstehen im Sommer nur mäßige Druck- und im Winter nur mäßige Zugspannungen. Ist die Schiene kälter, wird sie mit dem Spanngerät auf die richtige Länge gezogen.",
+      "source": "Trackopedia: Neutralisation",
+      "sourceUrl": ""
     },
     {
       "id": "LF10-Q7",
-      "question": "Was muss nach Erneuerung von Leitungen geprueft werden?",
+      "question": "Was macht ein Gleisumbauzug?",
       "choices": [
-        "Dichtheit und Gefaelle",
-        "Farbe",
-        "Gewicht",
-        "Laenge der Baustelle"
+        "Er reinigt den Schotter unter dem Gleis",
+        "Er misst die Gleislage auf langen Strecken",
+        "Er tauscht Schwellen und Schienen fortlaufend aus",
+        "Er stopft und richtet das Gleis"
       ],
-      "correctIndex": 0,
-      "explanation": "Nur mit Dichtheit und korrektem Gefaelle ist die Entwaesserungsfunktion gesichert.",
-      "source": "Dichtheitsprüfung nach DIN EN 1610 für Abwasserleitungen [2024]",
-      "sourceUrl": "https://www.canal-control.de/was-wir-machen/dichtheitspruefung"
+      "correctIndex": 2,
+      "explanation": "Der Gleisumbauzug nimmt alte Schwellen (und Schienen) auf und legt im selben Arbeitsgang neue ein – fortlaufend wie eine Fabrik auf Schienen.",
+      "source": "Trackopedia: Gleisumbau",
+      "sourceUrl": ""
     },
     {
       "id": "LF10-Q8",
-      "question": "Warum ist Staubschutz bei Sanierungen wichtig?",
+      "question": "Warum wird ein neues Gleis mehrmals gestopft?",
       "choices": [
-        "Gesundheits- und Umweltschutz",
-        "wegen Optik",
-        "spart Geld",
-        "egal"
+        "Weil jeder Stopfgang nur eine Schwellenseite verdichtet",
+        "Weil erst nach dem dritten Gang geschweißt werden darf",
+        "Weil der Unterschotter erst im zweiten Gang verdichtet wird",
+        "Weil sich der Schotter setzt und die Lage schrittweise kommt"
       ],
-      "correctIndex": 0,
-      "explanation": "Staub belastet Atemwege und Umgebung und muss aktiv reduziert werden.",
-      "source": "Staubminderung & Praeventionsmassnahmen BG BAU [2024]",
-      "sourceUrl": "https://www.bgbau.de/themen/sicherheit-und-gesundheit/staub/staubminderung-praeventionsmassnahmen"
+      "correctIndex": 3,
+      "explanation": "Frischer Schotter setzt sich. Das Gleis wird deshalb in mehreren Stopfgängen schrittweise angehoben und gerichtet, bis die Sollage erreicht und stabil ist.",
+      "source": "Trackopedia: Stopfen",
+      "sourceUrl": ""
     },
     {
       "id": "LF10-Q9",
-      "question": "Warum ist Dokumentation wichtig?",
+      "question": "Wozu setzt man nach dem Stopfen den Dynamischen Gleisstabilisator (DGS) ein?",
       "choices": [
-        "Nachweis, Qualitaet und Sicherheit",
-        "nur Bueroarbeit",
-        "unwichtig",
-        "optional"
+        "Setzungen vorwegnehmen, Querverschiebewiderstand erhöhen",
+        "Schienen durch Rütteln auf Neutraltemperatur bringen",
+        "Schotter sieben und die Feinteile entfernen",
+        "Überschüssigen Schotter von den Schwellen kehren"
       ],
       "correctIndex": 0,
-      "explanation": "Dokumentation macht Leistung, Pruefung und Verantwortung nachvollziehbar.",
-      "source": "Nachweispflichten im Bau: Übersicht [2024]",
-      "sourceUrl": "https://baucockpit.app/blog/nachweispflichten-im-bau-ubersicht-und-umsetzung/"
+      "explanation": "Der DGS rüttelt das Gleis waagerecht unter Auflast. Dadurch werden Setzungen vorweggenommen und der Querverschiebewiderstand steigt – das Gleis kann früher schneller befahren werden.",
+      "source": "Plasser & Theurer: Dynamische Gleisstabilisation",
+      "sourceUrl": ""
     },
     {
       "id": "LF10-Q10",
-      "question": "Instandsetzung bedeutet ...",
+      "question": "Warum legt man Langschienen beim Neutralisieren auf Rollen?",
       "choices": [
-        "Schaeden beheben",
-        "nur kontrollieren",
-        "komplett neu bauen",
-        "nur streichen"
+        "Damit sie beim Schweißen nicht verrutschen",
+        "Damit sie sich gleichmäßig dehnen können",
+        "Damit sie sich schneller auf Neutraltemperatur erwärmen",
+        "Damit die Zwischenlagen nicht beschädigt werden"
       ],
-      "correctIndex": 0,
-      "explanation": "Der Kern der Instandsetzung ist die gezielte Schadensbeseitigung.",
-      "source": "DIN 276 Instandsetzung & Modernisierung [2024]",
-      "sourceUrl": "https://www.immobilienbewertung-steinlein.de/din-276-kosten-im-bauwesen/"
+      "correctIndex": 1,
+      "explanation": "Auf Rollen kann sich die Schiene ohne Reibung an den Schwellen über die ganze Länge gleichmäßig bewegen. So wird die Spannung wirklich überall abgebaut, bevor wieder befestigt wird.",
+      "source": "Trackopedia: Neutralisation",
+      "sourceUrl": ""
     },
     {
       "id": "LF10-Q11",
-      "question": "Eine Hauptschadensursache ist oft ...",
+      "question": "Welche Schwelle wird im Neubau von Hauptgleisen bei der DB meist verwendet?",
       "choices": [
-        "Wasser",
-        "Farbe",
-        "Beschilderung",
-        "Beleuchtung"
+        "Imprägnierte Buchenholzschwelle",
+        "Y-Stahlschwelle",
+        "Spannbetonschwelle B70",
+        "Kunststoffschwelle"
       ],
-      "correctIndex": 0,
-      "explanation": "Feuchte und Wasser greifen viele Baustoffe direkt oder indirekt an.",
-      "source": "Wasser ist einer der häufigsten Gründe für spätere Schäden im Gleis (Eisenbahn-Bundesam…",
-      "sourceUrl": "https://www.eba.bund.de/SharedDocs/Fachmitteilungen/DE/2024/11_2024_Fachinformationen_fuer_die_Entwaesserung_von_Bahnanlagen.html"
+      "correctIndex": 2,
+      "explanation": "Im Hauptgleis ist die Spannbetonschwelle B70 Standard. Holz kommt z. B. noch in Weichen oder auf Brücken vor, Y-Stahlschwellen in engen Bögen mit wenig Bauhöhe.",
+      "source": "Trackopedia: Betonschwelle",
+      "sourceUrl": ""
     },
     {
       "id": "LF10-Q12",
-      "question": "Arbeiten im Bestand sind risikoreicher, weil ...",
+      "question": "Was geschieht beim Profilieren des Schotters nach dem Stopfen?",
       "choices": [
-        "Randbedingungen oft unbekannt sind",
-        "immer weniger Personal da ist",
-        "nur alte Maschinen genutzt werden",
-        "mehr Beton vorhanden ist"
+        "Schotter sieben und Feinteile entfernen",
+        "Gleis anheben und in Sollage richten",
+        "Vorkopfschotter durch Rütteln verdichten",
+        "Regelprofil herstellen, Schwellen abkehren"
       ],
-      "correctIndex": 0,
-      "explanation": "Unbekannte Leitungen, Bauteilzustand und Lastreserven erhoehen das Risiko.",
-      "source": "Arbeiten im Bestand sind risikoreicher, da bestehende Infrastrukturen oft unbekannte Ra…",
-      "sourceUrl": "https://www.dguv.de/fb-bauwesen/sachgebiete/gleisbauarbeiten/faq/index.jsp"
+      "correctIndex": 3,
+      "explanation": "Die Schotterplaniermaschine stellt Schulter und Vorkopf nach Regelprofil her und kehrt den Schotter von den Schwellen.",
+      "source": "Trackopedia: Schotterplaniermaschine",
+      "sourceUrl": ""
     },
     {
       "id": "LF10-Q13",
-      "question": "Welche Aussage stimmt?",
+      "question": "Was wird bei der Abnahme eines neuen Gleises unter anderem geprüft?",
       "choices": [
-        "Rueckbau ist gezielt, Abbruch ist vollstaendig",
-        "Rueckbau und Abbruch sind identisch",
-        "Abbruch ist immer ohne Planung",
-        "Rueckbau braucht keine Sicherung"
+        "Gleislage, Spurweite und Überhöhung nach Toleranzen",
+        "Spurweite und Schienenneigung",
+        "Schotterkörnung und Gewicht der Schwellen",
+        "Die Schweißstellen per Ultraschall"
       ],
       "correctIndex": 0,
-      "explanation": "Die Zielsetzung beider Verfahren ist grundlegend unterschiedlich.",
-      "source": "Rückbau ist gezielt und erfolgt in umgekehrter Reihenfolge zum Aufbau zur Materialtrenn…",
-      "sourceUrl": "https://handwerkslotse.de/teilabbruch-vollabbruch-rueckbau/"
+      "explanation": "Bei der Abnahme werden Gleisgeometrie (Höhe, Richtung, Spurweite, Überhöhung, Verwindung) und Ausführung gegen die Toleranzen geprüft (z. B. DIN EN 13231-1).",
+      "source": "DIN EN 13231-1",
+      "sourceUrl": ""
     },
     {
       "id": "LF10-Q14",
-      "question": "Reparaturen halten dauerhaft nur mit ...",
+      "question": "Was gehört in das Protokoll einer Schienenschweißung?",
       "choices": [
-        "tragfaehigem Untergrund",
-        "mehr Farbe",
-        "kurzer Bauzeit",
-        "grossen Maschinen"
+        "Ort, Datum, Lufttemperatur und Bauleiter",
+        "Ort, Datum, Schienentemperatur und Schweißer",
+        "Datum, Schweißportion und Zugnummer",
+        "Ort, Schwellentyp und Schotterkörnung"
       ],
-      "correctIndex": 0,
-      "explanation": "Tragfaehigkeit im Bestand ist die Basis jeder dauerhaften Instandsetzung.",
-      "source": "Reparaturen halten nur dauerhaft mit tragfähigem Untergrund, da ausreichende Tragfähigk…",
-      "sourceUrl": "https://www.trackopedia.com/lexikon/gleisbau-und-instandhaltung/maschineller-gleisbau/untergrundsanierung"
+      "correctIndex": 1,
+      "explanation": "Jede Schweißung wird dokumentiert – u. a. Ort (km, Schiene), Datum, Schienentemperatur, Verfahren und Schweißer. So ist später nachvollziehbar, wann und wie geschweißt wurde.",
+      "source": "Ril 824 (Schweißen), Trackopedia",
+      "sourceUrl": ""
     },
     {
       "id": "LF10-Q15",
-      "question": "Betonabplatzungen mit freier Bewehrung sind kritisch wegen ...",
+      "question": "Was versteht man unter einem Lückenschluss?",
       "choices": [
-        "Korrosion und Tragverlust",
-        "nur Optik",
-        "Geruch",
-        "Markierungen"
+        "Das Auffüllen der Schwellenfächer mit Schotter",
+        "Das Schließen einer Gleissperrung nach Bauende",
+        "Das Verschweißen der letzten Lücke zwischen zwei Langschienen",
+        "Das Verlegen der letzten Schwelle vor dem Prellbock"
       ],
-      "correctIndex": 0,
-      "explanation": "Korrosion kann die Tragreserven des Bauteils deutlich reduzieren.",
-      "source": "Freie Bewehrung mindert Schutzwirkung und Dauerhaftigkeit durch Korrosion, führt zu Sub…",
-      "sourceUrl": "https://www.baunetzwissen.de/beton/fachwissen/bewehrung/korrosionsschutz-150950",
-      "imageKey": "q-lf10-baustelle-doppersberg"
+      "correctIndex": 2,
+      "explanation": "Beim Lückenschluss wird die letzte Lücke zwischen den Langschienen verschweißt – bei Neutraltemperatur bzw. mit Spanngerät auf die passende Länge gezogen.",
+      "source": "Trackopedia: Lückenloses Gleis",
+      "sourceUrl": ""
     },
     {
       "id": "LF10-Q16",
-      "question": "Leitungen muessen nach Erneuerung vor allem ...",
+      "question": "Warum werden die Schienenenden beim Thermitschweißen vorgewärmt?",
       "choices": [
-        "dicht sein",
-        "frisch gestrichen sein",
-        "moeglichst leicht sein",
-        "ohne Pruefung bleiben"
+        "Damit sich die Schiene auf Neutraltemperatur dehnt",
+        "Damit die Thermitreaktion überhaupt zündet",
+        "Damit sich der Spalt auf Sollbreite schließt",
+        "Damit der flüssige Stahl gut mit der Schiene verschmilzt"
       ],
-      "correctIndex": 0,
-      "explanation": "Dichtheit ist Kernanforderung an jedes Entwaesserungssystem.",
-      "source": "DVGW-Regelwerk zur Dichtheitsprüfung von Trinkwasserleitungen | Datum: 24.8.2026",
-      "sourceUrl": "https://www.dvgw-regelwerk.de/"
+      "correctIndex": 3,
+      "explanation": "Die Schienenenden werden mit Brennern auf Temperatur gebracht. Nur dann verbindet sich der eingegossene Stahl fehlerfrei mit der Schiene.",
+      "source": "Trackopedia: Thermitschweißen",
+      "sourceUrl": ""
     },
     {
       "id": "LF10-Q17",
-      "question": "Auch bei Sanierung bleibt wichtig ...",
+      "question": "Was muss vor dem Schweißen am Schienenstoß stimmen?",
       "choices": [
-        "korrektes Gefaelle",
-        "nur Oberflaechenoptik",
-        "keine Verdichtung",
-        "nur Markierung"
+        "Höhen- und Seitenlage der Schienenenden",
+        "Nur die Spaltbreite, die Lage richtet sich",
+        "Die Spurweite an den Nachbarschwellen",
+        "Die Klemmkraft der Spannklemmen am Stoß"
       ],
       "correctIndex": 0,
-      "explanation": "Funktion entsteht nur bei korrekter Lage und Hoehenfuehrung.",
-      "source": "DIN EN 806 (Trinkwasserinstallation) | Datum: 24.8.2026",
-      "sourceUrl": "https://www.dinmedia.de/de/norm-entwurf/din-en-806-1/382307072"
+      "explanation": "Die Schienenenden werden vor dem Schweißen genau ausgerichtet (Höhe und Seite, oft leicht überhöht wegen des Schrumpfens). Sonst entsteht ein Knick an der Schweißstelle.",
+      "source": "Trackopedia: Schweißen",
+      "sourceUrl": ""
     },
     {
       "id": "LF10-Q18",
-      "question": "Staub bei Sanierungen ist ...",
+      "question": "Womit werden Langschienen zur Baustelle gebracht?",
       "choices": [
-        "eine Gesundheitsgefahr",
-        "ohne Relevanz",
-        "nur kosmetisch",
-        "nur im Winter gefaehrlich"
+        "Mit Sattelzügen über die Straße",
+        "Mit Langschienentransportzügen",
+        "Mit Zweiwegebaggern einzeln",
+        "Auf Flachwagen in 30-m-Stücken"
       ],
-      "correctIndex": 0,
-      "explanation": "Staubschutz gehoert zu den zentralen Schutzmassnahmen im Bestand.",
-      "source": "DGUV Informationsportal \"Gib dem Staub keine Chance\" | Datum: 24.8.2026",
-      "sourceUrl": "https://www.dguv.de/medien/staub-info/gold/download/vbg_fw-staub_2024-stand_2024_12.pdf"
+      "correctIndex": 1,
+      "explanation": "120-m-Schienen passen auf keinen Lkw. Sie werden mit Langschienentransportzügen angeliefert und neben oder im Gleis ausgelegt.",
+      "source": "Trackopedia: Schienentransport",
+      "sourceUrl": ""
     },
     {
       "id": "LF10-Q19",
-      "question": "Verkehrsabsicherung auf Sanierungsbaustellen ist ...",
+      "question": "Was wird am Planum vor dem Einbau der Schutzschicht geprüft?",
       "choices": [
-        "Pflicht",
-        "optional",
-        "nur bei Nacht",
-        "nur bei Grossbaustellen"
+        "Körnung und Kornform",
+        "Bettungsdicke und Schotterprofil",
+        "Tragfähigkeit und Höhenlage",
+        "Temperatur und Frostfreiheit"
       ],
-      "correctIndex": 0,
-      "explanation": "Verkehrsteilnehmer und Personal muessen jederzeit gesichert gefuehrt werden.",
-      "source": "BAuA Baustelleneinrichtung | Datum: 24.8.2026",
-      "sourceUrl": "https://www.baua.de/DE/Themen/Arbeitsgestaltung/Arbeitsstaetten/Bauwirtschaft/pdf/Baustellensicherung.pdf?__blob=publicationFile&v=3",
-      "imageKey": "q-lf10-baustelle-doppersberg"
+      "correctIndex": 2,
+      "explanation": "Vor dem Einbau der Schutzschicht wird das Planum auf Tragfähigkeit (z. B. Plattendruckversuch) sowie auf Höhe und Querneigung geprüft.",
+      "source": "Ril 836 (Erdbauwerke)",
+      "sourceUrl": ""
     },
     {
       "id": "LF10-Q20",
-      "question": "Abfaelle aus Sanierung und Rueckbau muessen ...",
+      "question": "Was gilt für ausgebaute alte Holzschwellen?",
       "choices": [
-        "getrennt entsorgt werden",
-        "gemischt bleiben",
-        "offen gelagert werden",
-        "in den Graben"
+        "Sie dürfen als Brennholz abgegeben werden",
+        "Sie dürfen im Garten als Beeteinfassung dienen",
+        "Sie dürfen neben dem Gleis liegen bleiben",
+        "Sie sind gefährlicher Abfall und gesondert zu entsorgen"
       ],
-      "correctIndex": 0,
-      "explanation": "Getrennte Entsorgung ist Grundlage fuer Umwelt- und Rechtskonformitaet.",
-      "source": "§ 9 KrWG Getrennte Sammlung von Abfällen zur Verwertung | Datum: 24.8.2026",
-      "sourceUrl": "https://dejure.org/gesetze/KrWG/9.html"
+      "correctIndex": 3,
+      "explanation": "Alte Holzschwellen sind mit Teeröl getränkt und gelten als gefährlicher Abfall. Sie müssen getrennt gesammelt und fachgerecht entsorgt werden – Abgabe an Privatleute ist verboten.",
+      "source": "Kreislaufwirtschaftsgesetz; Altholzverordnung",
+      "sourceUrl": ""
     },
     {
       "id": "LF10-Q21",
-      "question": "Warum ist nach Abschluss von Gleisbauarbeiten eine Kontrolle notwendig, bevor das Gleis wieder freigegeben wird?",
+      "question": "Warum ist nach Abschluss der Gleisbauarbeiten eine Kontrolle nötig, bevor das Gleis freigegeben wird?",
       "choices": [
-        "Damit bestätigt ist, dass das Gleis funktionsfähig und betriebssicher ist",
-        "Sie ist nur vorgeschrieben, wenn betoniert wurde",
-        "Sie dient nur dazu, Fotos für die Dokumentation zu machen",
-        "Sie entfällt, wenn der Bautrupp erfahren ist"
+        "Damit nachgewiesen ist, dass das Gleis sicher befahrbar ist",
+        "Weil sie nur bei Betonarbeiten vorgeschrieben ist",
+        "Damit das Aufmaß für die Abrechnung entsteht",
+        "Weil erst dann die Gleissperrung beantragt wird"
       ],
       "correctIndex": 0,
-      "explanation": "Ohne Abschlusskontrolle sind Funktion und Sicherheit nicht abgesichert. Erst nach der Kontrolle darf das Gleis wieder für den Betrieb freigegeben werden.",
-      "source": "DGUV – Sachgebiet Gleisbauarbeiten (Lern- und Infomaterial)",
-      "sourceUrl": "https://www.dguv.de/fb-bauwesen/sachgebiete/gleisbauarbeiten/lern-und-infomaterial/index.jsp"
+      "explanation": "Ohne Abschlusskontrolle sind Funktion und Sicherheit nicht nachgewiesen. Erst danach darf das Gleis wieder für den Betrieb freigegeben werden.",
+      "source": "DGUV – Gleisbauarbeiten",
+      "sourceUrl": ""
     },
     {
       "id": "LF10-Q22",
-      "question": "Dokumentation schuetzt vor allem ...",
+      "question": "Was bedeutet Einschottern?",
       "choices": [
-        "Betrieb und Arbeitende durch Nachweis",
-        "nur den Drucker",
-        "nur den Terminplan",
-        "nur die Optik"
+        "Schotter unter die Schwellen stopfen und verdichten",
+        "Schotter einbringen, bis Fächer und Vorkopf gefüllt sind",
+        "Schotter aussieben und Feinteile entfernen",
+        "Schotter auf dem Lagerplatz zwischenlagern"
       ],
-      "correctIndex": 0,
-      "explanation": "Sie belegt fachgerechte Arbeit und unterstuetzt Spaetnachweise.",
-      "source": "Arbeitsunfallversicherungsbund-Bahn (24.8.2026): Die Dokumentation dient dem Schutz des…",
-      "sourceUrl": "https://www.uv-bund-bahn.de/praevention/fachthemen/bahn/arbeiten-im-gleisbereich",
-      "imageKey": "q-lf10-bewehrung"
+      "correctIndex": 1,
+      "explanation": "Beim Einschottern wird Schotter aus Schotterwagen in das Gleis gebracht, bis Schwellenfächer und Vorkopf gefüllt sind. Danach wird gestopft.",
+      "source": "Trackopedia: Schotterbett",
+      "sourceUrl": ""
     },
     {
       "id": "LF10-Q23",
-      "question": "Sanierung hat das Ziel, ...",
+      "question": "Was ist beim Arbeiten neben einem Nachbargleis unter Betrieb Pflicht?",
       "choices": [
-        "die Lebensdauer von Bauwerken zu verlaengern",
-        "nur Kosten zu erzeugen",
-        "immer komplett neu zu bauen",
-        "nur kurzfristig zu flicken"
+        "Warnkleidung der Klasse 3",
+        "Handzeichen an den Triebfahrzeugführer",
+        "Eine Sicherung nach Sicherungsplan",
+        "Ein Abstand von 1 m zur Schiene"
       ],
-      "correctIndex": 0,
-      "explanation": "Fachgerechte Instandsetzung sichert Funktion und verlaengert die Nutzungszeit.",
-      "source": "hochbaulang (24.8.2026): Sanierung umfasst Maßnahmen zur Instandsetzung und Modernisier…",
-      "sourceUrl": "https://hochbaulang.de/sanierung-werterhalt-und-modernisierung-von-bauwerken/",
-      "imageKey": "q-lf10-zeichen-123-baustelle-stvo-1992"
+      "correctIndex": 2,
+      "explanation": "Fährt im Nachbargleis Betrieb, muss die Arbeitsstelle nach Sicherungsplan gesichert sein (z. B. Fremdsicherung, feste Absperrung). Warnkleidung allein reicht nicht.",
+      "source": "DGUV Regel 101-024",
+      "sourceUrl": ""
     },
     {
       "id": "LF10-Q24",
-      "question": "Welcher Grundsatz gilt immer?",
+      "question": "Wann darf ein neu gebautes Gleis mit voller Geschwindigkeit befahren werden?",
       "choices": [
-        "Sicherheit geht vor Geschwindigkeit",
-        "Geschwindigkeit geht vor Sicherheit",
-        "Kontrolle kostet nur Zeit",
-        "Dokumentation ist optional"
+        "Sofort nach dem ersten Stopfgang",
+        "Sobald die letzte Schweißung kalt ist",
+        "Sobald das Gleis eingeschottert ist",
+        "Erst nach Stabilisierung, vorher langsam"
       ],
-      "correctIndex": 0,
-      "explanation": "Gerade im Bestand hat sichere Ausfuehrung immer Prioritaet.",
-      "source": "BG BAU Arbeitsschutz (24.8.2026): \"Sicherheit geht vor\" ist ein grundlegender Grundsatz…",
-      "sourceUrl": "https://www.bgbau.de/themen/sicherheit-und-gesundheit/arbeitsschutz-organisieren",
-      "imageKey": "q-lf10-baustelle-doppersberg"
+      "correctIndex": 3,
+      "explanation": "Ein frisch gestopftes Gleis hat noch wenig Querverschiebewiderstand. Bis es stabilisiert ist (DGS oder Verkehrsbelastung), wird es mit einer Langsamfahrstelle befahren.",
+      "source": "Trackopedia: Stabilisierung",
+      "sourceUrl": ""
     }
   ]
 }

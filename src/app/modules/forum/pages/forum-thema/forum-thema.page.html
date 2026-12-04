@@ -12,34 +12,46 @@
 </ion-header>
 
 <ion-content [fullscreen]="true" class="game-content">
-  <div class="page-shell">
-    <p class="fehler" *ngIf="ladefehler">Thema nicht gefunden.</p>
+  <div class="page-shell forum">
+    <a class="zurueck" routerLink="/forum">← Alle Themen</a>
+    <p class="fehler" *ngIf="ladefehler">{{ ladefehler }}</p>
 
     <ng-container *ngIf="thread">
-      <section class="hero">
-        <p class="eyebrow">Thema von {{ thread.authorName }}</p>
+      <section class="thema-kopf" [style.--kat]="info[thread.kategorie]?.farbe">
+        <span class="kat-chip">{{ info[thread.kategorie]?.icon }} {{ info[thread.kategorie]?.name }}</span>
         <h1>{{ thread.title }}</h1>
+        <p class="meta">gestartet von <strong>{{ thread.authorName }}</strong> · {{ wann(thread.createdAt) }} · {{ posts.length - 1 }} Antwort{{ posts.length === 2 ? '' : 'en' }}</p>
+        <button type="button" class="knopf klein warn" *ngIf="thread.canDelete" (click)="themaLoeschen()">
+          {{ loeschBestaetigung === 'thread' ? 'Wirklich ganzes Thema löschen? Nochmal tippen' : '🗑 Thema löschen' }}
+        </button>
       </section>
 
-      <button type="button" class="loeschen" *ngIf="thread.canDelete" (click)="themaLoeschen()">
-        {{ loeschBestaetigung === 'thread' ? 'Wirklich ganzes Thema löschen? Nochmal tippen' : 'Thema löschen' }}
-      </button>
-
-      <article class="beitrag" *ngFor="let p of posts">
-        <header>
-          <strong>{{ p.authorName }}</strong>
-          <span>{{ p.createdAt | date:'dd.MM.yy HH:mm' }}</span>
-        </header>
-        <p class="text">{{ p.body }}</p>
-        <button type="button" class="loeschen klein" *ngIf="p.canDelete && posts.length > 1" (click)="beitragLoeschen(p)">
-          {{ loeschBestaetigung === 'p' + p.id ? 'Wirklich löschen?' : 'Löschen' }}
-        </button>
-      </article>
+      <div class="verlauf">
+        <article class="beitrag" *ngFor="let p of posts; let erster = first" [class.erster]="erster">
+          <span class="avatar" [style.background]="avatar(p.authorName).farbe">{{ avatar(p.authorName).kuerzel }}</span>
+          <div class="blase">
+            <header>
+              <strong>{{ p.authorName }}</strong>
+              <span class="abzeichen" *ngIf="erster">Frage</span>
+              <time [title]="p.createdAt | date:'dd.MM.yyyy HH:mm'">{{ wann(p.createdAt) }}</time>
+            </header>
+            <p class="text">{{ p.body }}</p>
+            <button type="button" class="link klein" *ngIf="p.canDelete && !erster" (click)="beitragLoeschen(p)">
+              {{ loeschBestaetigung === 'p' + p.id ? 'Wirklich löschen?' : 'Löschen' }}
+            </button>
+          </div>
+        </article>
+      </div>
 
       <form class="antwort" (ngSubmit)="senden()">
-        <textarea name="antwort" [(ngModel)]="antwort" rows="4" placeholder="Deine Antwort" maxlength="5000"></textarea>
+        <div class="antwort-kopf">
+          <span class="avatar" [style.background]="avatar(name || '?').farbe">{{ avatar(name || '?').kuerzel }}</span>
+          <span *ngIf="!brauchtName">Antwort als <strong>{{ name }}</strong></span>
+          <input *ngIf="brauchtName" name="name" [(ngModel)]="name" maxlength="40" placeholder="Dein Anzeigename (z. B. Max aus Hamburg)" />
+        </div>
+        <textarea name="antwort" [(ngModel)]="antwort" rows="4" placeholder="Schreib eine Antwort …" maxlength="5000"></textarea>
         <p class="fehler" *ngIf="fehler">{{ fehler }}</p>
-        <button type="submit" class="senden" [disabled]="sendet || !antwort.trim()">{{ sendet ? 'Sende …' : 'Antworten' }}</button>
+        <button type="submit" class="knopf haupt" [disabled]="sendet || !antwort.trim() || brauchtName">{{ sendet ? 'Sende …' : 'Antworten' }}</button>
       </form>
     </ng-container>
   </div>

@@ -46,3 +46,5 @@ Thema [[Themen/A01-Regelwerk-Zugang-DB-InfraGO]].
 ## Verwandt
 
 [[00-Start-Hier]] · [[08-Recherche-Gwen/00-Rechercheauftrag-für-Gwen]] · [[18-Bildbedarf-Gleisbau/00-Rechercheauftrag-Bildbedarf]]
+
+- [[Themen/Q01-BSI-Schwellenbroschuere-2026|Q01 BSI-Schwellenbroschüre 2025/2026]] – Betonschwellen, alle Oberbauarten mit Einzelteilen (A5), Drehmomente, Dübel-Generationen (Claude, 2026-11-24)

@@ -6,7 +6,7 @@ import {
   SPIELE_TILES,
   WISSENSTEST_TILES,
   GLEISBAU_LERNFELD_TILES,
-  BAUBERUFE_TILES,
+  MC_ZUSATZ_TILES,
 } from '../../../shared/katalog';
 import { hasStoredSiteAuth } from '../../../core/site-gate/site-gate.component';
 import { SiteGateStateService } from '../../../core/site-gate/site-gate-state.service';
@@ -33,7 +33,7 @@ export class OeffentlichPage {
     ...SPIELE_TILES,
     ...WISSENSTEST_TILES,
     ...GLEISBAU_LERNFELD_TILES,
-    ...BAUBERUFE_TILES,
+    ...MC_ZUSATZ_TILES,
   ].filter(tile => OEFFENTLICH_FREIGEGEBENE_IDS.includes(tile.id));
 
   constructor(

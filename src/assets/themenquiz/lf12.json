@@ -4,333 +4,328 @@
   "questions": [
     {
       "id": "LF12-Q1",
-      "question": "Instandhaltung dient vor allem ...",
+      "question": "Aus welchen drei Hauptteilen besteht eine einfache Weiche?",
       "choices": [
-        "der Sicherung von Betrieb und Sicherheit",
-        "nur der Optik",
-        "Neubau",
-        "Zeitgewinn"
+        "Zungenvorrichtung, Zwischenschienen, Herzstück",
+        "Zungenvorrichtung, Radlenker, Weichenantrieb",
+        "Backenschienen, Zwischenschienen, Flügelschienen",
+        "Zungenvorrichtung, Herzstück, Weichenschwellen"
       ],
       "correctIndex": 0,
-      "explanation": "Instandhaltung soll den sicheren und verfuegbaren Bahnbetrieb sichern.",
-      "source": "2026",
-      "sourceUrl": "https://spontanereisen.de/hinter-den-kulissen-warum-die-instandhaltung-der-eisenbahn-fur-die-sicherheit-entscheidend-ist/",
-      "imageKey": "q-lf12-schienenkreuz-mit-weichen"
+      "explanation": "Eine einfache Weiche besteht aus der Zungenvorrichtung (mit Backenschienen und Zungen), den Zwischenschienen und dem Herzstück mit den Radlenkern.",
+      "source": "Trackopedia: Weichen",
+      "sourceUrl": ""
     },
     {
       "id": "LF12-Q2",
-      "question": "Was ist ein typischer Gleisfehler?",
+      "question": "Was bedeutet die Bezeichnung „EW 60-500-1:12“?",
       "choices": [
-        "Setzungen oder Schienenverschleiss",
-        "saubere Schwellen",
-        "neue Schienen",
-        "korrektes Stopfen"
+        "Einfache Weiche, 60 km/h, Länge 500 m, Neigung 1:12",
+        "Einfache Weiche, Schiene 60, Radius 500 m, Neigung 1:12",
+        "Einfache Weiche, Schiene 60, Länge 500 m, 12 Schwellen",
+        "Einfache Weiche, 60 Schwellen, Radius 500 m, Winkel 12°"
       ],
-      "correctIndex": 0,
-      "explanation": "Setzungen und Verschleiss sind haeufige Schadensbilder im Bestand.",
-      "source": "2026",
-      "sourceUrl": "https://de-123.de/gleislagefehler/"
+      "correctIndex": 1,
+      "explanation": "EW = einfache Weiche, 60 = Schienenprofil 60E1, 500 = Radius des Zweiggleises in m, 1:12 = Neigung am Herzstück.",
+      "source": "Trackopedia: Weichenbezeichnung",
+      "sourceUrl": ""
     },
     {
       "id": "LF12-Q3",
-      "question": "Warum sind Gleislagefehler kritisch?",
+      "question": "Woran erkennt man, ob es eine Links- oder Rechtsweiche ist?",
       "choices": [
-        "sie gefaehrden Sicherheit und erhoehen Verschleiss",
-        "nur Komfort",
-        "nur Laerm",
-        "nur Optik"
+        "An der Abzweigrichtung, vom Herzstück aus gesehen",
+        "An der Seite, auf der der Antrieb steht",
+        "An der Abzweigrichtung, vom Weichenanfang aus gesehen",
+        "An der Kilometrierung der Strecke"
       ],
-      "correctIndex": 0,
-      "explanation": "Lagefehler wirken direkt auf Fahrdynamik, Bauteilbelastung und Betriebssicherheit.",
-      "source": "2026",
-      "sourceUrl": "https://silo.tips/download/gleislagefehler-ursachen-messung-und-bewertung"
+      "correctIndex": 2,
+      "explanation": "Man steht am Weichenanfang (Zungenspitze) und schaut in die Weiche: Zweigt das Gleis nach links ab, ist es eine Linksweiche.",
+      "source": "Trackopedia: Weichen",
+      "sourceUrl": ""
     },
     {
       "id": "LF12-Q4",
-      "question": "Was wird bei der Gleispruefung gemessen?",
+      "question": "Was ist die Weichenmitte (Weichenmittelpunkt)?",
       "choices": [
-        "Spurweite, Hoehe, Seite, Ueberhoehung",
-        "nur Schotterfarbe",
-        "Schwellenanzahl",
-        "Wetter"
+        "Die Mitte zwischen Zungenspitze und Herzstückspitze",
+        "Die Mitte zwischen Weichenanfang und Weichenende",
+        "Der Punkt, an dem der Weichenantrieb sitzt",
+        "Der Schnittpunkt der Gleisachsen von Stamm- und Zweiggleis"
       ],
-      "correctIndex": 0,
-      "explanation": "Diese Messgroessen beschreiben die wesentliche Gleisgeometrie.",
-      "source": "2026",
-      "sourceUrl": "https://de.wikipedia.org/wiki/Gleisgeometrie"
+      "correctIndex": 3,
+      "explanation": "Die Weichenmitte ist der Schnittpunkt der Achsen (Tangenten) von Stamm- und Zweiggleis. Von ihr aus werden Tangentenlängen gemessen und die Weiche eingemessen.",
+      "source": "Trackopedia: Weichengeometrie",
+      "sourceUrl": ""
     },
     {
       "id": "LF12-Q5",
-      "question": "Was ist eine typische Instandhaltungsmassnahme?",
+      "question": "Mit welcher Formel berechnet man die Tangentenlänge t einer Weiche?",
       "choices": [
-        "Nachstopfen des Schotters",
-        "Schienenneubau immer",
-        "Abriss",
-        "Asphaltieren"
+        "t = r · tan(α/2)",
+        "t = r · sin(α)",
+        "t = r / tan(α)",
+        "t = 2 · r · α"
       ],
       "correctIndex": 0,
-      "explanation": "Nachstopfen ist eine klassische Massnahme zur Wiederherstellung der Gleislage.",
-      "source": "2026",
-      "sourceUrl": "https://www.deutschlandtakt.de/blog/auf-die-gleise-fertig-los-wie-die-instandhaltung-von-gleisen-ablaeuft/",
-      "imageKey": "q-lf12-eisenbahnweiche-mit-betonschwellen"
+      "explanation": "t = r · tan(α/2), dabei ist α der Weichenwinkel (α = arctan(1/n)) und r der Radius der Grundform.",
+      "source": "Formelsammlung Gleisbau, Kap. 16 Zweiggleisradius",
+      "sourceUrl": ""
     },
     {
       "id": "LF12-Q6",
-      "question": "Was ist beim Stopfen im Bestand besonders wichtig?",
+      "question": "Welcher Weichenwinkel gehört etwa zur Neigung 1:9?",
       "choices": [
-        "Genauigkeit und Sicherheit unter Betrieb",
-        "Geschwindigkeit allein",
-        "Optik",
-        "neue Schwellen"
+        "Etwa 9,0°",
+        "Etwa 6,3°",
+        "Etwa 3,2°",
+        "Etwa 11,1°"
       ],
-      "correctIndex": 0,
-      "explanation": "Im Bestand sind praezise Korrektur und sichere Ausfuehrung entscheidend.",
-      "source": "Wikipedia, Artikel Stopfen (Gleisbau) (eigene Zusammenfassung, Stand 08.08.2026)",
-      "sourceUrl": "https://de.wikipedia.org/wiki/Stopfen_(Gleisbau)"
+      "correctIndex": 1,
+      "explanation": "α = arctan(1/9) ≈ 6,34°. Taschenrechner auf DEG stellen.",
+      "source": "Formelsammlung Gleisbau, Kap. 16",
+      "sourceUrl": ""
     },
     {
       "id": "LF12-Q7",
-      "question": "Was ist bei Arbeiten unter Betrieb zwingend?",
+      "question": "Wie schnell darf eine nicht überhöhte Weiche mit 500 m Zweiggleisradius im Abzweig etwa befahren werden?",
       "choices": [
-        "Sicherung gegen Zugverkehr",
-        "schnelleres Arbeiten",
-        "weniger Personal",
-        "Improvisation"
+        "Etwa 40 km/h",
+        "Etwa 100 km/h",
+        "Etwa 65 km/h",
+        "Etwa 145 km/h"
       ],
-      "correctIndex": 0,
-      "explanation": "Sicherung gegen Zugverkehr ist nicht verhandelbar.",
-      "source": "DGUV Regel 101-024\", Stand 08.08.2026",
-      "sourceUrl": "https://publikationen.dguv.de/regelwerk/dguv-regeln/1363/sicherungsmassnahmen-bei-arbeiten-im-gleisbereich-von-eisenbahnen"
+      "correctIndex": 2,
+      "explanation": "v = 2,91 · √r = 2,91 · √500 ≈ 65 km/h (bei 100 mm Überhöhungsfehlbetrag). Im Betrieb wird meist 60 km/h signalisiert.",
+      "source": "Formelsammlung Gleisbau, Kap. 10 Weichen",
+      "sourceUrl": ""
     },
     {
       "id": "LF12-Q8",
-      "question": "Warum wird dokumentiert?",
+      "question": "Wozu dient der Radlenker gegenüber dem Herzstück?",
       "choices": [
-        "Nachweis von Sicherheit und Qualitaet",
-        "nur Bueroarbeit",
-        "freiwillig",
-        "Zeitvertreib"
+        "Er hält die Zunge an der Backenschiene",
+        "Er verbindet Zungenvorrichtung und Herzstück",
+        "Er dämpft Schwingungen unter dem Herzstück",
+        "Er führt den Radsatz an der führungslosen Stelle"
       ],
-      "correctIndex": 0,
-      "explanation": "Dokumentation belegt Zustand, Massnahmen und Ergebnis nachvollziehbar.",
-      "source": "EBO Eisenbahn-Bau- und Betriebsordnung Anhang I\", Stand 08.08.2026",
-      "sourceUrl": "https://www.gesetze-im-internet.de/ebo/BJNR215630967.html"
+      "correctIndex": 3,
+      "explanation": "Am starren Herzstück gibt es eine führungslose Stelle. Der Radlenker führt dort das gegenüberliegende Rad, damit der Spurkranz nicht gegen die Herzstückspitze läuft oder in die falsche Rille.",
+      "source": "Trackopedia: Herzstück",
+      "sourceUrl": "",
+      "imageKey": "foto:F014"
     },
     {
       "id": "LF12-Q9",
-      "question": "Instandhaltung erhaelt vor allem ...",
+      "question": "Warum werden auf Schnellfahrstrecken bewegliche Herzstückspitzen eingebaut?",
       "choices": [
-        "Betriebssicherheit",
-        "nur Optik",
-        "nur Materiallager",
-        "nur Geschwindigkeit"
+        "Weil es dann keine führungslose Stelle gibt",
+        "Weil sie weniger Antriebskraft brauchen",
+        "Weil die Weiche dann kürzer gebaut werden kann",
+        "Weil sie sich bei Hitze nicht verklemmen"
       ],
       "correctIndex": 0,
-      "explanation": "Der sichere Betrieb ist das Hauptziel der Gleisinstandhaltung.",
-      "source": "EiTB Eisenbahnspezifische Technische Baubestimmungen\", Stand 08.08.2026",
-      "sourceUrl": "https://www.eba.bund.de/DE/RechtRegelwerk/Verwaltungsvorschriften/EiTB/eitb_node.html"
+      "explanation": "Die bewegliche Spitze legt sich an die jeweilige Flügelschiene an. Es entsteht keine Lücke – das Rad läuft ruhiger, schneller und mit weniger Verschleiß.",
+      "source": "Trackopedia: Herzstück",
+      "sourceUrl": ""
     },
     {
       "id": "LF12-Q10",
-      "question": "Gleisfehler entstehen haeufig durch ...",
+      "question": "Wozu dienen die Gleitstühle in der Zungenvorrichtung?",
       "choices": [
-        "Belastung und Zeit",
-        "nur Farbe",
-        "nur Schilder",
-        "nur Wetterbericht"
+        "Sie halten die Zunge in der Endlage fest",
+        "Auf ihnen gleiten die Zungen beim Umstellen",
+        "Sie führen den Radsatz am Herzstück",
+        "Sie verbinden Backenschiene und Schwelle starr"
       ],
-      "correctIndex": 0,
-      "explanation": "Verkehrslast und Alterung wirken kontinuierlich auf das Gleis ein.",
-      "source": "Trackopedia, Lexikonartikel Störung der Lastabtragung (eigene Zusammenfassung)",
-      "sourceUrl": "https://www.trackopedia.com/lexikon/infrastruktur/lastabtragung/stoerung-der-lastabtragung"
+      "correctIndex": 1,
+      "explanation": "Die Zungen liegen auf Gleitstuhlplatten und gleiten darauf beim Umstellen hin und her. Gleitstühle müssen sauber und gängig sein (geschmiert oder schmierfrei beschichtet).",
+      "source": "Trackopedia: Zungenvorrichtung",
+      "sourceUrl": "",
+      "imageKey": "foto:F038"
     },
     {
       "id": "LF12-Q11",
-      "question": "Setzungen fuehren oft zu ...",
+      "question": "Welche Aufgabe hat der Weichenverschluss?",
       "choices": [
-        "Hoehenfehlern",
-        "besserer Lage",
-        "weniger Verschleiss",
-        "korrekter Spurweite"
+        "Er meldet die Endlage an das Stellwerk",
+        "Er stellt die Zungen in die andere Lage um",
+        "Er hält die anliegende Zunge sicher in der Endlage",
+        "Er verhindert das Wandern der Schienen"
       ],
-      "correctIndex": 0,
-      "explanation": "Setzungen veraendern die vertikale Lage des Gleises.",
-      "source": "Setzungen führen zu Gleislagefehlern (inkl. Höhenfehlern). Trackopedia, 2026",
-      "sourceUrl": "https://www.trackopedia.com/lexikon/gleisbau-und-instandhaltung/maschineller-gleisbau/heben-richten-verdichten"
+      "correctIndex": 2,
+      "explanation": "Der Weichenverschluss (z. B. Klammerspitzenverschluss) presst die anliegende Zunge an die Backenschiene und hält sie dort fest, solange der Zug darüber fährt.",
+      "source": "Trackopedia: Weichenverschluss",
+      "sourceUrl": ""
     },
     {
       "id": "LF12-Q12",
-      "question": "Gleislagefehler erhoehen ...",
+      "question": "Warum werden Weichen oft auf einem Montageplatz vormontiert?",
       "choices": [
-        "den Verschleiss",
-        "nur die Farbe",
-        "nur den Papierverbrauch",
-        "nichts"
+        "Weil Weichenteile nur im Werk verschweißt werden",
+        "Damit die Weiche danach nicht gestopft werden muss",
+        "Weil Weichen auf ebenem Beton montiert sein müssen",
+        "Damit die Sperrpause im Gleis kurz bleibt"
       ],
-      "correctIndex": 0,
-      "explanation": "Fehlgeometrie erzeugt unguenstige dynamische Belastungen.",
-      "source": "Gleislagefehler erhöhen dynamische Lasten und können zu erhöhtem Verschleiß oder Entgle…",
-      "sourceUrl": "https://de-123.de/gleislagefehler/"
+      "correctIndex": 3,
+      "explanation": "Auf dem Montageplatz kann die Weiche in Ruhe zusammengebaut und geprüft werden. Im Gleis werden dann nur noch die vormontierten Großteile eingesetzt – das spart Sperrzeit.",
+      "source": "Trackopedia: Weicheneinbau",
+      "sourceUrl": ""
     },
     {
       "id": "LF12-Q13",
-      "question": "Welche Groesse ist sicherheitsrelevant?",
+      "question": "Womit werden vormontierte Weichenteile meist eingebaut?",
       "choices": [
-        "Spurweite",
-        "Schotterfarbe",
-        "Wetterlage",
-        "Baustellenname"
+        "Mit Gleisbaukran oder Weichentransportwagen",
+        "Mit Schienentragzangen von Hand",
+        "Mit dem Gleisumbauzug fortlaufend",
+        "Mit Zweiwegebaggern Schwelle für Schwelle"
       ],
       "correctIndex": 0,
-      "explanation": "Spurweite ist eine zentrale Sicherheitsgroesse im Gleis.",
-      "source": "Die Spurweite ist sicherheitsrelevant, da die Spurführung verhindert, dass das Fahrzeug…",
-      "sourceUrl": "https://de.wikipedia.org/wiki/Spurweite_(Schienenverkehr)"
+      "explanation": "Weichengroßteile sind schwer und lang. Sie werden mit Gleisbaukranen oder speziellen Weichentransport- und Verlegewagen eingesetzt.",
+      "source": "Trackopedia: Weicheneinbau",
+      "sourceUrl": ""
     },
     {
       "id": "LF12-Q14",
-      "question": "Nachstopfen ist ...",
+      "question": "Warum sind Weichenschwellen unterschiedlich lang?",
       "choices": [
-        "eine typische Instandhaltungsmassnahme",
-        "nur Neubau",
-        "nur Optik",
-        "nicht notwendig"
+        "Weil Holz- und Betonschwellen gemischt werden",
+        "Weil Stamm- und Zweiggleis auseinanderlaufen",
+        "Damit die Weiche Querkräfte besser aufnimmt",
+        "Damit der Weichenantrieb Platz hat"
       ],
-      "correctIndex": 0,
-      "explanation": "Damit wird die Gleisgeometrie im Bestand korrigiert.",
-      "source": "Stopfen ist eine beim Bau und in der Instandhaltung von Gleisen angewandte Methode zur…",
-      "sourceUrl": "https://de.wikipedia.org/wiki/Stopfen_(Gleisbau)"
+      "correctIndex": 1,
+      "explanation": "Hinter der Zungenvorrichtung laufen Stamm- und Zweiggleis auseinander. Die Schwellen müssen beide Gleise tragen und werden zum Herzstück hin immer länger.",
+      "source": "Trackopedia: Weichenschwellen",
+      "sourceUrl": ""
     },
     {
       "id": "LF12-Q15",
-      "question": "Welche Aussage stimmt?",
+      "question": "Was prüft man nach dem Einbau einer Weiche unter anderem?",
       "choices": [
-        "Neubau ist nicht immer noetig",
-        "jede Abweichung braucht Neubau",
-        "nur Abriss hilft",
-        "Instandsetzung ist unzulaessig"
+        "Nur Spurweite und Überhöhung",
+        "Schotterkörnung und Schwellenabstand",
+        "Spurweite, Zungenanlage und Rillenweiten",
+        "Pfeilhöhen im Stammgleis"
       ],
-      "correctIndex": 0,
-      "explanation": "Viele Fehler lassen sich durch gezielte Instandsetzung beheben.",
-      "source": "Auch bei vielbefahrenen Weichen werden bewegliche Herzstücke manchmal eingebaut, selbst…",
-      "sourceUrl": "https://de.wikipedia.org/wiki/Weiche_(Schienenverkehr)"
+      "correctIndex": 2,
+      "explanation": "Nach dem Einbau werden u. a. Spurweite, Lage, Zungenanlage, Rillen- und Leitmaße am Herzstück sowie die Stellfunktion geprüft und dokumentiert.",
+      "source": "Ril 820 (Weichen), Trackopedia",
+      "sourceUrl": ""
     },
     {
       "id": "LF12-Q16",
-      "question": "Messung ist Grundlage fuer ...",
+      "question": "Warum muss die Zunge vollständig an der Backenschiene anliegen?",
       "choices": [
-        "jede Massnahme",
-        "nur den Bericht",
-        "nur Fotos",
-        "keine Entscheidungen"
+        "Sonst meldet das Stellwerk Störung, befahrbar bleibt sie",
+        "Sonst wird die Spurweite im Zweiggleis zu klein",
+        "Sonst verschleißt nur die Backenschiene schneller",
+        "Sonst kann der Spurkranz auflaufen – Entgleisungsgefahr"
       ],
-      "correctIndex": 0,
-      "explanation": "Ohne Messwerte fehlt die fachliche Basis fuer Korrekturen.",
-      "source": "Gleisbauvermessung - SITECH",
-      "sourceUrl": "https://www.sitech.de/ingenieurleistungen/gleisbauvermessung"
+      "correctIndex": 3,
+      "explanation": "Liegt die Zunge nicht an, kann ein Spurkranz zwischen Zunge und Backenschiene geraten oder auf die Zunge auflaufen – das kann zur Entgleisung führen.",
+      "source": "Trackopedia: Zungenvorrichtung",
+      "sourceUrl": ""
     },
     {
       "id": "LF12-Q17",
-      "question": "Stopfen stellt vor allem ... wieder her",
+      "question": "Was ist die Backenschiene?",
       "choices": [
-        "die Gleislage",
-        "die Schienenfarbe",
-        "die Beschilderung",
-        "die Vegetation"
+        "Die feste Schiene, an der die Zunge anliegt",
+        "Die bewegliche Schiene an der Weichenspitze",
+        "Die Schiene neben der Herzstückspitze",
+        "Die Schiene zwischen Zunge und Herzstück"
       ],
       "correctIndex": 0,
-      "explanation": "Stopfen korrigiert Hoehe und Lage des Gleises.",
-      "source": "Was ist Gleisbau?",
-      "sourceUrl": "https://www.wackerneuson.de/insights-ueberblick/was-ist-gleisbau-aufgaben-maschinen-und-loesungen-im-ueberblick"
+      "explanation": "Die Backenschiene ist fest. An ihr liegt die bewegliche Zunge an. Neben der Herzstückspitze liegen die Flügelschienen, dazwischen die Zwischenschienen.",
+      "source": "Trackopedia: Zungenvorrichtung",
+      "sourceUrl": ""
     },
     {
       "id": "LF12-Q18",
-      "question": "Arbeiten im Bestand sind oft ...",
+      "question": "Was sind die Zwischenschienen einer Weiche?",
       "choices": [
-        "risikoreicher",
-        "immer einfacher",
-        "immer ohne Sicherung",
-        "nur theoretisch"
+        "Die Schienen zwischen zwei Weichen",
+        "Die Schienen zwischen Zungenvorrichtung und Herzstück",
+        "Die Schienen neben der Herzstückspitze",
+        "Die kurzen Schienen hinter dem Herzstück"
       ],
-      "correctIndex": 0,
-      "explanation": "Betrieb, Zeitfenster und Bestandseinfluss erhoehen das Risiko.",
-      "source": "Bauarbeiten im Bestand - Sanierung & Rückbau",
-      "sourceUrl": "https://www.darda.de/wissen/bauarbeiten-im-bestand",
-      "imageKey": "q-lf12-eisenbahnweiche-detail"
+      "correctIndex": 1,
+      "explanation": "Die Zwischenschienen verbinden Zungenvorrichtung und Herzstück – je eine gerade und eine gebogene für Stamm- und Zweiggleis.",
+      "source": "Trackopedia: Weichen",
+      "sourceUrl": ""
     },
     {
       "id": "LF12-Q19",
-      "question": "Sicherungsposten sind ...",
+      "question": "Wozu dienen die Flügelschienen am Herzstück?",
       "choices": [
-        "Pflicht",
-        "optional",
-        "nur bei Neubau",
-        "nur bei Regen"
+        "Sie halten die Zungen in der Endlage",
+        "Sie verbinden das Herzstück mit dem Antrieb",
+        "Sie tragen und führen das Rad über die Herzstücklücke",
+        "Sie bilden selbst die Herzstückspitze"
       ],
-      "correctIndex": 0,
-      "explanation": "Sie sind elementarer Bestandteil der Sicherung gegen Zugverkehr.",
-      "source": "Aufgaben eines Sicherungspostens im Gleisbereich",
-      "sourceUrl": "https://goldmannbahndienste.de/aufgaben-eines-sicherungspostens/",
-      "imageKey": "q-lf12-eisenbahnweiche-detail"
+      "correctIndex": 2,
+      "explanation": "Die Flügelschienen liegen neben der Herzstückspitze. Das Rad rollt kurz auf der Flügelschiene, bevor es die Spitze erreicht – so wird die Lücke überbrückt.",
+      "source": "Trackopedia: Herzstück",
+      "sourceUrl": "",
+      "imageKey": "foto:F013"
     },
     {
       "id": "LF12-Q20",
-      "question": "Dokumentation schuetzt ...",
+      "question": "Wo liegt bei einem starren Herzstück die führungslose Stelle?",
       "choices": [
-        "Betrieb und Personal",
-        "nur Aktenordner",
-        "nur Termine",
-        "nur den Einkauf"
+        "Zwischen Backenschiene und Zungenspitze",
+        "Am Stoß zwischen Weiche und Gleis",
+        "An der Zungenwurzel am Ende der Zunge",
+        "Zwischen Flügelschiene und Herzstückspitze"
       ],
-      "correctIndex": 0,
-      "explanation": "Sie liefert Nachweis und Nachvollziehbarkeit bei Betrieb und Abnahme.",
-      "source": "Sicherheit im Eisenbahnbetrieb",
-      "sourceUrl": "https://www.uv-bund-bahn.de/praevention/fachthemen/bahn/eisenbahnbetrieb",
-      "imageKey": "q-lf12-eisenbahnweiche-detail"
+      "correctIndex": 3,
+      "explanation": "Zwischen der Kehle der Flügelschienen und der Herzstückspitze gibt es eine Lücke ohne Führung. Deshalb braucht man den Radlenker auf der Gegenseite.",
+      "source": "Trackopedia: Herzstück",
+      "sourceUrl": ""
     },
     {
       "id": "LF12-Q21",
-      "question": "Lose Befestigungen sind ...",
+      "question": "Was ist eine doppelte Kreuzungsweiche (DKW)?",
       "choices": [
-        "gefaehrlich",
-        "unproblematisch",
-        "nur optisch",
-        "gewollt"
+        "Kreuzung, auf der in beide Richtungen abgezweigt werden kann",
+        "Zwei hintereinanderliegende einfache Weichen",
+        "Kreuzung zweier Gleise ohne Abzweigmöglichkeit",
+        "Weiche mit drei Abzweigrichtungen"
       ],
       "correctIndex": 0,
-      "explanation": "Sie beeintraechtigen Spur- und Lagehaltung direkt.",
-      "source": "Quelle: https://bgbauaktuell.bgbau.de/bg-bau-aktuell-4-2024/schutz-gegen-herabfallendes…",
-      "sourceUrl": "https://bgbauaktuell.bgbau.de/bg-bau-aktuell-4-2024/schutz-gegen-herabfallendes",
-      "imageKey": "q-lf12-eisenbahnweiche-detail"
+      "explanation": "Die DKW ist eine Gleiskreuzung mit eingebauten Zungen: Von jedem Gleis kann man geradeaus fahren oder abbiegen – vier Fahrwege auf kleinem Raum.",
+      "source": "Trackopedia: Kreuzungsweichen",
+      "sourceUrl": ""
     },
     {
       "id": "LF12-Q22",
-      "question": "Schotterverschmutzung verschlechtert vor allem ...",
+      "question": "Was passiert mit dem Zweiggleisradius, wenn eine Weiche als Innenbogenweiche in einen Bogen eingebaut wird?",
       "choices": [
-        "die Drainage",
-        "nur die Farbe",
-        "die Schienenlaenge",
-        "den Betonanteil"
+        "Er wird größer als der Radius der Grundform",
+        "Er wird kleiner als der Radius der Grundform",
+        "Er bleibt gleich wie die Grundform",
+        "Er wird unendlich groß (gerade)"
       ],
-      "correctIndex": 0,
-      "explanation": "Verschmutzter Schotter verliert Entwaesserungs- und Tragfunktion.",
-      "source": "Quelle: https://landtreff.de/entwasserungsrinne-schotterweg-hang-landwirtschaftsflache-…",
-      "sourceUrl": "https://landtreff.de/entwasserungsrinne-schotterweg-hang-landwirtschaftsflache-t141898.html",
-      "imageKey": "q-lf12-eisenbahnweiche-detail"
+      "correctIndex": 1,
+      "explanation": "Bei der Innenbogenweiche krümmen sich Stamm- und Zweiggleis in dieselbe Richtung – die Krümmungen addieren sich, das Zweiggleis wird enger: rz = (rG · rSt − t²)/(rG + rSt).",
+      "source": "Formelsammlung Gleisbau, Kap. 16",
+      "sourceUrl": ""
     },
     {
       "id": "LF12-Q23",
-      "question": "Welcher Grundsatz gilt immer?",
+      "question": "Woraus wird ein starres Herzstück häufig hergestellt?",
       "choices": [
-        "Sicherheit geht vor Zeitdruck",
-        "Zeitdruck geht vor Sicherheit",
-        "Improvisation spart Risiko",
-        "Dokumentation ist entbehrlich"
+        "Aus Grauguss",
+        "Aus Sphäroguss (GJS)",
+        "Aus Manganhartstahlguss",
+        "Aus Baustahl S235"
       ],
-      "correctIndex": 0,
-      "explanation": "Auch bei engen Sperrpausen bleibt Sicherheit das oberste Prinzip.",
-      "source": "Quelle: https://blog.primeros.de/sicherheit-geht-vor-warum-arbeitsschutz-unverzichtbar-…",
-      "sourceUrl": "https://blog.primeros.de/sicherheit-geht-vor-warum-arbeitsschutz-unverzichtbar-ist",
-      "imageKey": "q-lf12-schienenkreuz-mit-weichen"
+      "correctIndex": 2,
+      "explanation": "Starre Herzstücke werden oft aus Manganhartstahlguss gegossen – er verfestigt sich unter den Radstößen an der Oberfläche und ist sehr verschleißfest.",
+      "source": "Trackopedia: Herzstück",
+      "sourceUrl": ""
     }
   ]
 }

@@ -33,10 +33,11 @@ const anmeldeLimit = rateLimit({ windowMs: 15 * 60 * 1000, limit: 15, standardHe
 const anmeldenSchema = z.object({
   code: z.string().min(4).max(40),
   name: z.string().trim().min(2, 'Bitte einen Namen angeben').max(40),
+  datenschutzVersion: z.string().max(20).optional(),
 });
 
 gastRouter.post('/anmelden', anmeldeLimit, asyncHandler(async (req, res) => {
-  const { code, name } = anmeldenSchema.parse(req.body);
+  const { code, name, datenschutzVersion } = anmeldenSchema.parse(req.body);
   const client = await pool.connect();
   try {
     await client.query('BEGIN');
@@ -50,10 +51,10 @@ gastRouter.post('/anmelden', anmeldeLimit, asyncHandler(async (req, res) => {
     if (gc.uses >= gc.max_uses) throw httpError(409, 'Dieses Gast-Passwort ist schon so oft benutzt wie erlaubt');
 
     const { rows: userRows } = await client.query(
-      `INSERT INTO users (full_name, email, password_hash, role, year, key_used, expires_at, gast_code)
-       VALUES ($1, $2, NULL, 'user', NULL, NULL, $3, $4)
+      `INSERT INTO users (full_name, email, password_hash, role, year, key_used, expires_at, gast_code, datenschutz_am, datenschutz_version)
+       VALUES ($1, $2, NULL, 'user', NULL, NULL, $3, $4, CASE WHEN $5::text IS NULL THEN NULL ELSE now() END, $5)
        RETURNING id, full_name, email, role, year, expires_at`,
-      [`${name} (Gast)`, `gast-${randomUUID()}@gast.invalid`, gc.expires_at, gc.code],
+      [`${name} (Gast)`, `gast-${randomUUID()}@gast.invalid`, gc.expires_at, gc.code, datenschutzVersion ?? null],
     );
     await client.query('UPDATE gast_codes SET uses = uses + 1 WHERE code = $1', [gc.code]);
     await client.query('COMMIT');

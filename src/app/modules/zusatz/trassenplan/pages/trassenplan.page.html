@@ -91,7 +91,7 @@
     <section class="tp-quiz" *ngIf="modus === 'quiz'">
       <app-themenquiz-engine *ngIf="quiz; else quizLaden" [questions]="quiz.questions" topicId="trassenplan" (answered)="quizAnswered($event)"></app-themenquiz-engine>
       <ng-template #quizLaden>
-        <div class="tp-card"><ion-spinner *ngIf="!quizFehler"></ion-spinner><p *ngIf="quizFehler">{{ quizFehler }}</p></div>
+        <div class="tp-card"><app-lade *ngIf="!quizFehler" text="Quiz wird geladen …"></app-lade><p *ngIf="quizFehler">{{ quizFehler }}</p></div>
       </ng-template>
     </section>
 

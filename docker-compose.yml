@@ -36,6 +36,12 @@ services:
     depends_on:
       db:
         condition: service_healthy
+    # Server-Protokoll (enthält IP-Adressen) in der Größe begrenzen: wird automatisch überschrieben (Datenschutz, 2026-11-23)
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
 
   # Lokale KI fuer den Gleisbau-Guru (Ollama, nur CPU). Kein Port nach aussen; begrenzt, damit API und DB fluessig bleiben.
   ki:

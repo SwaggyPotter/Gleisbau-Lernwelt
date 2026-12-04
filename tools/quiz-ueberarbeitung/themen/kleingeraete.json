@@ -1,0 +1,212 @@
+{
+  "kg-q1": {
+    "question": "Wozu dient eine Schienenbohrmaschine?",
+    "choices": [
+      "Löcher in den Schienensteg bohren, z. B. für Laschen",
+      "Löcher in Holzschwellen für Schrauben bohren",
+      "Den Schienenkopf nach dem Schweißen glätten",
+      "Dübel in Betonschwellen setzen"
+    ],
+    "explanation": "Mit der Schienenbohrmaschine werden Löcher in den Schienensteg gebohrt, z. B. für Laschenschrauben oder Kabelanschlüsse (Erdung, Gleisstromkreis).",
+    "grund": "Ablenker jetzt verwandte Bohr-/Schleifarbeiten, Umlaute ergänzt."
+  },
+  "kg-q2": {
+    "question": "Was ist ein Schienentrennschleifer?",
+    "choices": [
+      "Maschine, die Schienen mit einer Trennscheibe durchtrennt",
+      "Maschine, die Schweißnähte auf Profil schleift",
+      "Maschine, die Riffeln von der Fahrfläche schleift",
+      "Maschine, die Schienen mit einem Sägeblatt kürzt"
+    ],
+    "grund": "Ablenker jetzt andere Schienenbearbeitungs-Maschinen statt „Spurweite messen“."
+  },
+  "kg-q3": {
+    "question": "Welche Schutzausrüstung ist beim Trennschleifen besonders wichtig?",
+    "choices": [
+      "Gesichtsschutz und Gehörschutz",
+      "Atemschutz und Auffanggurt",
+      "Schutzhelm und Knieschoner",
+      "Warnweste und Regenjacke"
+    ],
+    "grund": "„Keine besondere“ ersetzt; Ablenker jetzt PSA, die beim Trennen nicht im Vordergrund steht."
+  },
+  "kg-q4": {
+    "question": "Welche besondere Gefahr besteht beim Arbeiten mit Trennschleifern?",
+    "choices": [
+      "Funkenflug und Rückschlag der Trennscheibe",
+      "Stromschlag durch die Fahrleitung",
+      "Vergiftung durch Abgase im Freien",
+      "Absturz aus großer Höhe"
+    ],
+    "grund": "Umlaute ergänzt, Längen angeglichen."
+  },
+  "kg-q5": {
+    "question": "Was prüft man vor jedem Einsatz eines motorisierten Kleingeräts?",
+    "choices": [
+      "Zustand von Kabel, Schutzhaube und Werkzeugaufnahme",
+      "Nur den Füllstand des Kraftstofftanks",
+      "Nur die Lautstärke des Motors im Leerlauf",
+      "Nichts, wenn das Gerät neu ist"
+    ],
+    "grund": "Richtige Antwort gekürzt, Umlaute ergänzt."
+  },
+  "kg-q6": {
+    "question": "Wofür setzt man motorisierte Kleingeräte statt Handwerkzeugen ein?",
+    "choices": [
+      "Für Arbeiten mit viel Kraft oder Genauigkeit",
+      "Nur zur Reinigung des Schotterbetts",
+      "Nur zur Beleuchtung der Baustelle",
+      "Nur zur Messung der Spurweite"
+    ],
+    "grund": "Richtige Antwort war doppelt so lang – gekürzt."
+  },
+  "kleingeraete-g1": {
+    "question": "Wo darf man Löcher in eine Schiene bohren?",
+    "choices": [
+      "Nur im Schienensteg",
+      "Im Schienenkopf",
+      "Im Schienenfuß",
+      "Überall, wenn entgratet wird"
+    ],
+    "explanation": "Bohrungen gehören in den Schienensteg (im Bereich der neutralen Faser). Im Kopf oder Fuß würden sie die Schiene stark schwächen und Brüche begünstigen.",
+    "grund": "Herstellerangabe („bis 36 mm laut voestalpine“) durch sicherheitsrelevantes Grundwissen ersetzt."
+  },
+  "kleingeraete-g2": {
+    "question": "Warum wird beim Schienenbohren gekühlt bzw. geschmiert?",
+    "choices": [
+      "Damit Bohrer und Schiene nicht überhitzen",
+      "Damit die Späne magnetisch werden",
+      "Damit das Loch etwas größer wird",
+      "Damit kein Strom in die Schiene fließt"
+    ],
+    "grund": "Frage nach den Antriebsarten war unvollständig (es gibt auch Akku- und Hydraulikgeräte) – ersetzt."
+  },
+  "kleingeraete-g3": {
+    "question": "Warum werden Bohrlöcher in der Schiene entgratet bzw. angefast?",
+    "choices": [
+      "Damit von den Kanten keine Risse ausgehen",
+      "Damit Regenwasser aus dem Loch abläuft",
+      "Damit die Schraube leichter hineingeht",
+      "Damit kein Strom über das Loch fließt"
+    ],
+    "explanation": "Scharfe Kanten und Grate wirken wie Kerben. Unter der ständigen Belastung können dort Risse entstehen – deshalb werden Bohrlöcher entgratet bzw. angefast.",
+    "grund": "Werbeaussage („überfahrbare Ausführung“) durch Praxis-Frage ersetzt."
+  },
+  "kleingeraete-g4": {
+    "question": "Was gilt für die Drehzahl einer Trennscheibe?",
+    "choices": [
+      "Sie muss mindestens so hoch sein wie die der Maschine",
+      "Sie darf niedriger sein als die der Maschine",
+      "Sie spielt keine Rolle bei Metallscheiben",
+      "Sie muss genau halb so hoch sein wie die der Maschine"
+    ],
+    "explanation": "Die auf der Scheibe angegebene zulässige Drehzahl muss mindestens so hoch sein wie die Höchstdrehzahl der Maschine – sonst kann die Scheibe zerplatzen.",
+    "grund": "Produktdetail („Schnellspanneinrichtung für Bohrmasken“) durch Sicherheitsfrage ersetzt."
+  },
+  "kleingeraete-g5": {
+    "question": "Wofür braucht man ein Schienenspanngerät?",
+    "choices": [
+      "Um die Schiene vor dem Schweißen auf Länge zu ziehen",
+      "Um die Schiene im engen Bogen zu biegen",
+      "Um die Spannklemmen auf die Schiene zu setzen",
+      "Um die Schiene beim Transport festzuhalten"
+    ],
+    "explanation": "Ist die Schiene beim Lückenschluss kälter als die Neutraltemperatur, wird sie mit dem hydraulischen Schienenspanngerät auf die Länge gezogen, die sie bei Neutraltemperatur hätte – erst dann wird geschweißt.",
+    "grund": "Zulassungsfrage („EBA-zugelassen laut voestalpine“) durch Praxis-Frage ersetzt."
+  },
+  "kleingeraete-g6": {
+    "question": "Womit werden Schwellenschrauben maschinell ein- und ausgedreht?",
+    "choices": [
+      "Mit der Schwellenschraubmaschine",
+      "Mit der Schienenbohrmaschine",
+      "Mit dem Handstopfgerät",
+      "Mit dem Trennschleifer"
+    ],
+    "grund": "Produktdetail (Kabelabzweig, SDK 02, Presskabelschuh) durch Zuordnungsfrage ersetzt."
+  },
+  "kleingeraete-g7": {
+    "question": "Wofür wird ein Schienenprofilschleifer nach dem Schweißen eingesetzt?",
+    "choices": [
+      "Um die Schweißstelle auf Profil zu schleifen",
+      "Um die Schiene vor dem Schweißen zu trennen",
+      "Um Rost am Schienenfuß zu entfernen",
+      "Um Riffeln über lange Strecken abzuschleifen"
+    ],
+    "explanation": "Nach dem Schweißen steht der Wulst über. Mit dem Profilschleifer wird die Schweißstelle auf das Schienenprofil geschliffen. Lange Riffelstrecken bearbeitet dagegen ein Schienenschleifzug.",
+    "grund": "Aufzählung von Werbe-Merkmalen durch Praxis-Frage ersetzt."
+  },
+  "kleingeraete-g8": {
+    "question": "Was ist beim Trennschleifen wegen des Funkenflugs zu beachten?",
+    "choices": [
+      "Brandgefahr – Löschmittel bereithalten",
+      "Nur bei Regen schneiden lassen",
+      "Funken sind harmlos, Stahl brennt nicht",
+      "Schutzhaube abbauen, Funken nach oben"
+    ],
+    "explanation": "Die Funken können trockenes Gras, Holzschwellen oder Kabelkanäle entzünden. Deshalb Funkenflug lenken, brennbares Material beachten und einen Feuerlöscher bereithalten.",
+    "grund": "Detailfrage zur „Schnittfugenanzeige“ durch Sicherheitsfrage ersetzt."
+  },
+  "kleingeraete-g9": {
+    "question": "Was gilt für Kleingeräte im Gleis, wenn ein Zug angekündigt wird?",
+    "choices": [
+      "Sie müssen rechtzeitig aus dem Gefahrenbereich geräumt werden",
+      "Sie dürfen bleiben, wenn der Bediener daneben steht",
+      "Sie müssen nur ausgeschaltet werden",
+      "Nur Geräte mit Benzinmotor müssen raus"
+    ],
+    "explanation": "Bei Annäherung eines Zuges müssen Personen, Geräte und Werkzeuge rechtzeitig den Gefahrenbereich verlassen – so, wie es die Sicherungsmaßnahme vorgibt.",
+    "grund": "Technikfrage mit falscher Erklärung (4-Rollen-Technik) durch Sicherheitsfrage ersetzt."
+  },
+  "kleingeraete-g10": {
+    "choices": [
+      "DIN EN 14033",
+      "DIN EN 13977",
+      "DIN EN 15746",
+      "DIN EN 13976"
+    ],
+    "explanation": "DIN EN 14033: schienengebundene Bau- und Instandhaltungsmaschinen. DIN EN 13977: tragbare Maschinen und Rollwagen. DIN EN 15746: Zweiwegemaschinen.",
+    "grund": "Gute Ablenker beibehalten, Erklärung ergänzt."
+  },
+  "kleingeraete-g11": {
+    "question": "Welche DGUV-Vorschriften regeln Arbeiten im Bereich von Gleisen?",
+    "choices": [
+      "DGUV Vorschrift 77 und 78",
+      "DGUV Vorschrift 1 und 2",
+      "DGUV Vorschrift 38 und 39",
+      "DGUV Vorschrift 52 und 53"
+    ],
+    "explanation": "DGUV Vorschrift 77/78 „Arbeiten im Bereich von Gleisen“. DGUV Vorschrift 1 sind die Grundsätze der Prävention, 38 betrifft Bauarbeiten, 52 Krane.",
+    "grund": "Ablenker vorher erfundene Nachbarnummern, jetzt echte andere DGUV-Vorschriften."
+  },
+  "kleingeraete-g12": {
+    "choices": [
+      "DIN EN ISO 20471",
+      "DIN EN ISO 7731",
+      "DIN EN ISO 9001",
+      "DIN EN ISO 11612"
+    ],
+    "explanation": "DIN EN ISO 20471: hochsichtbare Warnkleidung. ISO 7731: akustische Gefahrensignale, ISO 9001: Qualitätsmanagement, ISO 11612: Hitzeschutzkleidung.",
+    "grund": "VDE 0105 durch ISO 11612 (Schutzkleidung) ersetzt – noch näher dran."
+  },
+  "kleingeraete-g13": {
+    "question": "Warum setzt man im Tunnel bevorzugt Akku- oder Elektrogeräte ein?",
+    "choices": [
+      "Weil Verbrennungsmotoren giftige Abgase erzeugen",
+      "Weil Akkugeräte grundsätzlich stärker sind",
+      "Weil Elektrogeräte keinen Gehörschutz erfordern",
+      "Weil Benzinmotoren im Tunnel nicht anspringen"
+    ],
+    "grund": "Werbefrage zum „A-TSG 350 von FKM“ durch Sicherheitsfrage ersetzt."
+  },
+  "kleingeraete-g14": {
+    "question": "Was macht ein Handstopfgerät?",
+    "choices": [
+      "Es rüttelt Schotter unter die Schwelle",
+      "Es verdichtet Erde im Graben",
+      "Es dreht Schwellenschrauben ein",
+      "Es hebt das Gleis von Hand an"
+    ],
+    "explanation": "Handstopfgeräte (Vibrationsstopfer) verdichten mit rüttelnden Stopfpickeln den Schotter unter der Schwelle – z. B. an Einzelfehlern oder wo keine Stopfmaschine hinkommt.",
+    "grund": "Werbeaussage zum Führungsarm durch Grundwissen-Frage ersetzt."
+  }
+}

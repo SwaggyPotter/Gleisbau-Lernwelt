@@ -1,0 +1,57 @@
+{
+  "t4q1": {
+    "question": "Wie heißt der Widerstand, den Schwellen und Schotter dem seitlichen Verschieben des Gleises entgegensetzen?",
+    "choices": ["Querverschiebewiderstand", "Längsverschiebewiderstand", "Durchschubwiderstand", "Bettungsmodul"],
+    "explanation": "Der Querverschiebewiderstand entsteht durch Reibung an der Schwellensohle, an den Flanken und am Vorkopfschotter. Er verhindert, dass das Gleis seitlich ausweicht oder sich bei Hitze verwirft. Der Durchschubwiderstand beschreibt dagegen, wie fest die Schiene in Längsrichtung in der Befestigung gehalten wird.",
+    "source": "Trackopedia: Querverschiebewiderstand",
+    "grund": "Fragte fast dasselbe wie schwellen-g17 und hatte schwache Ablenker; neu als Fachbegriff-Frage."
+  },
+  "t4q2": {
+    "choices": ["Beton, Holz und Stahl", "Beton, Holz und Kunststoff", "Beton, Stahl und Kunststoff", "Holz, Stahl und Kunststoff"],
+    "grund": "Aluminium, Glasfaser und Granit waren leicht auszuschließen; jetzt muss man wissen, dass Kunststoffschwellen nur selten verbaut werden."
+  },
+  "t4q4": {
+    "choices": ["Sie hält die Schiene in Lage und überträgt die Kräfte", "Sie lässt die Schiene in Längsrichtung frei gleiten", "Sie isoliert die Schiene nur elektrisch von der Schwelle", "Sie verteilt die Last der Schwelle auf den Schotter"],
+    "grund": "„Erzeugt die Überhöhung“ und „hält Schwellen auf Abstand“ waren leicht auszuschließen."
+  },
+  "t4q5": {
+    "question": "Wie werden Querschwellen im Gleisbogen ausgerichtet?",
+    "choices": ["Rechtwinklig zur Gleisachse, also radial", "Parallel zueinander wie in der Geraden", "Rechtwinklig zur Sehne des Bogens", "Schräg, außen um eine halbe Teilung versetzt"],
+    "explanation": "Querschwellen liegen immer rechtwinklig zur Gleisachse. Im Bogen zeigen sie deshalb zum Bogenmittelpunkt (radial). Der Schwellenabstand ist außen etwas größer als innen.",
+    "source": "Trackopedia: Schwellen",
+    "grund": "Alte Ablenker („Richtung egal“, „Abstand egal“) waren offensichtlich falsch."
+  },
+  "schwellen-g4": {
+    "choices": ["Damit der Beton unter Biegung nicht reißt", "Damit der Beton höhere Druckkräfte aufnimmt", "Damit sie bei Frost nicht durch Wasser platzt", "Damit die Schwelle elastischer ist als Holz"],
+    "source": "Wikipedia: Spannbeton; Trackopedia: Betonschwelle",
+    "grund": "„Leichter“ und „Schrauben halten besser“ ersetzt durch den typischen Irrtum „mehr Druckfestigkeit“. Falsche Quellenangabe korrigiert."
+  },
+  "schwellen-g6": {
+    "choices": ["Geringe Bauhöhe und hoher Querverschiebewiderstand", "Geringeres Gewicht und keine Zwischenlage nötig", "Höhere zulässige Geschwindigkeit als Beton", "Längere Lebensdauer, da kein Verschleiß im Schotter"],
+    "grund": "„Stahl elektrisch isolierend“ war offensichtlich falsch."
+  },
+  "schwellen-g7": {
+    "explanation": "Y-Stahlschwellen haben eine geringe Bauhöhe und einen hohen Querverschiebewiderstand. Deshalb setzt man sie vor allem in engen Bögen und dort ein, wo wenig Bauhöhe zur Verfügung steht. In Deutschland sind sie im Schotteroberbau bis etwa 120 km/h zugelassen.",
+    "grund": "Erklärung beantwortet jetzt die Frage."
+  },
+  "schwellen-g13": {
+    "choices": ["Weil Stahl leitet und die Schienen sonst kurzschließen würde", "Weil Stahlschwellen im Schotter schneller rosten", "Weil sich Stahl stärker dehnt als die Schiene", "Weil sonst die Rückstromführung der Oberleitung ausfällt"],
+    "grund": "Witz-Ablenker „Spannklemmen werden magnetisch“ ersetzt."
+  },
+  "schwellen-g14": {
+    "choices": ["Hart, druckfest und nach dem Tränken lange haltbar", "Leicht und dadurch gut von Hand zu verlegen", "Auch ohne Tränkung dauerhaft witterungsbeständig", "Nadelholz ist für Gleisschwellen nicht zugelassen"],
+    "grund": "„Billigste Hölzer“ und „weich zum Nageln“ waren leicht auszuschließen."
+  },
+  "schwellen-g15": {
+    "choices": ["Sie schützt vor Feuchtigkeit, Pilzen und Insekten", "Sie erhöht die Biegefestigkeit des Holzes", "Sie verhindert das Reißen beim Bohren", "Sie härtet das Holz unter der Rippenplatte"],
+    "grund": "„Macht das Holz leitfähig“ war offensichtlich falsch."
+  },
+  "schwellen-g16": {
+    "choices": ["Schwellen im Schotterbett – statt Gleis auf Beton- oder Asphaltschicht", "Gleis auf Betonschicht – statt Schwellen im Schotterbett", "Schwellen im Schotter – statt Schwellen auf Kiessand", "Schotter nur unter den Schwellen – statt auch dazwischen"],
+    "grund": "„Nur Holz – statt nur Stahl“ war leicht auszuschließen; jetzt ist ein Ablenker die genaue Vertauschung."
+  },
+  "schwellen-g12": {
+    "choices": ["Sie hält die Flächenpressung auf dem Schotter gering", "Sie verhindert das Wandern der Schiene in Längsrichtung", "Sie erhöht die Klemmkraft der Befestigung", "Sie verringert den Verschleiß der Fahrfläche"],
+    "grund": "„Ersetzt die Planumsschutzschicht“ war leicht auszuschließen."
+  }
+}

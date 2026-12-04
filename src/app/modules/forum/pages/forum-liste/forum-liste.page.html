@@ -2,42 +2,79 @@
   <ion-toolbar>
     <ion-buttons slot="start"><a class="glw-home" routerLink="/dashboard" title="Zur Startseite" aria-label="Zur Startseite"><span class="glw-logo"></span></a></ion-buttons>
     <ion-title>Forum</ion-title>
-    <ion-buttons slot="end">
-      <ion-button routerLink="/dashboard" fill="clear">
-        <ion-icon slot="start" name="home-outline"></ion-icon>
-        <span class="toolbar-action-label">Start</span>
-      </ion-button>
-    </ion-buttons>
   </ion-toolbar>
 </ion-header>
 
 <ion-content [fullscreen]="true" class="game-content">
-  <div class="page-shell">
-    <section class="hero">
-      <p class="eyebrow">Austausch</p>
-      <h1>Forum</h1>
-      <p class="lede">Fragen stellen, Wissen teilen. Dein Name im Konto ist für andere sichtbar. Bitte bleib freundlich.</p>
+  <div class="page-shell forum">
+    <section class="forum-hero">
+      <div>
+        <p class="eyebrow">Austausch unter Azubis</p>
+        <h1>💬 Forum</h1>
+        <p class="lede">Fragen zum Lernstoff, Prüfungstipps, Erfahrungen von der Baustelle – frag einfach. Bitte bleib freundlich, Tim liest mit.</p>
+      </div>
+      <div class="ich">
+        <ng-container *ngIf="!nameBearbeiten && !brauchtName">
+          <span class="avatar" [style.background]="avatar(name).farbe">{{ avatar(name).kuerzel }}</span>
+          <span>Du schreibst als <strong>{{ name }}</strong></span>
+          <button type="button" class="link" *ngIf="!konto" (click)="nameBearbeiten = true">ändern</button>
+        </ng-container>
+        <form *ngIf="nameBearbeiten || brauchtName" class="name-form" (ngSubmit)="nameSpeichern()">
+          <label>Wie sollen dich die anderen sehen?</label>
+          <div class="zeile">
+            <input name="name" [(ngModel)]="name" maxlength="40" placeholder="z. B. Max aus Hamburg" />
+            <button type="submit" class="knopf" [disabled]="name.trim().length < 2">Speichern</button>
+          </div>
+        </form>
+      </div>
     </section>
 
-    <button type="button" class="neu-knopf" (click)="neu = !neu">{{ neu ? 'Abbrechen' : 'Neues Thema' }}</button>
+    <div class="werkzeug">
+      <input type="search" class="suche" [(ngModel)]="suche" placeholder="🔍 Themen durchsuchen" />
+      <button type="button" class="knopf haupt" (click)="neuOeffnen()">{{ neu ? '✕ Abbrechen' : '＋ Neues Thema' }}</button>
+    </div>
 
     <form class="neu-form" *ngIf="neu" (ngSubmit)="absenden()">
-      <input type="text" name="titel" [(ngModel)]="titel" placeholder="Titel (mindestens 3 Zeichen)" maxlength="120" required />
-      <textarea name="text" [(ngModel)]="text" rows="5" placeholder="Deine Frage oder dein Beitrag" maxlength="5000" required></textarea>
+      <div class="kat-wahl">
+        <button type="button" *ngFor="let k of kategorien" class="kat" [class.aktiv]="kategorie === k" [style.--kat]="info[k].farbe" (click)="kategorie = k">
+          {{ info[k].icon }} {{ info[k].name }}
+        </button>
+      </div>
+      <input type="text" name="titel" [(ngModel)]="titel" placeholder="Worum geht es? (Titel)" maxlength="120" required />
+      <textarea name="text" [(ngModel)]="text" rows="5" placeholder="Deine Frage oder dein Beitrag …" maxlength="5000" required></textarea>
+      <p class="hinweis" *ngIf="brauchtName">Wähle oben zuerst einen Anzeigenamen.</p>
       <p class="fehler" *ngIf="sendefehler">{{ sendefehler }}</p>
-      <button type="submit" class="neu-knopf" [disabled]="sendet || titel.trim().length < 3 || !text.trim()">
+      <button type="submit" class="knopf haupt" [disabled]="sendet || titel.trim().length < 3 || !text.trim() || brauchtName">
         {{ sendet ? 'Sende …' : 'Thema erstellen' }}
       </button>
     </form>
 
-    <p class="fehler" *ngIf="ladefehler">Forum konnte nicht geladen werden (angemeldet?).</p>
-    <p class="leer" *ngIf="geladen && !ladefehler && themen.length === 0">Noch keine Themen. Starte das erste!</p>
+    <nav class="filter" aria-label="Kategorien">
+      <button type="button" [class.aktiv]="filter === 'alle'" (click)="filter = 'alle'">Alle <small>{{ themen.length }}</small></button>
+      <button type="button" *ngFor="let k of kategorien" [class.aktiv]="filter === k" [style.--kat]="info[k].farbe" (click)="filter = k">
+        {{ info[k].icon }} {{ info[k].name }} <small>{{ anzahl(k) }}</small>
+      </button>
+    </nav>
+
+    <p class="fehler" *ngIf="ladefehler">{{ ladefehler }}</p>
+    <div class="leer" *ngIf="geladen && !ladefehler && sichtbar.length === 0">
+      <p class="leer-icon">🦗</p>
+      <p>{{ themen.length ? 'Nichts gefunden.' : 'Noch keine Themen – starte das erste!' }}</p>
+    </div>
 
     <ul class="themen">
-      <li *ngFor="let t of themen">
-        <a [routerLink]="['/forum', t.id]">
-          <strong>{{ t.title }}</strong>
-          <span class="meta">{{ t.authorName }} · {{ t.postCount }} Beitrag/Beiträge · zuletzt {{ t.lastPostAt | date:'dd.MM.yy HH:mm' }}</span>
+      <li *ngFor="let t of sichtbar">
+        <a [routerLink]="['/forum', t.id]" [style.--kat]="info[t.kategorie]?.farbe">
+          <span class="avatar" [style.background]="avatar(t.authorName).farbe">{{ avatar(t.authorName).kuerzel }}</span>
+          <span class="inhalt">
+            <span class="kopf">
+              <span class="kat-chip">{{ info[t.kategorie]?.icon }} {{ info[t.kategorie]?.name }}</span>
+              <strong>{{ t.title }}</strong>
+            </span>
+            <span class="vorschau" *ngIf="t.anfang">{{ t.anfang }}</span>
+            <span class="meta">von {{ t.authorName }} · {{ wann(t.createdAt) }}<ng-container *ngIf="t.postCount > 1"> · letzte Antwort {{ t.letzterName }} {{ wann(t.lastPostAt) }}</ng-container></span>
+          </span>
+          <span class="zaehler" [class.leer]="t.postCount <= 1" title="Antworten">{{ t.postCount - 1 }}<small>Antw.</small></span>
         </a>
       </li>
     </ul>

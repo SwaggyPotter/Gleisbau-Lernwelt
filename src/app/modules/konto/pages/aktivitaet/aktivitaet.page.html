@@ -1,7 +1,7 @@
 <ion-header [translucent]="true">
   <ion-toolbar>
     <ion-buttons slot="start"><a class="glw-home" routerLink="/dashboard" title="Zur Startseite" aria-label="Zur Startseite"><span class="glw-logo"></span></a></ion-buttons>
-    <ion-title>Aktivität</ion-title>
+    <ion-title>Konten &amp; Aktivität</ion-title>
     <ion-buttons slot="end">
       <ion-button fill="clear" (click)="laden()" [disabled]="laedt">
         <ion-icon slot="start" name="refresh-outline"></ion-icon>
@@ -15,49 +15,371 @@
   <div class="page-shell akt">
     <section class="hero">
       <p class="eyebrow">Admin</p>
-      <h1>Aktivität</h1>
-      <p class="lede">Wann war jemand zuletzt aktiv (App geöffnet, getippt, gerechnet) und wie oft. Mit Konto oder Gastkonto unter dem Namen, sonst als „Gerät ohne Konto“. Erfasst seit 11.11.2026.</p>
+      <h1>Konten &amp; Aktivität</h1>
+      <p class="lede">Alle Konten, wann wer da war, wer was gemeldet hat und was am meisten genutzt wird. Seitenaufrufe und Tage werden seit 11.11.2026 erfasst; bei älteren Konten zeigt „zuletzt da“ ersatzweise, wann zuletzt geübt oder angemeldet wurde.</p>
     </section>
 
     <div class="akt-zahlen">
-      <div><strong>{{ zahlen.jetzt }}</strong><span>gerade aktiv</span></div>
-      <div><strong>{{ zahlen.heute }}</strong><span>Konten heute</span></div>
-      <div><strong>{{ zahlen.woche }}</strong><span>Konten in 7 Tagen</span></div>
-      <div><strong>{{ zahlen.konten }}</strong><span>Konten erfasst</span></div>
+      <div><strong>{{ zahlen.konten }}</strong><span>Konten (ohne Admin)</span></div>
+      <div><strong>{{ zahlen.woche }}</strong><span>in den letzten 7 Tagen da</span></div>
+      <div><strong>{{ zahlen.nieErfasst }}</strong><span>seit 11.11. nicht mehr da</span></div>
+      <div><strong>{{ zahlen.meldungen }}</strong><span>Meldungen insgesamt</span></div>
     </div>
 
-    <div class="akt-filter">
-      <div class="akt-tabs" role="tablist">
-        <button type="button" [class.aktiv]="filter === 'konten'" (click)="filter = 'konten'">Konten</button>
-        <button type="button" [class.aktiv]="filter === 'geraete'" (click)="filter = 'geraete'">Geräte ohne Konto</button>
-        <button type="button" [class.aktiv]="filter === 'alle'" (click)="filter = 'alle'">Alle</button>
-      </div>
-      <input type="search" placeholder="Name suchen" [(ngModel)]="suche" />
-    </div>
-
-    <p class="akt-fehler" *ngIf="ladefehler">Konnte die Aktivität nicht laden (nur für Admins, Server erreichbar?).</p>
-    <p class="akt-leer" *ngIf="!ladefehler && !laedt && gefiltert.length === 0">Noch keine Einträge.</p>
-
-    <div class="akt-liste">
-      <article class="akt-karte" *ngFor="let e of gefiltert; trackBy: trackSchluessel">
-        <div class="akt-kopf">
-          <span class="akt-punkt" [class]="'akt-punkt ' + status(e)" [title]="status(e) === 'jetzt' ? 'gerade aktiv' : ''"></span>
-          <strong class="akt-name">{{ name(e) }}</strong>
+    <section class="akt-live">
+      <h2><span class="akt-punkt"></span>Gerade online <small>{{ live.length }}</small></h2>
+      <p class="akt-hinweis">Alle offenen Browser der letzten 5 Minuten, aktualisiert alle 20 Sekunden. Grau = Seite offen, aber im Hintergrund.</p>
+      <p class="akt-fehler" *ngIf="liveFehler">Live-Liste konnte nicht geladen werden.</p>
+      <p class="akt-leer" *ngIf="!liveFehler && live.length === 0">Gerade ist niemand online.</p>
+      <ul class="akt-live-liste" *ngIf="live.length > 0">
+        <li *ngFor="let e of live; trackBy: trackLive" [class.inaktiv]="liveInaktiv(e)">
+          <strong>{{ liveName(e) }}</strong>
           <span class="akt-badge" *ngIf="e.gast">Gast</span>
           <span class="akt-badge admin" *ngIf="e.role === 'admin'">Admin</span>
-          <span class="akt-zuletzt" [title]="datum(e.zuletzt)">{{ vor(e.zuletzt) }}</span>
-        </div>
-        <div class="akt-werte">
-          <span>Heute <b>{{ e.aktionen_heute }}</b> Aktionen</span>
-          <span>Aktive Tage <b>{{ e.tage7 }}</b>/7 · <b>{{ e.tage30 }}</b>/30 · gesamt <b>{{ e.tage_gesamt }}</b></span>
-          <span>Aktionen (30 T.) <b>{{ e.aktionen30 }}</b></span>
-          <span>Zuletzt in <b>{{ appName(e.letzte_seite) }}</b></span>
-          <span class="leise">Erstmals {{ datum(e.erste) }}</span>
-        </div>
-        <div class="akt-apps" *ngIf="e.apps?.length">
-          <span *ngFor="let a of e.apps" class="akt-app" [title]="'zuletzt ' + datum(a.zuletzt)">{{ appName(a.app) }} <b>{{ a.anzahl }}×</b></span>
-        </div>
-      </article>
+          <span class="akt-live-seite">{{ liveSeite(e) }}</span>
+          <small>{{ liveDauer(e) }} · zuletzt {{ vor(e.last_seen) }}</small>
+        </li>
+      </ul>
+    </section>
+
+    <div class="akt-tabs" role="tablist">
+      <button type="button" role="tab" [class.aktiv]="reiter === 'personen'" (click)="reiter = 'personen'">Personen</button>
+      <button type="button" role="tab" [class.aktiv]="reiter === 'konten'" (click)="reiter = 'konten'">Konten (Liste)</button>
+      <button type="button" role="tab" [class.aktiv]="reiter === 'nutzung'" (click)="reiter = 'nutzung'">Was genutzt wird</button>
+      <button type="button" role="tab" [class.aktiv]="reiter === 'geraete'" (click)="reiter = 'geraete'">Geräte ohne Konto</button>
     </div>
+
+    <p class="akt-fehler" *ngIf="ladefehler">Konnte die Übersicht nicht laden (nur für Admins, Server erreichbar?).</p>
+
+    <!-- ===== Personen: Ordner je Lehrjahr, Kachel je Person ===== -->
+    <ng-container *ngIf="reiter === 'personen'">
+      <ng-container *ngIf="!ausgewaehlt">
+        <div class="akt-filter">
+          <input type="search" placeholder="Name suchen" [(ngModel)]="suche" />
+          <label>Sortieren
+            <select [(ngModel)]="sortierung">
+              <option value="zuletzt">zuletzt da</option>
+              <option value="name">Name</option>
+              <option value="meldungen">meiste Meldungen</option>
+              <option value="aktionen">meiste Antworten</option>
+              <option value="angelegt">neueste Konten</option>
+            </select>
+          </label>
+          <label class="akt-schalter"><input type="checkbox" [(ngModel)]="adminsZeigen" /> Admin zeigen</label>
+        </div>
+        <p class="akt-hinweis">
+          Antippen für alle Details. Farbiger Streifen = Anteil richtiger Antworten
+          (<span class="q-legende q-gut"></span> ab 80 % · <span class="q-legende q-mittel"></span> 60–79 % · <span class="q-legende q-schlecht"></span> unter 60 % · <span class="q-legende q-keine"></span> zu wenig Antworten),
+          <b class="akt-warn-mini">!</b> = Probleme in einer App, lila Zahl = offene Meldungen.
+          Das Lehrjahr kommt vom Registrierungsschlüssel bzw. aus dem Namen der Gast-Gruppe (z. B. „1. Lehrjahr“).
+        </p>
+        <p class="akt-leer" *ngIf="!ladefehler && !laedt && personenOrdner.length === 0">Keine Personen gefunden.</p>
+
+        <section class="p-ordner" *ngFor="let o of personenOrdner" [style.--ordner]="o.farbe">
+          <h2>{{ o.titel }} <small>{{ o.konten.length }}</small></h2>
+          <div class="p-grid">
+            <button type="button" class="p-kachel" *ngFor="let k of o.konten; trackBy: trackKonto" (click)="oeffnen(k)"
+                    [class.leise-karte]="status(zuletztDa(k)) === 'alt'" [title]="kachelTitel(k)">
+              <span class="p-icon">
+                {{ initialen(k.full_name) }}
+                <span class="p-meldung" *ngIf="offeneMeldungen(k) as n">{{ n }}</span>
+                <span class="p-warn" *ngIf="schwaechstes(k)">!</span>
+                <span [class]="'p-status akt-status-punkt ' + status(zuletztDa(k))"></span>
+              </span>
+              <span class="p-name">{{ anzeigeName(k.full_name) }}</span>
+              <span class="p-quote" [class]="'p-quote ' + quoteKlasse(gesamtQuote(k))">
+                <span [style.width.%]="gesamtQuote(k) ?? 100"></span>
+              </span>
+              <span class="p-sub">{{ vor(zuletztDa(k)) }}</span>
+            </button>
+          </div>
+        </section>
+      </ng-container>
+
+      <!-- Detailansicht -->
+      <section class="akt-detail" *ngIf="ausgewaehlt as k">
+        <button type="button" class="akt-zurueck" (click)="schliessen()">← Alle Personen</button>
+
+        <div class="d-kopf" [style.--ordner]="ordnerFarbe(k)">
+          <span class="p-icon gross">{{ initialen(k.full_name) }}</span>
+          <div>
+            <h2>{{ anzeigeName(k.full_name) }}</h2>
+            <p>
+              <span class="akt-badge">{{ lehrjahrVon(k) ? lehrjahrVon(k) + '. Lehrjahr' : gruppeVon(k) }}</span>
+              <span class="akt-badge" *ngIf="k.gast_code">Gast{{ k.gast_gruppe ? ' · ' + k.gast_gruppe : '' }}</span>
+              <span class="akt-badge gesperrt" *ngIf="k.gast_gesperrt">gesperrt</span>
+              <span [class]="'akt-status-punkt ' + status(zuletztDa(k))"></span> zuletzt da {{ vor(zuletztDa(k)) }}
+              <small *ngIf="zuletztQuelle(k)">({{ zuletztQuelle(k) }})</small>
+            </p>
+          </div>
+        </div>
+
+        <p class="akt-leer" *ngIf="detailLaedt">Lade Details …</p>
+        <p class="akt-fehler" *ngIf="detailFehler">Details konnten nicht geladen werden.</p>
+
+        <ng-container *ngIf="detail as d">
+          <div class="akt-zahlen">
+            <div><strong>{{ dSumme.antworten }}</strong><span>Antworten gesamt</span></div>
+            <div [class]="quoteKlasse(dSumme.quote)"><strong>{{ dSumme.quote === null ? '–' : dSumme.quote + ' %' }}</strong><span>richtig insgesamt</span></div>
+            <div><strong>{{ d.lernTage.length }}</strong><span>Lerntage (90 Tage)</span></div>
+            <div><strong>{{ d.tage.length }}</strong><span>Tage da (90 Tage)</span></div>
+            <div><strong>{{ d.meldungen.length }}</strong><span>Meldungen</span></div>
+            <div><strong>{{ d.abzeichen.length }}</strong><span>Abzeichen</span></div>
+          </div>
+
+          <section class="akt-block" *ngIf="dHinweise.length">
+            <h2>Auf einen Blick</h2>
+            <ul class="d-hinweise">
+              <li *ngFor="let h of dHinweise" [class]="h.art">{{ h.text }}</li>
+            </ul>
+          </section>
+
+          <section class="akt-block">
+            <h2>Wo es hakt <small>Apps &amp; Quiz nach Anteil richtiger Antworten, schwächste zuerst</small></h2>
+            <p class="akt-leer" *ngIf="!dSchwaechen.length">Noch zu wenig Antworten (mind. 5 je App) für eine Auswertung.</p>
+            <div class="d-balken" *ngFor="let s of dSchwaechen">
+              <span class="r-name">{{ modulName(s.modul) }}</span>
+              <span class="d-bar" [class]="'d-bar ' + quoteKlasse(s.quote)"><span [style.width.%]="breite(s.quote)"></span></span>
+              <span class="r-wert"><b>{{ s.quote }} %</b> · {{ s.richtig }} ✓ / {{ s.falsch }} ✗</span>
+            </div>
+          </section>
+
+          <section class="akt-block">
+            <h2>Fragen, die Probleme machen <small>{{ dFragenOffen.length }} zuletzt falsch · {{ dFragenGelernt.length }} inzwischen richtig</small></h2>
+            <p class="akt-hinweis">Erfasst seit 04.12.2026 für Themenquiz, Gesamtquiz, Nivellieren, Prozentrechnung, Volumen, Trassenplan-Quiz, Prüfungssimulation, Quiz-Duell und Tycoon-Fragen.</p>
+            <p class="akt-leer" *ngIf="!d.fragen.length">Noch keine falsch beantworteten Fragen erfasst.</p>
+            <ul class="d-fragen" *ngIf="dFragenOffen.length">
+              <li *ngFor="let f of dFragenOffen">
+                <span class="f-text">{{ f.frage || f.frage_id }}</span>
+                <span class="f-meta">{{ modulName(f.modul) }} · <b class="rot">{{ f.falsch }}× falsch</b><ng-container *ngIf="f.richtig"> · {{ f.richtig }}× richtig</ng-container> · {{ vor(f.zuletzt) }}</span>
+              </li>
+            </ul>
+            <details *ngIf="dFragenGelernt.length">
+              <summary>Früher falsch, zuletzt richtig ({{ dFragenGelernt.length }})</summary>
+              <ul class="d-fragen gelernt">
+                <li *ngFor="let f of dFragenGelernt">
+                  <span class="f-text">{{ f.frage || f.frage_id }}</span>
+                  <span class="f-meta">{{ modulName(f.modul) }} · {{ f.falsch }}× falsch · {{ f.richtig }}× richtig</span>
+                </li>
+              </ul>
+            </details>
+          </section>
+
+          <section class="akt-block">
+            <h2>Meldungen <small>{{ d.meldungen.length }}</small></h2>
+            <p class="akt-leer" *ngIf="!d.meldungen.length">Keine Meldungen.</p>
+            <ul class="akt-meldungen" *ngIf="d.meldungen.length">
+              <li *ngFor="let m of d.meldungen">
+                <span class="m-kopf"><b>{{ datum(m.am) }}</b> · {{ m.thema || 'ohne Thema' }} · {{ m.grund || '–' }}
+                  <span class="akt-badge" [class.erledigt]="m.erledigt">{{ m.erledigt ? 'erledigt' : 'offen' }}</span></span>
+                <span class="m-frage" *ngIf="m.frage">{{ m.frage }}</span>
+                <span class="m-kommentar" *ngIf="m.kommentar">„{{ m.kommentar }}“</span>
+                <span class="m-frage" *ngIf="m.erledigt_notiz">Notiz: {{ m.erledigt_notiz }}</span>
+              </li>
+            </ul>
+          </section>
+
+          <section class="akt-block">
+            <h2>Aktivität der letzten 90 Tage</h2>
+            <div class="d-kalender">
+              <span *ngFor="let t of tage90" [class]="'tag ' + stufe(aktiv(t))" [class.lern]="gelernt(t)"
+                    [title]="tagKurz(t) + ': ' + aktiv(t) + ' Aktionen' + (gelernt(t) ? ', gelernt' : '')"></span>
+            </div>
+            <p class="akt-hinweis">Grün = in der Lernwelt aktiv (je dunkler, desto mehr), gelber Rand = an diesem Tag Aufgaben beantwortet.</p>
+            <div class="akt-werte">
+              <span>Konto angelegt <b>{{ datum(d.person.created_at) }}</b></span>
+              <span>Letzte Anmeldung <b>{{ datum(d.person.letzte_anmeldung) }}</b></span>
+              <span>Zuletzt in <b>{{ appName(d.person.letzte_seite) }}</b></span>
+              <span>Angemeldete Geräte <b>{{ d.person.sitzungen }}</b></span>
+              <span *ngIf="d.person.zuletzt_tycoon">Tycoon zuletzt <b>{{ datum(d.person.zuletzt_tycoon) }}</b></span>
+              <span *ngIf="d.person.expires_at">Gastzugang bis <b>{{ datum(d.person.expires_at) }}</b></span>
+            </div>
+          </section>
+
+          <section class="akt-block">
+            <h2>Alle Lern-Apps &amp; Quiz <small>{{ d.module.length }}</small></h2>
+            <p class="akt-leer" *ngIf="!d.module.length">Noch nichts geübt.</p>
+            <div class="d-tabelle" *ngIf="d.module.length">
+              <div class="d-zeile kopf"><span>App / Quiz</span><span>richtig</span><span>falsch</span><span>Quote</span><span>beste Serie</span><span>zuletzt</span></div>
+              <div class="d-zeile" *ngFor="let m of dModuleAlle">
+                <span>{{ modulName(m.modul) }}</span>
+                <span>{{ m.richtig }}</span>
+                <span>{{ m.falsch }}</span>
+                <span [class]="quoteKlasse(m.richtig + m.falsch >= 5 ? quote(m.richtig, m.richtig + m.falsch) : null)">{{ quote(m.richtig, m.richtig + m.falsch) }} %</span>
+                <span>{{ m.beste_serie }}</span>
+                <span>{{ vor(m.zuletzt) }}</span>
+              </div>
+            </div>
+          </section>
+
+          <section class="akt-block">
+            <h2>Geöffnete Apps <small>seit 11.11.2026</small></h2>
+            <p class="akt-leer" *ngIf="!d.apps.length">Noch keine erfasst.</p>
+            <div class="akt-apps">
+              <span *ngFor="let a of d.apps" class="akt-app" [title]="'zuletzt ' + datum(a.zuletzt)">{{ appName(a.app) }} <b>{{ a.anzahl }}×</b></span>
+            </div>
+          </section>
+
+          <section class="akt-block" *ngIf="d.forum.length">
+            <h2>Forum-Beiträge <small>{{ d.forum.length }}</small></h2>
+            <ul class="akt-meldungen">
+              <li *ngFor="let f of d.forum"><span class="m-kopf"><b>{{ datum(f.am) }}</b> · {{ f.thema }}</span><span class="m-frage">{{ f.text }}</span></li>
+            </ul>
+          </section>
+
+          <section class="akt-block" *ngIf="d.abzeichen.length">
+            <h2>Abzeichen <small>{{ d.abzeichen.length }}</small></h2>
+            <div class="akt-apps">
+              <span *ngFor="let a of d.abzeichen" class="akt-app" [title]="datum(a.am)">{{ a.titel }}</span>
+            </div>
+          </section>
+        </ng-container>
+      </section>
+    </ng-container>
+
+    <!-- ===== Konten ===== -->
+    <ng-container *ngIf="reiter === 'konten'">
+      <div class="akt-filter">
+        <input type="search" placeholder="Name suchen" [(ngModel)]="suche" />
+        <label>Gruppe
+          <select [(ngModel)]="gruppe">
+            <option value="alle">alle</option>
+            <option *ngFor="let g of gruppen" [value]="g">{{ g }}</option>
+          </select>
+        </label>
+        <label>Sortieren
+          <select [(ngModel)]="sortierung">
+            <option value="zuletzt">zuletzt da</option>
+            <option value="angelegt">neueste Konten</option>
+            <option value="meldungen">meiste Meldungen</option>
+            <option value="aktionen">meiste Aktionen</option>
+            <option value="name">Name</option>
+          </select>
+        </label>
+      </div>
+
+      <p class="akt-leer" *ngIf="!ladefehler && !laedt && kontenGefiltert.length === 0">Keine Konten gefunden.</p>
+
+      <div class="akt-liste">
+        <article class="akt-karte" *ngFor="let k of kontenGefiltert; trackBy: trackKonto" [class.leise-karte]="!k.zuletzt">
+          <button type="button" class="akt-kopf" (click)="umschalten(k.id)" [attr.aria-expanded]="offen.has(k.id)">
+            <span [class]="'akt-punkt ' + status(zuletztDa(k))"></span>
+            <strong class="akt-name">{{ k.full_name || 'ohne Namen' }}</strong>
+            <span class="akt-badge" [class.admin]="k.role === 'admin'">{{ gruppeVon(k) }}</span>
+            <span class="akt-badge gesperrt" *ngIf="k.gast_gesperrt">gesperrt</span>
+            <span class="akt-badge meldung" *ngIf="anzahlMeldungen(k)">{{ anzahlMeldungen(k) }} Meldung{{ anzahlMeldungen(k) === 1 ? '' : 'en' }}</span>
+            <span class="akt-zuletzt" [title]="datum(zuletztDa(k))">
+              {{ vor(zuletztDa(k)) }}<small *ngIf="zuletztQuelle(k)"> · {{ zuletztQuelle(k) }}</small>
+            </span>
+          </button>
+
+          <div class="akt-tage" [attr.aria-label]="'Aktivität der letzten 30 Tage'">
+            <span *ngFor="let t of tage30" [class]="'tag ' + stufe(aktionenAm(k, t))"
+                  [title]="tagKurz(t) + ': ' + aktionenAm(k, t) + ' Aktionen'"></span>
+          </div>
+
+          <div class="akt-werte">
+            <span>Angelegt <b>{{ datum(k.created_at) }}</b></span>
+            <span>Aktive Tage <b>{{ k.tage_gesamt }}</b></span>
+            <span>Aktionen <b>{{ k.aktionen_gesamt }}</b></span>
+            <span>Quiz-Antworten <b>{{ k.quiz_antworten }}</b></span>
+            <span *ngIf="k.forum_beitraege">Forum <b>{{ k.forum_beitraege }}</b></span>
+            <span *ngIf="k.letzte_seite">Zuletzt in <b>{{ appName(k.letzte_seite) }}</b></span>
+          </div>
+
+          <div class="akt-apps" *ngIf="k.apps?.length || k.quiz_module?.length">
+            <span *ngFor="let a of k.apps" class="akt-app" [title]="'zuletzt ' + datum(a.zuletzt)">{{ appName(a.app) }} <b>{{ a.anzahl }}×</b></span>
+            <span *ngFor="let q of k.quiz_module" class="akt-app quiz" [title]="q.richtig + ' von ' + q.antworten + ' richtig'">{{ modulName(q.modul) }} <b>{{ q.antworten }} Antw.</b></span>
+          </div>
+
+          <div class="akt-details" *ngIf="offen.has(k.id)">
+            <div class="akt-werte">
+              <span>Erstmals erfasst <b>{{ datum(k.erste) }}</b></span>
+              <span>Zuletzt erfasst <b>{{ datum(k.zuletzt) }}</b></span>
+              <span>Zuletzt geübt <b>{{ datum(k.zuletzt_geuebt) }}</b></span>
+              <span>Letzte Anmeldung <b>{{ datum(k.letzte_anmeldung) }}</b></span>
+              <span>Datenschutz zugestimmt <b>{{ k.datenschutz_am ? datum(k.datenschutz_am) : 'noch nicht (am Konto)' }}</b></span>
+              <span>Angemeldete Geräte <b>{{ k.sitzungen }}</b></span>
+              <span *ngIf="k.gast_code">Gast-Code <b>{{ k.gast_code }}</b></span>
+            </div>
+            <h3>Meldungen</h3>
+            <p class="akt-leer" *ngIf="!k.meldungen?.length">Keine Meldungen.</p>
+            <ul class="akt-meldungen" *ngIf="k.meldungen?.length">
+              <li *ngFor="let m of k.meldungen">
+                <span class="m-kopf"><b>{{ datum(m.am) }}</b> · {{ m.thema || 'ohne Thema' }} · {{ m.grund || '–' }}
+                  <span class="akt-badge" [class.erledigt]="m.erledigt">{{ m.erledigt ? 'erledigt' : 'offen' }}</span></span>
+                <span class="m-frage" *ngIf="m.frage">{{ m.frage }}</span>
+                <span class="m-kommentar" *ngIf="m.kommentar">„{{ m.kommentar }}“</span>
+              </li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </ng-container>
+
+    <!-- ===== Nutzung ===== -->
+    <ng-container *ngIf="reiter === 'nutzung'">
+      <label class="akt-schalter">
+        <input type="checkbox" [(ngModel)]="adminsZeigen" /> Admin-Konten mitzählen
+      </label>
+
+      <section class="akt-block">
+        <h2>Meistgenutzte Apps</h2>
+        <p class="akt-hinweis">Sortiert nach Anzahl verschiedener Personen, dann nach Aufrufen. Startseite ausgeblendet. Seit 11.11.2026.</p>
+        <p class="akt-leer" *ngIf="!appRangliste.length">Noch keine Daten.</p>
+        <div class="akt-rang" *ngFor="let a of appRangliste; let i = index; trackBy: trackApp">
+          <span class="r-platz">{{ i + 1 }}</span>
+          <span class="r-name">{{ appName(a.app) }}</span>
+          <span class="r-balken"><span [style.width.%]="balken(a.personen, appRangliste)"></span></span>
+          <span class="r-wert"><b>{{ a.personen }}</b> Pers. · {{ a.aufrufe }}×</span>
+        </div>
+      </section>
+
+      <section class="akt-block">
+        <h2>Meistgeübte Quiz &amp; Übungen</h2>
+        <p class="akt-hinweis">Aus der Quiz-Statistik der Konten, also auch vor dem 11.11. Quote = Anteil richtiger Antworten.</p>
+        <p class="akt-leer" *ngIf="!modulRangliste.length">Noch keine Daten.</p>
+        <div class="akt-rang" *ngFor="let q of modulRangliste; let i = index; trackBy: trackModul">
+          <span class="r-platz">{{ i + 1 }}</span>
+          <span class="r-name">{{ modulName(q.modul) }}</span>
+          <span class="r-balken"><span [style.width.%]="balken(q.personen, modulRangliste)"></span></span>
+          <span class="r-wert"><b>{{ q.personen }}</b> Pers. · {{ q.antworten }} Antw. · {{ quote(q.richtig, q.antworten) }} %</span>
+        </div>
+      </section>
+
+      <section class="akt-block">
+        <h2>Meldungen nach Thema</h2>
+        <p class="akt-leer" *ngIf="!meldungenNachThema.length">Keine Meldungen{{ adminsZeigen ? '' : ' von Azubis/Gästen' }}.</p>
+        <div class="akt-rang" *ngFor="let m of meldungenNachThema; trackBy: trackThema">
+          <span class="r-name">{{ m.thema }}</span>
+          <span class="r-wert"><b>{{ m.anzahl }}</b> gesamt · {{ m.offen }} offen</span>
+        </div>
+        <p class="akt-hinweis" *ngIf="meldungenOhneKonto">Dazu {{ meldungenOhneKonto }} Meldung(en) ohne Konto (Seiten-Login).</p>
+      </section>
+    </ng-container>
+
+    <!-- ===== Geräte ohne Konto ===== -->
+    <ng-container *ngIf="reiter === 'geraete'">
+      <p class="akt-hinweis">Wer nur mit dem Seiten-Passwort (ohne Konto) unterwegs ist, erscheint hier als Gerät.</p>
+      <p class="akt-leer" *ngIf="!geraete.length">Keine Geräte ohne Konto.</p>
+      <div class="akt-liste">
+        <article class="akt-karte" *ngFor="let e of geraete; trackBy: trackGeraet">
+          <div class="akt-kopf statisch">
+            <span [class]="'akt-punkt ' + status(e.zuletzt)"></span>
+            <strong class="akt-name">{{ name(e) }}</strong>
+            <span class="akt-zuletzt" [title]="datum(e.zuletzt)">{{ vor(e.zuletzt) }}</span>
+          </div>
+          <div class="akt-werte">
+            <span>Aktive Tage <b>{{ e.tage7 }}</b>/7 · <b>{{ e.tage30 }}</b>/30 · gesamt <b>{{ e.tage_gesamt }}</b></span>
+            <span>Aktionen (30 T.) <b>{{ e.aktionen30 }}</b></span>
+            <span>Zuletzt in <b>{{ appName(e.letzte_seite) }}</b></span>
+            <span class="leise">Erstmals {{ datum(e.erste) }}</span>
+          </div>
+          <div class="akt-apps" *ngIf="e.apps?.length">
+            <span *ngFor="let a of e.apps" class="akt-app" [title]="'zuletzt ' + datum(a.zuletzt)">{{ appName(a.app) }} <b>{{ a.anzahl }}×</b></span>
+          </div>
+        </article>
+      </div>
+    </ng-container>
   </div>
 </ion-content>

@@ -11,7 +11,8 @@
     "test": "ng test",
     "lint": "ng lint",
     "test:formeln": "node tools/formelsammlung-tests/run.cjs",
-    "pruefbot:formeln": "node tools/formelsammlung-tests/pruefbot.cjs"
+    "pruefbot:formeln": "node tools/formelsammlung-tests/pruefbot.cjs",
+    "durchrechnen:formeln": "node tools/formelsammlung-tests/durchrechnen.cjs docs/formelsammlung-freigabe/durchrechnung.md"
   },
   "private": true,
   "dependencies": {

@@ -116,7 +116,7 @@ export class PruefungssimulationPage implements OnInit, OnDestroy {
     };
     this.historie = this.data.speichern(this.ergebnis);
     for (const f of this.aktiveFragen) {
-      this.profilSync.melde('zusatz:pruefungssimulation', this.antworten[f.id] === f.answer);
+      this.profilSync.melde('zusatz:pruefungssimulation', this.antworten[f.id] === f.answer, { id: String(f.id), text: f.question });
     }
     this.phase = 'finished';
   }

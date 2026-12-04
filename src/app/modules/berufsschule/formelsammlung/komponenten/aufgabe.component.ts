@@ -58,7 +58,7 @@ export interface Antwort {
 
   <!-- Auswahl -->
   <div class="fs-optionen" *ngIf="aufgabe.art === 'auswahl'">
-    <button type="button" *ngFor="let o of aufgabe.optionen; let i = index" class="fs-option"
+    <button type="button" *ngFor="let o of aufgabe.optionen; let i = index" class="fs-option" [attr.data-wert]="o"
             [class.gewaehlt]="gewaehlt === i"
             [class.richtig]="fertig && !pruefung && i === aufgabe.richtig"
             [class.falsch]="fertig && !pruefung && gewaehlt === i && i !== aufgabe.richtig"

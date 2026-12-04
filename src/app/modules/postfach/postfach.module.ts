@@ -1,4 +1,5 @@
 import { NgModule } from '@angular/core';
+import { LadeComponent } from '../../shared/effekte/lade.component';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 import { IonicModule } from '@ionic/angular';
@@ -11,6 +12,7 @@ import { PostfachPage } from './pages/postfach.page';
     CommonModule,
     FormsModule,
     IonicModule,
+    LadeComponent,
     RouterModule.forChild([{ path: '', component: PostfachPage }]),
   ],
 })

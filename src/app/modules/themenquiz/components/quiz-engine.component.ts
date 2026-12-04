@@ -17,7 +17,7 @@ type ShuffledChoice = { text: string; originalIndex: number };
 export class ThemenquizEngineComponent implements OnChanges, OnInit {
   @Input() questions: ThemenquizQuestion[] = [];
   @Input() topicId = '';
-  @Output() answered = new EventEmitter<{ id: string; correct: boolean }>();
+  @Output() answered = new EventEmitter<{ id: string; correct: boolean; frage?: string }>();
 
   constructor(
     private alertCtrl: AlertController,
@@ -61,6 +61,8 @@ export class ThemenquizEngineComponent implements OnChanges, OnInit {
   correctCount = 0;
   answeredCount = 0;
   finished = false;
+  /** je Frage (in Reihenfolge): richtig/falsch/offen – für das Gleis mit der Lok */
+  ergebnisse: (boolean | null)[] = [];
 
   ngOnChanges(changes: SimpleChanges): void {
     if (changes['questions']) {
@@ -74,6 +76,7 @@ export class ThemenquizEngineComponent implements OnChanges, OnInit {
     this.correctCount = 0;
     this.answeredCount = 0;
     this.finished = false;
+    this.ergebnisse = this.order.map(() => null);
     this.prepareCurrentChoices();
   }
 
@@ -93,11 +96,19 @@ export class ThemenquizEngineComponent implements OnChanges, OnInit {
     this.isCorrect = choice.originalIndex === q.correctIndex;
     this.answeredCount += 1;
     if (this.isCorrect) this.correctCount += 1;
-    this.answered.emit({ id: q.id, correct: this.isCorrect });
+    this.ergebnisse = this.ergebnisse.map((e, i) => (i === this.currentIndex ? this.isCorrect : e));
+    this.answered.emit({ id: q.id, correct: this.isCorrect, frage: q.question });
+    // Ergebnis erst nach „Zum Ergebnis“ – so sieht man auch bei der letzten Frage die Rückmeldung
+  }
 
-    if (this.answeredCount === this.order.length) {
+  /** Nächste Frage oder – nach der letzten – das Ergebnis */
+  weiter(): void {
+    if (this.selectedIndex === null) return;
+    if (this.currentIndex >= this.order.length - 1) {
       this.finished = true;
+      return;
     }
+    this.next();
   }
 
   next(): void {

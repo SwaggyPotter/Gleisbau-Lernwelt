@@ -15,7 +15,7 @@ export class QuizEngineComponent implements OnChanges {
   @Input() limit?: number;
   @Input() shuffle = true;
   @Input() title = 'Quiz';
-  @Output() answered = new EventEmitter<{ id: string; correct: boolean }>();
+  @Output() answered = new EventEmitter<{ id: string; correct: boolean; frage?: string }>();
   @Output() completed = new EventEmitter<{ correct: number; total: number; wrongIds: string[]; questionIds: string[] }>();
 
   active: QuizQuestion[] = [];
@@ -23,6 +23,10 @@ export class QuizEngineComponent implements OnChanges {
   showSolutions = false;
   currentIndex = 0;
   finishedSummary?: { correct: number; total: number };
+  /** je Frage: richtig/falsch/offen – für das Gleis mit der Lok */
+  ergebnisse: (boolean | null)[] = [];
+  /** nach einer Antwort kurz stehen bleiben (Rückmeldung sehen), dann automatisch weiter */
+  private weiterTimer: ReturnType<typeof setTimeout> | null = null;
 
   ngOnChanges(changes: SimpleChanges): void {
     if (changes['questions'] || changes['questionIds'] || changes['limit']) {
@@ -40,12 +44,21 @@ export class QuizEngineComponent implements OnChanges {
     this.showSolutions = false;
     this.currentIndex = 0;
     this.finishedSummary = undefined;
+    this.ergebnisse = this.active.map(() => null);
+    this.weiterStoppen();
+  }
+
+  private weiterStoppen(): void {
+    if (this.weiterTimer) clearTimeout(this.weiterTimer);
+    this.weiterTimer = null;
   }
 
   select(question: QuizQuestion, choiceId: string): void {
+    if (this.answers[question.id]?.choice) return;
     const correct = question.answer === choiceId;
     this.answers[question.id] = { choice: choiceId, correct };
-    this.answered.emit({ id: question.id, correct });
+    this.ergebnisse = this.active.map(q => this.answers[q.id]?.correct ?? null);
+    this.answered.emit({ id: question.id, correct, frage: question.question });
     const totalAnswered = Object.keys(this.answers).length;
     if (totalAnswered === this.active.length) {
       const correctCount = Object.values(this.answers).filter(a => a.correct).length;
@@ -55,8 +68,14 @@ export class QuizEngineComponent implements OnChanges {
       this.finishedSummary = { correct: correctCount, total: this.active.length };
       this.completed.emit({ correct: correctCount, total: this.active.length, wrongIds, questionIds: this.active.map(q => q.id) });
     }
+    // Rückmeldung (grün leuchten / rot wackeln) kurz zeigen, dann zur nächsten Frage
+    this.weiterStoppen();
     if (this.currentIndex < this.active.length - 1) {
-      this.currentIndex += 1;
+      const hier = this.currentIndex;
+      this.weiterTimer = setTimeout(() => {
+        this.weiterTimer = null;
+        if (this.currentIndex === hier) this.currentIndex += 1;
+      }, correct ? 800 : 1400);
     }
   }
 
@@ -71,13 +90,9 @@ export class QuizEngineComponent implements OnChanges {
   choiceState(question: QuizQuestion, choiceId: string): 'correct' | 'wrong' | 'neutral' | 'selected' {
     const current = this.answers[question.id];
     if (!current?.choice) return 'neutral';
-    if (choiceId === current.choice) {
-      if (this.finishedSummary) {
-        return current.correct ? 'correct' : 'wrong';
-      }
-      return 'selected';
-    }
-    if (this.showSolutions && choiceId === question.answer) return 'correct';
+    // sofortige Rückmeldung (2026-11-24): gewählte Antwort grün/rot, bei falsch die richtige grün
+    if (choiceId === current.choice) return current.correct ? 'correct' : 'wrong';
+    if (choiceId === question.answer && (!current.correct || this.showSolutions)) return 'correct';
     return 'neutral';
   }
 

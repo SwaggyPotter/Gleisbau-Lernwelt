@@ -1,0 +1,66 @@
+{
+  "LF14-Q1": {
+    "choices": ["Sie gleichen die Längenänderung zwischen Brücke und Gleis aus", "Sie fangen die Bremskräfte des Zuges vollständig auf", "Sie ersetzen die Dehnfugen im Brückentragwerk", "Sie trennen Brücke und Gleis elektrisch voneinander"],
+    "grund": "„Fahrzeuge fallen von der Brücke“ und „Regenwasser“ ersetzt."
+  },
+  "LF14-Q2": {
+    "choices": ["Wenig Instandhaltung in schwer zugänglichem Bereich", "Weil Feste Fahrbahn billiger ist als Schotter", "Weil Schotter im Tunnel nicht verdichtet werden kann", "Weil sie bei Bränden nicht beschädigt wird"],
+    "grund": "„Schotter im Tunnel verboten“ und „keine Weichen im Tunnel“ ersetzt."
+  },
+  "LF14-Q4": {
+    "choices": ["Fluchtwege und Rettungskonzept", "Den Fahrplan aller Züge im Tunnel", "Tunnellänge und Längsneigung", "Die Lage der Kabelschächte"],
+    "grund": "Witz-Ablenker (Baujahre, Namen der Portale) ersetzt."
+  },
+  "LF14-Q5": {
+    "choices": ["Schutzschicht bzw. Unterschottermatte", "Eine Planumsschutzschicht aus Kies", "Eine Ausgleichslage aus Sand", "Eine Asphalttragschicht wie bei der FF"],
+    "grund": "„Elektrische Frostheizung“ und „zweite Lage Schwellen“ ersetzt."
+  },
+  "LF14-Q6": {
+    "choices": ["Sie halten entgleiste Fahrzeuge auf der Brücke", "Sie führen die Räder in engen Bögen", "Sie leiten den Rückstrom über die Brücke", "Sie verhindern das Wandern der Fahrschiene"],
+    "grund": "„Laufschiene für Inspektion“ ersetzt."
+  },
+  "LF14-Q7": {
+    "choices": ["Zweiblockschwellen werden in Ortbeton eingegossen", "Fertigteilplatten werden auf Asphalt verlegt", "Betonschwellen liegen in verklebtem Schotter", "Werksgefertigte Gleistragplatten werden untergossen"],
+    "grund": "„Schienen in Gummi auf Stahl“ ersetzt durch die Bauart Bögl (typische Verwechslung)."
+  },
+  "LF14-Q8": {
+    "choices": ["Vorgefertigte Betonplatten werden verlegt und vergossen", "Zweiblockschwellen werden in Ortbeton eingegossen", "Betonschwellen werden direkt auf Asphalt gelegt", "Die Schiene ist durchgehend in Elastomer eingebettet"],
+    "grund": "„Holzschwellen auf Asphalt“ und „Kunstharz“ ersetzt durch andere echte FF-Bauarten."
+  },
+  "LF14-Q9": {
+    "choices": ["Höhere Baukosten, schwer zu korrigieren", "Viel häufigeres Stopfen nötig", "Nur für langsame Strecken geeignet", "Mehr Setzungen durch hohe Elastizität"],
+    "grund": "„Kein Einbau in Tunneln“ ersetzt."
+  },
+  "LF14-Q10": {
+    "choices": ["Schwellen liegen ohne Schotter direkt auf dem Tragwerk", "Das Gleis liegt im Schotter auf einer Betonplatte", "Die Schienen sind direkt auf den Stahl geschweißt", "Das Gleis liegt in einem Betontrog mit Schotter"],
+    "grund": "„Brücke ohne Geländer“ und „Rillenschiene“ ersetzt."
+  },
+  "LF14-Q13": {
+    "choices": ["Eindringendes Bergwasser muss abfließen", "Kondenswasser der Fahrleitung muss abfließen", "Der Schotter im Tunnel muss gespült werden", "Die Weichenheizung erzeugt Schmelzwasser"],
+    "grund": "Witz-Ablenker („im Tunnel regnet es häufig“, „Tunnel zu warm“) ersetzt."
+  },
+  "LF14-Q15": {
+    "choices": ["Enge Bögen und niedrige Geschwindigkeiten", "Große Radien und Schnellfahrweichen", "Immer Feste Fahrbahn statt Schotter", "Grundsätzlich ohne Spurerweiterung"],
+    "grund": "„Über 200 km/h“ und „keine Weichen“ ersetzt."
+  },
+  "LF14-Q19": {
+    "choices": ["Sie hält Fahrzeuge vom Fahrweg fern", "Sie schützt Arbeiter vor Zugfahrten", "Sie leitet Züge bei Störung ins Ausweichgleis", "Sie verhindert das Auffahren der Nachbarweiche"],
+    "grund": "„Schutz vor Schnee“ und „schützt das Herzstück“ ersetzt."
+  },
+  "LF14-Q20": {
+    "choices": ["Stoß, der Gleisabschnitte elektrisch trennt", "Stoß mit besonders breiter Dehnlücke", "Stoß zwischen Holz- und Betonschwellen", "Stoß mit Schweißung statt Laschen"],
+    "grund": "„Gegen Kälte gedämmt“ ersetzt."
+  },
+  "LF14-Q21": {
+    "choices": ["Schienen an den Enden getrennt, beim Schließen verriegelt", "Das Gleis muss immer als Feste Fahrbahn gebaut sein", "Auf der Brücke dürfen keine Schwellen liegen", "Auf der Brücke darf nicht gebremst werden"],
+    "grund": "Richtige Antwort war die längste; „nur nachts befahren“ ersetzt."
+  },
+  "LF14-Q22": {
+    "choices": ["Die Absicherung des Straßenverkehrs", "Die Zustimmung der Anwohner", "Nur das Andreaskreuz abdecken", "Der Fahrplan der Straßenbahn"],
+    "grund": "„Farbe der Platten“ und „Kilometrierung“ ersetzt."
+  },
+  "LF14-Q23": {
+    "choices": ["Weil die Steifigkeit des Unterbaus sprunghaft wechselt", "Weil sich die Brücke bei Wärme stärker dehnt als das Gleis", "Weil auf Brücken kein Schotter gestopft werden darf", "Weil dort die Isolierstöße zur Brücke liegen"],
+    "grund": "Richtige Antwort war die längste; Ablenker („Kilometrierung wechselt“) offensichtlich falsch."
+  }
+}

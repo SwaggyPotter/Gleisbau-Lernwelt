@@ -1449,5 +1449,75 @@
   "credit": "Tipiac, CC BY-SA 3.0, via Wikimedia Commons",
   "lizenz": "CC BY-SA 3.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rail_track.jpg"
+ },
+ {
+  "id": "app:kleineisen-oberbau-k-einzelteile",
+  "quelle": "app",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/OberbauKEinzel.jpg?width=900",
+  "beschreibung": "Oberbau K, Einzelteile: Rippenplatte, Hakenschraube, Mutter, Federring, Klemmplatte, Zwischenlage",
+  "kategorieVorschlag": "Schienenbefestigung",
+  "credit": "S.Wetzel, CC BY-SA 4.0, via Wikimedia Commons",
+  "lizenz": "CC BY-SA 4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:OberbauKEinzel.jpg"
+ },
+ {
+  "id": "app:kleineisen-oberbau-k-zusammengebaut",
+  "quelle": "app",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/OberbauKZus.jpg?width=900",
+  "beschreibung": "Oberbau K zusammengebaut: Klemmplatte, Federring und Mutter auf der Hakenschraube",
+  "kategorieVorschlag": "Schienenbefestigung",
+  "credit": "S.Wetzel, CC BY-SA 4.0, via Wikimedia Commons",
+  "lizenz": "CC BY-SA 4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:OberbauKZus.jpg"
+ },
+ {
+  "id": "app:kleineisen-oberbau-k-betonschwelle",
+  "quelle": "app",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/J40_844_Bf_Hecklingen%2C_Schienbenbefestigung.jpg?width=900",
+  "beschreibung": "Oberbau K auf einer frühen Betonschwelle",
+  "kategorieVorschlag": "Schienenbefestigung",
+  "credit": "Falk2, CC BY-SA 4.0, via Wikimedia Commons",
+  "lizenz": "CC BY-SA 4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:J40_844_Bf_Hecklingen%2C_Schienbenbefestigung.jpg"
+ },
+ {
+  "id": "app:kleineisen-wfp-14k",
+  "quelle": "app",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Schienenhalterkunststoff_von_Vossloh_%28Alter_Fritz%29.JPG?width=900",
+  "beschreibung": "Winkelführungsplatte Wfp 14 K aus Kunststoff (Oberbau W 14)",
+  "kategorieVorschlag": "Schienenbefestigung",
+  "credit": "Alter Fritz, CC BY-SA 3.0, via Wikimedia Commons",
+  "lizenz": "CC BY-SA 3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schienenhalterkunststoff_von_Vossloh_%28Alter_Fritz%29.JPG"
+ },
+ {
+  "id": "app:kleineisen-w14-spannklemme",
+  "quelle": "app",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Schienenhalter_Pandrolklemme_von_Vossloh_%28Alter_Fritz%29.JPG?width=900",
+  "beschreibung": "Oberbau W 14: Spannklemme, Schwellenschraube, Winkelführungsplatte (Spannklemme falsch herum eingesetzt)",
+  "kategorieVorschlag": "Schienenbefestigung",
+  "credit": "Alter Fritz, CC BY-SA 3.0, via Wikimedia Commons",
+  "lizenz": "CC BY-SA 3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schienenhalter_Pandrolklemme_von_Vossloh_%28Alter_Fritz%29.JPG"
+ },
+ {
+  "id": "app:kleineisen-oberbau-w-schwelle",
+  "quelle": "app",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bahnschwelle_seitlich_18-06-2010.JPG?width=900",
+  "beschreibung": "Oberbau W ohne Schiene: Zwischenlage, Winkelführungsplatten, Spannklemmen",
+  "kategorieVorschlag": "Schienenbefestigung",
+  "credit": "Polizeiruf, CC0, via Wikimedia Commons",
+  "lizenz": "CC0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bahnschwelle_seitlich_18-06-2010.JPG"
+ },
+ {
+  "id": "app:kleineisen-wfp-3b-22-28",
+  "quelle": "app",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/J40_645_St%C3%BCtzpunkt_Oberbau_W_mit_Wfp_3b-28_und_3b-22.jpg?width=900",
+  "beschreibung": "Stützpunkt Oberbau W mit Wfp 3b-22 (innen) und Wfp 3b-28 (außen)",
+  "kategorieVorschlag": "Schienenbefestigung",
+  "credit": "Falk2, CC BY-SA 4.0, via Wikimedia Commons",
+  "lizenz": "CC BY-SA 4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:J40_645_St%C3%BCtzpunkt_Oberbau_W_mit_Wfp_3b-28_und_3b-22.jpg"
  }
 ]

@@ -1,0 +1,57 @@
+{
+  "hw-q2": {
+    "choices": ["Gabel mit verstärkten Zinken zum Bewegen von Schotter", "Gabel zum Anheben der Schienen am Fuß", "Gabel zum Aussieben verschmutzten Schotters", "Gabelförmige Zange zum Tragen von Schwellen"],
+    "grund": "Wortspiel „Gabelschlüssel“ und „Messlehre“ ersetzt."
+  },
+  "hw-q3": {
+    "choices": ["Zum leichten Anheben der Schiene, z. B. für Zwischenlagen", "Zum Anheben der ganzen Schwelle aus dem Schotter", "Zum Tragen der Schiene durch mehrere Personen", "Zum Ausrichten der Schienenenden beim Schweißen"],
+    "grund": "„Schiene biegen“ ersetzt."
+  },
+  "hw-q4": {
+    "question": "Womit stellt man sicher, dass Schwellenschrauben mit dem richtigen Anzugsmoment angezogen sind?",
+    "choices": ["Mit dem Drehmomentschlüssel", "Mit dem Steckschlüssel mit Verlängerung", "Mit dem Schlagschrauber auf höchster Stufe", "Mit dem Ringschlüssel nach Gefühl"],
+    "explanation": "Schwellenschrauben müssen mit dem vorgegebenen Anzugsmoment angezogen werden. Zu fest überlastet Spannklemme und Dübel, zu locker lässt die Schiene wandern. Sicher gelingt das nur mit dem Drehmomentschlüssel oder einer Schraubmaschine mit eingestelltem Moment.",
+    "source": "Trackopedia: Handwerkzeuge",
+    "grund": "Alte Frage war trivial (Schraubenschlüssel gegen Rohrzange, Kuhfuß, Durchtreiber)."
+  },
+  "hw-q6": {
+    "choices": ["Wegen Zugverkehr und schwerer Lasten (Quetschgefahr)", "Weil beim Schlagen auf Stahl immer Funken fliegen", "Weil im Gleis nur funkenfreies Werkzeug erlaubt ist", "Weil Handwerkzeug vor Gebrauch abgenommen sein muss"],
+    "grund": "„Alle Werkzeuge stehen unter Fahrstrom“ und „nicht zugelassen“ ersetzt."
+  },
+  "handwerkzeuge-g3": {
+    "choices": ["Mit Schienentragzangen", "Mit Schwellenzangen", "Mit Gleiswinden", "Mit Kuhfüßen als Tragstange"],
+    "explanation": "Schienentragzangen greifen den Schienenkopf. Je nach Länge tragen mehrere Paare die Schiene gemeinsam. Schwellenzangen sind für Schwellen gebaut und halten eine Schiene nicht sicher.",
+    "source": "Trackopedia: Handwerkzeuge",
+    "grund": "Erklärung handelte von Gleiswinden und passte nicht zur Frage; „Rohrzangen“ ersetzt."
+  },
+  "handwerkzeuge-g6": {
+    "choices": ["Mit der Stopfhacke", "Mit der Schottergabel", "Mit der Kreuzhacke", "Mit der Gleisschwungramme"],
+    "source": "Trackopedia: Handwerkzeuge",
+    "grund": "Dechsel und Kuhfuß waren leicht auszuschließen; falsche Quelle ersetzt."
+  },
+  "handwerkzeuge-g8": {
+    "choices": ["Zum Hebeln und zum Ziehen von Nägeln", "Zum Herausstoßen festsitzender Hakenschrauben", "Zum Abschlagen festgerosteter Muttern", "Zum Stopfen von Schotter unter die Schwelle"],
+    "explanation": "Der Kuhfuß ist eine Brechstange mit gespaltenem, gebogenem Ende. Damit hebelt man Bauteile an und zieht Nägel, zum Beispiel Schienennägel aus Holzschwellen.",
+    "source": "Trackopedia: Handwerkzeuge",
+    "grund": "Erklärung handelte vom Weichenbesen; Ablenker durch Aufgaben anderer Gleisbau-Werkzeuge ersetzt."
+  },
+  "handwerkzeuge-g9": {
+    "choices": ["Um Schnee und Schmutz aus den Weichenzungen zu kehren", "Um Schienenstöße vor dem Schweißen zu säubern", "Um Rost von den Gleitstühlen zu bürsten", "Um Fett auf die Gleitstühle aufzutragen"],
+    "explanation": "Mit dem Weichenbesen werden Schnee, Eis, Laub und Schotterkörner zwischen Zunge und Backenschiene entfernt. Sonst kann die Zunge nicht sauber anliegen und die Weiche meldet eine Störung.",
+    "source": "Trackopedia: Handwerkzeuge",
+    "grund": "Erklärung beschrieb nur das Material; Ablenker „Schotter verteilen“ ersetzt."
+  },
+  "handwerkzeuge-g10": {
+    "choices": ["Weil der Stiel brechen und verletzen kann", "Weil das Werkzeug dann nicht mehr isoliert", "Weil Splitter in den Schotter fallen können", "Weil es dann nur noch einhändig benutzt werden darf"],
+    "source": "DGUV Information 201-021; Trackopedia: Handwerkzeuge",
+    "grund": "Witz-Ablenker („stört Gleisstromkreise“, „zu schwer“) und falsche Quelle (Weichenbesen) ersetzt."
+  },
+  "handwerkzeuge-g14": {
+    "choices": ["Gleis bei kleinen Richtungsfehlern seitlich rücken", "Gleis bei Höhenfehlern von Hand anheben", "Vorkopfschotter nach dem Stopfen verdichten", "Schwellen im Schotter auf Abstand rücken"],
+    "grund": "„Fahrleitungsmasten rammen“ ersetzt."
+  },
+  "handwerkzeuge-g15": {
+    "choices": ["Schwelle unter der Rippenplatte eben abarbeiten", "Schwellenschrauben in das Holz einschlagen", "Holzschwellen auf die richtige Länge kürzen", "Rippenplatte auf der Schwelle ausrichten"],
+    "grund": "„Rost vom Schienenfuß entfernen“ ersetzt."
+  }
+}

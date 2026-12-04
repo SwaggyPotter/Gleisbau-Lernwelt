@@ -1,0 +1,22 @@
+{"aufgaben":459,"richtigErkannt":459,"falschErkannt":51,"rechnerVarianten":32,"pruefungen":17}
+Probleme: 0
+pfeilhoehe           Formeln 3 Skizzen 2 | Rechner 3 | Üben 9/9 (A1) ✗ok · Umstellen 9/9 ✗ok · Einheiten-Falle 9/9 ✗ok | Auswertung: 8 von 8 richtig (100 %)
+kreisbogen           Formeln 2 Skizzen 1 | Rechner 2 | Üben 9/9 (A5) ✗ok · Umstellen 9/9 ✗ok · Einheiten-Falle 9/9 ✗ok | Auswertung: 8 von 8 richtig (100 %)
+uebergangsbogen      Formeln 1 Skizzen 1 | Rechner 2 | Üben 9/9 ✗ok · Umstellen 9/9 ✗ok · Einheiten-Falle 9/9 ✗ok | Auswertung: 8 von 8 richtig (100 %)
+ausrundung           Formeln 8 Skizzen 2 | Rechner 2 | Üben 9/9 (A2) ✗ok · Umstellen 9/9 ✗ok · Einheiten-Falle 9/9 ✗ok | Auswertung: 8 von 8 richtig (100 %)
+gleisverziehung      Formeln 3 Skizzen 1 | Rechner 2 | Üben 9/9 ✗ok · Umstellen 9/9 ✗ok · Einheiten-Falle 9/9 ✗ok | Auswertung: 8 von 8 richtig (100 %)
+temperatur           Formeln 4 Skizzen 1 | Rechner 2 | Üben 9/9 (A2) ✗ok · Umstellen 9/9 ✗ok · Einheiten-Falle 9/9 ✗ok | Auswertung: 8 von 8 richtig (100 %)
+atmend               Formeln 1 Skizzen 1 | Rechner 1 | Üben 9/9 (A3) ✗ok · Umstellen 9/9 ✗ok · Einheiten-Falle 9/9 ✗ok | Auswertung: 8 von 8 richtig (100 %)
+fahrzeugkraefte      Formeln 3 Skizzen 1 | Rechner 2 | Üben 9/9 ✗ok · Umstellen 9/9 ✗ok · Einheiten-Falle 9/9 ✗ok | Auswertung: 8 von 8 richtig (100 %)
+querbeschleunigung   Formeln 1 Skizzen 1 | Rechner 2 | Üben 9/9 ✗ok · Umstellen 9/9 ✗ok · Einheiten-Falle 9/9 ✗ok | Auswertung: 8 von 8 richtig (100 %)
+weichen              Formeln 2 Skizzen 1 | Rechner 2 | Üben 9/9 (A3) ✗ok · Umstellen 9/9 ✗ok · Einheiten-Falle 9/9 ✗ok | Auswertung: 8 von 8 richtig (100 %)
+ueberhoehung         Formeln 6 Skizzen 1 | Rechner 4 | Üben 9/9 (A1) ✗ok · Umstellen 9/9 ✗ok · Einheiten-Falle 9/9 ✗ok | Auswertung: 8 von 8 richtig (100 %)
+rampen               Formeln 4 Skizzen 1 | Rechner 2 | Üben 9/9 (A1) ✗ok · Umstellen 9/9 ✗ok · Einheiten-Falle 9/9 ✗ok | Auswertung: 8 von 8 richtig (100 %)
+rampenverlauf        Formeln 3 Skizzen 1 | Rechner 1 | Üben 9/9 (A1) ✗ok · Umstellen 9/9 ✗ok · Einheiten-Falle 9/9 ✗ok | Auswertung: 8 von 8 richtig (100 %)
+kruemmung            Formeln 4 Skizzen 1 | Rechner 2 | Üben 9/9 (A3) ✗ok · Umstellen 9/9 ✗ok · Einheiten-Falle 9/9 ✗ok | Auswertung: 8 von 8 richtig (100 %)
+uebergangslaenge     Formeln 3 Skizzen 1 | Rechner 1 | Üben 9/9 (A3) ✗ok · Umstellen 9/9 ✗ok · Einheiten-Falle 9/9 ✗ok | Auswertung: 8 von 8 richtig (100 %)
+zweiggleis           Formeln 2 Skizzen 1 | Rechner 1 | Üben 9/9 ✗ok · Umstellen 9/9 ✗ok · Einheiten-Falle 9/9 ✗ok | Auswertung: 8 von 8 richtig (100 %)
+rampenvolumen        Formeln 2 Skizzen 1 | Rechner 1 | Üben 9/9 ✗ok · Umstellen 9/9 ✗ok · Einheiten-Falle 9/9 ✗ok | Auswertung: 8 von 8 richtig (100 %)
+Konsole: []
+
+[exited with code 0]

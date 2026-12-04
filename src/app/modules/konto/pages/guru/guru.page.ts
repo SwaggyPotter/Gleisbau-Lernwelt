@@ -19,6 +19,18 @@ interface Treffer { titel: string; link?: string; text?: string }
 interface Nachricht { id: number; rolle: 'tim' | 'guru'; text: string; daten: { treffer?: Treffer[] } | null; zeit: string }
 interface NotizKurz { id: number; pfad: string; quelle: string; laenge: number; geaendert_am: string }
 interface Notiz { id: number; pfad: string; inhalt: string; quelle: string; geaendert_am: string }
+interface GraphKnoten { id: number; pfad: string; quelle: string; laenge: number; erstellt_am: string; geaendert_am: string; tags: string[] }
+/** Knoten in der Netz-Ansicht (Position/Tempo der Kräfte-Simulation). */
+interface NetzPunkt extends GraphKnoten { x: number; y: number; vx: number; vy: number; grad: number; ordner: string; farbe: string; r: number; fest?: boolean }
+
+const ORDNER_FARBEN: Record<string, string> = {
+  Gespräche: '#60a5fa', Wissen: '#22c55e', Lernen: '#f59e0b', Seite: '#a78bfa', Berichte: '#f472b6', Tagebuch: '#2dd4bf', '': '#f87171',
+};
+const QUELLE_TEXT: Record<string, string> = {
+  guru: '🤖 vom Guru selbst angelegt (Auftrag, Nachtschicht oder Chat-Antwort)',
+  tim: '🧑 von dir angelegt (Chat „Merke: …“, Gespräch oder von Hand)',
+  seite: '📥 beim Einlesen der Website entstanden',
+};
 
 const STOPP = new Set(['der', 'die', 'das', 'den', 'dem', 'des', 'ein', 'eine', 'einen', 'und', 'oder', 'ist', 'sind', 'wie', 'was', 'wo', 'wer', 'wann', 'warum',
   'welche', 'welcher', 'welches', 'mit', 'von', 'für', 'auf', 'zum', 'zur', 'ich', 'du', 'mir', 'mich', 'mal', 'bitte', 'kannst', 'such', 'suche', 'finde',
@@ -37,13 +49,14 @@ const STOPP = new Set(['der', 'die', 'das', 'den', 'dem', 'des', 'ein', 'eine', 
 })
 export class GuruPage implements OnInit, OnDestroy {
   @ViewChild('verlauf') verlauf?: ElementRef<HTMLElement>;
+  @ViewChild('eingabeFeld') eingabeFeld?: ElementRef<HTMLTextAreaElement>;
 
   status: Status | null = null;
   einlesen = '';
   private statusTimer: any = null;
   private letzteGuruId = 0;
 
-  ansicht: 'chat' | 'gehirn' = 'chat';
+  ansicht: 'chat' | 'gehirn' | 'netz' = 'chat';
   nachrichten: Nachricht[] = [];
   eingabe = '';
   sendet = false;
@@ -79,6 +92,7 @@ export class GuruPage implements OnInit, OnDestroy {
     this.erkennung?.abort?.();
     clearInterval(this.statusTimer);
     clearInterval(this.denkTimer);
+    cancelAnimationFrame(this.netzFrame);
   }
 
   /* ---------------- Live-Status: woran arbeitet der Guru? ---------------- */
@@ -155,7 +169,21 @@ export class GuruPage implements OnInit, OnDestroy {
   }
 
   tasteGedrueckt(e: KeyboardEvent): void {
-    if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); this.senden(); }
+    // isComposing: Handy-Tastatur/Diktat schreibt gerade noch ein Wort fertig – Enter erst danach werten
+    if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) { e.preventDefault(); this.senden(); }
+  }
+
+  /**
+   * Eingabefeld wirklich leeren (Tim 2026-11-15: nach Enter blieb der Text stehen). Ursachen: die Spracherkennung
+   * liefert nach stop() noch ein letztes Ergebnis nach, und die Handy-Tastatur schreibt ihr offenes Wort zurück.
+   * Darum: Sprache hart abbrechen (stoppeSprache(true)) und das Feld sofort plus einen Takt später nochmals leeren.
+   */
+  private leereEingabe(): void {
+    this.eingabe = '';
+    this.textVorSprache = '';
+    const feld = this.eingabeFeld?.nativeElement;
+    if (feld) feld.value = '';
+    setTimeout(() => { this.eingabe = ''; if (feld) feld.value = ''; }, 80);
   }
 
   /** Guru denkt (Antwort entsteht im Hintergrund): Startzeit fuer die Sekundenanzeige; null = nicht. */
@@ -167,12 +195,12 @@ export class GuruPage implements OnInit, OnDestroy {
   async senden(): Promise<void> {
     const text = this.eingabe.trim();
     if (!text) return;
-    this.stoppeSprache();
+    this.stoppeSprache(true);
     this.fehler = '';
     // Sofort zeigen: eigene Nachricht in den Verlauf, Feld leeren, Denkblase an
     const vorlaeufig: Nachricht = { id: -Date.now(), rolle: 'tim', text, daten: null, zeit: new Date().toISOString() };
     this.nachrichten = [...this.nachrichten.filter((n) => n.id !== 0), vorlaeufig];
-    this.eingabe = '';
+    this.leereEingabe();
     this.starteDenken('Sucht auf der Website …');
     this.nachUnten();
     let seitenTreffer: Treffer[] = [];
@@ -351,19 +379,25 @@ export class GuruPage implements OnInit, OnDestroy {
     r.interimResults = true;
     this.textVorSprache = this.eingabe ? this.eingabe.replace(/\s*$/, ' ') : '';
     r.onresult = (e: any) => this.zone.run(() => {
+      if (this.erkennung !== r) return; // nach dem Senden abgebrochen – Nachzügler ignorieren
       let t = '';
       for (let i = 0; i < e.results.length; i++) t += e.results[i][0].transcript;
       this.eingabe = this.textVorSprache + t.trim();
     });
-    r.onend = () => this.zone.run(() => { this.hoert = false; this.erkennung = null; });
+    r.onend = () => this.zone.run(() => { if (this.erkennung === r) { this.hoert = false; this.erkennung = null; } });
     r.onerror = (e: any) => this.zone.run(() => { this.hoert = false; if (e?.error === 'not-allowed') this.fehler = 'Mikrofon ist nicht erlaubt – bitte im Browser freigeben.'; });
     this.erkennung = r;
     this.hoert = true;
     r.start();
   }
 
-  private stoppeSprache(): void {
-    if (this.erkennung) { try { this.erkennung.stop(); } catch { /* egal */ } }
+  /** hart = beim Senden: sofort abbrechen, damit kein Nachzügler-Ergebnis das geleerte Feld wieder füllt. */
+  private stoppeSprache(hart = false): void {
+    const r = this.erkennung;
+    if (r) {
+      if (hart) this.erkennung = null;
+      try { if (hart) r.abort(); else r.stop(); } catch { /* egal */ }
+    }
     this.hoert = false;
   }
 
@@ -445,4 +479,221 @@ export class GuruPage implements OnInit, OnDestroy {
     a.href = url; a.download = name; a.click();
     setTimeout(() => URL.revokeObjectURL(url), 1000);
   }
+
+  /* ---------------- Netz (Graph-Ansicht wie in Obsidian, Tim 2026-11-15) ---------------- */
+
+  netzPunkte: NetzPunkt[] = [];
+  netzKanten: { a: NetzPunkt; b: NetzPunkt }[] = [];
+  netzFehlt: { name: string; von: number[] }[] = [];
+  netzAuswahl: NetzPunkt | null = null;
+  netzHover: NetzPunkt | null = null;
+  netzOrdnerAus = new Set<string>();
+  netzLaedt = false;
+  netzZoom = 1;
+  netzX = 0;
+  netzY = 0;
+  readonly netzB = 1000;
+  readonly netzH = 700;
+  private netzFrame = 0;
+  private netzHitze = 0;
+  private ziehen: { punkt: NetzPunkt | null; sx: number; sy: number; ox: number; oy: number; bewegt: boolean } | null = null;
+
+  oeffneNetz(): void {
+    this.ansicht = 'netz';
+    this.ladeNetz();
+  }
+
+  ladeNetz(): void {
+    this.netzLaedt = true;
+    this.http.get<{ knoten: GraphKnoten[]; kanten: { von: number; zu: number }[]; fehlt: { name: string; von: number[] }[] }>(`${API_BASE_URL}/guru/graph`).subscribe({
+      next: (r) => {
+        const alt = new Map(this.netzPunkte.map((p) => [p.id, p]));
+        const grad = new Map<number, number>();
+        for (const k of r.kanten) { grad.set(k.von, (grad.get(k.von) ?? 0) + 1); grad.set(k.zu, (grad.get(k.zu) ?? 0) + 1); }
+        this.netzPunkte = r.knoten.map((k, i) => {
+          const o = this.ordnerVon(k.pfad);
+          const w = i * 2.39996; // Sonnenblumen-Spirale als Startlage
+          const vorher = alt.get(k.id);
+          const g = grad.get(k.id) ?? 0;
+          return { ...k, ordner: o, farbe: this.ordnerFarbe(o), grad: g, r: 5 + Math.min(14, Math.sqrt(g) * 3),
+            x: vorher?.x ?? this.netzB / 2 + Math.cos(w) * 12 * Math.sqrt(i + 1), y: vorher?.y ?? this.netzH / 2 + Math.sin(w) * 12 * Math.sqrt(i + 1), vx: 0, vy: 0 };
+        });
+        const nachId = new Map(this.netzPunkte.map((p) => [p.id, p]));
+        this.netzKanten = r.kanten.map((k) => ({ a: nachId.get(k.von)!, b: nachId.get(k.zu)! })).filter((k) => k.a && k.b);
+        this.netzFehlt = r.fehlt;
+        if (this.netzAuswahl) this.netzAuswahl = nachId.get(this.netzAuswahl.id) ?? null;
+        this.netzLaedt = false;
+        this.starteSimulation();
+      },
+      error: () => { this.netzLaedt = false; this.fehler = 'Netz konnte nicht geladen werden.'; },
+    });
+  }
+
+  ordnerVon(pfad: string): string {
+    const i = pfad.indexOf('/');
+    return i > 0 ? pfad.slice(0, i) : '';
+  }
+
+  ordnerFarbe(o: string): string {
+    if (ORDNER_FARBEN[o]) return ORDNER_FARBEN[o];
+    let h = 0;
+    for (const c of o) h = (h * 31 + c.charCodeAt(0)) % 360;
+    return `hsl(${h} 65% 60%)`;
+  }
+
+  quelleText(q: string): string {
+    return QUELLE_TEXT[q] ?? q;
+  }
+
+  get netzOrdner(): { name: string; farbe: string; n: number }[] {
+    const m = new Map<string, number>();
+    for (const p of this.netzPunkte) m.set(p.ordner, (m.get(p.ordner) ?? 0) + 1);
+    return [...m.entries()].sort((a, b) => b[1] - a[1]).map(([name, n]) => ({ name, farbe: this.ordnerFarbe(name), n }));
+  }
+
+  ordnerUmschalten(o: string): void {
+    if (this.netzOrdnerAus.has(o)) this.netzOrdnerAus.delete(o); else this.netzOrdnerAus.add(o);
+    this.starteSimulation();
+  }
+
+  get sichtbarePunkte(): NetzPunkt[] {
+    return this.netzPunkte.filter((p) => !this.netzOrdnerAus.has(p.ordner));
+  }
+
+  get sichtbareKanten(): { a: NetzPunkt; b: NetzPunkt }[] {
+    return this.netzKanten.filter((k) => !this.netzOrdnerAus.has(k.a.ordner) && !this.netzOrdnerAus.has(k.b.ordner));
+  }
+
+  /** Nachbarn der überfahrenen/ausgewählten Notiz – zum Hervorheben wie in Obsidian. */
+  get netzFokus(): Set<number> | null {
+    const f = this.netzHover ?? this.netzAuswahl;
+    if (!f) return null;
+    const s = new Set([f.id]);
+    for (const k of this.netzKanten) { if (k.a === f) s.add(k.b.id); if (k.b === f) s.add(k.a.id); }
+    return s;
+  }
+
+  linksRaus(p: NetzPunkt): NetzPunkt[] { return this.netzKanten.filter((k) => k.a === p).map((k) => k.b); }
+  linksRein(p: NetzPunkt): NetzPunkt[] { return this.netzKanten.filter((k) => k.b === p).map((k) => k.a); }
+  fehltVon(p: NetzPunkt): string[] { return this.netzFehlt.filter((f) => f.von.includes(p.id)).map((f) => f.name); }
+
+  /** Neueste zuerst: was hat der Guru zuletzt angelegt? */
+  get netzNeueste(): NetzPunkt[] {
+    return [...this.netzPunkte].sort((a, b) => String(b.erstellt_am || '').localeCompare(String(a.erstellt_am || ''))).slice(0, 12);
+  }
+
+  netzBeschriftung(p: NetzPunkt): boolean {
+    const f = this.netzFokus;
+    return f ? f.has(p.id) : (p.grad >= 3 || this.netzZoom >= 1.6 || this.netzPunkte.length <= 40);
+  }
+
+  netzNotizOeffnen(p: { id: number }): void {
+    this.ansicht = 'gehirn';
+    this.oeffne(p as NotizKurz);
+  }
+
+  /** Einfache Kräfte-Simulation: Abstoßung zwischen allen, Federn an den Links, jeder Ordner zieht in seine Ecke. */
+  private starteSimulation(): void {
+    this.netzHitze = 1;
+    cancelAnimationFrame(this.netzFrame);
+    this.zone.runOutsideAngular(() => {
+      const schritt = () => {
+        for (let i = 0; i < 3; i++) this.simSchritt();
+        this.netzHitze *= 0.985;
+        this.zone.run(() => {});
+        if (this.netzHitze > 0.02 && this.ansicht === 'netz') this.netzFrame = requestAnimationFrame(schritt);
+      };
+      this.netzFrame = requestAnimationFrame(schritt);
+    });
+  }
+
+  private simSchritt(): void {
+    const P = this.sichtbarePunkte;
+    const t = this.netzHitze;
+    const mx = this.netzB / 2, my = this.netzH / 2;
+    const ordnerListe = this.netzOrdner.map((o) => o.name);
+    for (let i = 0; i < P.length; i++) {
+      const a = P[i];
+      for (let j = i + 1; j < P.length; j++) {
+        const b = P[j];
+        let dx = a.x - b.x, dy = a.y - b.y;
+        let d2 = dx * dx + dy * dy;
+        if (d2 < 0.01) { dx = Math.random() - 0.5; dy = Math.random() - 0.5; d2 = 0.5; }
+        if (d2 > 90000) continue;
+        const d = Math.sqrt(d2), f = 900 / d2;
+        a.vx += (dx / d) * f; a.vy += (dy / d) * f;
+        b.vx -= (dx / d) * f; b.vy -= (dy / d) * f;
+      }
+      const w = (ordnerListe.indexOf(a.ordner) / Math.max(1, ordnerListe.length)) * Math.PI * 2;
+      a.vx += (mx + Math.cos(w) * 220 - a.x) * 0.004 + (mx - a.x) * 0.002;
+      a.vy += (my + Math.sin(w) * 160 - a.y) * 0.004 + (my - a.y) * 0.002;
+    }
+    for (const k of this.sichtbareKanten) {
+      const dx = k.b.x - k.a.x, dy = k.b.y - k.a.y;
+      const d = Math.sqrt(dx * dx + dy * dy) || 1, f = (d - 70) * 0.02;
+      k.a.vx += (dx / d) * f; k.a.vy += (dy / d) * f;
+      k.b.vx -= (dx / d) * f; k.b.vy -= (dy / d) * f;
+    }
+    for (const p of P) {
+      if (p.fest) { p.vx = 0; p.vy = 0; continue; }
+      p.vx *= 0.6; p.vy *= 0.6;
+      const v = Math.hypot(p.vx, p.vy), max = 30 * t + 1;
+      if (v > max) { p.vx *= max / v; p.vy *= max / v; }
+      p.x += p.vx; p.y += p.vy;
+    }
+  }
+
+  /* Zoomen / Verschieben / Knoten ziehen */
+  get netzViewBox(): string {
+    const b = this.netzB / this.netzZoom, h = this.netzH / this.netzZoom;
+    return `${this.netzB / 2 - b / 2 + this.netzX} ${this.netzH / 2 - h / 2 + this.netzY} ${b} ${h}`;
+  }
+
+  netzRad(e: WheelEvent): void {
+    e.preventDefault();
+    this.zoomen(e.deltaY < 0 ? 1.15 : 1 / 1.15);
+  }
+
+  zoomen(f: number): void {
+    this.netzZoom = Math.min(5, Math.max(0.3, this.netzZoom * f));
+  }
+
+  netzMitte(): void {
+    this.netzZoom = 1; this.netzX = 0; this.netzY = 0;
+    this.starteSimulation();
+  }
+
+  private svgMass(svg: SVGSVGElement | null): number {
+    return svg && svg.clientWidth ? this.netzB / this.netzZoom / svg.clientWidth : 1;
+  }
+
+  private netzSvg: SVGSVGElement | null = null;
+
+  netzRunter(e: PointerEvent, p: NetzPunkt | null): void {
+    e.stopPropagation();
+    this.netzSvg = (e.target as Element).closest('svg');
+    this.netzSvg?.setPointerCapture?.(e.pointerId);
+    this.ziehen = { punkt: p, sx: e.clientX, sy: e.clientY, ox: p ? p.x : this.netzX, oy: p ? p.y : this.netzY, bewegt: false };
+    if (p) p.fest = true;
+  }
+
+  netzBewegen(e: PointerEvent): void {
+    const z = this.ziehen;
+    if (!z) return;
+    const m = this.svgMass(this.netzSvg);
+    const dx = (e.clientX - z.sx) * m, dy = (e.clientY - z.sy) * m;
+    if (Math.abs(dx) + Math.abs(dy) > 3 * m) z.bewegt = true;
+    if (z.punkt) { z.punkt.x = z.ox + dx; z.punkt.y = z.oy + dy; if (this.netzHitze < 0.3) this.starteSimulation(); }
+    else { this.netzX = z.ox - dx; this.netzY = z.oy - dy; }
+  }
+
+  netzHoch(): void {
+    const z = this.ziehen;
+    this.ziehen = null;
+    if (!z) return;
+    if (z.punkt) { z.punkt.fest = false; if (!z.bewegt) this.netzAuswahl = this.netzAuswahl === z.punkt ? null : z.punkt; }
+    else if (!z.bewegt) this.netzAuswahl = null;
+  }
+
+  trackId(_i: number, p: { id: number }): number { return p.id; }
 }

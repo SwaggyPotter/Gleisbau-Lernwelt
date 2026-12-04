@@ -19,6 +19,7 @@
 
 @import "theme/variables.scss";
 @import "theme/designs.scss";
+@import "theme/effekte.scss";
 
 /* You can add global styles to this file, and also import other style files */
 
@@ -53,4 +54,39 @@ img, svg, video, canvas, iframe {
   width: 24px; height: 24px; display: block; background-color: var(--sp-accent, #ff8a3d);
   -webkit-mask: url('/assets/icon/logo-gleis.svg') center / contain no-repeat;
   mask: url('/assets/icon/logo-gleis.svg') center / contain no-repeat;
+}
+
+/* Profil-Knopf oben rechts (2026-11-19): erste Kopfzeile jeder Seite rückt rechts ein, damit er keine Knöpfe verdeckt */
+body.glw-mit-profil ion-header ion-toolbar:first-of-type {
+  --padding-end: 62px;
+}
+
+/* Kopfzeile auf Handys (2026-11-26, aus der nie eingebundenen global.scss übernommen):
+   Text „Zur Übersicht“ ausblenden (Symbol bleibt), damit der Seitentitel Platz hat. */
+@media (max-width: 640px) {
+  .toolbar-action-label { display: none !important; }
+  ion-header ion-toolbar ion-button { --padding-start: 10px; --padding-end: 10px; }
+  ion-header ion-toolbar ion-title { font-size: 0.96rem; padding-inline: 8px; }
+}
+@media (max-width: 390px) {
+  ion-header ion-toolbar ion-title { font-size: 0.88rem; padding-inline: 6px; }
+}
+
+/* ===== Tablet / Touch (Tim, 2026-12-04): Azubi-Arbeitstablet Galaxy Tab S10 FE (800×1280 CSS-px hochkant, 1280×800 quer).
+   Gilt für alle Touch-Geräte: Tippflächen mindestens ~40–44 px, Häkchen größer, kleine Schrift etwas größer.
+   Seiten mit eigener Spiel-Oberfläche (Tycoon, 3D-Modelle, Quiz-Show-Bühne) tragen .kein-touch-raster und bleiben unverändert. */
+@media (pointer: coarse) {
+  ion-content:not(.kein-touch-raster) {
+    ion-button { min-height: 44px; }
+    button:not(.swatch):not(.dot):not(.qs-mini):not(.drei-punkte):not(.fb-knopf):not([class*="rund"]):not([class*="icon-only"]) { min-height: 40px; }
+    .fb-knopf { min-height: 40px; min-width: 52px; }
+    input[type="checkbox"], input[type="radio"] { width: 22px; height: 22px; }
+    input[type="range"] { min-height: 32px; }
+    ion-chip { min-height: 34px; font-size: max(13px, 1em); }
+    small { font-size: max(12px, 0.8em); }
+    select, input:not([type="checkbox"]):not([type="radio"]):not([type="range"]) { min-height: 40px; }
+  }
+  /* Fußzeilen-Links der Startseite: größere Tippfläche */
+  .dash-shell a:not(.app) { display: inline-block; padding-block: 8px; }
+  .skin-toggle { min-height: 40px; }
 }

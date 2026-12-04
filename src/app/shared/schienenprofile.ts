@@ -117,6 +117,21 @@ export const PROFILE: SchienenProfil[] = [
   { id: 'str40', kategorie: 'stromschiene', nameAlt: 'STR 40', hoeheMm: 105, fussbreiteMm: 80, kopfbreiteMm: 80, stegstaerkeMm: 18, gewichtKgM: 40 },
 ];
 
+/**
+ * Die Regelprofile im Gleisbau (Tim, 2026-11-26: „40, 49, 54, 60 und R65“) fuer den Modus
+ * „Werte eintragen“. Bewusst eine eigene Liste (nicht in PROFILE), damit im Modus „Profil erraten“
+ * keine masgleichen Doppel entstehen (49 E5 = Masse S 49 usw.).
+ * Masse: Hoehe/Fuss/Kopf/Steg nach DIN EN 13674-1 bzw. GOST (R 65); Fussbreiten 125 mm (49 E5, 54 E4)
+ * und 150 mm (60 E2) laut BSI-Schwellenbroschuere 2026, Kap. A1. 40 E1 = Masse der S 41 aus der Tabelle oben.
+ */
+export const GLEISBAU_PROFILE: SchienenProfil[] = [
+  { id: 'g40e1', kategorie: 'schwere-vignol', nameAlt: 'S 41', nameNeu: '40 E1', hoeheMm: 138, fussbreiteMm: 125, kopfbreiteMm: 67, stegstaerkeMm: 12 },
+  { id: 'g49e5', kategorie: 'schwere-vignol', nameAlt: 'S 49', nameNeu: '49 E5', hoeheMm: 149, fussbreiteMm: 125, kopfbreiteMm: 67, stegstaerkeMm: 14 },
+  { id: 'g54e4', kategorie: 'schwere-vignol', nameAlt: 'S 54', nameNeu: '54 E4', hoeheMm: 154, fussbreiteMm: 125, kopfbreiteMm: 67, stegstaerkeMm: 16 },
+  { id: 'g60e2', kategorie: 'schwere-vignol', nameAlt: 'UIC 60', nameNeu: '60 E2', hoeheMm: 172, fussbreiteMm: 150, kopfbreiteMm: 72, stegstaerkeMm: 16.5 },
+  { id: 'gr65', kategorie: 'schwere-vignol', nameAlt: 'R 65', hoeheMm: 180, fussbreiteMm: 150, kopfbreiteMm: 75, stegstaerkeMm: 18 },
+];
+
 // ---------------------------------------------------------------------
 // Querschnitte (2026-11-12 ueberarbeitet). Realistischere Schemazeichnungen:
 // gewoelbte Fahrflaeche mit runden Kopfkanten, Laschenanlageflaechen 1:4,

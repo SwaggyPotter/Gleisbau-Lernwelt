@@ -1,7 +1,7 @@
 import { auswahl, geg, s, zahl } from '../kern/bauer';
 import { RAMPE_FAKTOR, rampenlaenge, rampenlaengeAusNeigung, rampenverhaeltnis } from '../kern/formeln';
 import { Aufgabe, AufgabenModus, MiniAppDef, RechnerAusgabe, Stufe } from '../kern/typen';
-import { chance, fmt, randChoice, randStep, roundTo, zl } from '../kern/zahlen';
+import { chance, fmt, randChoice, randStep, roundTo, stellen, zl } from '../kern/zahlen';
 
 /*
  * Kap. 16–17 – Überhöhungsrampen. Gerade Rampe (Faktor 10) und S-förmig nach Bloss (7,5).
@@ -20,7 +20,8 @@ function art(): { faktor: number; name: string; formelId: string; sym: string } 
 
 function laengenSchritt(f: number, v: number, du: number, sym: string): string {
   const l = rampenlaenge(v, du, f);
-  return `${sym} = \\frac{${zl(f, f % 1 ? 1 : 0)} \\cdot ${zl(v, 0)} \\cdot ${zl(du, 0)}}{1000} = ${zl(l, 2)}\\,\\text{m}`;
+  // Kommazahlen sichtbar lassen (2026-11-15: 17 m/s · 3,6 = 61,2 km/h wurde als „61“ angezeigt, gerechnet mit 61,2)
+  return `${sym} = \\frac{${zl(f, f % 1 ? 1 : 0)} \\cdot ${zl(v, stellen(v))} \\cdot ${zl(du, stellen(du))}}{1000} = ${zl(l, 2)}\\,\\text{m}`;
 }
 
 // ---------- Üben ----------
@@ -194,7 +195,7 @@ function einheitenMs(stufe: Stufe): Aufgabe {
     gesucht: { sym: 'l_R', name: 'Rampenlänge', einheit: 'm' },
     loesung: roundTo(l, 1), nk: 1,
     tipp: 'Die Formel will v in km/h: m/s × 3,6.',
-    schritte: [s('v in km/h:', `v = ${zl(vMs, 0)} \\cdot 3{,}6 = ${zl(v, 1)}\\,\\tfrac{\\text{km}}{\\text{h}}`), s('Einsetzen:', laengenSchritt(10, v, du, 'l_R'))],
+    schritte: [s('v in km/h:', `v = ${zl(vMs, 0)} \\cdot 3{,}6 = ${zl(v, stellen(v, 1))}\\,\\tfrac{\\text{km}}{\\text{h}}`), s('Einsetzen:', laengenSchritt(10, v, du, 'l_R'))],
   });
 }
 

@@ -44,7 +44,7 @@ export class NivellierenDataService {
     return merged;
   }
 
-  recordQuizResult(questionId: string, correct: boolean): BlockProgress {
+  recordQuizResult(questionId: string, correct: boolean, frage?: string): BlockProgress {
     const state = this.loadProgress();
     const prev = state.quizStats[questionId] ?? { correct: 0, wrong: 0 };
     const quizStats = {
@@ -54,7 +54,7 @@ export class NivellierenDataService {
         wrong: prev.wrong + (correct ? 0 : 1),
       },
     };
-    this.profilSync.melde('zusatz:nivellieren', correct);
+    this.profilSync.melde('zusatz:nivellieren', correct, { id: questionId, text: frage });
     return this.saveProgress({ quizStats });
   }
 }

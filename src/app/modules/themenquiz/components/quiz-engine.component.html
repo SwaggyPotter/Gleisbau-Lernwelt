@@ -6,6 +6,7 @@
     </div>
     <ion-card-title>{{ q.question }}</ion-card-title>
   </ion-card-header>
+  <app-gleis-fortschritt [gesamt]="order.length" [position]="currentIndex" [ergebnisse]="ergebnisse"></app-gleis-fortschritt>
   <ion-card-content>
     <figure class="question-image" *ngIf="currentImage() as img">
       <img [src]="img.file" alt="" />
@@ -39,10 +40,11 @@
     <div class="nav-row">
       <ion-chip outline="true">{{ answeredCount }}/{{ order.length }} beantwortet</ion-chip>
       <div class="spacer"></div>
+      <app-frage-bewertung [thema]="topicId" [frageId]="q.id" [frageText]="q.question"></app-frage-bewertung>
       <ion-button size="small" fill="clear" class="ghost-btn" (click)="reportQuestion()">Frage melden</ion-button>
       <ion-button size="small" fill="outline" class="admin-edit-btn" *ngIf="istAdmin" (click)="bearbeiten()" title="Nur für Admins: Frage, Antworten und Bild ändern">✎ Bearbeiten</ion-button>
-      <ion-button size="small" (click)="next()" [disabled]="selectedIndex === null || currentIndex >= order.length - 1">
-        Naechste Frage
+      <ion-button size="small" (click)="weiter()" [disabled]="selectedIndex === null">
+        {{ currentIndex >= order.length - 1 ? 'Zum Ergebnis' : 'Nächste Frage' }}
       </ion-button>
     </div>
   </ion-card-content>
@@ -54,8 +56,7 @@
       <ion-card-title>Ergebnis</ion-card-title>
     </ion-card-header>
     <ion-card-content>
-      <p class="score">{{ correctCount }} / {{ order.length }} richtig</p>
-      <ion-button (click)="restart()">Nochmal versuchen</ion-button>
+      <app-quiz-ergebnis [richtig]="correctCount" [gesamt]="order.length" (nochmal)="restart()"></app-quiz-ergebnis>
     </ion-card-content>
   </ion-card>
 </ng-template>

@@ -1,7 +1,7 @@
 import { auswahl, geg, s, zahl } from '../kern/bauer';
 import { UEBERGANG_FAKTOR, UebergangsForm, mindestUebergangslaenge } from '../kern/formeln';
 import { Aufgabe, AufgabenModus, MiniAppDef, RechnerAusgabe, Stufe } from '../kern/typen';
-import { chance, fmt, randChoice, randStep, roundTo, zl } from '../kern/zahlen';
+import { chance, fmt, randChoice, randStep, roundTo, stellen, zl } from '../kern/zahlen';
 
 /* Kap. 21 – Mindestlänge Übergangsbogen: Klothoide 4, Bloss 4,5, Schramm (S-förmig) 6. */
 
@@ -17,7 +17,8 @@ const formSatz = (fo: (typeof FORMEN)[number]) => `Form des Übergangsbogens: ${
 
 function schritt(fo: (typeof FORMEN)[number], v: number, du: number): string {
   const l = mindestUebergangslaenge(v, du, fo.form);
-  return `\\text{min } l_u = \\frac{${fo.f} \\cdot ${zl(v, 0)} \\cdot ${zl(du, 0)}}{1000} = ${zl(l, 2)}\\,\\text{m}`;
+  // Kommazahlen sichtbar lassen (2026-11-15: 39 m/s · 3,6 = 140,4 km/h wurde als „140“ angezeigt, gerechnet mit 140,4)
+  return `\\text{min } l_u = \\frac{${fo.f} \\cdot ${zl(v, stellen(v))} \\cdot ${zl(du, stellen(du))}}{1000} = ${zl(l, 2)}\\,\\text{m}`;
 }
 
 // ---------- Üben ----------
@@ -148,7 +149,7 @@ function einheitenMs(stufe: Stufe): Aufgabe {
     gesucht: { sym: 'l_u', name: `Mindestlänge ${fo.name}`, einheit: 'm' },
     loesung: roundTo(l, 1), nk: 1,
     tipp: 'v in km/h: × 3,6.',
-    schritte: [s('v in km/h:', `v = ${zl(vMs, 0)} \\cdot 3{,}6 = ${zl(v, 1)}\\,\\tfrac{\\text{km}}{\\text{h}}`), s('Einsetzen:', schritt(fo, v, du))],
+    schritte: [s('v in km/h:', `v = ${zl(vMs, 0)} \\cdot 3{,}6 = ${zl(v, stellen(v, 1))}\\,\\tfrac{\\text{km}}{\\text{h}}`), s('Einsetzen:', schritt(fo, v, du))],
   });
 }
 

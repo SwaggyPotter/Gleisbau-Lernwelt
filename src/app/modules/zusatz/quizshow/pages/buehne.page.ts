@@ -1,5 +1,6 @@
 import { Component, NgZone, OnDestroy, OnInit } from '@angular/core';
-import { BuehnenStand, QuizshowApiService } from '../quizshow-api.service';
+import { AuthService } from '../../../../core/auth/services/auth.service';
+import { BuehnenStand, QuizshowApiService, ShowQuizKurz } from '../quizshow-api.service';
 import { ShowTon } from '../ton';
 
 const CODE_SPEICHER = 'glw-quizshow-code';
@@ -44,9 +45,25 @@ export class BuehnePage implements OnInit, OnDestroy {
   private timerId = 0;
   private countdownTimer?: ReturnType<typeof setInterval>;
 
-  constructor(private readonly api: QuizshowApiService, private readonly zone: NgZone) {}
+  /** Quiz-Auswahl auf der Startseite: nur sichtbar, wenn ein Admin angemeldet ist (Tim am Laptop) */
+  quizze: ShowQuizKurz[] = [];
+  istAdmin = false;
+
+  constructor(private readonly api: QuizshowApiService, private readonly zone: NgZone, private readonly auth: AuthService) {}
+
+  quizWaehlen(id: number): void {
+    if (!this.stand) return;
+    this.api.aktion(this.stand.code, 'quiz', { quizId: +id }).subscribe({
+      next: () => undefined, // die nächste Abfrage holt den neuen Stand (ohne Lösungen)
+      error: () => (this.fehler = 'Quiz konnte nicht gewechselt werden.'),
+    });
+  }
 
   ngOnInit(): void {
+    this.auth.restoreSession().subscribe(u => {
+      this.istAdmin = u?.role === 'admin';
+      if (this.istAdmin) this.api.quizze().subscribe({ next: r => (this.quizze = r.quizze), error: () => undefined });
+    });
     let code = '';
     try { code = localStorage.getItem(CODE_SPEICHER) ?? ''; } catch { /* ohne Speicher */ }
     if (code) {

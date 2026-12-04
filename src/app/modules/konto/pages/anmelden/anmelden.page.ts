@@ -20,11 +20,15 @@ export class AnmeldenPage {
   ) {}
 
   submit(): void {
-    if (!this.email.trim() || !this.password) return;
+    // Konten sind kleingeschrieben gespeichert; Handys schreiben das erste Wort oft groß
+    // oder hängen beim Autovervollständigen ein Leerzeichen an.
+    const email = this.email.trim().toLowerCase();
+    const password = this.password.trim();
+    if (!email || !password) return;
     this.busy = true;
     this.fehler = null;
 
-    this.auth.login(this.email.trim(), this.password).subscribe({
+    this.auth.login(email, password).subscribe({
       next: () => {
         this.busy = false;
         this.router.navigateByUrl('/konto/profil');

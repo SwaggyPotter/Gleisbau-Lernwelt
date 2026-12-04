@@ -1,4 +1,5 @@
 import { NgModule } from '@angular/core';
+import { LadeComponent } from '../../../shared/effekte/lade.component';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 import { IonicModule } from '@ionic/angular';
@@ -14,6 +15,7 @@ import { ThemenquizEngineModule } from '../../themenquiz/components/themenquiz-e
     CommonModule,
     FormsModule,
     IonicModule,
+    LadeComponent,
     ThemenquizEngineModule,
     RouterModule.forChild(TRASSENPLAN_ROUTES),
   ],

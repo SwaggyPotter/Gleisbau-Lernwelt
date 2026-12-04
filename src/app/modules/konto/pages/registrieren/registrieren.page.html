@@ -63,9 +63,14 @@
             autocomplete="new-password"
           ></ion-input>
 
+          <label class="ds-zustimmung">
+            <input type="checkbox" name="zustimmung" [(ngModel)]="zustimmung" />
+            <span>Ich habe die <a routerLink="/datenschutz" target="_blank">Datenschutzhinweise</a> gelesen und stimme der beschriebenen Verarbeitung meiner Daten zu.</span>
+          </label>
+
           <p class="fehler" *ngIf="fehler">{{ fehler }}</p>
 
-          <ion-button expand="block" type="submit" [disabled]="busy">{{ busy ? 'Bitte warten…' : 'Konto erstellen' }}</ion-button>
+          <ion-button expand="block" type="submit" [disabled]="busy || !zustimmung">{{ busy ? 'Bitte warten…' : 'Konto erstellen' }}</ion-button>
         </form>
 
         <p class="switch-link">Schon registriert? <a routerLink="/konto/anmelden">Anmelden</a></p>

@@ -60,8 +60,8 @@ export class ThemenquizPage implements OnInit, OnDestroy {
     this.sub.unsubscribe();
   }
 
-  quizAnswered(payload: { id: string; correct: boolean }): void {
-    this.progress = this.data.recordResult(this.topicId, payload.id, payload.correct);
+  quizAnswered(payload: { id: string; correct: boolean; frage?: string }): void {
+    this.progress = this.data.recordResult(this.topicId, payload.id, payload.correct, payload.frage);
   }
 
   answeredCount(): number {

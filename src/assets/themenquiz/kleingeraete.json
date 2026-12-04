@@ -6,66 +6,66 @@
       "id": "kg-q1",
       "question": "Wozu dient eine Schienenbohrmaschine?",
       "choices": [
-        "Zum Bohren von Loechern in die Schiene, z. B. fuer Laschenverbindungen",
-        "Zum Anheben des Gleisrosts",
-        "Zum Messen der Ueberhoehung",
-        "Zum Verdichten des Schotterbetts"
+        "Löcher in den Schienensteg bohren, z. B. für Laschen",
+        "Löcher in Holzschwellen für Schrauben bohren",
+        "Den Schienenkopf nach dem Schweißen glätten",
+        "Dübel in Betonschwellen setzen"
       ],
       "correctIndex": 0,
-      "explanation": "Mit der mobilen Schienenbohrmaschine werden praezise Bohrungen in den Schienensteg gesetzt, z. B. fuer Laschen- oder Kabelverbindungen.",
+      "explanation": "Mit der Schienenbohrmaschine werden Löcher in den Schienensteg gebohrt, z. B. für Laschenschrauben oder Kabelanschlüsse (Erdung, Gleisstromkreis).",
       "source": "Schienenbohrmaschine zum Bohren in Laschenverbindungen",
       "sourceUrl": "https://products.cembre.com/de/germany/category/1060"
     },
     {
       "id": "kg-q2",
-      "question": "Was ist eine Trennschleifmaschine?",
+      "question": "Was ist ein Schienentrennschleifer?",
       "choices": [
-        "Eine Maschine zum Durchtrennen von Schienen mittels rotierender Trennscheibe",
-        "Ein Geraet zur Messung der Spurweite",
-        "Eine Maschine zum Stopfen von Schotter",
-        "Ein Werkzeug zum Biegen von Schienen"
+        "Maschine, die Schweißnähte auf Profil schleift",
+        "Maschine, die Schienen mit einer Trennscheibe durchtrennt",
+        "Maschine, die Riffeln von der Fahrfläche schleift",
+        "Maschine, die Schienen mit einem Sägeblatt kürzt"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Die Trennschleifmaschine trennt Schienen mit einer schnell rotierenden Scheibe sauber und praezise auf Laenge.",
       "source": "Trennschleifmaschine zum Durchtrennen von Schienen mittels Trennscheibe",
       "sourceUrl": "https://www.trackopedia.com/lexikon/gleisbau-und-instandhaltung/werkzeuge-und-kleinmaschinen/trennmaschinen"
     },
     {
       "id": "kg-q3",
-      "question": "Welche Schutzausruestung ist beim Trennschleifen besonders wichtig?",
+      "question": "Welche Schutzausrüstung ist beim Trennschleifen besonders wichtig?",
       "choices": [
-        "Schutzbrille bzw. Gesichtsschutz und Gehoerschutz",
-        "Nur Handschuhe",
-        "Nur Sicherheitsschuhe",
-        "Keine besondere, da die Scheibe geschuetzt ist"
+        "Schutzhelm und Gehörschutz",
+        "Schutzbrille und Knieschoner",
+        "Gesichtsschutz und Gehörschutz",
+        "Atemschutz und Auffanggurt"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "Beim Trennschleifen entstehen Funkenflug und hohe Laermpegel, daher sind Augen- und Gehoerschutz zwingend erforderlich.",
       "source": "Schutzbrille und Gehörschutz bei Trennschleifen",
       "sourceUrl": "https://www.komnet.nrw.de/_sitetools/dialog/9721"
     },
     {
       "id": "kg-q4",
-      "question": "Welche besondere Gefahr besteht beim Arbeiten mit Trennschleifmaschinen?",
+      "question": "Welche besondere Gefahr besteht beim Arbeiten mit Trennschleifern?",
       "choices": [
-        "Funkenflug und Rueckschlag (Kickback) der Trennscheibe",
-        "Elektrischer Schlag durch die Fahrleitung",
-        "Vergiftung durch Abgase",
-        "Absturz aus grosser Hoehe"
+        "Stromschlag durch die Fahrleitung",
+        "Verbrennung am heißen Auspuff",
+        "Einzug der Kleidung in den Keilriemen",
+        "Funkenflug und Rückschlag der Trennscheibe"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "Ein Verkanten der Trennscheibe kann zu einem gefaehrlichen Rueckschlag fuehren, zusaetzlich entsteht heisser Funkenflug.",
       "source": "Funkenflug und Kickback als Hauptgefahren",
       "sourceUrl": "https://bauportal.bgbau.de/bauportal-32021/thema/tiefbau/gefaehrlicher-kickback"
     },
     {
       "id": "kg-q5",
-      "question": "Was sollte vor jedem Einsatz eines motorisierten Kleingeraets im Gleisbau geprueft werden?",
+      "question": "Was prüft man vor jedem Einsatz eines motorisierten Kleingeräts?",
       "choices": [
-        "Der technische Zustand, z. B. Kabel, Schutzvorrichtungen und Werkzeugaufnahme",
-        "Nur der Kraftstofffuellstand",
-        "Nur die Lautstaerke des Motors",
-        "Das ist nicht noetig, wenn das Geraet neu ist"
+        "Sichtprüfung von Kabel, Schutzhaube und Werkzeugaufnahme",
+        "Füllstände prüfen, Schutzeinrichtungen sind geprüft",
+        "Prüfsiegel ansehen, dann entfällt die Sichtprüfung",
+        "Probelauf unter Last direkt an der Schiene"
       ],
       "correctIndex": 0,
       "explanation": "Eine Sichtpruefung von Schutzvorrichtungen, Kabeln und beweglichen Teilen vor Arbeitsbeginn verhindert Unfaelle durch defekte Geraete.",
@@ -74,141 +74,141 @@
     },
     {
       "id": "kg-q6",
-      "question": "Wofuer werden motorisierte Kleingeraete im Gegensatz zu einfachen Handwerkzeugen im Gleisbau eingesetzt?",
+      "question": "Wie wird ein Schienentrennschleifer beim Trennen einer Schiene sicher geführt?",
       "choices": [
-        "Fuer Arbeiten, die hohe Kraft oder Praezision erfordern, z. B. Bohren oder Trennen",
-        "Ausschliesslich fuer die Reinigung des Gleisbetts",
-        "Nur zur Beleuchtung der Baustelle",
-        "Fuer die Vermessung der Spurweite"
+        "Frei von Hand, ohne Halterung",
+        "In einer Führungsvorrichtung an der Schiene",
+        "Auf einem Rollwagen quer über das Gleis",
+        "Am Kranarm eines Zweiwegebaggers"
       ],
-      "correctIndex": 0,
-      "explanation": "Motorisierte Kleingeraete uebernehmen Arbeiten, die mit reiner Handkraft zu aufwendig oder zu ungenau waeren, etwa das Bohren oder Trennen von Schienen.",
-      "source": "Akkubetriebene Schienenbohrmaschine eRailMAB 450 für Gleisbau und Wartungsarbeiten, ver…",
+      "correctIndex": 1,
+      "explanation": "Für einen rechtwinkligen, sauberen Schnitt wird der Trennschleifer in eine Führungsvorrichtung eingesetzt, die an der Schiene festgeklemmt ist. Das verhindert Verkanten und damit Rückschlag der Scheibe.",
+      "source": "Trackopedia: Trennmaschinen",
       "sourceUrl": "https://www.bds-machines.com/de/product/erailmab-450/"
     },
     {
       "id": "kleingeraete-g1",
-      "question": "Welche maximale Bohrungsdurchmesser kann eine Schienenbohrmaschine gemäß voestalpine Angaben bohren?",
+      "question": "Wo darf man Löcher in eine Schiene bohren?",
       "choices": [
-        "Bis zu einem Durchmesser von 20 mm",
-        "Bis zu einem Durchmesser von 26 mm",
-        "Bis zu einem Durchmesser von 32 mm",
-        "Bis zu einem Durchmesser von 36 mm"
+        "Im Schienenkopf",
+        "Im Schienenfuß",
+        "Nur im Schienensteg",
+        "Im Fuß, außerhalb der Befestigung"
       ],
-      "correctIndex": 3,
-      "explanation": "Schienenbohrgeräte mit innerer Kühlmittelzuführ werden für alle Bohrungen bis zu einem Durchmesser von 36 mm im Gleisbereich eingesetzt.",
+      "correctIndex": 2,
+      "explanation": "Bohrungen gehören in den Schienensteg (im Bereich der neutralen Faser). Im Kopf oder Fuß würden sie die Schiene stark schwächen und Brüche begünstigen.",
       "source": "voestalpine Railway Systems, Produktseite Schienenbohrgerät (eigene Zusammenfassung)",
       "sourceUrl": "https://www.voestalpine.com/railway-systems/de/produkte/schienenbohrgeraet/"
     },
     {
       "id": "kleingeraete-g2",
-      "question": "Welche Betriebsarten stehen für Schienenbohrmaschinen zur Verfügung?",
+      "question": "Warum wird beim Schienenbohren gekühlt bzw. geschmiert?",
       "choices": [
-        "Nur elektrisch betrieben",
-        "Nur benzinbetrieben",
-        "Elektrisch und benzinbetrieben",
-        "Hydraulisch und pneumatisch"
+        "Damit sich kein Grat am Lochrand bildet",
+        "Damit sich der Steg nicht durchbiegt",
+        "Damit die Bohrung später nicht rostet",
+        "Damit Bohrer und Schiene nicht überhitzen"
       ],
-      "correctIndex": 2,
-      "explanation": "Schienenbohrgeräte sind sowohl elektrisch als auch benzinbetriebbar erhältlich.",
-      "source": "voestalpine Railway Systems, Produktseite Schienenbohrgerät (eigene Zusammenfassung)",
+      "correctIndex": 3,
+      "explanation": "Beim Bohren in harten Schienenstahl entsteht viel Reibungswärme. Kühlschmierung schützt den Bohrer vor dem Ausglühen und verhindert, dass sich das Gefüge der Schiene am Lochrand durch Überhitzung verändert.",
+      "source": "Trackopedia: Schienenbohrmaschine",
       "sourceUrl": "https://www.voestalpine.com/railway-systems/de/produkte/schienenbohrgeraet/"
     },
     {
       "id": "kleingeraete-g3",
-      "question": "Was ist eine charakteristische Eigenschaft der überfahrbaren Ausführung einer Schienenbohrmaschine?",
+      "question": "Warum werden Bohrlöcher in der Schiene entgratet bzw. angefast?",
       "choices": [
-        "Sie kann von Zugfahrzeugen nicht angefahren werden",
-        "Der Bediener muss vor jedem Überfahren sich zurückziehen",
-        "Die Maschine kann von Zügen oder Baumaschinen befahren werden",
-        "Sie benötigt eine spezielle Unterlage für das Überfahren"
+        "Damit von den Kanten keine Risse ausgehen",
+        "Damit die Lasche plan am Steg anliegt",
+        "Damit die Schraube leichter hineingeht",
+        "Damit die Schraube nicht ausreißt"
       ],
-      "correctIndex": 2,
-      "explanation": "Überfahrbare Ausführung bedeutet, dass die Maschine von Zügen oder anderen Fahrzeugen befahren werden kann.",
+      "correctIndex": 0,
+      "explanation": "Scharfe Kanten und Grate wirken wie Kerben. Unter der ständigen Belastung können dort Risse entstehen – deshalb werden Bohrlöcher entgratet bzw. angefast.",
       "source": "voestalpine Railway Systems, Produktseite Schienenbohrgerät (eigene Zusammenfassung)",
       "sourceUrl": "https://www.voestalpine.com/railway-systems/de/produkte/schienenbohrgeraet/"
     },
     {
       "id": "kleingeraete-g4",
-      "question": "Welchen Vorteil bietet die Schnellspanneinrichtung bei Schienenbohrmaschinen?",
+      "question": "Was gilt für die Drehzahl einer Trennscheibe?",
       "choices": [
-        "Ermöglicht schnelleres Wechseln der Bohrmasken ohne Werkzeug",
-        "Erhöht die maximale Bohrleistung um 50%",
-        "Reduziert den Kraftstoffverbrauch",
-        "Erlaubt das Bohren in vertikaler Position"
+        "Sie darf bis 10 % unter der der Maschine liegen",
+        "Sie muss mindestens so hoch sein wie die der Maschine",
+        "Sie muss genau der Leerlaufdrehzahl entsprechen",
+        "Sie spielt bei Metalltrennscheiben keine Rolle"
       ],
-      "correctIndex": 0,
-      "explanation": "Mit einer Schnellspanneinrichtung sind Bohrmasken ohne Werkzeug tauschbar.",
-      "source": "voestalpine Railway Systems, Produktseite Schienenbohrgerät (eigene Zusammenfassung)",
+      "correctIndex": 1,
+      "explanation": "Die auf der Scheibe angegebene zulässige Drehzahl muss mindestens so hoch sein wie die Höchstdrehzahl der Maschine – sonst kann die Scheibe zerplatzen.",
+      "source": "DGUV Regel 112-212; Herstellerangaben Trennscheiben",
       "sourceUrl": "https://www.voestalpine.com/railway-systems/de/produkte/schienenbohrgeraet/"
     },
     {
       "id": "kleingeraete-g5",
-      "question": "Welche Zulassung ist für eine Schienenbohrmaschine notwendig, um sie gemäß voestalpine im Gleisbau einzusetzen?",
+      "question": "Wofür braucht man ein Schienenspanngerät?",
       "choices": [
-        "EBA-zugelassen und DB-freigegeben",
-        "CE-Zertifizierung allein",
-        "ISO-9001-Zertifikat",
-        "TÜV-Siegel für Maschinen"
+        "Um die Schiene im engen Bogen zu biegen",
+        "Um die Spannklemmen auf die Schiene zu setzen",
+        "Um die Schiene vor dem Schweißen auf Länge zu ziehen",
+        "Um die Schiene beim Transport festzuhalten"
       ],
-      "correctIndex": 0,
-      "explanation": "Schienenbohrgeräte sind EBA-zugelassen und DB-freigegeben für den Einsatz im Gleisbau.",
+      "correctIndex": 2,
+      "explanation": "Ist die Schiene beim Lückenschluss kälter als die Neutraltemperatur, wird sie mit dem hydraulischen Schienenspanngerät auf die Länge gezogen, die sie bei Neutraltemperatur hätte – erst dann wird geschweißt.",
       "source": "Eisenbahn-Bundesamt, Zulassungsportal",
       "sourceUrl": "https://www.eba.bund.de/DE/Themen/Infrastruktur/Zulassung/zulassung_node.html"
     },
     {
       "id": "kleingeraete-g6",
-      "question": "Welche Befestigungsmöglichkeiten bietet ein Schienenbohrgerät über dem Schienenkopf?",
+      "question": "Was stellt man an der Schwellenschraubmaschine vor dem Eindrehen ein?",
       "choices": [
-        "Nur Kabelabzweig und SDK 02",
-        "Schnellspanner zur Befestigung über dem Schienenkopf oder wahlweise unter dem Schienenfuß",
-        "Nur Schienendoppelkontakt",
-        "Nur Presskabelschuh"
+        "Die Bohrtiefe",
+        "Die Schlagzahl",
+        "Die Drehzahl der Trennscheibe",
+        "Das Anzugsmoment"
       ],
-      "correctIndex": 1,
-      "explanation": "Das Bohrgerät kann mit einem Schnellspanner entweder über dem Schienenkopf oder unter dem Schienenfuß (überfahrbar) montiert werden.",
-      "source": "Cembre, Bohren von Schienen (LD-Serie)",
+      "correctIndex": 3,
+      "explanation": "Die Schwellenschraubmaschine dreht Schwellenschrauben ein und aus. Damit alle Schrauben gleich fest sitzen, wird das Anzugsmoment eingestellt; die Maschine kuppelt beim Erreichen aus.",
+      "source": "Trackopedia: Schwellenschraubmaschine",
       "sourceUrl": "https://products.cembre.com/de/germany/category/1060"
     },
     {
       "id": "kleingeraete-g7",
-      "question": "Welche Eigenschaften zeichnen moderne Trennschleifmaschinen aus?",
+      "question": "Wofür wird ein Schienenprofilschleifer nach dem Schweißen eingesetzt?",
       "choices": [
-        "Nur elektrischer Antrieb",
-        "Trennung in einem Arbeitsgang, umleitung des Funkenflugs, automatische Drehzahlbegrenzung",
-        "Nur Benzinmotor ohne Sicherheitsvorrichtungen",
-        "Schwere Bauweise für höhere Stabilität"
+        "Um die Schweißstelle auf Profil zu schleifen",
+        "Um die Schiene vor dem Schweißen zu trennen",
+        "Um die Stirnflächen vor dem Schweißen zu planen",
+        "Um Riffeln über lange Strecken abzuschleifen"
       ],
-      "correctIndex": 1,
-      "explanation": "Moderne Trennschleifmaschinen zeichnen sich durch Trennung in einem Arbeitsgang, Umleitung des Funkenflugs und automatische Drehzahlbegrenzung aus.",
+      "correctIndex": 0,
+      "explanation": "Nach dem Schweißen steht der Wulst über. Mit dem Profilschleifer wird die Schweißstelle auf das Schienenprofil geschliffen. Lange Riffelstrecken bearbeitet dagegen ein Schienenschleifzug.",
       "source": "Trackopedia, Trennmaschinen Lexikon",
       "sourceUrl": "https://www.trackopedia.com/lexikon/gleisbau-und-instandhaltung/werkzeuge-und-kleinmaschinen/trennmaschinen"
     },
     {
       "id": "kleingeraete-g8",
-      "question": "Wie funktioniert die exakte Ausrichtung bei modernen Trennschleifmaschinen?",
+      "question": "Was ist beim Trennschleifen wegen des Funkenflugs zu beachten?",
       "choices": [
-        "Durch visuelle Markierung auf der Schiene",
-        "Durch Schnittfugenanzeige",
-        "Durch Laserzielhilfe",
-        "Durch mechanische Anschläge am Führungsrahmen"
+        "Funken nur bei Holzschwellen beachten",
+        "Brandgefahr – Löschmittel bereithalten",
+        "Haube drehen, damit Funken nach oben fliegen",
+        "Funken sind kalt, wenn sie den Boden erreichen"
       ],
       "correctIndex": 1,
-      "explanation": "Die exakte Ausrichtung erfolgt durch eine Schnittfugenanzeige.",
+      "explanation": "Die Funken können trockenes Gras, Holzschwellen oder Kabelkanäle entzünden. Deshalb Funkenflug lenken, brennbares Material beachten und einen Feuerlöscher bereithalten.",
       "source": "Trackopedia, Trennmaschinen Lexikon",
       "sourceUrl": "https://www.trackopedia.com/lexikon/gleisbau-und-instandhaltung/werkzeuge-und-kleinmaschinen/trennmaschinen"
     },
     {
       "id": "kleingeraete-g9",
-      "question": "Welche Technik ermöglicht das funkenfreie Trennen von Schienen?",
+      "question": "Was gilt für Kleingeräte im Gleis, wenn ein Zug angekündigt wird?",
       "choices": [
-        "Kriechstromverfahren",
-        "Isolierende Trennscheibe mit Schutzsystem",
-        "Laserstrahlschneiden",
-        "Mechanisches Abhacken"
+        "Sie dürfen bleiben, wenn sie außerhalb des Lichtraums liegen",
+        "Sie dürfen im Nachbargleis abgelegt werden",
+        "Sie müssen rechtzeitig aus dem Gefahrenbereich geräumt werden",
+        "Sie müssen nur ausgeschaltet werden"
       ],
-      "correctIndex": 1,
-      "explanation": "Zum funkenfreien Trennen von Schienen in Neubau und Instandhaltung wird die patentierte 4-Rollen-Technik verwendet.",
+      "correctIndex": 2,
+      "explanation": "Bei Annäherung eines Zuges müssen Personen, Geräte und Werkzeuge rechtzeitig den Gefahrenbereich verlassen – so, wie es die Sicherungsmaßnahme vorgibt.",
       "source": "geismar.com – schienen trennen",
       "sourceUrl": "https://geismar.com/product_categories/schiene/schienen-trennen/?lang=de"
     },
@@ -216,27 +216,27 @@
       "id": "kleingeraete-g10",
       "question": "Welche Norm behandelt die Bahnanwendungen für Schienengebundene Bau- und Instandhaltungsmaschinen?",
       "choices": [
-        "DIN EN 13976",
         "DIN EN 13977",
-        "DIN EN 14033",
-        "DIN EN 15746"
+        "DIN EN 15746",
+        "DIN EN 13976",
+        "DIN EN 14033"
       ],
-      "correctIndex": 2,
-      "explanation": "Die Norm DIN EN 14033 (\"Bahnanwendungen – Oberbau – Schienengebundene Bau- und Instandhaltungsmaschinen\") regelt genau diesen Maschinentyp. DIN EN 13977 ist eine verwandte, aber andere Norm für tragbare Maschinen und Rollwagen.",
+      "correctIndex": 3,
+      "explanation": "DIN EN 14033: schienengebundene Bau- und Instandhaltungsmaschinen. DIN EN 13977: tragbare Maschinen und Rollwagen. DIN EN 15746: Zweiwegemaschinen.",
       "source": "DIN EN 14033-1 (2017-10): Bahnanwendungen - Oberbau - Schienengebundene Bau- und Instan…",
       "sourceUrl": "https://www.dinmedia.de/de/norm/din-en-14033-1/252318554"
     },
     {
       "id": "kleingeraete-g11",
-      "question": "Welche DGUV-Vorschrift ist relevant für Arbeiten im Bereich von Gleisen?",
+      "question": "Welche DGUV-Vorschriften regeln Arbeiten im Bereich von Gleisen?",
       "choices": [
-        "DGUV Vorschrift 70 und 71",
-        "DGUV Vorschrift 72 und 73",
         "DGUV Vorschrift 77 und 78",
-        "DGUV Vorschrift 79 und 80"
+        "DGUV Vorschrift 1 und 2",
+        "DGUV Vorschrift 38 und 39",
+        "DGUV Vorschrift 52 und 53"
       ],
-      "correctIndex": 2,
-      "explanation": "DGUV Vorschrift 77 und 78 behandeln Arbeiten im Bereich von Gleisen.",
+      "correctIndex": 0,
+      "explanation": "DGUV Vorschrift 77/78 „Arbeiten im Bereich von Gleisen“. DGUV Vorschrift 1 sind die Grundsätze der Prävention, 38 betrifft Bauarbeiten, 52 Krane.",
       "source": "DGUV Vorschrift 77",
       "sourceUrl": "https://publikationen.dguv.de/widgets/pdf/download/article/1133"
     },
@@ -244,41 +244,41 @@
       "id": "kleingeraete-g12",
       "question": "Welche Norm regelt die Anforderungen an Warnkleidung im Gleisbereich?",
       "choices": [
-        "DIN EN ISO 20471+A1",
         "DIN EN ISO 7731",
+        "DIN EN ISO 20471",
         "DIN EN ISO 9001",
-        "VDE 0105-100"
+        "DIN EN ISO 11612"
       ],
-      "correctIndex": 0,
-      "explanation": "Die Norm DIN EN ISO 20471+A1 regelt Hochsichtbare Warnkleidung mit Prüfverfahren und Anforderungen.",
+      "correctIndex": 1,
+      "explanation": "DIN EN ISO 20471: hochsichtbare Warnkleidung. ISO 7731: akustische Gefahrensignale, ISO 9001: Qualitätsmanagement, ISO 11612: Hitzeschutzkleidung.",
       "source": "DIN EN ISO 20471+A1 (zit. in DGUV Information 212 016)",
       "sourceUrl": "https://publikationen.dguv.de/widgets/pdf/download/article/841"
     },
     {
       "id": "kleingeraete-g13",
-      "question": "Was bietet der A-TSG 350 Trennschleifer von FKM?",
+      "question": "Warum setzt man im Tunnel bevorzugt Akku- oder Elektrogeräte ein?",
       "choices": [
-        "Nur elektrische Betriebsoptionen",
-        "Speziell für Arbeiten an Schienen im Zug-, Straßenbahn- und U-Bahn-System konzipiert, zum funkenfreien Trennen geeignet",
-        "Nur für Hochbahn-Anwendungen",
-        "Nur zum Schleifen von Rillenbahnschienen"
+        "Weil Akkugeräte grundsätzlich stärker sind",
+        "Weil Elektrogeräte keinen Gehörschutz erfordern",
+        "Weil Verbrennungsmotoren giftige Abgase erzeugen",
+        "Weil Funkenflug im Tunnel verboten ist"
       ],
-      "correctIndex": 1,
-      "explanation": "Der A-TSG 350 ist speziell für Arbeiten an Schienen im Zug- und Straßenbahnverkehr sowie in U-Bahn-Systemen konzipiert.",
-      "source": "A-TSG 350 Produktseite FKM",
+      "correctIndex": 2,
+      "explanation": "In Tunneln und geschlossenen Räumen sammeln sich Abgase (Kohlenmonoxid). Deshalb setzt man dort Akku- oder Elektrogeräte ein oder sorgt für ausreichende Belüftung.",
+      "source": "DGUV Information 201-021",
       "sourceUrl": "https://fkm-tec.com/a-tsg-350-akku-schienen-trennschleifgeraet/"
     },
     {
       "id": "kleingeraete-g14",
-      "question": "Welche Sicherheitseigenschaft haben Trennschleifgeräte mit schwenkbarem Leichtmetallführungsarm?",
+      "question": "Was macht ein Handstopfgerät?",
       "choices": [
-        "Erhöhte Mobilität auf dem Gleisbett",
-        "Der Schnitt kann exakt von oben nach unten geführt werden",
-        "Reduziertes Eigengewicht um 30%",
-        "Schnellere Montage an der Schiene"
+        "Es verdichtet Erde im Graben",
+        "Es dreht Schwellenschrauben ein",
+        "Es hebt das Gleis von Hand an",
+        "Es rüttelt Schotter unter die Schwelle"
       ],
-      "correctIndex": 1,
-      "explanation": "Eine Schnellspanneinrichtung für gängige Schienenprofile erlaubt es, den Schnitt exakt von oben nach unten zu führen.",
+      "correctIndex": 3,
+      "explanation": "Handstopfgeräte (Vibrationsstopfer) verdichten mit rüttelnden Stopfpickeln den Schotter unter der Schwelle – z. B. an Einzelfehlern oder wo keine Stopfmaschine hinkommt.",
       "source": "Trackpedia Lexikon Trennmaschinen",
       "sourceUrl": "https://www.trackopedia.com/lexikon/gleisbau-und-instandhaltung/werkzeuge-und-kleinmaschinen/trennmaschinen"
     }

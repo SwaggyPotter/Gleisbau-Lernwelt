@@ -4,270 +4,253 @@
   "questions": [
     {
       "id": "t1q1",
-      "question": "Welche drei Hauptbereiche umfasst ein Eisenbahngleis?",
+      "question": "Aus welchen drei Hauptteilen besteht der Eisenbahnfahrweg?",
       "choices": [
-        "Oberbau, Unterbau und Bauwerke",
-        "Schiene, Schwelle und Schotter",
-        "Weiche, Signal und Gleis",
-        "Fahrweg, Fahrbahn und Fahrstrom"
+        "Oberbau, Unterbau und Kunstbauwerke",
+        "Schiene, Schwelle und Bettung",
+        "Oberbau, Planum und Fahrleitung",
+        "Gleis, Bettung und Schutzschicht"
       ],
       "correctIndex": 0,
-      "explanation": "Ein Eisenbahngleis setzt sich zusammen aus Oberbau (Schiene, Schwelle, Befestigung, Bettung), Unterbau (Planum, Bodenrampe) und eventuellen Bauwerken wie Brücken.",
+      "explanation": "Der Eisenbahnfahrweg besteht aus dem Oberbau (Schiene, Schwelle, Befestigung, Bettung), dem Unterbau (Erdkörper mit Planum, Dämme, Einschnitte, Entwässerung) und den Kunstbauwerken wie Brücken und Tunnel.",
       "source": "Bahnkörper besteht aus Oberbau und Unterbau; Bauwerke gehören als Kunstbauten ebenfalls…",
-      "sourceUrl": "https://de.wikipedia.org/wiki/Bahnk%C3%B6rper",
-      "imageKey": "q-grundlagen-schienenstuck-vom-gleis-jever-harle-im-e"
+      "sourceUrl": "https://de.wikipedia.org/wiki/Bahnk%C3%B6rper"
     },
     {
       "id": "t1q2",
       "question": "Welche Hauptaufgabe haben Schwellen im Gleisbau?",
       "choices": [
-        "Schiene lagern und Lasten verteilen",
-        "Züge bremsen",
-        "Gleis vor Witterung schützen",
-        "Den Zugstrom ableiten"
+        "Schienen gegen Wandern sichern und Strom ableiten",
+        "Schienen tragen, Spur halten und Lasten verteilen",
+        "Schienen tragen, Spur halten und elektrisch verbinden",
+        "Schienen tragen, Längskräfte aufnehmen, entwässern"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Schwellen halten die Schienen in der Spurweite und leiten Radlasten flächig auf das Bett ab.",
       "source": "Schwelle trägt die Schienen und verteilt deren Belastungen auf die Gleisbettung; fixier…",
-      "sourceUrl": "https://de.wikipedia.org/wiki/Schwelle_(Bahn)",
-      "imageKey": "q-grundlagen-2016-aartalbahn-bleidenstadt-schwellen-t"
+      "sourceUrl": "https://de.wikipedia.org/wiki/Schwelle_(Bahn)"
     },
     {
       "id": "t1q3",
       "question": "Was zählt zum Unterbau?",
       "choices": [
-        "Planum und Bodenrampe",
-        "Schiene und Befestigung",
-        "Schotterbett",
-        "Weiche"
+        "Schienen und Befestigungsmittel",
+        "Schotterbett und Schwellen",
+        "Erdplanum, Dämme und Einschnitte",
+        "Weichen und Kreuzungen"
       ],
-      "correctIndex": 0,
-      "explanation": "Der Unterbau umfasst Planum, Bodenrampe und Entwässerung. Das Schotterbett gehört zum Oberbau.",
+      "correctIndex": 2,
+      "explanation": "Zum Unterbau gehören der Erdkörper mit Planum, Dämme, Einschnitte und die Entwässerung. Schotterbett, Schwellen, Schienen und Weichen gehören zum Oberbau.",
       "source": "Planum ist Grenzschicht zwischen Schotterfahrweg und Unterbau; Bodenrampe gehört als Er…",
-      "sourceUrl": "https://de.wikipedia.org/wiki/Unterbau_(Eisenbahn)",
-      "imageKey": "q-grundlagen-bahnhof-braunschweig-gliesmarode-gesamta"
+      "sourceUrl": "https://de.wikipedia.org/wiki/Unterbau_(Eisenbahn)"
     },
     {
       "id": "t1q4",
       "question": "Welche Hauptaufgabe hat das Schotterbett?",
       "choices": [
-        "Lastverteilung, Entwässerung und Elastizität",
-        "Stromleitung für Signale",
-        "Schienen vor Rost schützen",
-        "Züge beschleunigen"
+        "Lastverteilung, Entwässerung und Spurhaltung",
+        "Lastverteilung, Frostschutz und Spurhaltung",
+        "Entwässerung, Spurhaltung und Schallschutz",
+        "Lastverteilung, Entwässerung und elastische Lagerung"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "Das Schotterbett verteilt die Radlasten auf den Unterbau, sorgt für Entwässerung und elastische Lagerung.",
       "source": "Schotterbett ist elastisch und überträgt Kräfte auf den Unterbau; dient der Lastverteil…",
-      "sourceUrl": "https://de.wikipedia.org/wiki/Oberbau_(Eisenbahn)",
-      "imageKey": "q-grundlagen-schwellen-rheda"
+      "sourceUrl": "https://de.wikipedia.org/wiki/Oberbau_(Eisenbahn)"
     },
     {
       "id": "t1q5",
       "question": "Was ist die Hauptaufgabe eines Gleisbauers?",
       "choices": [
-        "Gleise bauen, warten und erneuern",
-        "Züge fahren und Signale bedienen",
-        "Bahnhöfe planen und bauen",
-        "Waggons reparieren"
+        "Gleise bauen, instand halten und erneuern",
+        "Gleise planen, vermessen und genehmigen",
+        "Stellwerke bedienen und Fahrstraßen einstellen",
+        "Fahrleitungen montieren und Masten setzen"
       ],
       "correctIndex": 0,
       "explanation": "Gleisbauer errichten, warten und erneuern Eisenbahngleise einschließlich Ober- und Unterbau.",
       "source": "Gleisbauer errichten, warten und instandhalten Gleisanlagen (bauen, warten und erneuern).",
-      "sourceUrl": "https://berufsbild.com/details/gleisbauer-in",
-      "imageKey": "q-grundlagen-schwellen-rheda"
+      "sourceUrl": "https://berufsbild.com/details/gleisbauer-in"
     },
     {
       "id": "t1q6",
       "question": "Welcher Teil gehört NICHT zum Oberbau?",
       "choices": [
+        "Bettung",
         "Planum",
-        "Schiene",
-        "Schwelle",
-        "Bettung"
+        "Kleineisen",
+        "Zwischenlage"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Das Planum gehört zum Unterbau. Schiene, Schwelle und Bettung sind Oberbauteile.",
       "source": "Wikipedia definiert Oberbau als bestehend aus Gleisen und Bettung; Planum gehört zum Un…",
-      "sourceUrl": "https://de.wikipedia.org/wiki/Bahnk%C3%B6rper",
-      "imageKey": "q-grundlagen-schwellen-rheda"
+      "sourceUrl": "https://de.wikipedia.org/wiki/Bahnk%C3%B6rper"
     },
     {
       "id": "grundlagen-g1",
       "question": "Welcher Begriff bezeichnet im Eisenbahnbau das Maß zwischen der Schwellenunterkante und der Planumsschutzschicht (PSS)?",
       "choices": [
-        "Gleisschotterhöhe",
+        "Schotterbettbreite",
+        "Bauhöhe des Oberbaus",
         "Bettungsstärke",
-        "Oberbautiefe",
-        "Sohlwandtiefe"
+        "Planumsneigung"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanation": "Als wirksame Dicke der Bettung gilt das Maß zwischen Schwellenunterkante und Planumschutzschicht (PSS) von mindestens 30 cm, wie in der Trackopedia zur Schotterbettung beschrieben.",
       "source": "Als wirksame Dicke der Bettung gilt das Maß zwischen Schwellenunterkante und PSS, mind.…",
-      "sourceUrl": "https://www.trackopedia.com/lexikon/system-bahn/das-einmal-eins-der-eisenbahn/?id=141",
-      "imageKey": "q-grundlagen-maintal-ost-von-gleis1"
+      "sourceUrl": "https://www.trackopedia.com/lexikon/system-bahn/das-einmal-eins-der-eisenbahn/?id=141"
     },
     {
       "id": "grundlagen-g2",
       "question": "Welches Gestein ist für den Gleisschotter des Oberbaus am besten geeignet?",
       "choices": [
-        "Kalkstein",
-        "Basalt oder Granit (Hartgestein)",
-        "Sandstein",
-        "Tonschiefer"
+        "Kalkstein (Sedimentgestein)",
+        "Sandstein (Sedimentgestein)",
+        "Rundkies (Flussablagerung)",
+        "Basalt oder Granit (Hartgestein)"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanation": "Hartgesteine wie Basalt, Diabas oder Granit sind am besten geeignet, da sie große Druckfestigkeit und Zähigkeit besitzen. Weichgesteine wie Kalk, Dolomit oder Sedimentgestein sind weniger brauchbar.",
       "source": "Gleisschotter besteht aus festem Naturgestein wie Granit, Basalt oder Kalkstein (Stand…",
-      "sourceUrl": "https://www.holcim.de/gesteinskoernungen/produkttyp/gleisschotter",
-      "imageKey": "q-grundlagen-maintal-ost-von-gleis1"
+      "sourceUrl": "https://www.holcim.de/gesteinskoernungen/produkttyp/gleisschotter"
     },
     {
       "id": "grundlagen-g3",
-      "question": "Welche Korngröße ist für Gleisschotter in Hauptgleisen allgemein üblich?",
+      "question": "Welche Körnung hat Gleisschotter für Hauptgleise bei der DB üblicherweise?",
       "choices": [
-        "8 bis 14 mm",
-        "22,4 bis 63 mm",
-        "64 bis 100 mm",
-        "101 bis 150 mm"
+        "31,5 bis 63 mm",
+        "16 bis 31,5 mm",
+        "4 bis 22,4 mm",
+        "63 bis 90 mm"
       ],
-      "correctIndex": 1,
-      "explanation": "Für Hauptgleise ist gebrochener Schotter im Kornbereich von rund 22,4 bis 63 mm üblich (Siebreihe nach DIN EN 13450). Korngröße und Kornverteilung müssen der Siebkurve bzw. Sieblinie entsprechen.",
-      "source": "Korngröße liegt zwischen 31,5 und 63 mm nach DBS-Norm (Stand 24.08.2026)",
-      "sourceUrl": "https://www.basalt-union.de/produkte/unsere-leistungen/gleisbauprodukte/gleisschotter/",
-      "imageKey": "q-grundlagen-schwellen-rheda"
+      "correctIndex": 0,
+      "explanation": "Gleisschotter für Hauptgleise hat bei der DB die Körnung 31,5/63 mm (Hartgestein, gebrochen, nach DIN EN 13450 und DB-Lieferbedingungen). Kleinere Körnungen wie 22,4/31,5 mm werden z. B. für Schotterergänzungen und Nebengleise verwendet.",
+      "source": "DIN EN 13450; DB TL 918061 Gleisschotter",
+      "sourceUrl": "https://www.basalt-union.de/produkte/unsere-leistungen/gleisbauprodukte/gleisschotter/"
     },
     {
       "id": "grundlagen-g4",
       "question": "Welche drei Komponenten bilden zusammen den klassischen Eisenbahnoberbau?",
       "choices": [
+        "Schiene, Schwelle und Planum",
         "Schiene, Schwelle und Bettung",
-        "Schwelle, Unterbau und Planum",
-        "Gleisbogen, Weiche und Kreuzung",
-        "Schienen, Bauwerke und Drainage"
+        "Schiene, Bettung und Erdkörper",
+        "Schwelle, Weiche und Fahrleitung"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Der klassische Eisenbahnoberbau besteht aus dem Gleis (Schiene, Schwelle mit Befestigungsmitteln), der Bettung und den Schutzschichten. Diese Komponenten bilden den gleitfähigen Oberbau auf dem Unterbau.",
       "source": "Wesentliche Bestandteile des Oberbaus sind Schienen, Schwellen und Bettung (Stand 24.08…",
-      "sourceUrl": "https://link.springer.com/chapter/10.1007/978-3-658-44591-1_11",
-      "imageKey": "q-grundlagen-schienenstuck-vom-gleis-jever-harle-im-e"
+      "sourceUrl": "https://link.springer.com/chapter/10.1007/978-3-658-44591-1_11"
     },
     {
       "id": "grundlagen-g5",
       "question": "Welche Aufgabe hat das Schotterbett im Eisenbahnoberbau NICHT?",
       "choices": [
-        "Lastverteilung von Schienen auf den Unterbau",
-        "Elektrische Isolierung der Schienen",
-        "Elastizität für Fahrgemütlichkeit",
-        "Entwässerung des Gleiskörpers"
+        "Lasten auf den Unterbau verteilen",
+        "Das Gleis elastisch lagern",
+        "Die Spurweite festhalten",
+        "Niederschlagswasser ableiten"
       ],
-      "correctIndex": 1,
-      "explanation": "Das Schotterbett leitet vertikale und horizontale Kräfte in den Untergrund ab, verleiht Elastizität und ermöglicht Entwässerung. Die elektrische Isolierung der Schienen gehört nicht zu den Aufgaben des Schotterbetts.",
+      "correctIndex": 2,
+      "explanation": "Die Spurweite halten Schwellen und Befestigung fest. Das Schotterbett verteilt Lasten, lagert das Gleis elastisch und entwässert. Sauberer Schotter sorgt übrigens auch für einen hohen Bettungswiderstand – wichtig für Gleisstromkreise.",
       "source": "Wikipedia Oberbau (2024-08)",
-      "sourceUrl": "https://de.wikipedia.org/wiki/Oberbau_(Eisenbahn)",
-      "imageKey": "q-grundlagen-schwellen-rheda"
+      "sourceUrl": "https://de.wikipedia.org/wiki/Oberbau_(Eisenbahn)"
     },
     {
       "id": "grundlagen-g6",
       "question": "Warum muss das Gleisbett stabilisiert und verdichtet werden?",
       "choices": [
-        "Um die elektrische Leitfähigkeit zu erhöhen",
-        "Um die Lagestabilität des Gleises und seine Dauerhaftigkeit zu sichern",
-        "Um den Schotter optisch schöner wirken zu lassen",
-        "Um die Kosten für den Unterbau zu senken"
+        "Um die spätere Bettungsreinigung überflüssig zu machen",
+        "Damit die Spurweite unter Last gehalten wird",
+        "Damit das Gleis elastischer und weicher wird",
+        "Um Lagestabilität und Dauerhaftigkeit des Gleises zu sichern"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanation": "Lagenweise Verdichtung und Stabilisierung führen zu einer Erhöhung der Lagestabilität des Gleises und seiner Dauerhaftigkeit. Ein optimaler Querverschiebewiderstand wird durch dynamische Stabilisierung erreicht.",
       "source": "Trackopedia \"Schotter - Oberbau\" (2024-08)",
-      "sourceUrl": "https://www.trackopedia.com/lexikon/infrastruktur/oberbau/schotter/",
-      "imageKey": "q-grundlagen-schwellen-rheda"
+      "sourceUrl": "https://www.trackopedia.com/lexikon/infrastruktur/oberbau/schotter/"
     },
     {
       "id": "grundlagen-g7",
-      "question": "Welche Eigenschaft muss Gleisschotter erfüllen, damit er dem Oberflächenwasser standhält?",
+      "question": "Warum darf Gleisschotter keine lehmigen Beimengungen enthalten?",
       "choices": [
-        "Er muss wasserundurchlässig sein",
-        "Er muss eine gute Wasserdurchlässigkeit besitzen (entwässerbar)",
-        "Er muss hydrophob beschichtet sein",
-        "Er muss porös und wasserspeichernd sein"
+        "Lehm hält Wasser und mindert Reibung und Tragfähigkeit",
+        "Lehm macht den Schotter zu hart zum Stopfen",
+        "Lehm greift den Beton der Schwellen chemisch an",
+        "Lehm erhöht den Bettungswiderstand zu stark"
       ],
-      "correctIndex": 1,
-      "explanation": "Das Schotterbett muss dem Oberflächenwasser (Regen) standhalten können. Eine gute Entwässerung ist essentiell, damit sich das Gleis nicht aufquellen kann und die Elastizität bleibt.",
-      "source": "Rail Grinding Wheel \"Gleischotter-Funktionen\" (2024-08)",
-      "sourceUrl": "https://www.railgrindingwheel.com/de/der-ultimative-leitfaden-zu-den-funktionen-materialien-und-der-instandhaltung-von-gleischotter/",
-      "imageKey": "q-grundlagen-schwellen-rheda"
+      "correctIndex": 0,
+      "explanation": "Lehm und Erde binden Wasser, schmieren die Kornkontakte und füllen die Hohlräume. Der Schotter entwässert dann schlecht, die Reibung zwischen den Körnern sinkt und die Gleislage wird schneller schlecht. Deshalb muss Schotter frei von Lehm und Erde sein.",
+      "source": "Trackopedia: Schotter; DIN EN 13450",
+      "sourceUrl": "https://www.railgrindingwheel.com/de/der-ultimative-leitfaden-zu-den-funktionen-materialien-und-der-instandhaltung-von-gleischotter/"
     },
     {
       "id": "grundlagen-g8",
       "question": "Was ist die Hauptaufgabe des Unterbaus im Eisenbahnbau?",
       "choices": [
-        "Die Gleislage zu stabilisieren und Lasten in den natürlichen Untergrund abzuleiten",
-        "Die elektrische Isolierung zwischen Schienen sicherzustellen",
-        "Die Weichen anzufahren und einzustellen",
-        "Das Gleis vor Witterungseinflüssen zu schützen"
+        "Schienen und Schwellen in ihrer Lage halten",
+        "Lasten aus dem Oberbau in den Untergrund ableiten",
+        "Das Gleis elastisch lagern und Stöße dämpfen",
+        "Den Schotter von Feinteilen sauber halten"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Mit dem Begriff Unterbau bezeichnet man die Gesamtheit der Konstruktionen, die die Kräfte aus dem Oberbau bzw. dem Gleisbett aufnehmen und in den natürlichen Untergrund ableiten. Er bildet die feste Unterlage für den Oberbau.",
       "source": "Wikipedia \"Unterbau\" (2024-08)",
-      "sourceUrl": "https://de.wikipedia.org/wiki/Unterbau_(Eisenbahn)",
-      "imageKey": "q-grundlagen-bahnhof-braunschweig-gliesmarode-gesamta"
+      "sourceUrl": "https://de.wikipedia.org/wiki/Unterbau_(Eisenbahn)"
     },
     {
       "id": "grundlagen-g9",
       "question": "Welche Funktion hat die Planumsschutzschicht (PSS)?",
       "choices": [
-        "Sie schützt das Schotterbett vor Verwitterung von oben",
-        "Sie begrenzt die wirksame Bettungstiefe und verhindert Durchpressen des Planums",
-        "Sie leitet Signale zwischen den Schienen weiter",
-        "Sie dient als Isolierung gegen Frosthebungen"
+        "Sie ersetzt bei Neubauten das Schotterbett ganz",
+        "Sie dichtet das Gleis gegen Regen von oben ab",
+        "Sie trennt Schotter und Erdplanum und verteilt die Lasten",
+        "Sie macht die Lagerung unter den Schwellen elastisch"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanation": "Die Planumsschutzschicht (PSS) liegt zwischen Bettung und Erdplanum. Sie begrenzt die wirksame Bettungsdicke nach unten, verbessert die Lastverteilung, schützt das Planum vor eindringendem Schotter und dient Entwässerung und Frostschutz.",
       "source": "baulexikon.de \"Planumsschutzschicht\" (2024-08)",
-      "sourceUrl": "https://baulexikon.de-academic.com/3190/Planumsschutzschicht",
-      "imageKey": "q-grundlagen-bahnhof-braunschweig-gliesmarode-gesamta"
+      "sourceUrl": "https://baulexikon.de-academic.com/3190/Planumsschutzschicht"
     },
     {
       "id": "grundlagen-g10",
       "question": "Welche drei Arten von Bauwerken zählen zum Eisenbahnunterbau?",
       "choices": [
-        "Dämme, Einschnitte und Kunstbauwerke (Brücken, Tunnel)",
-        "Weichen, Kreuzungen und Gleiswechsel",
-        "Signale, Lichtsignale und Durchfahrtsschilder",
-        "Schwellen, Schotter und Bettungszwischenlage"
+        "Dämme, Einschnitte und Schotterbett",
+        "Planum, Bettung und Kunstbauwerke",
+        "Dämme, Bahnsteige und Signalfundamente",
+        "Dämme, Einschnitte und Kunstbauwerke"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "Der Unterbau bildet die feste Unterlage für den Oberbau, indem er Höhenunterschiede des Geländes durch Dammschüttungen, Einschnitte oder Kunstbauwerke wie Brücken oder Tunnel ausgleicht.",
       "source": "Wikipedia",
-      "sourceUrl": "https://de.wikipedia.org/wiki/Unterbau_(Eisenbahn)",
-      "imageKey": "q-grundlagen-maintal-ost-von-gleis1"
+      "sourceUrl": "https://de.wikipedia.org/wiki/Unterbau_(Eisenbahn)"
     },
     {
       "id": "grundlagen-g11",
       "question": "Was ist eine \"Feste Fahrbahn\" im Gegensatz zum klassischen Schotteroberbau?",
       "choices": [
-        "Sie verwendet Betonplatten statt Schotter als Bettung",
-        "Sie hat keine Schwellen und verwendet nur Schienen auf Betontafeln",
-        "Sie verwendet Stahlseile zur Spannung der Schiene",
-        "Sie besteht nur aus Asphaltbelag"
+        "Beton- oder Asphalttragschicht statt Schotterbett",
+        "Schotterbett, das mit Kunstharz verklebt ist",
+        "Schotterbett auf einer Betonbrücke",
+        "Schotterbett mit Unterschottermatte auf Beton"
       ],
       "correctIndex": 0,
       "explanation": "Bei einer Tragschicht aus Beton oder Asphalt statt Schotter, auch zwischen den Schwellen, handelt es sich um eine Feste Fahrbahn. Diese Alternative bietet höhere Stabilität bei höheren Geschwindigkeiten.",
       "source": "Wikipedia",
-      "sourceUrl": "https://de.wikipedia.org/wiki/Feste_Fahrbahn",
-      "imageKey": "q-grundlagen-gleis-97b"
+      "sourceUrl": "https://de.wikipedia.org/wiki/Feste_Fahrbahn"
     },
     {
       "id": "grundlagen-g12",
       "question": "Welche Aufgabe haben die Schutzschichten im Eisenbahnoberbau?",
       "choices": [
-        "Sie erhöhen den elektrischen Widerstand zwischen Schiene und Schwelle",
-        "Sie schützen den Oberbau vor Wasser, Frost und anderen Witterungseinflüssen",
-        "Sie stabilisieren mechanisch das Gleisbett zusätzlich zum Schotter",
-        "Sie leiten elektrische Signale für das Signalwesen weiter"
+        "Sie schützen den Schotter vor Verschmutzung von oben",
+        "Sie schützen den Unterbau vor Wasser und Frost",
+        "Sie ersetzen auf Brücken das Schotterbett",
+        "Sie erhöhen die Elastizität unter den Schwellen"
       ],
       "correctIndex": 1,
-      "explanation": "Schutzschichten dienen dem Schutz des Oberbaus vor Feuchtigkeit, Frost und anderen Witterungseinflüssen. Dazu zählen z.B. Dränschichten oder wasserdurchlässige Schutzdecken über der Bettung.",
+      "explanation": "Schutzschichten wie Planumsschutzschicht und Frostschutzschicht liegen zwischen Schotterbett und Unterbau bzw. Untergrund. Sie verteilen die Lasten, leiten eingesickertes Wasser seitlich ab, verhindern Frostschäden und halten Feinteile aus dem Schotter fern.",
       "source": "Wikipedia & https://link.springer.com/content/pdf/10.1007/978-3-0348-8305-4_8.pdf || Sp…",
       "sourceUrl": "https://de.wikipedia.org/wiki/Oberbau_(Eisenbahn)"
     },
@@ -275,12 +258,12 @@
       "id": "grundlagen-g13",
       "question": "Was versteht man unter \"Bettungsreinigung\"?",
       "choices": [
-        "Die Entfernung von Pflanzen und Gras aus dem Schotterbett",
-        "Das Reinigen des Schotters von Verunreinigungen, die den Wasserabfluss behindern und die Elastizität mindern",
-        "Die Erhöhung der Bettungstiefe durch Nachschütten frischen Schotters",
-        "Das Reinigen der Schienenoberfläche vor Korrosionsschutz"
+        "Schotter seitlich abräumen und neu profilieren",
+        "Frischen Schotter nachschütten und verdichten",
+        "Schotter aussieben und von Feinteilen befreien",
+        "Schotter mit Wasser abspritzen und trocknen"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanation": "Die Bettungsreinigung ist essentiell für die Haltbarkeit des Schotterbettes. Verunreinigungen wie Schlamm, Laub oder Erde mindern die Reibung zwischen den Schotterschichten und behindern die Entwässerung.",
       "source": "Trackopedia & https://technology.plassertheurer.com/de/bettungsreinigung/warum-muss-der…",
       "sourceUrl": "https://www.trackopedia.com/lexikon/gleisbau-und-instandhaltung/maschineller-gleisbau/bettungsreinigung"
@@ -290,23 +273,23 @@
       "question": "Was ist ein Hauptvorteil der Feste Fahrbahn gegenüber dem Schotteroberbau?",
       "choices": [
         "Geringere Baukosten bei gleichen Eigenschaften",
-        "Geringerer Instandhaltungsaufwand und dauerhaft stabile Gleislage",
-        "Einfachere Montage von Weichen und Kreuzungen",
-        "Höhere Elastizität des Gleiskörpers"
+        "Einfacherer Einbau von Weichen und Kreuzungen",
+        "Höhere Elastizität des Gleiskörpers",
+        "Weniger Instandhaltung und dauerhaft stabile Gleislage"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanation": "Eine Feste Fahrbahn bietet eine dauerhaft stabile Gleislage und deutlich geringeren Instandhaltungsaufwand (kein Stopfen nötig) und wird deshalb vor allem auf Hochgeschwindigkeitsstrecken eingesetzt. Ohne zusätzliche Schallabsorber ist sie allerdings lauter als Schotteroberbau.",
       "source": "Wikipedia & https://tu-dresden.de/bu/bauingenieurwesen/imb/forschung/Forschungsfelder/I…",
       "sourceUrl": "https://de.wikipedia.org/wiki/Feste_Fahrbahn"
     },
     {
       "id": "grundlagen-g15",
-      "question": "Welche Anforderungen hat das Gleisbett des Oberbaus laut DIN EN 13231-1?",
+      "question": "Was regelt die DIN EN 13231-1?",
       "choices": [
-        "Technische Anforderungen und Toleranzen für Abnahme von Arbeiten im Schotteroberbau",
-        "Nur Angaben zur Farbenkennzeichnung der verschiedenen Bauteile",
-        "Sicherheitsanweisungen für den Bauarbeiter beim Gleisaufbau",
-        "Kostenvoranschläge für verschiedene Oberbaumaterialien"
+        "Die Abnahme von Gleisarbeiten im Schotteroberbau",
+        "Die Anforderungen an Gleisschotter",
+        "Die Anforderungen an Spannbetonschwellen",
+        "Profile und Werkstoffe von Vignolschienen"
       ],
       "correctIndex": 0,
       "explanation": "Die Norm DIN EN 13231-1 legt technische Anforderungen und Toleranzen für die Abnahme von Arbeiten im Schotteroberbau fest, um eine gleichmäßige und sichere Gleislage sicherzustellen.",
@@ -317,42 +300,41 @@
       "id": "grundlagen-g16",
       "question": "Welche Aufgabe haben die Kleineisen im Eisenbahnoberbau?",
       "choices": [
-        "Sie verbinden die Schiene mit der Schwelle und halten die Gleislage",
-        "Sie dienen als Ballast für das Schotterbett",
-        "Sie leiten elektrischen Strom zwischen den Gleisbahnen weiter",
-        "Sie schützen den Oberbau vor Korrosion"
+        "Sie verteilen die Last der Schwelle auf den Schotter",
+        "Sie verbinden Schiene und Schwelle und halten die Lage",
+        "Sie sichern das Gleis gegen Querverschieben im Schotter",
+        "Sie halten die Schwellen auf gleichem Abstand"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Zu den Befestigungsmitteln im Gleisbau zählen die Kleineisen. Diese sind nötig, um die Gleise mit den Schwellen zu verbinden und halten Schiene und Schwelle in ihrer geometrischen Lage gegeneinander (z.B. Spannklemmen, Rippenplatten).",
       "source": "Kleineisen verbinden die Gleise mit den Schwellen und halten die Gleislage sicher (Trac…",
-      "sourceUrl": "https://www.trackopedia.com/lexikon/infrastruktur/oberbau/befestigungsmittel/kleineisen",
-      "imageKey": "q-grundlagen-2016-aartalbahn-bleidenstadt-schwellen-t"
+      "sourceUrl": "https://www.trackopedia.com/lexikon/infrastruktur/oberbau/befestigungsmittel/kleineisen"
     },
     {
       "id": "grundlagen-g17",
       "question": "Was ist die Hauptfunktion der Spannklemme in einem Schienenbefestigungssystem?",
       "choices": [
-        "Sie verbindet mechanisch Schiene und Schwelle und erzeugt Vorspannung",
-        "Sie leitet elektrische Signale zum Signalsystem weiter",
-        "Sie dient als Ersatzteil für abgenutzte Schwellen",
-        "Sie isoliert die Schwelle vor Witterungseinflüssen"
+        "Sie hält die Rippenplatte auf der Holzschwelle fest",
+        "Sie verbindet zwei Schienenenden am Stoß",
+        "Sie drückt den Schienenfuß mit Vorspannung auf die Unterlage",
+        "Sie dämpft Schwingungen zwischen Schiene und Platte"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "Spannklemmen (z.B. SB4) verbinden mechanisch die Schiene mit der Schwelle und erzeugen Vorspannung, um die Gleislage zu halten und Längskräfte aufzunehmen. Moderne Systeme haben beschichtete Bauteile zum Korrosionsschutz.",
       "source": "Spannklemmen sorgen für sichere Verbindung zwischen Schiene und Schwelle und gewährleis…",
       "sourceUrl": "https://tracktec.eu/de/schienenbefestigungssysteme/",
-      "imageKey": "q-grundlagen-schienenstuck-vom-gleis-jever-harle-im-e"
+      "imageKey": "foto:F031"
     },
     {
       "id": "grundlagen-g18",
       "question": "Welche Rolle spielt die Schottermenge und -verdichtung für das Gleis?",
       "choices": [
-        "Sie hat keinen Einfluss, solange die Dicke stimmt",
-        "Ein homogenes Schotterbett mit ausreichender Menge ist ausschlaggebend für die Gleislagequalität",
-        "Je weniger Schotter, desto besser die Entwässerung",
-        "Die Verdichtung muss oberflächlich sein, damit Wasser ablaufen kann"
+        "Viel Schotter zählt, verdichten tut der Zugverkehr",
+        "Locker eingebaut, damit das Gleis elastisch bleibt",
+        "In der Schwellenmitte fest, unter den Schienen locker",
+        "Gleichmäßig dick und verdichtet: Das bestimmt die Gleislage"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanation": "Ein homogenes Schotterbett mit ausreichend Menge ist entscheidend für die Qualität des Gleises. Lagenweise Verdichtung und Stabilisierung führen zu einer Erhöhung der Lagestabilität und Dauerhaftigkeit.",
       "source": "Eine homogene Schicht des Schotterbettes ist für die Qualität des Gleises ausschlaggebe…",
       "sourceUrl": "https://www.trackopedia.com/lexikon/infrastruktur/oberbau/schotter/"
@@ -361,30 +343,29 @@
       "id": "grundlagen-g19",
       "question": "Was passiert mit der Elastizität des Gleises, wenn das Schotterbett verschmutzt ist?",
       "choices": [
-        "Die Elastizität steigt aufgrund verbesserter Reibung",
-        "Die Elastizität sinkt, da die Reibung zwischen den Schotterkorngrößen abnimmt",
-        "Die Elastizität bleibt unverändert, nur optisch ändert sich etwas",
-        "Das Gleis wird elektrisch leitfähiger und funktioniert besser"
+        "Sie sinkt, weil Feinteile die Hohlräume füllen",
+        "Sie steigt, weil Feinteile wie ein Polster wirken",
+        "Sie bleibt gleich, nur die Entwässerung leidet",
+        "Sie steigt, weil der Schotter lockerer wird"
       ],
-      "correctIndex": 1,
-      "explanation": "Infolge von Verschmutzung im Schotterbett sinkt die Reibung zwischen den einzelnen Schotterkorngrößen, was die Elastizität des Gleises mindert und damit die andauernde Haltbarkeit der Gleislage reduziert.",
+      "correctIndex": 0,
+      "explanation": "Feinteile (Abrieb, Erde, Laub) füllen die Hohlräume im Schotter. Das Bett entwässert schlechter, verliert seine Elastizität und die Gleislage wird schneller schlecht – dann ist eine Bettungsreinigung fällig.",
       "source": "Durch Verschmutzung sinkt die Reibung zwischen den Schotterkörnern, wodurch die Elastiz…",
       "sourceUrl": "https://www.trackopedia.com/lexikon/infrastruktur/oberbau/schotter/"
     },
     {
       "id": "grundlagen-g20",
-      "question": "Welche Bedeutung haben Weichen, Kreuzungen und Übergangskonstruktionen für den Oberbau?",
+      "question": "Zu welchem Teil des Fahrwegs zählen Weichen und Kreuzungen?",
       "choices": [
-        "Sie gehören ebenfalls zum Oberbau (spezielle Bauelemente)",
-        "Sie sind ausschließlich Bestandteil des Unterbaus",
-        "Sie zählen weder zum Ober- noch zum Unterbau",
-        "Sie ersetzen die Schwellen in Weichenbereichen"
+        "Sie gehören zum Unterbau",
+        "Sie gehören zum Oberbau",
+        "Sie gehören zur Leit- und Sicherungstechnik",
+        "Sie gehören zu den Kunstbauwerken"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Über den klassischen Oberbau hinaus zählen auch Weichen, Kreuzungen sowie spezielle Bauelemente wie Isolierschienen oder Übergangskonstruktionen zum Oberbau.",
       "source": "Gleisen, Weichen und Kreuzungen sind Bestandteil des Oberbaus (Stand: 2026)",
-      "sourceUrl": "https://www.gleistrasse.de/oberbau.htm",
-      "imageKey": "q-grundlagen-gleis-97b"
+      "sourceUrl": "https://www.gleistrasse.de/oberbau.htm"
     }
   ]
 }

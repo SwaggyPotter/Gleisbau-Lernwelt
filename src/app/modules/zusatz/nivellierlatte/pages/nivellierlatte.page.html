@@ -3,6 +3,10 @@
     <ion-buttons slot="start"><a class="glw-home" routerLink="/dashboard" title="Zur Startseite" aria-label="Zur Startseite"><span class="glw-logo"></span></a></ion-buttons>
     <ion-title>Nivellierlatte ablesen</ion-title>
     <ion-buttons slot="end">
+      <ion-button fill="clear" class="info-knopf" (click)="infoOffen = !infoOffen"
+                  [attr.aria-expanded]="infoOffen" aria-label="Anleitung ein- oder ausklappen" title="Anleitung">
+        <ion-icon slot="icon-only" [name]="infoOffen ? 'information-circle' : 'information-circle-outline'"></ion-icon>
+      </ion-button>
       <ion-button [routerLink]="uebersichtLink" fill="clear">
         <ion-icon slot="start" name="grid-outline"></ion-icon>
         <span class="toolbar-action-label">Zur Uebersicht</span>
@@ -16,11 +20,14 @@
     <section class="hero">
       <p class="eyebrow">Spiel</p>
       <h1>Nivellierlatte ablesen</h1>
-      <p class="lede">
-        Schau durchs Zielfernrohr rechts: Wo schneidet das Fadenkreuz die Latte?
-        Trag den Wert in Metern ein (z. B. 1,234). Richtig ist alles innerhalb von {{ toleranceMm }} mm.
-        Mit den beiden duenneren Distanzstrichen kannst du danach zusaetzlich die Entfernung zur Latte berechnen.
-      </p>
+      <div class="info-box" *ngIf="infoOffen">
+        <p>
+          Schau durchs Zielfernrohr: Wo schneidet das Fadenkreuz die Latte?
+          {{ eingabeArt === 'rad' ? 'Dreh den Wert in Metern ein (z. B. 1,234).' : 'Trag den Wert in Metern ein (z. B. 1,234).' }} Richtig ist alles innerhalb von {{ toleranceMm }} mm.
+        </p>
+        <p>Mit den beiden dünneren Distanzstrichen kannst du danach zusätzlich die Entfernung zur Latte berechnen: (oben − unten) × {{ stadiaConstant }}.</p>
+        <button type="button" class="info-zu" (click)="infoOffen = false">Schließen</button>
+      </div>
       <div class="stat-row">
         <div class="stat"><span>Runde</span><strong>{{ round }}</strong></div>
         <div class="stat"><span>Richtig</span><strong>{{ correctCount }}</strong></div>
@@ -49,90 +56,110 @@
 
         <div class="scope-wrap">
           <p class="panel-label">Zielfernrohr</p>
-          <div class="scope-circle">
-            <svg [attr.viewBox]="scopeViewBox" class="scope-svg">
-              <rect x="0" y="0" [attr.width]="staffW" [attr.height]="svgHeight" fill="#ffffff"/>
-              <rect *ngFor="let c of rodRedCells" [attr.x]="c.x" [attr.y]="c.y" [attr.width]="c.w" [attr.height]="c.h" fill="#e8281e"/>
-              <line *ngFor="let y of rodFieldLines" x1="0" [attr.y1]="y" [attr.x2]="staffW" [attr.y2]="y" stroke="#111418" stroke-width="0.8"/>
-              <line x1="0" y1="0" x2="0" [attr.y2]="svgHeight" stroke="#111418" stroke-width="0.8"/>
-              <line [attr.x1]="staffW" y1="0" [attr.x2]="staffW" [attr.y2]="svgHeight" stroke="#111418" stroke-width="0.8"/>
-              <text *ngFor="let l of rodLabels" [attr.x]="l.x" [attr.y]="l.y" text-anchor="middle"
-                    font-family="Arial, sans-serif" font-weight="700" font-size="34" fill="#e8281e"
-                    textLength="26" lengthAdjust="spacingAndGlyphs">{{ l.text }}</text>
-            </svg>
-            <svg class="reticle-svg" viewBox="0 0 100 100">
-              <line x1="50" y1="0" x2="50" y2="100" stroke="#111418" stroke-width="0.8"/>
-              <line x1="0" y1="50" x2="100" y2="50" stroke="#111418" stroke-width="0.8"/>
-              <line x1="30" y1="20" x2="70" y2="20" stroke="#111418" stroke-width="0.6"/>
-              <line x1="30" y1="80" x2="70" y2="80" stroke="#111418" stroke-width="0.6"/>
-            </svg>
+          <ng-container *ngTemplateOutlet="zielfernrohr"></ng-container>
+        </div>
+
+        <div class="controls">
+          <div class="rad-row" *ngIf="feedback === null && eingabeArt === 'rad'">
+            <app-mess-rad [(wert)]="radWert"></app-mess-rad>
+            <ion-button (click)="submit()">Ablesen</ion-button>
           </div>
-        </div>
-      </div>
+          <div class="input-row" *ngIf="feedback === null && eingabeArt === 'tastatur'">
+            <ion-input
+              class="guess-input"
+              type="text"
+              inputmode="decimal" enterkeyhint="done"
+              placeholder="z. B. 1,234"
+              [value]="guessInput"
+              (ionInput)="guessInput = $any($event.detail).value ?? ''"
+              (keyup.enter)="submit()"
+            ></ion-input>
+            <ion-button (click)="submit()">Ablesen</ion-button>
+          </div>
 
-      <div class="controls">
-        <div class="input-row" *ngIf="feedback === null">
-          <ion-input
-            class="guess-input"
-            type="text"
-            inputmode="decimal"
-            placeholder="z. B. 1,234"
-            [value]="guessInput"
-            (ionInput)="guessInput = $any($event.detail).value ?? ''"
-            (keyup.enter)="submit()"
-          ></ion-input>
-          <ion-button (click)="submit()">Ablesen</ion-button>
-        </div>
-
-        <div class="feedback-box" *ngIf="feedback !== null" [class.correct]="feedback === 'correct'" [class.wrong]="feedback === 'wrong'">
-          <strong>{{ feedback === 'correct' ? 'Richtig abgelesen!' : 'Daneben.' }}</strong>
-          <p>
-            Echter Wert: <span class="mono">{{ target.toFixed(3) }} m</span>
-            &middot; Abweichung: <span class="mono">{{ lastDiffMm }} mm</span>
-          </p>
-
-          <div class="distance-task">
-            <p class="task-label">Entfernung berechnen</p>
-            <p class="task-hint">
-              Lies im Visier den oberen und unteren Distanzstrich auf der Latte ab und rechne:
-              <span class="mono">(oben &minus; unten) &times; {{ stadiaConstant }}</span>
+          <div class="feedback-box" *ngIf="feedback !== null" [class.correct]="feedback === 'correct'" [class.wrong]="feedback === 'wrong'">
+            <strong>{{ feedback === 'correct' ? 'Richtig abgelesen!' : 'Daneben.' }}</strong>
+            <p>
+              Echter Wert: <span class="mono">{{ target.toFixed(3) }} m</span>
+              &middot; Abweichung: <span class="mono">{{ lastDiffMm }} mm</span>
             </p>
 
-            <div class="distance-inputs" *ngIf="distanceFeedback === null">
-              <ion-input
-                class="guess-input"
-                type="text" inputmode="decimal" placeholder="oben, z. B. 1,340"
-                [value]="upperGuessInput"
-                (ionInput)="upperGuessInput = $any($event.detail).value ?? ''"
-                (keyup.enter)="submitDistance()"
-              ></ion-input>
-              <ion-input
-                class="guess-input"
-                type="text" inputmode="decimal" placeholder="unten, z. B. 1,120"
-                [value]="lowerGuessInput"
-                (ionInput)="lowerGuessInput = $any($event.detail).value ?? ''"
-                (keyup.enter)="submitDistance()"
-              ></ion-input>
-              <ion-button (click)="submitDistance()">Berechnen</ion-button>
+            <div class="distance-task">
+              <p class="task-label">Entfernung berechnen</p>
+              <p class="task-hint">
+                Lies im Visier den oberen und unteren Distanzstrich auf der Latte ab und rechne:
+                <span class="mono">(oben &minus; unten) &times; {{ stadiaConstant }}</span>
+              </p>
+
+              <div class="scope-mini" aria-hidden="true"><ng-container *ngTemplateOutlet="zielfernrohr"></ng-container></div>
+              <div class="distance-rads" *ngIf="distanceFeedback === null && eingabeArt === 'rad'">
+                <div class="distance-rad"><span class="rad-label">oben</span><app-mess-rad [(wert)]="radOben" [kompakt]="true" beschriftung="Oberer Distanzstrich in Metern"></app-mess-rad></div>
+                <div class="distance-rad"><span class="rad-label">unten</span><app-mess-rad [(wert)]="radUnten" [kompakt]="true" beschriftung="Unterer Distanzstrich in Metern"></app-mess-rad></div>
+                <ion-button (click)="submitDistance()">Berechnen</ion-button>
+              </div>
+              <div class="distance-inputs" *ngIf="distanceFeedback === null && eingabeArt === 'tastatur'">
+                <ion-input
+                  class="guess-input"
+                  type="text" inputmode="decimal" enterkeyhint="done" placeholder="oben in m"
+                  [value]="upperGuessInput"
+                  (ionInput)="upperGuessInput = $any($event.detail).value ?? ''"
+                  (keyup.enter)="submitDistance()"
+                ></ion-input>
+                <ion-input
+                  class="guess-input"
+                  type="text" inputmode="decimal" enterkeyhint="done" placeholder="unten in m"
+                  [value]="lowerGuessInput"
+                  (ionInput)="lowerGuessInput = $any($event.detail).value ?? ''"
+                  (keyup.enter)="submitDistance()"
+                ></ion-input>
+                <ion-button (click)="submitDistance()">Berechnen</ion-button>
+              </div>
+
+              <div class="distance-result" *ngIf="distanceFeedback !== null" [class.correct]="distanceFeedback === 'correct'" [class.wrong]="distanceFeedback === 'wrong'">
+                <strong>{{ distanceFeedback === 'correct' ? 'Richtig berechnet!' : 'Nicht ganz.' }}</strong>
+                <p>
+                  Oben: <span class="mono">{{ upperTargetM.toFixed(3) }} m</span>
+                  &middot; Unten: <span class="mono">{{ lowerTargetM.toFixed(3) }} m</span>
+                  &middot; Intervall: <span class="mono">{{ (upperTargetM - lowerTargetM).toFixed(3) }} m</span>
+                </p>
+                <p>
+                  Echte Entfernung: <span class="mono">{{ distanceM }} m</span>
+                  &middot; Deine Berechnung: <span class="mono">{{ distanceGuessM.toFixed(1) }} m</span>
+                </p>
+              </div>
             </div>
 
-            <div class="distance-result" *ngIf="distanceFeedback !== null" [class.correct]="distanceFeedback === 'correct'" [class.wrong]="distanceFeedback === 'wrong'">
-              <strong>{{ distanceFeedback === 'correct' ? 'Richtig berechnet!' : 'Nicht ganz.' }}</strong>
-              <p>
-                Oben: <span class="mono">{{ upperTargetM.toFixed(3) }} m</span>
-                &middot; Unten: <span class="mono">{{ lowerTargetM.toFixed(3) }} m</span>
-                &middot; Intervall: <span class="mono">{{ (upperTargetM - lowerTargetM).toFixed(3) }} m</span>
-              </p>
-              <p>
-                Echte Entfernung: <span class="mono">{{ distanceM }} m</span>
-                &middot; Deine Berechnung: <span class="mono">{{ distanceGuessM.toFixed(1) }} m</span>
-              </p>
-            </div>
+            <ion-button (click)="next()">Naechste Ablesung</ion-button>
           </div>
 
-          <ion-button (click)="next()">Naechste Ablesung</ion-button>
+          <button type="button" class="eingabe-wechsel" (click)="wechsleEingabe()">
+            {{ eingabeArt === 'rad' ? 'Lieber mit Tastatur eintippen' : 'Lieber mit Drehrad einstellen' }}
+          </button>
         </div>
       </div>
+
     </section>
   </div>
 </ion-content>
+
+<!-- Zielfernrohr-Bild (oben groß; auf dem Handy zusätzlich klein bei der Entfernungsaufgabe) -->
+<ng-template #zielfernrohr>
+  <div class="scope-circle">
+    <svg [attr.viewBox]="scopeViewBox" class="scope-svg">
+      <rect x="0" y="0" [attr.width]="staffW" [attr.height]="svgHeight" fill="#ffffff"/>
+      <rect *ngFor="let c of rodRedCells" [attr.x]="c.x" [attr.y]="c.y" [attr.width]="c.w" [attr.height]="c.h" fill="#e8281e"/>
+      <line *ngFor="let y of rodFieldLines" x1="0" [attr.y1]="y" [attr.x2]="staffW" [attr.y2]="y" stroke="#111418" stroke-width="0.8"/>
+      <line x1="0" y1="0" x2="0" [attr.y2]="svgHeight" stroke="#111418" stroke-width="0.8"/>
+      <line [attr.x1]="staffW" y1="0" [attr.x2]="staffW" [attr.y2]="svgHeight" stroke="#111418" stroke-width="0.8"/>
+      <text *ngFor="let l of rodLabels" [attr.x]="l.x" [attr.y]="l.y" text-anchor="middle"
+            font-family="Arial, sans-serif" font-weight="700" font-size="34" fill="#e8281e"
+            textLength="26" lengthAdjust="spacingAndGlyphs">{{ l.text }}</text>
+    </svg>
+    <svg class="reticle-svg" viewBox="0 0 100 100">
+      <line x1="50" y1="0" x2="50" y2="100" stroke="#111418" stroke-width="0.8"/>
+      <line x1="0" y1="50" x2="100" y2="50" stroke="#111418" stroke-width="0.8"/>
+      <line x1="30" y1="20" x2="70" y2="20" stroke="#111418" stroke-width="0.6"/>
+      <line x1="30" y1="80" x2="70" y2="80" stroke="#111418" stroke-width="0.6"/>
+    </svg>
+  </div>
+</ng-template>

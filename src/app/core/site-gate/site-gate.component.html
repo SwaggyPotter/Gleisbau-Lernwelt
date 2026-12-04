@@ -21,9 +21,15 @@
         <label class="field-label">Passwort</label>
         <input type="password" name="password" [(ngModel)]="password" required autocomplete="current-password" />
 
+
+        <label class="ds-zustimmung">
+          <input type="checkbox" name="zustimmungKonto" [(ngModel)]="zustimmung" />
+          <span>Ich habe die <button type="button" class="ds-link" (click)="datenschutzOffen = true">Datenschutzhinweise</button> gelesen und stimme der beschriebenen Verarbeitung meiner Daten zu.</span>
+        </label>
+
         <p class="form-error" *ngIf="error">{{ error }}</p>
 
-        <button type="submit" class="btn btn-primary" [disabled]="busy || f.invalid">
+        <button type="submit" class="btn btn-primary" [disabled]="busy || f.invalid || !zustimmung">
           {{ busy ? 'Bitte warten...' : 'Anmelden' }}
         </button>
       </form>
@@ -37,9 +43,15 @@
           <label class="field-label">Gast-Passwort</label>
           <input type="text" name="gastCode" [(ngModel)]="gastCode" required autocomplete="off" autocapitalize="characters" placeholder="GAST-XXXXXX" />
 
+
+          <label class="ds-zustimmung">
+            <input type="checkbox" name="zustimmungGast" [(ngModel)]="zustimmung" />
+            <span>Ich habe die <button type="button" class="ds-link" (click)="datenschutzOffen = true">Datenschutzhinweise</button> gelesen und stimme der beschriebenen Verarbeitung meiner Daten zu.</span>
+          </label>
+
           <p class="form-error" *ngIf="gastFehler">{{ gastFehler }}</p>
 
-          <button type="submit" class="btn btn-primary" [disabled]="gastBusy || g.invalid">
+          <button type="submit" class="btn btn-primary" [disabled]="gastBusy || g.invalid || !zustimmung">
             {{ gastBusy ? 'Bitte warten...' : 'Als Gast weiter' }}
           </button>
         </form>
@@ -51,6 +63,20 @@
           Öffentlich freigegebene Inhalte ansehen
         </button>
       </div>
+    </div>
+  </div>
+</div>
+
+<div class="ds-overlay" *ngIf="datenschutzOffen" (click)="datenschutzOffen = false">
+  <div class="ds-fenster" role="dialog" aria-modal="true" aria-label="Datenschutzhinweise" (click)="$event.stopPropagation()">
+    <div class="ds-kopf">
+      <h2>Datenschutzhinweise</h2>
+      <button type="button" class="ds-zu" (click)="datenschutzOffen = false" aria-label="Schließen">&times;</button>
+    </div>
+    <div class="ds-inhalt"><app-datenschutz-text></app-datenschutz-text></div>
+    <div class="ds-fuss">
+      <button type="button" class="btn btn-primary" (click)="zustimmung = true; datenschutzOffen = false">Gelesen, ich stimme zu</button>
+      <button type="button" class="btn btn-secondary" (click)="datenschutzOffen = false">Schließen</button>
     </div>
   </div>
 </div>

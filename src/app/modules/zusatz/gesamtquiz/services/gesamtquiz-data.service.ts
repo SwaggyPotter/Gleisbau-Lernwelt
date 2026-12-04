@@ -43,7 +43,7 @@ export class GesamtquizDataService {
     return merged;
   }
 
-  recordQuizResult(questionId: string, correct: boolean): QuizProgress {
+  recordQuizResult(questionId: string, correct: boolean, frage?: string): QuizProgress {
     const state = this.loadProgress();
     const prev = state.quizStats[questionId] ?? { correct: 0, wrong: 0 };
     const quizStats = {
@@ -53,7 +53,7 @@ export class GesamtquizDataService {
         wrong: prev.wrong + (correct ? 0 : 1),
       },
     };
-    this.profilSync.melde('zusatz:gesamtquiz', correct);
+    this.profilSync.melde('zusatz:gesamtquiz', correct, { id: questionId, text: frage });
     return this.saveProgress({ quizStats });
   }
 }
